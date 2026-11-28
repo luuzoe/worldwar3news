@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T16:38:53.966196+00:00",
- "updated_yangon": "2026-11-28 23:08",
+ "updated": "2026-11-28T17:38:53.700501+00:00",
+ "updated_yangon": "2026-11-29 00:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,6 +9,7 @@
   "CNA World",
   "DW",
   "Google News",
+  "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
   "Irrawaddy Burmese",
@@ -20,59 +21,67 @@
  "countries": [
   [
    "United States",
-   30
+   33
   ],
   [
    "Myanmar",
-   22
+   24
   ],
   [
    "Ukraine",
-   20
+   21
   ],
   [
    "Russia",
-   20
+   15
   ],
   [
    "Israel",
-   12
+   14
   ],
   [
    "Palestine",
-   11
-  ],
-  [
-   "Iran",
-   4
+   10
   ],
   [
    "United Kingdom",
-   4
+   5
+  ],
+  [
+   "Iran",
+   5
   ],
   [
    "China",
+   5
+  ],
+  [
+   "India",
    4
   ],
   [
    "Taiwan",
-   3
+   4
   ],
   [
    "Germany",
-   3
-  ],
-  [
-   "India",
-   3
-  ],
-  [
-   "Yemen",
-   3
+   4
   ],
   [
    "France",
+   3
+  ],
+  [
+   "European Union",
    2
+  ],
+  [
+   "NATO",
+   2
+  ],
+  [
+   "Pakistan",
+   1
   ],
   [
    "Syria",
@@ -83,15 +92,7 @@
    1
   ],
   [
-   "NATO",
-   1
-  ],
-  [
-   "Iraq",
-   1
-  ],
-  [
-   "European Union",
+   "Yemen",
    1
   ]
  ],
@@ -106,10 +107,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 41,
+ "war_count": 42,
  "languages": {
-  "my": 25,
-  "en": 115
+  "my": 23,
+  "en": 117
  },
  "items": [
   {
@@ -129,7 +130,7 @@
    "title": "နေပြည်တော်သမ္မတ ဦးမင်းအောင်လှိုင် ဗီယက်နမ်ခရီးစဥ်စတင်",
    "link": "https://www.bbc.co.uk/burmese/live/cv98x7epxnglt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-11-28T16:39:03+00:00",
+   "published": "2026-11-28T17:38:46+00:00",
    "summary": "ICJ စီရင်ချက်ချပြီးနောက် ဦးမင်းအောင်လှိုင်ရဲ့ ပထမဆုံးပြည်ပခရီးစဥ်အဖြစ် ဗီယက်နမ်ခရီးစဥ်စတင်တဲ့သတင်းအပါအဝင် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "body": "ICJ စီရင်ချက်ချပြီးနောက် ဦးမင်းအောင်လှိုင်ရဲ့ ပထမဆုံးပြည်ပခရီးစဥ်အဖြစ် ဗီယက်နမ်ခရီးစဥ်စတင်တဲ့သတင်းအပါအဝင် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "category": "Global",
@@ -139,6 +140,333 @@
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6033/live/18e04960-ea3e-11f1-99b6-a35a62fa4264.jpg",
    "lang": "my"
+  },
+  {
+   "title": "Afghanistan: Several killed in blast near middle school",
+   "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-11-28T17:35:00+00:00",
+   "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing.",
+   "body": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/80083824_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+   "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+   "source": "NYT World",
+   "published": "2026-11-28T17:33:36+00:00",
+   "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+   "body": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+   "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-11-28T17:28:00+00:00",
+   "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
+   "body": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "United Kingdom"
+   ],
+   "image": "https://static.dw.com/image/80085512_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Apple Black Friday deals are still live: Save $100 on AirPods Pro 3, MacBook Neo, Apple Watch and more - Tom's Guide",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnFBODd6TjJYWmJVT1ByblNLX2EweVExX3NOTHZCUnNLQlI4bXdQY3Q1TTQ4RDR3aHRJQnR4c19CSW1SOW1KRWJkS1NCZVJFWV9IU01PT0xldGtObFZKZ3JwTUw1aWlkbWlVMzlqcWJqR2hsd2NqZWRkRUhNTEp3bzh6ZDAya3B5dllNdWlXTFhRODBZaTh3MWgydTZDV3Jpczh6ZQ?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T17:15:05+00:00",
+   "summary": "Apple Black Friday deals are still live: Save $100 on AirPods Pro 3, MacBook Neo, Apple Watch and more Tom's Guide New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN Every Black Friday Apple Deal We’ve Found on iPads, AirPods, and More The New York",
+   "body": "Apple Black Friday deals are still live: Save $100 on AirPods Pro 3, MacBook Neo, Apple Watch and more Tom's Guide New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN Every Black Friday Apple Deal We’ve Found on iPads, AirPods, and More The New York Times Apple's Official 2026 Black Friday Offer Starts Rolling Out MacRumors The Best Black Friday Apple Deals, According To A Price Expert HuffPost",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Counter-terrorism police watching far-right group who pose as security guards",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+   "source": "The Guardian",
+   "published": "2026-11-28T17:13:13+00:00",
+   "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to disrupt a Muslim eve",
+   "body": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to disrupt a Muslim event, the Guardian can reveal. Sources in counter-terrorism policing confirmed to the Guardian that members of British Security UK were being monitored, with two on bail for public order offences. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ccf23c149d048d70cff09c3eecfc771e82efa156/298_0_2880_2305/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=874d3caaeb0041685989c830ef3e5c13",
+   "lang": "en"
+  },
+  {
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-28T17:11:37+00:00",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "body": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+   "source": "NYT World",
+   "published": "2026-11-28T17:11:02+00:00",
+   "summary": "The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.",
+   "body": "The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+   "source": "The Guardian",
+   "published": "2026-11-28T17:09:41+00:00",
+   "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the origina",
+   "body": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval. “Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, told the public broadcaster RTBF . Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "image": "https://i.guim.co.uk/img/media/53fa79a19abbefe201798e60613aa1864cc000e7/0_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=a7db4ce91794fea20a5cd3b0263dedc4",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+   "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T17:07:44+00:00",
+   "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+   "body": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "3 memory changes experts warn you should never ignore as you’re aging - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzJyNzV4MEdjNkpxbWoxY2VSU3FOMmNCYjB5THppVDFpeFpFNGgtZUtxSDJlUUp4RDJoOENaOC1kMGhlU3AtTnh0WUxpOHNtQXNHckZrMlMydGpSMElGN1J4U3BKdHZ2amQwQ3dxcEVFX1RFeV9OMWc0ckRpYjlDS3dJTHNScGJsSDdsOUJZZ0YtZFhMd0xCVTFGV19jbk0zb2RxOGowbklVcGFYYWZWVE00cw?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T17:07:20+00:00",
+   "summary": "3 memory changes experts warn you should never ignore as you’re aging The Washington Post See more headlines & perspectives on Google News",
+   "body": "3 memory changes experts warn you should never ignore as you’re aging The Washington Post See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war polls: who is ready to give up? - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQak5aejFYblRtQWNYUlNFN1U3ZDJxYUpyamctVGNLMkZDSDRxLTV2VEQxSWstX01LY3JUcTQ5eGJaVVJZSXRuaGMtNmo3S0xUbEJZa0kyd05ZM2pkb1ZLaXdaTmtKUDZJWV9kUk5ZM2xfNnFWaENxNFdsd0hRZVgxclVkU3dqNWs?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T17:06:22+00:00",
+   "summary": "Ukraine war polls: who is ready to give up? Yahoo",
+   "body": "Ukraine war polls: who is ready to give up? Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+   "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T17:05:47+00:00",
+   "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+   "body": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26332557160737-1795884104.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Ukraine War - WV News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDBYdmJMMHJkTFhtVk1NUUhPM2lpZjZuYzZqRFhvN0p5cnFuelZsT3FubG8xOHdqT2ctX1BNQ1EyaTU2eXE2elE0S0wtS0U5NXlZWEZDQkduTWdFZERuTlpPcmszanVDdk5CVTQ0X1JHaGMtMWZXZFRWeWFMZVZBbUNNbWtxOEpjcmM2YndIaXl3WEtnTDlpbEZNRVZzSG05Z1NtUG42Yw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T17:02:04+00:00",
+   "summary": "Russia Ukraine War WV News",
+   "body": "Russia Ukraine War WV News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+   "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T17:00:58+00:00",
+   "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+   "body": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2307259382-1795886446.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+   "source": "The Guardian",
+   "published": "2026-11-28T16:58:03+00:00",
+   "summary": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling in crashed after a pursuit. The Independent Office for Polic",
+   "body": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling in crashed after a pursuit. The Independent Office for Police Conduct said it was investigating Staffordshire police and West Mercia police after the collision between a Seat Ibiza and Vauxhall Astra in Hednesford in the West Midlands on Friday night. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/5d2f8d90dbb46d381714b4312ee5de7bbd2eff1c/412_0_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=ff701e3e5043ffc1003c670c7ac20618",
+   "lang": "en"
+  },
+  {
+   "title": "Myanmar Military Airstrike on School Kills at Least 30, Including Children - Pragativadi",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVZMMkVFLWdFUmpIdjFhQTRrTVFGSEpIQXhoVU5FMVVwTWtWNUswcjlEazZXZzZnVzM4Qm1wS1ZkeE42ZmdrdDNselVNSGZiZWZtZTZZQktZWGdkYUFaU1NTSUhLZ243OHdYeDdzZXdJUXlocUowYWpaMDk4QWlJUlVR?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-28T16:55:14+00:00",
+   "summary": "Myanmar Military Airstrike on School Kills at Least 30, Including Children Pragativadi",
+   "body": "Myanmar Military Airstrike on School Kills at Least 30, Including Children Pragativadi",
+   "category": "Myanmar",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-28T16:53:20+00:00",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "body": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "category": "Myanmar",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Ukraine War Great Famine - Goshen News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3Z2NHFueVQ2N3Utb3gtRmdKWVdwNHVuTjFUZkV5dmphS3ZSTkx0ODNqZFFlT0s3OFhHMzRlQnBjZDFxQmVnaXViVWtrTVlaSVNNalJSeDBGWDFLU2w5NHo4WmRQeFN6NXQ0azZLdDRLdnkxNlJKVlpBeTdXbmhrOTdaUW5QZFkxT0ZGRWRDMGY3NEV3TkVlX0E5RFNzR0VicVJCbVFJUHlUdHZWQTB6aW9nV0FYU0p2aHNsMVl2OVFuOFU?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T16:52:15+00:00",
+   "summary": "Russia Ukraine War Great Famine Goshen News",
+   "body": "Russia Ukraine War Great Famine Goshen News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Ukraine War Great Famine - WV News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmVDaUZtWjZWMGF0YWd4MENKZGdvTkFiUGdJdkExQU9kb2V1dElla0xrcWlvQWRobTBfcDA0T19GakJqQlhDRnRMRGVXMl85Skprcm1xOHI1THhld0ZNZHVzMlZMYWMxZzJyQUwzNWVaOXpOTGppWFlMcURzV1pYako3bE8xUWtFZzRYaWtrbGNMY1JaZ3dZelNTdVBweVBGRHV4aU5LN1REaHY1ZHNTNDRXdGEtM3Bh?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T16:47:02+00:00",
+   "summary": "Russia Ukraine War Great Famine WV News",
+   "body": "Russia Ukraine War Great Famine WV News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+   "source": "The Guardian",
+   "published": "2026-11-28T16:46:36+00:00",
+   "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down s",
+   "body": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday, with many still appearing to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: “Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems.” Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=33c4539eb8f0ecaf8c9da0f6ef14dd38",
+   "lang": "en"
+  },
+  {
+   "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+   "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T16:43:01+00:00",
+   "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+   "body": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "European Union"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+   "source": "The Guardian",
+   "published": "2026-11-28T16:42:51+00:00",
+   "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking water following the detonation of the nation’s entire stockpile of lead azide, a chemical used to ma",
+   "body": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking water following the detonation of the nation’s entire stockpile of lead azide, a chemical used to make explosives, the Environmental Protection Agency (EPA) said on Saturday. On 25 November, military explosive experts detonated degraded lead azide at the Iowa army ammunition plant in Middletown, Iowa. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6b9c7323fa1e627e364375b5e0ef0234ac511330/9_0_2060_1649/master/2060.jpg?width=140&quality=85&auto=format&fit=max&s=bb11e8eaa12a474d671ced05c031c1f5",
+   "lang": "en"
   },
   {
    "title": "Albania: Clashes erupt at anti-government protest in Tirana",
@@ -153,6 +481,23 @@
     "Iran"
    ],
    "image": "https://static.dw.com/image/80086841_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "6 p.m. recap: Iran warns Iraq, two MSF staff members killed by Israel in Gaza, Geagea urges state to act against Hezbollah - L'Orient Today",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMlAwbEVpclVhTnN2d2xya0FuT3QyNEowc3hyNEtMczc1UlFJV1pnbWtoR09mTl90d0ljLWQ1N0JyU3V1cGVLNTdvdTRZT3loMjJzd2lHSEdmNGVzeEtXN3RYc3NvUnQwSHZmWmxtOXN3ZVB1UXVveGhqYUgyU21pZlgtU1hyY0EtT0ljd01qcjVCSmRsYjFyS1dZelBwNWZkMnRJRkRlOU02VVlhMi1Ua2FVLUx5RHdkLWVFbmVNa3lLTGRKOHc3VFJCOTBjWVp5MzA5VmlDSkJ5c0dLM0FBa1Y5MUlhdkkzREpuVllzZWJfZ2hLTVRoSHpidmVKdDQ?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-11-28T16:28:58+00:00",
+   "summary": "6 p.m. recap: Iran warns Iraq, two MSF staff members killed by Israel in Gaza, Geagea urges state to act against Hezbollah L'Orient Today",
+   "body": "6 p.m. recap: Iran warns Iraq, two MSF staff members killed by Israel in Gaza, Geagea urges state to act against Hezbollah L'Orient Today",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -173,18 +518,17 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWl2OWpLLXZ2LUxGcWdadEtpeGJLQm5qeDFSUjFoYVBtdEFOTlBjRm1ILUVGS3RmblZCa0pMOFNHMzFSMy1aX2c0QmZNR1JGUjNqLWVxYjZRLWNWVzRKWVNoLXgySTlqV2J4Wk53Sko4RnR4b2I4WVMzZ01FZzQxSklYZmhkS0RrLUdrTXVnd2lxeEJ4THFiZkZwTEU5eFdHSmJ6T0RhY01YZXFZNmJ1QnhFbGJIeUVmc3p1Q2pSc1g1bUU?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T16:23:54+00:00",
-   "summary": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump The Independent",
-   "body": "Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump The Independent",
-   "category": "Ukraine / Russia",
+   "title": "At least 30 killed as Myanmar military airstrike hits school during religious ceremony - WION",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWG4zdzBsVER0ZUxBSEVwQllsVlR2U3hkeEF1NTRhb1podzhlYkU5QjRCeU5IQnVaWFpoT3RKQk9aTWt3enVTVUlScHZoUVoxQlIxY0NxVExLb0c1eEJhX2RrS1dudmROV29XM3FyOXVZTDVHYV9PV3RhWXNORE9VUF9WWThmN1ZmY0JFSk1odHFBUzMyZk5Eb0t4SW02R0FLSUtuSGE1MHFHNzZTYXZja01zMWFpdzZybnl0azBCN3dvZHNHUmJMaXd30gHPAUFVX3lxTE9qdE5OZnZfRV91bG1GdWJwR2IzdnNHaVRhSVpZNGs3Z2dWanBWR01kUTFzZU9PeE9NRklnZFEwblozMF92dURCYTZzSzhCUHR5Y3JldUNsaDlMMC10bHdJOFZFck54M1k2cnVsVWl1MkJUbUNpMlk4aExFUGUwYUlyanVWZGRHVGVDU2hLSFVlX3NrdmpEMk02OVdscHdidFFBdjFWaTl5MkxSZ095THFZTkRYV2RSLUk3bDdCZktVTUg2c2RJR0FZVDJnZmtFcw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-28T16:26:54+00:00",
+   "summary": "At least 30 killed as Myanmar military airstrike hits school during religious ceremony WION",
+   "body": "At least 30 killed as Myanmar military airstrike hits school during religious ceremony WION",
+   "category": "USA / Americas",
    "is_war": true,
    "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
+    "United States",
+    "Myanmar"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -219,6 +563,40 @@
    "lang": "en"
   },
   {
+   "title": "NATO eyes Black Sea defenses amid Russia-Ukraine war - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVpPVXVnUmt6MnNRdlFPRlF5U2JlX1Zya3ppMkU1R2JqVUtBNFV5NFdQbVdHZno3czhHVGZ2VVdKR1pKbTN0TGowOEZEOURFdmktU0ppdzRpNGM3eVdZVjc3Mm1XNS00TFpYOElNN1dxdVR1R2FPenFDVVBRQU5zZUZidw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T16:12:29+00:00",
+   "summary": "NATO eyes Black Sea defenses amid Russia-Ukraine war Yahoo",
+   "body": "NATO eyes Black Sea defenses amid Russia-Ukraine war Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "At least 9 reported killed across Ukraine as Russia downs near-record number of drones - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmI5a2hmTDltQTJ4cFZzVWpkZHZQbkRjQ1lNdlVOWEFlOGczYzhtQVpBN3JzYWo1Q2lFWDlUanltY1QwVWhtb1VfZEJFU25VQmRibUJVZHNQS1Q3STRMZzNHRDlJTmhPbmV1R2VpZC05LUdISFliaXp3NUFkVE4xOGlITVNISGo4MjdDYjlXTDRIQ2hYM3hlb3V0TGU4OG8xZ0lzMTdpZ3hhX01SeGJPWDBVUjhreWtwV2VEQ25HaVZVR1VmamRFV3pQM3FKVjk1aGVNS0VsTW5QbHZtTkQ1Rw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T16:10:38+00:00",
+   "summary": "At least 9 reported killed across Ukraine as Russia downs near-record number of drones The Washington Post",
+   "body": "At least 9 reported killed across Ukraine as Russia downs near-record number of drones The Washington Post",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Violent Protests in Albania: What to Know",
    "link": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
    "source": "NYT World",
@@ -238,11 +616,13 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzBEMHhvVzV2dlQwM2xaMk1COFFmRTRURlpKMDBfYl9jbVd0MUxoak9LODhwSUZjeDdJaFJLWHVCNnVPTzFqSDRxbVNKVlZOLWZmeFphcEN3dFJDaC1BS1JjRWIwcEV5V0ZqOExyYzN6Ry1VZlpNN1ZkWVhwRDFNVjhPU3E0VzdFRnFkbE1SSkRmeG5WWEVPX05BQTE2b0oydnRfLU5Ud3YxYUhoRWlITmtQaFJWTWFmalc5TXVDYTJUUjhfNXRETzFmbm5qNi1MNGJCZGRmT2JIcmFOTVE?oc=5",
    "source": "Google News",
    "published": "2026-11-28T16:09:55+00:00",
-   "summary": "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications' Yahoo Sports WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38 ESPN 'At a loss for words': Wrestling world mourns Bronson Reed's shocking death at 38 Yahoo Sports WWE wres",
-   "body": "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications' Yahoo Sports WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38 ESPN 'At a loss for words': Wrestling world mourns Bronson Reed's shocking death at 38 Yahoo Sports WWE wrestler Bronson Reed dies at 38 NBC News WWE's Bronson Reed Dies at Age 38 'Due to Medical Complications' Following Crown Jewel Bleacher Report",
+   "summary": "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications' Yahoo Sports WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38 ESPN WWE’s Jermaine Haley, known as Bronson Reed, dies of medical complications The Washington Post WWE wres",
+   "body": "Jermaine Haley, WWE star Bronson Reed, shockingly dies at 38 due to 'medical complications' Yahoo Sports WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38 ESPN WWE’s Jermaine Haley, known as Bronson Reed, dies of medical complications The Washington Post WWE wrestler Bronson Reed dies at 38 NBC News WWE enters Survivor Series: WarGames with heavy hearts following the death of Bronson Reed at 38 Fox News",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "United States"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -290,6 +670,21 @@
    "lang": "en"
   },
   {
+   "title": "Airstrike on Myanmar wedding venue kills around 20: witnesses - Bangkok Post",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSWVpN3JCQlY1QTN1bkFIaGFoNklYT2k5V3RGemFtRHhweDcyMmdBRmIwMWh5YVlwVjNxOHNwQWJmSTVMTlJsZ0RQTk9NZVNyZkdkbGFBREF6RGNpVVN2aWJSWkUwMDQzbmFweklhWHlpLUJXbG9KOW1RV3laUnI0R09yWU54cmREeFNTZ2JkSFJYMjUzOHRQUG56a2xwaXpHdUN2Xw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-28T15:50:37+00:00",
+   "summary": "Airstrike on Myanmar wedding venue kills around 20: witnesses Bangkok Post",
+   "body": "Airstrike on Myanmar wedding venue kills around 20: witnesses Bangkok Post",
+   "category": "Myanmar",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Mo Salah’s red bus blunder leaves players amused",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
    "source": "Al Jazeera",
@@ -321,6 +716,19 @@
    "lang": "en"
   },
   {
+   "title": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates - Motorsport.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MkRURHhUd2hJZzh1TE1oQlk2RTNCZzRJQ1hJLW5hVzNuNlJ3UHJOM0g5b3NzZklMMXBCTEVkZ2tpRS1ISzVLV2o5MnNuTFhOSUNfWUVQUmhFUmtJeVF5ZW9BaEZER3Q4Zms4VVVIc25CUGdyV0E?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T15:39:28+00:00",
+   "summary": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates Motorsport.com 2026 Qatar Grand Prix FP3 report and highlights: Kimi Antonelli and Mercedes sweep fastest practice times in Qatar Formula 1 Qatar Grand Prix: Formula One qualifying – live The Guardia",
+   "body": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates Motorsport.com 2026 Qatar Grand Prix FP3 report and highlights: Kimi Antonelli and Mercedes sweep fastest practice times in Qatar Formula 1 Qatar Grand Prix: Formula One qualifying – live The Guardian What we learned from Friday practice at the 2026 F1 Qatar GP Autosport Qatar GP: Kimi Antonelli fastest in final practice from George Russell as Mercedes domination continues ahead of qualifying Sky Sports",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
    "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
    "source": "NYT World",
@@ -337,16 +745,17 @@
    "lang": "en"
   },
   {
-   "title": "3 memory changes experts warn you should never ignore as you’re aging - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzJyNzV4MEdjNkpxbWoxY2VSU3FOMmNCYjB5THppVDFpeFpFNGgtZUtxSDJlUUp4RDJoOENaOC1kMGhlU3AtTnh0WUxpOHNtQXNHckZrMlMydGpSMElGN1J4U3BKdHZ2amQwQ3dxcEVFX1RFeV9OMWc0ckRpYjlDS3dJTHNScGJsSDdsOUJZZ0YtZFhMd0xCVTFGV19jbk0zb2RxOGowbklVcGFYYWZWVE00cw?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T15:37:20+00:00",
-   "summary": "3 memory changes experts warn you should never ignore as you’re aging The Washington Post See more headlines & perspectives on Google News",
-   "body": "3 memory changes experts warn you should never ignore as you’re aging The Washington Post See more headlines & perspectives on Google News",
-   "category": "Global",
+   "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine’s support - Euromaidan Press",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T15:32:36+00:00",
+   "summary": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine’s support Euromaidan Press",
+   "body": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine’s support Euromaidan Press",
+   "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "United States"
+    "Ukraine",
+    "Germany"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -384,36 +793,6 @@
    "lang": "en"
   },
   {
-   "title": "Russia Loses Over 220 Troops on Dnipro Islands This Month but Keeps Sending More, Marines Say - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN2JjTUg4U0JNbHRreGJGZVc1d1ZDd09oR1IwRklpUGFueUNiamNiREloWkwtUVpJWE1vdW5EeUxYbXdoOXpPTmVIdURQVTdBM3RPSWRPQUp1dU1vcXhlWTVpUk1jcVQ1cGhGZWxYbU9pTnNFYTdyeV9nSmduWmhGVTJfNkpSS21MRkRMdmppMWlOS0wzTE5sWGlqUUh5UzROVGd3bzdZZGpBaTJtcF9hcXlERXFSbzdrN1drM1liOTBNdE1VRHo0a1Frc2hwcnRQakJRYmlR?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T15:29:39+00:00",
-   "summary": "Russia Loses Over 220 Troops on Dnipro Islands This Month but Keeps Sending More, Marines Say UNITED24 Media",
-   "body": "Russia Loses Over 220 Troops on Dnipro Islands This Month but Keeps Sending More, Marines Say UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-   "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-   "source": "NYT World",
-   "published": "2026-11-28T15:29:38+00:00",
-   "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-   "body": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Ukraine wants to goad Putin into escalation — it’s a dangerous game",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZENnVzdFUVVhYkxTdWk0Z1lBdWV3OWVqTktHZVZGQnk1d2hSY3Z3WkljemUwRnZvc2JJYmNBeURiTi1LMFhXajE0Y0c3cE1zcmdrU1RIdHRyb1dxMmttRU95OXpSelVOMjV5VTA4TFZvbGJXUUgxQ1N1aV96d1RTUlowOEdHaDV4REp6b2t2cWNsTnc?oc=5",
    "source": "Google News · Ukraine",
@@ -446,6 +825,21 @@
    "lang": "en"
   },
   {
+   "title": "What it was like to keep a 410-person band in NYC for the rescheduled Macy’s parade - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenVqZVd3ekN4SGExamxBY0ZzNzBxWEd0OG54V1pneWtRQzdWeXEyV1NVdE9mZ2RTSXNGS3JmbHhLLVR1YlhiZDFNZ2ZseVpuTXBRTmZiVzFYNlNXUlFRTk5IamVTX2xONHphazlMZEllOXVTVDN3cDJrWTNITjBkZHY1V0xBbS1VQXhSQUVkS0JpOTduX2RqeVBGZ2oyeVV4WVZsbHN1VmpnU3h2RzA0SUlFS0tsWmc?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T15:22:30+00:00",
+   "summary": "What it was like to keep a 410-person band in NYC for the rescheduled Macy’s parade The Washington Post Macy’s Thanksgiving Day Parade Live Updates: 100th Edition Underway After Storm Delay The New York Times Live updates: Macy’s 100th Thanksgiving Day Parade celebration kicks of",
+   "body": "What it was like to keep a 410-person band in NYC for the rescheduled Macy’s parade The Washington Post Macy’s Thanksgiving Day Parade Live Updates: 100th Edition Underway After Storm Delay The New York Times Live updates: Macy’s 100th Thanksgiving Day Parade celebration kicks off in N.Y.C. NBC News Texas band raises $350,000 to stay for delayed Macy's Thanksgiving parade: \"Outpouring of kindness\" CBS News Photos from the 2026 Macy's Thanksgiving Day Parade ABC7 New York",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
    "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
    "source": "The Guardian",
@@ -456,22 +850,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/6da5642eccfd0f859b045b68162b38c4706a8cd1/551_0_3512_2811/master/3512.jpg?width=140&quality=85&auto=format&fit=max&s=18d57b55c7bc67d76b487637e7425a3f",
-   "lang": "en"
-  },
-  {
-   "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-   "source": "NYT World",
-   "published": "2026-11-28T15:18:21+00:00",
-   "summary": "The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.",
-   "body": "The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -501,6 +879,22 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/6IVC3NKER5A37JP6T7RURUSMGM.jpg?auth=70a55c3449fcb1791b68cd95727f67fd00fe765fc460789edb1cc6dcff373164&smart=true&width=1500",
    "lang": "my"
+  },
+  {
+   "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T15:10:00+00:00",
+   "summary": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China AP News Ruling party makes gains in Taiwan local elections watched by China Reuters A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election The New York Times Taiwan Votes in Close Lo",
+   "body": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China AP News Ruling party makes gains in Taiwan local elections watched by China Reuters A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election The New York Times Taiwan Votes in Close Local Elections With China Watching Bloomberg.com ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade The Guardian",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Over 30 Killed in Myanmar Military Airstrikes on School, Wedding Venue - Northeast Live",
@@ -559,19 +953,6 @@
    "lang": "en"
   },
   {
-   "title": "Woman, 21, killed in car crash in Staffordshire after police pursuit",
-   "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
-   "source": "The Guardian",
-   "published": "2026-11-28T14:52:33+00:00",
-   "summary": "Staffordshire police reports itself to police watchdog after Seat Ibiza involved in collision with Vauxhall Astra A 21-year-old woman has been killed after the car she was travelling in crashed following a police pursuit. Staffordshire police said it had reported itself to the po",
-   "body": "Staffordshire police reports itself to police watchdog after Seat Ibiza involved in collision with Vauxhall Astra A 21-year-old woman has been killed after the car she was travelling in crashed following a police pursuit. Staffordshire police said it had reported itself to the police watchdog, the Independent Office for Police Conduct, after the Seat Ibiza was involved in a collision with a Vauxhall Astra. The woman was a front seat passenger in the Seat. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/5d2f8d90dbb46d381714b4312ee5de7bbd2eff1c/412_0_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=ff701e3e5043ffc1003c670c7ac20618",
-   "lang": "en"
-  },
-  {
    "title": "Albania police, protesters clash as thousands rally against the government",
    "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
    "source": "Al Jazeera",
@@ -585,16 +966,16 @@
    "lang": "en"
   },
   {
-   "title": "Australia's conservatives oust Labor, see off One Nation in Victoria state",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUp5SW1BR0dXaTY3Mmgwa2RyaHp5ODl3bENXUm1jaXhBQ3ZzUGIzTFlCVFhKdGJQUTczVXRZSXRXVmcwdUV6QTN5bGU0OEI3X1RkTW1GdjhrSHliN1BTSlMxQlFVclYzQlB0UUdBLXpXaklfRTl5M3NKUzBZUHAwUE1vdVJBV3A0MTBtU1l5Zm0xeGpERXlhMTdMUjVSOGFjenBfNWhVTXM0aHc0TnNDNnh1OWZiZjhfUXlXRXUtSGhKYkU?oc=5",
+   "title": "As Afghans in U.S. face threat of deportation back to Taliban rule, women carry much of the burden: \"We are afraid\"",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOUZuVENTMjZBZ1JOeWlzeHlGVkZ2ZGhESk4zbkppRks4Nmh3ekhza3dmVjk0RWlFTWVkb2F1ck9DTlJ6aDlfMnp1eUxJVDZVNVNRdkpyTDJjeUhuXzdmZkwzWFVZZUZ1dlJXSl9FbzhmcTFSZFFnSEN5bWI?oc=5",
    "source": "Google News",
-   "published": "2026-11-28T14:49:49+00:00",
-   "summary": "Australia's conservatives oust Labor, see off One Nation in Victoria state Reuters Liberals take power in Australian state of Victoria in ‘brutal’ result for Labor government Politico Victorian election 2026 live results: votes tracker and state seat and upper house counts The Gu",
-   "body": "Australia's conservatives oust Labor, see off One Nation in Victoria state Reuters Liberals take power in Australian state of Victoria in ‘brutal’ result for Labor government Politico Victorian election 2026 live results: votes tracker and state seat and upper house counts The Guardian Albanese will win the next election, unless two things happen The Age Pauline Hanson 'faithful' rejoice as One Nation leader joins Victorian campaign — as it happened ABC News & Headlines – Australian Broadcasting Corporation",
-   "category": "Asia-Pacific",
+   "published": "2026-11-28T14:42:42+00:00",
+   "summary": "As Afghans in U.S. face threat of deportation back to Taliban rule, women carry much of the burden: \"We are afraid\" CBS News Afghan family in NC faces immigration and medical uncertainty over federal delays NC Newsline US Congressman Warns Against Deporting Afghan Refugees Who As",
+   "body": "As Afghans in U.S. face threat of deportation back to Taliban rule, women carry much of the burden: \"We are afraid\" CBS News Afghan family in NC faces immigration and medical uncertainty over federal delays NC Newsline US Congressman Warns Against Deporting Afghan Refugees Who Assisted American Forces خبرگزاری اطلس US Congressman Seeks Protections for Afghans Who Served Alongside American Forces Khaama Press US must keep word to Afghan allies (Editorial) Boulder Daily Camera",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Australia"
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -616,16 +997,16 @@
    "lang": "en"
   },
   {
-   "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
-   "link": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
-   "source": "The Guardian",
-   "published": "2026-11-28T14:22:04+00:00",
-   "summary": "Exclusive: Inmate from HMP Manchester now back in custody after 13 hours on the run A prisoner from one of England and Wales’s most dysfunctional high-security jails is believed to have used soap to help escape from officers while visiting a hospital for treatment. The 36-year-ol",
-   "body": "Exclusive: Inmate from HMP Manchester now back in custody after 13 hours on the run A prisoner from one of England and Wales’s most dysfunctional high-security jails is believed to have used soap to help escape from officers while visiting a hospital for treatment. The 36-year-old detained at HMP Manchester managed to slip away despite being cuffed and chained to an officer, sources told the Guardian. He is believed to have lathered his metal cuff with liquid soap and slipped his hand out while being given privacy to use a bathroom. Continue reading...",
+   "title": "Pat Kelsey's superb Players Era run in Vegas makes Mark Pope's rocky Kentucky tenure look that much worse - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelZ3MmoyY1BGN3pETG95TWZKTjM3c2pfUjJlX0ZJZGxYRktidGF3R2UxaG9IdHhyVE81MmRwRm1hWjc5eXVCS3hZaEdHUGJJcW5LOXhRa2VGUUFGd2tqYndPb19qSnhHcUJ3UTFSbXRnVGl4clJwYURRM1FtX3FFWTBIQ2RTQWxNTG1NaG1nZlUzNS1wR0JVZGhoZWg3bmdGR3gyQldqTGQ0dDhXOXB0QjFn?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T14:40:00+00:00",
+   "summary": "Pat Kelsey's superb Players Era run in Vegas makes Mark Pope's rocky Kentucky tenure look that much worse CBS Sports Mark Pope booed off floor at Rupp as Wichita State shocks 4-3 Kentucky ESPN Kentucky head coach Mark Pope does it again, takes full responsibility for bizarre inbo",
+   "body": "Pat Kelsey's superb Players Era run in Vegas makes Mark Pope's rocky Kentucky tenure look that much worse CBS Sports Mark Pope booed off floor at Rupp as Wichita State shocks 4-3 Kentucky ESPN Kentucky head coach Mark Pope does it again, takes full responsibility for bizarre inbounds play in OT loss Fox News Five things you need to know from Kentucky’s 73-71 OT loss to Wichita State Lexington Herald Leader Mark Pope calls illegal inbounds play that costs Kentucky in OT loss to Wichita State - The Athletic The New York Times",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://i.guim.co.uk/img/media/2c85d9947f76a75500e3598151cd19ae87eda3c1/311_0_6707_5368/master/6707.jpg?width=140&quality=85&auto=format&fit=max&s=72bdd976406801d5661c1afbfdde8f7f",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -661,21 +1042,6 @@
    "lang": "en"
   },
   {
-   "title": "Myanmar airstrike hits wedding house, killing about 20 - The Sun Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JMXJWM3V1WS1KWnJhU2h2RGFIODJRZi0wY2tjaFQwNFdueHVUY2JLMF9rV3JMaGJlSmRPUC1hZlpERHluNGF0WDdEbE1yQnJGeGNKaU9NaFBWa3p1c2hkSk5YOEdPeTBHekY2cDFGQ3k5ckZFM29hYjB3NA?oc=5",
-   "source": "Google News · War",
-   "published": "2026-11-28T14:11:48+00:00",
-   "summary": "Myanmar airstrike hits wedding house, killing about 20 The Sun Malaysia",
-   "body": "Myanmar airstrike hits wedding house, killing about 20 The Sun Malaysia",
-   "category": "Myanmar",
-   "is_war": true,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -704,32 +1070,18 @@
    "lang": "en"
   },
   {
-   "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: ‘He’s an aggressor and a killer’ - WFIW",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmo2ck9pc2NkUWpLUTVWckE5dG5DMmstcWxGNzNSWmMzYkgtcW5IZEExQTc4MzFiU1U0a05nT0pTVWVtal9nY20zd2hjcDhZa2RoOWM2X2xIbFZjWlpSVW5aeW1NVnJIZlJadE92SXI5V29YVkVibGllRXJpNjUwdi1sTU9YSHhYeXF2R242Z0RMVW9TRXFtbHpQMlVwMVZrUW9oTnFxQ2QxZWVJNFBKUzhGbGk5b2t1UG9iVUM3VURGNUhHclRXci1SaWp2NERVNmpN?oc=5",
+   "title": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT2FrZVpWNGV3MlRlRUhOQy1RczFxY1FXRk1pSF9CN09xeUJJRXJTc1VYek5qZkd3a2xWQ3JaY0xCZ3hLMUwzTjJseHhHYTlyY2oyRkVkRFlyQTBpOThub05LclFtU2tFQ3hQMTZuWWJTSjlvNG5abU5n?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-11-28T13:55:47+00:00",
-   "summary": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: ‘He’s an aggressor and a killer’ WFIW",
-   "body": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: ‘He’s an aggressor and a killer’ WFIW",
+   "published": "2026-11-28T13:49:52+00:00",
+   "summary": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated CBC",
+   "body": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated CBC",
    "category": "Ukraine / Russia",
-   "is_war": true,
+   "is_war": false,
    "countries": [
     "Ukraine",
-    "Russia",
     "United States"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Macy's Thanksgiving Day Parade kicks off after being postponed due to weather for first time ever",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm5nZFVEYjEwWGl1RkdTU3FIUU92VXFLel9xRGdqNUE2am55TUlKdTBDNWxHNFNiVHlULUJIOHN4NVIzcG9vcmxITEZjV01ocTBveTdTY2loY2ZhdjZIai1ISm5HTDgycE1hYUZMUnpISUdqM3Z5OURWRUV1MmNLVURB?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T13:53:44+00:00",
-   "summary": "Macy's Thanksgiving Day Parade kicks off after being postponed due to weather for first time ever CBS News Macy's Thanksgiving Day Parade begins after storm delay ABC7 New York Live updates: Queen Latifah, LL Cool J, Mckenna Grace among performers at rescheduled Macy’s Thanksgivi",
-   "body": "Macy's Thanksgiving Day Parade kicks off after being postponed due to weather for first time ever CBS News Macy's Thanksgiving Day Parade begins after storm delay ABC7 New York Live updates: Queen Latifah, LL Cool J, Mckenna Grace among performers at rescheduled Macy’s Thanksgiving Day Parade NBC News They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead CNN Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor AP News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -755,27 +1107,12 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJseGdhY09CbHQ3bW5LZG5OYlo1bDktdUk3X1gxVms3b0J3bGVJSy1lQnJLd3RwV1d4NXNyOW5uOURfYV9WcHhEYVFiQTJFM2EyTUhzUlNXRm9pelhrV211eDZqLUlfaTRGaE1ycndONTZiT2VyRGlILUJNQXo2Uzk4M0NGM2JSMDN3?oc=5",
    "source": "Google News",
    "published": "2026-11-28T13:42:25+00:00",
-   "summary": "Looking for affordable finds this Black Friday? These deals are all under $50 NBC News Behold, Black Friday Deals That Are Actually Good | Reviews by Wirecutter The New York Times Almost every great Black Friday deal is still happening this weekend The Verge Of All the Black Frid",
-   "body": "Looking for affordable finds this Black Friday? These deals are all under $50 NBC News Behold, Black Friday Deals That Are Actually Good | Reviews by Wirecutter The New York Times Almost every great Black Friday deal is still happening this weekend The Verge Of All the Black Friday Deals, These Are the Ones We’re Actually Shopping Vogue I tracked down the biggest price drops you can find this Black Friday CNN",
+   "summary": "Looking for affordable finds this Black Friday? These deals are all under $50 NBC News Behold, Black Friday Deals That Are Actually Good | Reviews by Wirecutter The New York Times 32 Black Friday deals CNN Underscored readers couldn’t resist CNN Of All the Black Friday Deals, The",
+   "body": "Looking for affordable finds this Black Friday? These deals are all under $50 NBC News Behold, Black Friday Deals That Are Actually Good | Reviews by Wirecutter The New York Times 32 Black Friday deals CNN Underscored readers couldn’t resist CNN Of All the Black Friday Deals, These Are the Ones We’re Actually Shopping Vogue Half-Off Rachel Comey and On-Sale Alex Mill: 135 Black Friday Fashion Deals New York Magazine",
    "category": "Global",
    "is_war": false,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-28T13:36:36+00:00",
-   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "body": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
    "lang": "en"
   },
   {
@@ -858,7 +1195,7 @@
    "source": "Google News",
    "published": "2026-11-28T13:22:01+00:00",
    "summary": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff Al Jazeera MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff Politico Two staff killed in Israeli strike on Gaza med",
-   "body": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff Al Jazeera MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff Politico Two staff killed in Israeli strike on Gaza medical clinic, MSF says BBC Israeli strike kills 2 Doctors Without Borders guards whom Israel claims were Hamas fighters CBS News",
+   "body": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff Al Jazeera MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff Politico Two staff killed in Israeli strike on Gaza medical clinic, MSF says BBC Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says The Guardian",
    "category": "Middle East",
    "is_war": false,
    "countries": [
@@ -886,38 +1223,6 @@
    "lang": "en"
   },
   {
-   "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer' - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkp5S0FyT1lIa2VjQkpHaUdtRnJJckpfNkJ0ZHlOSk9IcXp0YTdrS1ZRbUJySzJqVTB0NFVoYzV4WVZ2V0RvNkk3ZU1kbEduRXVBZjRjN0NHczFuZ3ZKQkJNbHRxM3lLNkJsRC1tRlZMNmd4QkYwUHRuc2lTS2g0VnRNa2YxTFVHZkNtOE5MZDE4LUFfdDc3N0xTeE16QQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T13:19:17+00:00",
-   "summary": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer' Yahoo",
-   "body": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer' Yahoo",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine's expertise comes in handy for international drone alliances - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY09qQ3MzYUdFQ0lVYTVTbExzNzZrSi1xdWhaMDlwUC0wSmZXdGNaZ1h4RTlJS0FXV1VlMGljVkR3cHFPTXB5aTNFMDNuWW81cVJ1d2tDLXh0UzQ1WDRISEg4RmNqN2l4ejExOXlOSkRnbERhYkV1ek9VUl9leEVJck1GZG9hM2VmckRIVHh4Rlc0XzBrSGVvSlU2c0IwUnZ4U2fSAaIBQVVfeXFMTVNtMWtyV2l0RDZXUEttM05WVnhFZUFMXzhTZ214NF83YjRYMXZzeHhsN093d0pNV0l0TklDSVA3UFloQ1MwVlVQeUl6TzRhU0N6STB3MUhJdU80WHcxYTROcnlXRENqY3V5Y043b0kzeUJRX3lkVGNvQk5YSG8wd1VLZUpCNFUyZi13Mjd5LW5IMmJtWi02M3V1UFByQWpmOV93?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T13:14:07+00:00",
-   "summary": "Ukraine's expertise comes in handy for international drone alliances DW.com",
-   "body": "Ukraine's expertise comes in handy for international drone alliances DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
    "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
    "source": "Al Jazeera",
@@ -938,11 +1243,13 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5",
    "source": "Google News",
    "published": "2026-11-28T13:12:00+00:00",
-   "summary": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News See more headlines & perspectives on Google News",
-   "body": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News See more headlines & perspectives on Google News",
+   "summary": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News First soil, water tests after Iowa lead-azide blast show negligible contamination, EPA says Reuters EPA Provides Update on Sampling Following Yesterday’s Controlled Detonation at Iowa Army",
+   "body": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News First soil, water tests after Iowa lead-azide blast show negligible contamination, EPA says Reuters EPA Provides Update on Sampling Following Yesterday’s Controlled Detonation at Iowa Army Ammunition Plant U.S. Environmental Protection Agency (.gov) No drinking water contamination detected after Iowa lead detonation: EPA The Hill After the Iowa Detonation, a Family Gathered for an Unusual Thanksgiving The New York Times",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "United States"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -957,37 +1264,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef",
-   "lang": "en"
-  },
-  {
-   "title": "Stalin’s Famine, Putin’s War: Moscow’s Long Campaign Against Ukrainian Identity - Kyiv Post",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42a3ZJTDhtal85RUVzZ21QOE16TF9PdGtERmVnbjFQR0hiRjd1MHVsbFpObUFTZzNiRDdiSUdCd2kwY1ZEZVRKOHBZN2ExMjg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T13:02:56+00:00",
-   "summary": "Stalin’s Famine, Putin’s War: Moscow’s Long Campaign Against Ukrainian Identity Kyiv Post",
-   "body": "Stalin’s Famine, Putin’s War: Moscow’s Long Campaign Against Ukrainian Identity Kyiv Post",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-   "link": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
-   "source": "The Guardian",
-   "published": "2026-11-28T13:00:40+00:00",
-   "summary": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white Britons A newly qualified black barrister who took part in a group photo that went viral after Rupert Lowe cited the image as evidence of discrimination against white Britons h",
-   "body": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white Britons A newly qualified black barrister who took part in a group photo that went viral after Rupert Lowe cited the image as evidence of discrimination against white Britons has said he has never before experienced such racism in the UK. Joseph Ashong, who was in a cohort attending their “call to the bar” ceremony in London, said he was amazed and upset by the reaction to the picture as it was viewed by millions on the afternoon of the ceremony. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/af42e39c8f8a57455f945e49972147e7db725e9b/364_341_1213_970/master/1213.jpg?width=140&quality=85&auto=format&fit=max&s=7c6d98589eb50d16a1348a8f90680c31",
    "lang": "en"
   },
   {
@@ -1067,21 +1343,6 @@
    "lang": "en"
   },
   {
-   "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONWhjVDZrbGFvRWZpTml2UmFFcDBlUV9zcTRjS09JdW5RVF9OUkpkdl9JeDNmMHZ1SWVVZ2dxX2pDbW14N2RCTHFlR1czM2t5ejZqQnFZWnBBQ0ZIeGNST0x3dkNPdEVJMlIyaEtfbElraTRNdmNtQllXVUpfU1NGMmRxSVdPQ0FhVjI0Tk4xRFhTanhYMEthN3NJZVh4dFpfdjloS3NtTlc0dnUxSG1ONHdzUQ?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T12:43:00+00:00",
-   "summary": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment AP News Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case CNN Essay | Has the AR-15 Become Too Big to Ban? WSJ Years after Sandy Hook massacre, US Supreme Court case targ",
-   "body": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment AP News Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case CNN Essay | Has the AR-15 Become Too Big to Ban? WSJ Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban Yahoo Do Americans have a right to own assault rifles? The Economist",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
    "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
    "source": "The Guardian",
@@ -1094,6 +1355,22 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli strike killed two MSF workers in Gaza, charity says",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalcySG5PbUR1bkhhNjFMd3FadXRiRzQzLXk3dzhqYkxaeTBOSXR2cUE2M3hMTXE4dG5lYmxKSFRSSGVLanNjLVZ2dWV3VnR4LWVJVjJmbHNicGlNaTFNbEVtRV9RRE4teW1EdXlsZ0Y5VXZhcmdoaE9KZXVuajdrclQ3Z05GcXlONDF1R25LWjFJTS11bEFGblpQbThJM0R6SEhDMjRBZHJBQQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-28T12:37:34+00:00",
+   "summary": "Israeli strike killed two MSF workers in Gaza, charity says Sky News",
+   "body": "Israeli strike killed two MSF workers in Gaza, charity says Sky News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1489,6 +1766,21 @@
    "lang": "en"
   },
   {
+   "title": "Labor lost from every direction in Victoria — exposing an Australian party system coming apart",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMU9HVDJ4SU5wbTNZTURMUy1qblpfbEx5TVgwbERkU1I0SlpmRjBkWW5LWGdsMWh4SlZVMzdPX3U3ckZ1bG9lWlh3dUpoY0hBVVpOX3JKREN5bVdOMm9ucWRGZmJPT1ZhM2FVR2UtRVo4UWxvbGZSZ3J3dmZGa1VvV3VnVEFYd2NKN2d4RzZWRE9VQkgxTGtLRW8ySl9NR21BUjNCNW1YX0JKbjBpcDNLd1EwaUN3TVV3ZGk2bS03RFZUbjN1QUJJd2ZyQ0xGdjBnY3JDMmJWd2JZQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-11-28T11:08:00+00:00",
+   "summary": "Labor lost from every direction in Victoria — exposing an Australian party system coming apart Politico Australia's conservatives oust Labor, see off One Nation in Victoria state Reuters Liberals take power in Australian state of Victoria in ‘brutal’ result for Labor government P",
+   "body": "Labor lost from every direction in Victoria — exposing an Australian party system coming apart Politico Australia's conservatives oust Labor, see off One Nation in Victoria state Reuters Liberals take power in Australian state of Victoria in ‘brutal’ result for Labor government Politico Victorian election 2026 live results: votes tracker and state seat and upper house counts The Guardian The meteoric rise of Victoria's new millennial premier Jess Wilson ABC News & Headlines – Australian Broadcasting Corporation",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Australia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ukraine Hits Russian Logistics Hub in Kursk Region With HIMARS and Drone, Video - UNITED24 Media",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkNrbnk4anBlVV9XZmVXWjJJTGduSWhPOTdSb045OHM4dEtXbFpZQzV3TEplc3l4RHhrZ1hwQ0hJaUc4S2lpaDhoRlpSV25nRk54MDB5T1g5S0ZTWVFCakpveTJtWHctLVNVMnRHLUNwNi1VTG5DMFNzdkdEVkV5SGszQWJIZC1VTHkyYnFyYjlFZEM1ZUt4R2dWcWY1TXlyV1N6MUJWLXJSclhyU1NEdzR1b2p4UGVsVjZqdFFfZzk4M2M?oc=5",
    "source": "Google News · Ukraine",
@@ -1533,12 +1825,12 @@
    "lang": "en"
   },
   {
-   "title": "‘Keep the memory of those poor souls alive’: Relatives honour Holodomor survivors - CTV News",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMFN2dVR5bnJkR2c1b1FodXlOQ0FxTS1iemJ3X2pjSG92b2JvM2ZwczNIWWsxVFpUT0oxQ25GVzdNaDFNVWFSWEUxMmFBc2E1RHhZREJoZ09QdU5mRHRydW1seXlncXJTVVJhRENfX2lZUWNLSTV5NWRHUkJaSk5Cc0ZpVi1FSkY3NFZkSjZoaXJieThpOUxrYUJnR0tkT0NpMXJFUW1BY2kxUlgzZThYdnlwbklkVzlVRUlHU1BTRUEzOGhuOW95RFVHQmlIWWhwWTB2LTlPZXIxbzQ?oc=5",
-   "source": "Google News · Ukraine",
+   "title": "Inside the race for control of NASA’s Jet Propulsion Laboratory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXBSRG90QTdDSFZvZl9UYUJoY2VaY0JiQ2Y5c3FyeUd4d3E4MW1uSmlpSTJob2NkOVhoelFhcWZDQTJseGUxazZtdFpqOU1yTHl6RThjaG5hYk9GQzlTYjdjcjVoNS1hRnpESjZRcjlnT2FHNTZZMDFsdXNMQ2xJNmlLWm80ZG9HVkZSeA?oc=5",
+   "source": "Google News",
    "published": "2026-11-28T11:00:00+00:00",
-   "summary": "‘Keep the memory of those poor souls alive’: Relatives honour Holodomor survivors CTV News",
-   "body": "‘Keep the memory of those poor souls alive’: Relatives honour Holodomor survivors CTV News",
+   "summary": "Inside the race for control of NASA’s Jet Propulsion Laboratory Los Angeles Times",
+   "body": "Inside the race for control of NASA’s Jet Propulsion Laboratory Los Angeles Times",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1561,6 +1853,22 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says - Українська правда",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wanN5TDE3Q2g2bkNBd0hYNGNWeXlBME9hVGppVnlsVk1VQVJpZTgyNzhTYW1ycHJSV0hJbUt2Nzg5YnNyOFF4UEhmY19JU3ExZFRrdEQwbkU2MUxiVVBZbm55RGzSAXBBVV95cUxNWW5TRWtvTHdCVEtvZEJhWXR2MWl3U0dobUh6UnZCNEVIb0ZLclhDdDBvd1ZNME0xRTJmNWRaNnIwY0pZWHA5Z3ZRWTJwMnBqV2dkZy1TWlBZNzRhVVNpcjlZMnZKeGNqaWd2RWpFWGRq?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-28T10:55:00+00:00",
+   "summary": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says Українська правда",
+   "body": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says Українська правда",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic, and other Mideast news - The Tribune-Democrat",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMk5aOHNnTmJ1eFFybTc0YW02MlJoODFOcFZ0d3k4ZmNXSnFRMjVESWwySVJTeVMtQmFuRHdUQmZPODlOUGluMVVPYW5Td0t4OG44Q2dDb1lTcG1QeTEwT3NwaWR3VHQ1UlhKV3BqUUhINGU0dnlUMW9lVEhPa0MyYmVScWlMQldjOWNWc29ka3JsUDRxdGh0TkMtNmdSSngxVm16YWN5WkVoaWM0SGNEZ0g0SnlDY0czMEpWWDFSdzRXV1ItNkJhamw4WjlEVEdCcWtTWlg4WjhYVEI2a1NjZHRpODBNbnZhZGZJUm1YazdfMmxkeFd4c1VqV3pTekhQbUhoMFFlUWNxSl8xamJESQ?oc=5",
    "source": "Google News · War",
@@ -1578,250 +1886,19 @@
    "lang": "en"
   },
   {
-   "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-   "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T10:36:41+00:00",
-   "summary": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-   "body": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0a958205d5-1795855746.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-28T10:34:58+00:00",
-   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "body": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-   "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T10:32:42+00:00",
-   "summary": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.",
-   "body": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iraq"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0a8953eef9-1795852627.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Afghanistan: Several killed in blast near middle school",
-   "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-11-28T10:21:00+00:00",
-   "summary": "Officials have said improperly stored explosives at a mining site ignited, damaging nearby buildings including a school. An investigation is ongoing.",
-   "body": "Officials have said improperly stored explosives at a mining site ignited, damaging nearby buildings including a school. An investigation is ongoing.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80083824_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Several students killed in blast beside Afghan school",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T10:05:26+00:00",
-   "summary": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-   "body": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Hurriyat_Radio_Pashto_-______________________________________________________________________UdX8dZ.mp4.00_00_01_02.Still001-1795860302.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTURZRDZkTE10Q2xtY2dvU0ZwQmtIOUxvMUdiRGZxZjdCV0FpT3FqTXM2a3lueThxdzNTa3FOZ1Z4R256OUVJa1ZKMDlmVlB2N1paMFA4eE54WWMybjkwQXhOR09rWDFpLWpXbmhmcWNsMDNYZWVEdi1lY3QxTXU1ZUhmS195bDR4WDc3YmhWcVpURFpiTGFvMjZsaDFWc0NUM200SDM4TQ?oc=5",
+   "title": "More children reunited with their families amid war in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEM0VHdxaXcycV90NkZFS1ZUblk5TERvUndkLXVKdGRkMFVENE5KWFAzWVZjR0Q4Y256ZWZWUXNnRE93cjZsdERRLVRsOXJuSDBINWhmWVFuTVRUZHlYOG9paERBNUdHamt0ZVpxaVdRUzZFSkxHM3JxMjF6dkRQcnc4TFVjYnYtRVpOWlN2cGpkREFM?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-11-28T10:05:08+00:00",
-   "summary": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones The Kyiv Independent",
-   "body": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Millions of Children Are Losing Food Stamps",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ0RTWHowQk9kck1WdGJqVW1pVHAzQklPakU3c2xwZFo5emVLVzJVdzNnUzNHSG9EaUJGa1lqWlBfYVhRVjFrMFNkaFJYR0VRazBHaFpMQy1fMDdiUzVYdmE0VVFnQjJ2WjdXbFVBa1FQQ01iOS1QdHhrNndpVVV3Smh6c0VwTjU5Qjh2blAxcGNsWnhVOS10MHVXMA?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T10:02:18+00:00",
-   "summary": "Millions of Children Are Losing Food Stamps The New York Times Trump SNAP Proposal Could Affect Free School Meals for 1.8M Kids People.com Proposed federal rule threatens SNAP benefits in Maryland The Baltimore Banner A new rule proposed by the Trump administration plans 'a barra",
-   "body": "Millions of Children Are Losing Food Stamps The New York Times Trump SNAP Proposal Could Affect Free School Meals for 1.8M Kids People.com Proposed federal rule threatens SNAP benefits in Maryland The Baltimore Banner A new rule proposed by the Trump administration plans 'a barrage' of more cuts for SNAP Inquirer.com USDA plan threatens food aid for another 118,000 in Arizona, deepening SNAP losses Arizona Daily Sun",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
-   "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
-   "source": "NYT World",
-   "published": "2026-11-28T10:00:44+00:00",
-   "summary": "Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.",
-   "body": "Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "New wave of Democratic attorneys general may reshape the justice system",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjA3S3VadGtLLWtaRWl4dVFMVll1VU0yXzV5TlNMYzhlWnlHWC04TkdYNE5KTHl0WW9zVUJNUUkxd3pSS3dfdWtSTnN4elVEZm9Da1JSWm1rVGVQb2xoUF9FUkN5MkR2RXFFZlJrZzBzLTFCT2hXS3BvMEtHWEZjbEhRelRvZTg3WGQtSE1Hckx3Vmc4Szgw?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T10:00:00+00:00",
-   "summary": "New wave of Democratic attorneys general may reshape the justice system NPR See more headlines & perspectives on Google News",
-   "body": "New wave of Democratic attorneys general may reshape the justice system NPR See more headlines & perspectives on Google News",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Volodymyr Zelensky says Vladimir Putin a 'killer,' criticizes Donald Trump, US Patriot missile delays - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDlOd2FnNzhfOVg1QjFxM1dmUEJoSDI2YUdLVG5MUFl1VUYtWW9KdEJJTXJSekhnUjQwWlRRWHpQN1FtdTU0ekQ2M29tT25YeEhJSFdnS3BiRGM0YTNINGlKODYyc18wdWxKWFJCYW5LeS1vY3FlaW1OQjZxTGFlSzFvcnFDdFByLWc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T10:00:00+00:00",
-   "summary": "Volodymyr Zelensky says Vladimir Putin a 'killer,' criticizes Donald Trump, US Patriot missile delays The Jerusalem Post",
-   "body": "Volodymyr Zelensky says Vladimir Putin a 'killer,' criticizes Donald Trump, US Patriot missile delays The Jerusalem Post",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T09:59:11+00:00",
-   "summary": "Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers.",
-   "body": "Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795859745.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Georgia to face Texas in 2026 SEC Championship Game - 247Sports",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxObnp0NDUtMmJ5SXRMYmE3S0JUWUJNSUJldkdXTUhxb2xiSndHNzU4UzBReERBNmZlZHdqUF9jVF9iSVZjd0dNRjlSeE5fS3VKaEhlTHMycGVXc3g5ME1pY3pqWHhKeGJLc09nZi1pcG02YTFIaThQZ01VTURyS0Jld3JwbTYtdWJTdHBiMG1aTktiYUhadmNFNjctcl8yN3JWNXYxZFNUcnNMeGtZWERtc3UyOG1TaEpjak1oRkwwM2plYTNkbWRVelp4RkdLTE16X1RaZUlXOENWSWlsQXAxYW9EYzdoallzSmRteDBKZ1ZhVWltNzhwUDlQanRkSVJKUDVWZDF1WUdaUUIxa1ZhQU5Id3cxWm5vWVlnbkR3?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T09:51:20+00:00",
-   "summary": "Georgia to face Texas in 2026 SEC Championship Game 247Sports 2026 SEC Championship Game: Texas gets one last shot at Georgia in contest's final edition CBS Sports Why Texas won’t beat Georgia in SEC Championship game Yahoo Sports These Friday results eliminated Alabama from SEC ",
-   "body": "Georgia to face Texas in 2026 SEC Championship Game 247Sports 2026 SEC Championship Game: Texas gets one last shot at Georgia in contest's final edition CBS Sports Why Texas won’t beat Georgia in SEC Championship game Yahoo Sports These Friday results eliminated Alabama from SEC championship race AL.com Georgia opens as more than a touchdown favorite over Texas in SEC Championship Game 247Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Gaza’s chess players survive a genocide and rebuild a community",
-   "link": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T09:41:45+00:00",
-   "summary": "Gaza's chess players are returning to the sport after three years of genocide.",
-   "body": "Gaza's chess players are returning to the sport after three years of genocide.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-%D8%B3%D8%AA%D9%84%D9%8A%D9%85%D8%AA-1795850701.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-   "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T09:35:15+00:00",
-   "summary": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-   "body": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-26T161010Z_1023982243_RC2OVOATOQZJ_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1795854548.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a friend",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRW5wU0Y2dGxTVjZGcGpMdjJnbTN1YlpiWndOUUxNdmUxQS01RTZ5S3JIclhmbWZUV2hTUXpPWG5TQXJlZ20weTlLXzUyZEZBMHcwX1F1aU9Yd2R3SkZKcDByTHpaOEtaRW9lRVR5Y0VBeGpFVi1HLU4tVmtUWTZ1S3M5MXBtck5oQnhfY2huUDNQLTZIcmxkemR5NXVYd0hRUTNqb2FNdDRGQQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T09:16:01+00:00",
-   "summary": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a friend NBC News",
-   "body": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a friend NBC News",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine War, Day 1,738: Russia Turned Around Libya-Bound Convoy After Kyiv Sinks Warship - EA WorldView",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjlYZXRpQWhEbWxrSjR4TWlOeW54UUdQT3p0UVBmSGhXMWpLbUZkak1mWEh1MmlHdkxJbEhIUHdwYmIyMk1oX0FyQ0VINTZJRmRjZ21ub0xCRHJuaDl4N2RTRXVCeEZMcWNKdHA2c01Mb1p1Rm9kRGhFVWYyTDdfbUdYcVFuckl4Sy1rdXcwZ09wUVE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-28T09:13:01+00:00",
-   "summary": "Ukraine War, Day 1,738: Russia Turned Around Libya-Bound Convoy After Kyiv Sinks Warship EA WorldView",
-   "body": "Ukraine War, Day 1,738: Russia Turned Around Libya-Bound Convoy After Kyiv Sinks Warship EA WorldView",
+   "published": "2026-11-28T10:49:03+00:00",
+   "summary": "More children reunited with their families amid war in Ukraine France 24",
+   "body": "More children reunited with their families amid war in Ukraine France 24",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
     "Ukraine",
-    "Russia"
+    "France"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Spain faces political shift as far right gains ground",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T08:54:02+00:00",
-   "summary": "Spain faces political shift as far right gains ground",
-   "body": "Spain faces political shift as far right gains ground",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795856034.jpg?resize=800%2C600&quality=80",
    "lang": "en"
   },
   {
@@ -1836,38 +1913,6 @@
    "countries": [],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/11/photo_2026-11-28_09-08-35-2-1024x682.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByYmdLMURnTXFsSTdqaUtDN3pkcVpNckk1ZjBTTlcybnlYdkNxWm44d1c2cUp3MmNhdkRiQjk5ZXB3WjlYa2tRUU9kMlpJQ3U4VWtpdVhpdUdudkx5Uml6VXNxUTFNTW53bkJoZUtTRURMZ3Q2N2MzcnNB?oc=5",
-   "source": "Google News",
-   "published": "2026-11-28T08:32:00+00:00",
-   "summary": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into Fortune Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. The New York Times Congress Investigates NVIDIA, Schools Clash with Google, How to Store Lefto",
-   "body": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into Fortune Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. The New York Times Congress Investigates NVIDIA, Schools Clash with Google, How to Store Leftovers NPR Opinion | A Favor Fit for a King WSJ Hegseth, Pentagon officials floated using wartime law to reappoint Nvidia CEO The Washington Post",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic, and other Mideast news - Dayton Daily News",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeFU2UlFxZEc0ZEZvQ2k1eF9WdHk2Y0FGLWZsNG4weHpFcDRhanpXdkNhMWVpSzc2WDNjc2pTRWdqVTJUWlp0OXJiTlNiSDFDakpkLVU1d0JVRXBjQlUzRE5ZRTNXT3NVMWZyS0dXcnVVaXRpUzROcE5RSldieWdLT18yRHc5blV3OERJRThCN2tYUFB3cGVFZzVsMUZqaEdJOGpYNnRKX1lGejJSMnpZVlJSd3RadkFqVmh3LUtWYlRTODV2ZTFqS21zVzA2bnA0OVBHU0hTZE8td0h3clA3ZlF3Sld0X1hpQXZzeHpuX2x1MmZLNlJLc0hESFpxODhtWXdQWG0zRzI4a3gzSXhEdkNjcFBpZw?oc=5",
-   "source": "Google News · War",
-   "published": "2026-11-28T08:30:21+00:00",
-   "summary": "Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic, and other Mideast news Dayton Daily News",
-   "body": "Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic, and other Mideast news Dayton Daily News",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Palestine",
-    "Yemen"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "အမေရိကန် ကလေးတိုင်းကို SpaceX ရှယ်ယာ ၂ ခုစီ ပေးမယ်လို့ အီလွန်မတ်စ် ပြော",
@@ -2136,35 +2181,6 @@
     "Myanmar"
    ],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/11/AFP__20251014__74RB7ZQ__v1__HighRes__ThailandMyanmarChinaUsScams-scaled-1-1024x682.jpeg",
-   "lang": "my"
-  },
-  {
-   "title": "“အကြမ်းဖက်သမားများ” လက်ထဲမှရေယာဉ်ကို ပြန်သိမ်းယူသည့်ပုံစံ စစ်ရေးလေ့ကျင့်မှု မြန်မာနှင့်ရုရှား ပြုလုပ်မည်",
-   "link": "https://myanmar-now.org/mm/news/82571/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-11-27T11:33:21+00:00",
-   "summary": "မြန်မာစစ်အာဏာရှင် ရေတပ်နှင့် ပူးတွဲစစ်ရေးမှုများလုပ်ရန် ရုရှားရေတပ် သင်္ဘောများ သီလဝါဆိပ်ကမ်းသို့ ရောက်ရှိနေသည်။",
-   "body": "မြန်မာစစ်အာဏာရှင် ရေတပ်နှင့် ပူးတွဲစစ်ရေးမှုများလုပ်ရန် ရုရှားရေတပ် သင်္ဘောများ သီလဝါဆိပ်ကမ်းသို့ ရောက်ရှိနေသည်။",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/11/Russia-1024x576.jpeg",
-   "lang": "my"
-  },
-  {
-   "title": "ဆင်ပေါင်ဝဲတွင် စစ်တပ်လေကြောင်းတိုက်ခိုက်မှုကြောင့် ကျောင်းသားကလေးငယ်များအပါအဝင် အနည်းဆုံး ၁၈ ဦး သေဆုံး",
-   "link": "https://myanmar-now.org/mm/news/82558/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-11-27T10:55:55+00:00",
-   "summary": "စာသင်ကျောင်းနှင့် ဘုန်းကြီးကျောင်းကြား ဗုံးကျရောက်ခဲ့ပြီး ဒေသခံများ ထွက်ပြေးတိမ်းရှောင်နေရသဖြင့် သေဆုံးထိခိုက်မှု အခြေအနေအတိအကျကို မသိရသေးပေ။",
-   "body": "စာသင်ကျောင်းနှင့် ဘုန်းကြီးကျောင်းကြား ဗုံးကျရောက်ခဲ့ပြီး ဒေသခံများ ထွက်ပြေးတိမ်းရှောင်နေရသဖြင့် သေဆုံးထိခိုက်မှု အခြေအနေအတိအကျကို မသိရသေးပေ။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/11/MAH_7019-mya-1024x699.jpeg",
    "lang": "my"
   }
  ]
