@@ -1,15 +1,13 @@
 {
- "updated": "2026-11-29T18:38:53.511184+00:00",
- "updated_yangon": "2026-11-30 01:08",
+ "updated": "2026-11-29T19:38:57.468692+00:00",
+ "updated_yangon": "2026-11-30 02:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
   "BBC Burmese",
   "BBC News",
-  "CNA World",
   "DW",
   "Google News",
-  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
@@ -26,30 +24,34 @@
   ],
   [
    "Ukraine",
-   24
+   19
+  ],
+  [
+   "Israel",
+   15
   ],
   [
    "Russia",
-   20
+   14
   ],
   [
    "Myanmar",
    12
   ],
   [
-   "Israel",
-   11
+   "Pakistan",
+   6
   ],
   [
-   "China",
+   "Palestine",
    5
   ],
   [
-   "Iran",
+   "Yemen",
    4
   ],
   [
-   "Yemen",
+   "Iran",
    4
   ],
   [
@@ -57,7 +59,7 @@
    3
   ],
   [
-   "Pakistan",
+   "China",
    3
   ],
   [
@@ -65,15 +67,15 @@
    3
   ],
   [
-   "India",
-   3
-  ],
-  [
-   "Palestine",
+   "Saudi Arabia",
    2
   ],
   [
    "NATO",
+   2
+  ],
+  [
+   "India",
    2
   ],
   [
@@ -91,22 +93,6 @@
   [
    "Australia",
    1
-  ],
-  [
-   "Saudi Arabia",
-   1
-  ],
-  [
-   "Japan",
-   1
-  ],
-  [
-   "Germany",
-   1
-  ],
-  [
-   "Taiwan",
-   1
   ]
  ],
  "categories": [
@@ -120,19 +106,19 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 35,
+ "war_count": 34,
  "languages": {
-  "my": 23,
-  "en": 117
+  "my": 22,
+  "en": 118
  },
  "items": [
   {
-   "title": "Live Updates: Spain Votes in Snap Election That Could Topple Sánchez",
+   "title": "Live Updates: Polls Close After High Turnout in Spanish Elections",
    "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
    "source": "NYT World",
-   "published": "2026-11-29T18:33:27+00:00",
-   "summary": "Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.",
-   "body": "Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.",
+   "published": "2026-11-29T19:36:23+00:00",
+   "summary": "The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.",
+   "body": "The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -140,7 +126,234 @@
    "lang": "en"
   },
   {
-   "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+   "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:32:45+00:00",
+   "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+   "body": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980753.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+   "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:30:23+00:00",
+   "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+   "body": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Over 1,000 migrants rescued off Greek coast",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:25:44+00:00",
+   "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+   "body": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980311.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+   "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+   "source": "NYT World",
+   "published": "2026-11-29T19:23:38+00:00",
+   "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+   "body": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
+   "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:20:37+00:00",
+   "summary": "Socialist Prime Minister Pedro Sanchez's party was projected to finish second.",
+   "body": "Socialist Prime Minister Pedro Sanchez's party was projected to finish second.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T143253Z_1272635676_RC2OXOA2XSFZ_RTRMADP_3_SPAIN-ELECTION-1795964426.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
+   "source": "NYT World",
+   "published": "2026-11-29T19:19:55+00:00",
+   "summary": "",
+   "body": "",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Saudi-led coalition urges Houthis to return to negotiations",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:14:13+00:00",
+   "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+   "body": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979442.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+   "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-11-29T19:14:00+00:00",
+   "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+   "body": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/80069155_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Rightwing PP and Vox on brink of parliamentary majority as Sánchez faces defeat, poll shows – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-11-29T19:13:28+00:00",
+   "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+   "body": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391",
+   "lang": "en"
+  },
+  {
+   "title": "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85 - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXZIdEpnTmVVQlFUWHJwTXZodWVhYzd5WFdiX1FyaWY1Snd1Z1lDNE1LRFlSdzhDYXhKTXpQc3RQc1pCWWkwRTYxQ3V3V0lLMy11Z3phQWpFOU1BcVBHWERPN0ZJdlN4bUp4WS15bjYxd0J0cXQ0cnhCaXpsZGpveHVWRUZvZmhMTy04blR0dndlMnF3QU1maEtFR3NRWk9iNUdmZmItSE04VVlSdzlBRWd4eDJRSktucDMwaWpwcE53UQ?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T19:09:47+00:00",
+   "summary": "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85 The Washington Post Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85 WSJ The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers The Seattle ",
+   "body": "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85 The Washington Post Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85 WSJ The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers The Seattle Times Mike Love, Beach Boys’ co-founder and singer, dies at 85 CNN Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’ The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ3VDZS01VGcwSk5GZ0ZyNjdnTEJwUWhNa25YNFRDWEZqVThCXzd0NUk2ak9uWXFIQkRtdTRxWml0MzF0amo0ZWxSMXo1OTRaTklZVl9hSDVQSFV4T3VHZFBETHVyR0VDSWxPUXY2ZzZxXzU5Q2lTb0R1UTZRSmhMRWtZYUE3VjJEV3M3cjYwVGtCTkhGWFVNeFBSamhpWmtmdk92aGNIY1c2RUlVaDVOaWl3UkpMeUItODZGbWYzX3MwYkVPSmhR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-29T18:58:27+00:00",
+   "summary": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire The Independent",
+   "body": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+   "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T18:57:53+00:00",
+   "summary": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
+   "body": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c6cfbd4ba-1795976443_c4b640-1795978608.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+   "link": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+   "source": "The Guardian",
+   "published": "2026-11-29T18:47:11+00:00",
+   "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation. The 1985 novel allegedly borrows from bo",
+   "body": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation. The 1985 novel allegedly borrows from books by the champion showjumpers Caroline Bradley and David Broome. Cooper, who died last year , is also said to have plagiarised the 1949 novel Brat Farrar by Josephine Tey, whom Cooper had already been accused of copying for her 1978 title Prudence. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/eab6159a70d763cc3115451838353d873cace37f/598_520_3625_2901/master/3625.jpg?width=140&quality=85&auto=format&fit=max&s=b291fc62dc1198deeb0be263de8fec81",
+   "lang": "en"
+  },
+  {
+   "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+   "source": "NYT World",
+   "published": "2026-11-29T18:41:42+00:00",
+   "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+   "body": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+   "source": "The Guardian",
+   "published": "2026-11-29T18:33:17+00:00",
+   "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote ",
+   "body": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but greater than the seven senators who have publicly declared for the Maryland Democrat. In an interview with CBS’s Face the Nation, Van Hollen, seen as a more progressive candidate , predicted the result of the leadership contest would be known on Tuesday and unity must follow. “Regardless of what happens on December 1, it’s going to be very important that we all come together,” Van Hollen said. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "NATO"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6d75338197b0b7a838de04620dd816fe7f4faac6/477_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=33ee53e30c05a18745476f8301c4fc2d",
+   "lang": "en"
+  },
+  {
+   "title": "Spanish general election 2026: live results",
+   "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+   "source": "The Guardian",
+   "published": "2026-11-29T18:30:47+00:00",
+   "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Most polls close at 20.00 Madrid time, 19.00 GMT. First results expected an hour later Elections were held on Sunday for both houses of parliament: the s",
+   "body": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Most polls close at 20.00 Madrid time, 19.00 GMT. First results expected an hour later Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a prime ministerial candidate fails to secure an absolute majority in the first round – 176 votes or more – a second round is held 48 hours later in which only a simple majority (more yes votes than no votes) is needed. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=062b518bf8984d93d71b9e3d9d8ab65a",
+   "lang": "en"
+  },
+  {
+   "title": "Spain election results live: Exit polls project People’s Party win",
    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-11-29T18:27:24+00:00",
@@ -153,16 +366,16 @@
    "lang": "en"
   },
   {
-   "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
-   "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-11-29T18:19:48+00:00",
-   "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
-   "body": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+   "title": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3lUZ3lFczhhbFlZc0JTUWludkVoSWh3cXZIWnJRSkVsMThaOXpqMUFoMUFlRlFnMlFMSjR3RUJzTzFTRGhmM1Fmb1hrNHRkQmRnR3V6a1hTUmJ5TXpJZ1FpdTBTaXVheWtiR0Q4aklscTVZRE1tVTk0RG43a0ZiUHUydzZsUUVncTVuMm0ydkFIY1poWTB4S0dfajlmODg?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T18:23:00+00:00",
+   "summary": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker ESPN Chiefs bench kicker Harrison Butker, to elevate Justin Tucker for Thursday's game vs. Rams NFL.com Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker The Gu",
+   "body": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker ESPN Chiefs bench kicker Harrison Butker, to elevate Justin Tucker for Thursday's game vs. Rams NFL.com Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker The Guardian Justin Tucker to kick for Chiefs against the Rams on Thursday Arrowhead Pride Chiefs bench Harrison Butker, will turn to Justin Tucker at kicker in Week 13 Yahoo Sports",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -183,8 +396,8 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5",
    "source": "Google News",
    "published": "2026-11-29T18:12:00+00:00",
-   "summary": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach ABC7 Los Angeles Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Aftershocks keep rattling Los Angeles. How long will the earthquake",
-   "body": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach ABC7 Los Angeles Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Aftershocks keep rattling Los Angeles. How long will the earthquakes keep coming? Los Angeles Times Earthquake triggers flaring incident at Chevron Refinery in El Segundo NBC Los Angeles Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible” The Hollywood Reporter",
+   "summary": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach ABC7 Los Angeles Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Livestreamer captures moment earthquakes hit L.A. area as plane lan",
+   "body": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach ABC7 Los Angeles Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Livestreamer captures moment earthquakes hit L.A. area as plane lands KTLA Recap: Magnitude-5.0 earthquake off Manhattan Beach and dozens of aftershocks shake LA NBC Los Angeles Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible” The Hollywood Reporter",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -202,19 +415,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T173908Z_251027624_UP1EMBT1D15PD_RTRMADP_3_MOTOR-F1-QATAR-1795974428.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
-   "source": "NYT World",
-   "published": "2026-11-29T18:05:35+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "",
    "lang": "en"
   },
   {
@@ -249,12 +449,12 @@
    "lang": "en"
   },
   {
-   "title": "OPEC, Allies Say War Weakens Ability to Stabilize Markets - WSJ",
+   "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
    "source": "Google News",
    "published": "2026-11-29T17:58:00+00:00",
-   "summary": "OPEC, Allies Say War Weakens Ability to Stabilize Markets WSJ OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist CNBC OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Sa",
-   "body": "OPEC, Allies Say War Weakens Ability to Stabilize Markets WSJ OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist CNBC OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say Bloomberg OPEC+ to set oil production targets for 2027 amid internal divisions The Washington Post",
+   "summary": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty WSJ OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say Bloomberg OPEC+ set to keep oil output unchanged as Iran wa",
+   "body": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty WSJ OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say Bloomberg OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist CNBC OPEC+ to set oil production targets for 2027 amid internal divisions The Washington Post",
    "category": "Global",
    "is_war": true,
    "countries": [
@@ -298,8 +498,8 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUswUDV2WDFHWklhRHZUaGdOT2VzVTNsZk5yNVRlcG43ek5LdUlfMG0yTDBCVVpFTm1fQ0tXRnhpVDVuR1d6T2JEQjJzdUZ0TExpUm5JckRQQ19ROGY3Y09HVDdpMklDSC1RZFhsNFJERC1wWW9jYTVoaHU4N0pyU3g5OVFkb2J5b3lzR3AtN0JXekdkWXIyVzZPVXgtUk5rRFdXVFE4S2ZibVBJQkVpZ2FsR2hGcG9CdWNDTnZfTmN0dmZ0RndBYS1HYWJSOWM?oc=5",
    "source": "Google News",
    "published": "2026-11-29T17:51:10+00:00",
-   "summary": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show Bleacher Report Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers ESPN Ex-NFL coach calls Steelers’ Mike McCarthy’s alleged coaching habits a ‘disgrace’ Y",
-   "body": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show Bleacher Report Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers ESPN Ex-NFL coach calls Steelers’ Mike McCarthy’s alleged coaching habits a ‘disgrace’ Yahoo Sports Aaron Rodgers reportedly threatened to \"expose everything\" before being benched NBC Sports NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit NFL.com",
+   "summary": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show Bleacher Report Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers ESPN NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers ex",
+   "body": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show Bleacher Report Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers ESPN NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit NFL.com Steelers' Mason Rudolph appears to pick side in Aaron Rodgers-Mike McCarthy clash CBS Sports Aaron Rodgers reportedly threatened to \"expose everything\" before being benched NBC Sports",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -327,7 +527,7 @@
    "source": "The Guardian",
    "published": "2026-11-29T17:48:30+00:00",
    "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
-   "body": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chairman Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...",
+   "body": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -380,6 +580,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T17:35:56+00:00",
+   "summary": "Black Friday spending climbs nearly 6% with a focus on tech products CNN Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on Fox Business Black Friday Shoppers Spend Big on Tech Despite Tight Budgets The New York Times Black Friday Spending J",
+   "body": "Black Friday spending climbs nearly 6% with a focus on tech products CNN Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on Fox Business Black Friday Shoppers Spend Big on Tech Despite Tight Budgets The New York Times Black Friday Spending Jumps, Backed by Strong Electronics Demand Bloomberg Black Friday online spending climbs to $13.1 billion, data shows The Washington Post",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -442,6 +657,19 @@
    "lang": "en"
   },
   {
+   "title": "Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique, too - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOX1dYalU0NEdtaUtBUnJZZ0ppd2N5eXpRaXgyMDBRSEtNX2pMekdZcDJlanhYQWF1amhrSGpJQXFUZVZtTTVGb2hFbkNaYy1XczhfQVJIcnZ0S1Y1S0JvZDFqVzVuVjlQN0EwbkpkN3hFTXBGLTYyUG5BZmhyYThlUldwdlB2eE9EREhvYnBRUGRBRXoxWXlYWGhjRG5qcFR3ZlRNVXBTNl9fS0xNTkwzQ1NhRzQ1dXI0d3RlRmx1dU12MmRCWG9tNWRVX2RfVlpqTk9obzhyaVZwWDctSm5SeHJqYkRiVXZTb2tENG9UZWZhbDZxbFdDcQ?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T17:14:55+00:00",
+   "summary": "Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique, too Yahoo Sports Alabama's CFP hopes in peril after shocking loss to Auburn ESPN Alabama Dealt Update on College Football Playoff Rankings Immediately After Loss vs. Auburn Yahoo Sp",
+   "body": "Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique, too Yahoo Sports Alabama's CFP hopes in peril after shocking loss to Auburn ESPN Alabama Dealt Update on College Football Playoff Rankings Immediately After Loss vs. Auburn Yahoo Sports Updated playoff odds, bowl projections for Alabama after Iron Bowl loss 247Sports Oregon is done, but will CFP’s Alabama infatuation end? What we learned about the Playoff The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
    "source": "Al Jazeera",
@@ -454,6 +682,21 @@
     "Israel"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795972188.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T17:09:20+00:00",
+   "summary": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout The New York Times The college Republicans who voted blue in the midterms Vox The Trump Personality Cult Is Finished. MAGA Is Growing Up La Voce di New York Midterm blue wave prompts soul-searching for you",
+   "body": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout The New York Times The college Republicans who voted blue in the midterms Vox The Trump Personality Cult Is Finished. MAGA Is Growing Up La Voce di New York Midterm blue wave prompts soul-searching for young MAGA acolytes Texarkana Gazette Time to move on from MAGA Rome Sentinel",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -484,22 +727,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/b523449e84add986702e527aa13040a57af57471/1478_696_1891_1513/master/1891.jpg?width=140&quality=85&auto=format&fit=max&s=94982536c0e49d4ed6a9bb2d38d333ca",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ3VDZS01VGcwSk5GZ0ZyNjdnTEJwUWhNa25YNFRDWEZqVThCXzd0NUk2ak9uWXFIQkRtdTRxWml0MzF0amo0ZWxSMXo1OTRaTklZVl9hSDVQSFV4T3VHZFBETHVyR0VDSWxPUXY2ZzZxXzU5Q2lTb0R1UTZRSmhMRWtZYUE3VjJEV3M3cjYwVGtCTkhGWFVNeFBSamhpWmtmdk92aGNIY1c2RUlVaDVOaWl3UkpMeUItODZGbWYzX3MwYkVPSmhR?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T17:01:17+00:00",
-   "summary": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire The Independent",
-   "body": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -546,19 +773,6 @@
    "lang": "en"
   },
   {
-   "title": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted - The Hollywood Reporter",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEZSRUxVaFRwNTdQOWU0UkFYOERzU2h6SFhWNE1TNTNtVzRsQWRPdlB1aFgxb01fWFMxUlpPR1d6SHVkMEJWdjV1OWRjcDlYNkRMRExSbG1ieHVDLTZObVRKRS1SeDNrUGRiVVBzdF85T3dVSDdZUW4zdGFxazU0cXRBQzZmZXp6TjAzVGd1U0plcDIwanQzdG9GSno0bUNVdGlPc2hjb1BzdS15NGEyNnctaldNMmhraFZKV1JCMA?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T16:48:34+00:00",
-   "summary": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted The Hollywood Reporter Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million H",
-   "body": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted The Hollywood Reporter Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut Variety Sunrise on the Reaping: the new Hunger Games film is a gen Z call to action – critics have missed the point The Guardian The Hunger Games: Sunrise on the Reaping Mediaversity Reviews ‘Hunger Games: Sunrise on the Reaping’ Officially Claims Victory at the Box Office Collider",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Why the families of Mexico’s disappeared search its prisons for answers",
    "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
    "source": "Al Jazeera",
@@ -587,12 +801,28 @@
    "lang": "en"
   },
   {
+   "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T16:25:43+00:00",
+   "summary": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth Reuters Pakistani leader and army chief speak to first astronaut aboard Chinese craft AP News Pakistan's leaders speak with astronaut aboard China's space station CGTN Lifting off: on China’s",
+   "body": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth Reuters Pakistani leader and army chief speak to first astronaut aboard Chinese craft AP News Pakistan's leaders speak with astronaut aboard China's space station CGTN Lifting off: on China’s launch of Pakistan’s first astronaut The Hindu Pakistan’s first astronaut and golden light: photos of the day – Wednesday The Guardian",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Pakistan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas - AP News",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
    "source": "Google News",
    "published": "2026-11-29T16:24:00+00:00",
-   "summary": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports FOX Weather Severe weather could snarl busiest day of Thanksgiving travel as wind alert",
-   "body": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports FOX Weather Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South NBC News One storm after another to drench the West Coast through midweek AccuWeather Thousands Remain Without Power After Thanksgiving Day Storm The New York Times",
+   "summary": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports FOX Weather Storms expected to affect travel for some as millions head home after Thank",
+   "body": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports FOX Weather Storms expected to affect travel for some as millions head home after Thanksgiving NPR One storm after another to drench the West Coast through midweek AccuWeather Thousands Remain Without Power After Thanksgiving Day Storm The New York Times",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -605,7 +835,7 @@
    "source": "Google News",
    "published": "2026-11-29T16:22:28+00:00",
    "summary": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos) Space NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station Spaceflight Now SpaceX launches Northrop Grumman cargo ship on flight to International Space St",
-   "body": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos) Space NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station Spaceflight Now SpaceX launches Northrop Grumman cargo ship on flight to International Space Station CBS News Live updates from SpaceX launch on NASA ISS mission from Cape Canaveral Florida Today Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket NASA (.gov)",
+   "body": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos) Space NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station Spaceflight Now SpaceX launches Northrop Grumman cargo ship on flight to International Space Station CBS News Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket NASA (.gov) Live updates from SpaceX launch on NASA ISS mission from Cape Canaveral Florida Today",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -619,8 +849,8 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5",
    "source": "Google News",
    "published": "2026-11-29T16:22:20+00:00",
-   "summary": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate ABC News - Breaking News, Latest News and Videos Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang CNN What the retice",
-   "body": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate ABC News - Breaking News, Latest News and Videos Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang CNN What the reticence to talk from women in tech says about Jensen Huang's return NPR Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return The Hill Trump is destroying the rule of law in the US – to protect himself and the tech titans he worships as new gods The Guardian",
+   "summary": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate ABC News - Breaking News, Latest News and Videos Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return The Hill GOP House member critici",
+   "body": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate ABC News - Breaking News, Latest News and Videos Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return The Hill GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement The Washington Post What the reticence to talk from women in tech says about Jensen Huang's return NPR Jensen Huang’s reported affairs rattled Nvidia, echoing scandals that hit Bill Gates and Jeff Bezos Yahoo Finance",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -630,49 +860,28 @@
    "lang": "en"
   },
   {
-   "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones - The Alabama News Wire",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaEFncjFlMUxNSWZBQUE1eUxoYjRlTG1odC00ZHVLeVdTVWQ0eHB3MnFoZTFSM09Tb0JzeEF4QzJENU5sOW5vajlLeXdQZXVTci1qQWgwWndFTmc1Um5IV082c3czclZqNzd2d1k4enR2VkF0ZS1BRTdwejdtQ3dMUDNKYThWQ2ZKV01XU3F4MG1QempUSVpIcVlkMWlWUTNNTlBzMnRfMTAtdjZDUnFxRHkxdjV0dVUtMUNJSW9iZ2VYOVpoLU9tWTJDMlBua0FWWU9oY3ZXZGZ0WHRScEt5RjVKUzZBX0dUWTRzX2tEZE9vTmo0NXd4U25xUVEwbTQz?oc=5",
-   "source": "Google News · War",
-   "published": "2026-11-29T16:12:07+00:00",
-   "summary": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones The Alabama News Wire",
-   "body": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones The Alabama News Wire",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Spain election: Voters head to the polls as early data shows record ballots cast in general election",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR?oc=5",
+   "title": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut - Variety",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHAydWlQSlgzMlFfRGdiNmJfd0dVVDlkM3BwTmluUHFSMGR0THpUSWJZaE82WGhvTllNY0JRVW53MkY4QUhzaW1kQXQ0VDZsanhjckpOOGg4aXRUZ0dqUTRBSWtUZDNLV1NyV3hkVUY4TXlrdzFGOTN5RzhnNkg5N3hweDdPaWlCQ2FVR0RwOGZzS3IxdllVRklJbVRoUzRPVTJCbC03MEwzQ2I3U0xGdVF6Y0dJMkU4cHhhUEpieERUd1VTV0ktYml2SXE0T1g5SlA5X2g1dmt5TTZE?oc=5",
    "source": "Google News",
-   "published": "2026-11-29T16:10:51+00:00",
-   "summary": "Spain election: Voters head to the polls as early data shows record ballots cast in general election BBC Live results: Spain 2026 General Election Reuters Spain’s Far Right Could Break Through in Elections on Sunday: What to Know The New York Times Spain’s Sánchez stood up agains",
-   "body": "Spain election: Voters head to the polls as early data shows record ballots cast in general election BBC Live results: Spain 2026 General Election Reuters Spain’s Far Right Could Break Through in Elections on Sunday: What to Know The New York Times Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Spain elections: Voters come out in historic numbers, as right-wing bloc eyes victory DW.com",
+   "published": "2026-11-29T16:14:00+00:00",
+   "summary": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut Variety Box Office: Focker-in-Law and Hexed underwhelm as The Hunger Games dominates Thanksgiving; Clif",
+   "body": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut Variety Box Office: Focker-in-Law and Hexed underwhelm as The Hunger Games dominates Thanksgiving; Cliff Booth impresses in limited run IMDb ‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted The Hollywood Reporter Weekend Box Office: The Hunger Games Dominates with $120 Million Debut Rotten Tomatoes Weekend Preview: HUNGER GAMES Set to Win Over Muted Thanksgiving Frame Boxoffice Pro",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again - WBAL-TV",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY25qek5XSGl0NERxaURtOXlhQjB1Y3ZTUXQzdmhCSk5BNm5rcVBVeGdoM3pwcjFwTy1uRXViT05NbUxvOXRnSUtra3dQWEMzbkhwTmxIOXpMdVdPNm13ZHN3N1FUMWtjcDBMWlNsRlMyM3JfZE95bXB6RXlKbGcySk0yWmdCSFNVeXJsTVIwVFF0eUhIZWc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T16:09:00+00:00",
-   "summary": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again WBAL-TV",
-   "body": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again WBAL-TV",
-   "category": "Ukraine / Russia",
+   "title": "Woman Hospitalized After Falling Off Balcony While Taking Photos with Friends at a Harry Styles Concert - People.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEl0NVc4MmpZR1BZMXZVekF4QzV0czdyTWlqRXBMXzNFdFZYYjNjakZlY01Pdy1HdloxRHd5ZzZ2ajlCeTJ5Ujg4UURUdFFiQ3V3QUllX3o3Y1FPMVp6eXpHaVREanNpV1BYTWozc0FvVUJoNEF2N3NySGMwRGx3RndQc1BxUkJMN05IbHVFaU1XLXNwNUxxVg?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T16:06:08+00:00",
+   "summary": "Woman Hospitalized After Falling Off Balcony While Taking Photos with Friends at a Harry Styles Concert People.com Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert Yahoo Footage emerges of woman’s horrifying balcony plunge at Harry Styles co",
+   "body": "Woman Hospitalized After Falling Off Balcony While Taking Photos with Friends at a Harry Styles Concert People.com Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert Yahoo Footage emerges of woman’s horrifying balcony plunge at Harry Styles concert Herald Sun ‘Horrifying’: Woman injured after falling off second-tier balcony at Harry Styles’ Melbourne concert News24",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -692,17 +901,15 @@
    "lang": "en"
   },
   {
-   "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMMG55dlZZcGhqU3Bra2tyQUZOVmZKX0JDV2cxZFZGb2NCa3JZYmpxd3lWVlNQUUxTNFFXcFNWcWdqekpzd3pCYWhReTQ4SnpuS19GbW9QNTR1cEI2Z2ZVSDFSQXF2OGJPN050Ym9kOW5vUGM?oc=5",
+   "title": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDJPSGFGUk9HLUw0NHRFVm12ZVYtcW9HNDdiS0cxelZZS0VvMHVyUVA1c2pDZ0FhemNQbUJjQWVOTktEZnVlUTVQS1hrVHNBM1JJZE04WG0zck9YZ2llYVhMdEx5ampoSURadEJZeHNGWmlaaEt1WUNCLXBPOHEyVEtTWkNTRk9jc2FVZ2tfVHU?oc=5",
    "source": "Google News",
-   "published": "2026-11-29T16:03:00+00:00",
-   "summary": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85 The New York Times Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’ The New York Times Beach Boys’ Mike Love Went into Cardiac Arrest Before His Death, Dispatch Audio Reveals People.com Beach Boys sin",
-   "body": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85 The New York Times Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’ The New York Times Beach Boys’ Mike Love Went into Cardiac Arrest Before His Death, Dispatch Audio Reveals People.com Beach Boys singer and co-founder Mike Love dies in Malibu NBC Los Angeles Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85 Variety",
-   "category": "USA / Americas",
+   "published": "2026-11-29T16:02:00+00:00",
+   "summary": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it CNN These early Cyber Monday gaming laptop deals offer the most GPU for the least money The Verge We review tech for a living. These are the 30 Cyber Monday deals we’d spend our own money on Windows ",
+   "body": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it CNN These early Cyber Monday gaming laptop deals offer the most GPU for the least money The Verge We review tech for a living. These are the 30 Cyber Monday deals we’d spend our own money on Windows Central Best Cyber Monday 2026 tech and PC hardware deals live — gaming deals on GPUs, CPUs, SSDs, and more Tom's Hardware 5 Laptop Picks With Cyber Monday Cuts, From a Thin Surface to a MacBook Air The Gadgeteer",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -738,18 +945,18 @@
    "lang": "en"
   },
   {
-   "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-   "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-   "source": "The Guardian",
-   "published": "2026-11-29T15:47:03+00:00",
-   "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become mor",
-   "body": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services. Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be restored, but said benefit payments were continuing as normal. Continue reading...",
-   "category": "Global",
+   "title": "Airstrikes in Myanmar kill more than 70 people, opposition groups say - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZlFiOWdVVHE0bTV1NnJIOXdtV0NvUVBOOE9XS1c1UVRnZFNzcDBzQmUzazhoUjNIUmt2UExQUS0wR182S3RObC10emZ1ZENnNE85eFhoV2hZbUJnMWhIT2VhUDVXNXpOMHROZzRoSTFZQWZzUHg5UHcxeS12TVNfX2FQQ01pZTYzeWR2TnZIQUVHdkZoYUZJTFZfU1RIaEt1ZGlwbWUxMFlEMEpJRmZzR1llbVlnc0UyajN4STFXdFZHQQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-29T15:57:00+00:00",
+   "summary": "Airstrikes in Myanmar kill more than 70 people, opposition groups say Audacy",
+   "body": "Airstrikes in Myanmar kill more than 70 people, opposition groups say Audacy",
+   "category": "Myanmar",
    "is_war": true,
    "countries": [
-    "Russia"
+    "Myanmar"
    ],
-   "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -783,21 +990,6 @@
    "lang": "en"
   },
   {
-   "title": "Myanmar airstrikes reportedly kill over 70 as govt ramps up attacks | Daily Sabah - Daily Sabah",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1RtY0FaQk5DdWt4dHRJNG5wd0d6eGY5c2ozUUQ0VUFTUjRVbXEyUjFENVlXb3Z4SG5tdFg2V1NfQklFeFFGQVRiTkhxUU5MR08zY2NCeTUxeFRXekNyR3dhd184eVJSR212YnlyQ1VyWnBhV0ZST0VDdDJuZFUyc2JDbnI5M1JRVTZKOG04TGhMa2NGbGd1ekE4SnhMYVlzNWl4R2NKWHNTcDZzOFRwZHQ0ZUJha1M00gG4AUFVX3lxTFBXVG1jQVpCTkN1a3h0dEk0bnB3R3p4ZjlzajNRRDRVQVNSNFVtcTJSMUQ1WVdvdnhIbm10WDZXU19CSUV4UUZBVGJOSHFRTkxHTzNjY0J5NTF4VFd6Q3JHd2F3Xzh5UlJHbXZieXJDVXJacGFXRlJPRUN0Mm5kVTJzYkNucjkzUlFVNko4bThMaExrY0ZsZ3V6QThKeExhWXM1aXhHY0pYc1NwNnM4VHBkdDRlQmFrUzQ?oc=5",
-   "source": "Google News · War",
-   "published": "2026-11-29T15:34:00+00:00",
-   "summary": "Myanmar airstrikes reportedly kill over 70 as govt ramps up attacks | Daily Sabah Daily Sabah",
-   "body": "Myanmar airstrikes reportedly kill over 70 as govt ramps up attacks | Daily Sabah Daily Sabah",
-   "category": "Myanmar",
-   "is_war": true,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Argentina loses bid to stop Falkland oil drilling",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
    "source": "Al Jazeera",
@@ -810,21 +1002,6 @@
     "Israel"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795966202.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTBaVWlCU1d3dmVuOU14RXp1cnp2WjNSU080ajgyby1VbVM4VGtaWWtvcnE2cWQ2RzRNdVBfcEVoWGxlSUUzQWliR2VKN0dpalhnMFlUMS1JSkxMM0RYeV9xblVBOVd3Rmxqd3h6RGZGc0JUcW1HNS1jWHFNNk5QT0NVaGF4TjVteGpLQUVjYjM4LS02S25pampVbXZYSE1qQTREdWNtSlJyRFlvdi0taG91VnhrTjhrdGIw0gHAAUFVX3lxTE1DQUgzSlJUa3lDTVAzUFBEMi1ZMEZpX2dVTElfdm53Zm5ZTXN0Y01OTlotRXRTQzgxZGg0TEYxSXJLc0I5d0Rwa08xMUR6ZGhKVDRMcTYtYkhuV2xNQ19Lb3BTbzNHRDdleWRNZmFVb0ZsN2xoeEFHaTdfOU1rSVVOSGdzdTdMaFBUX1Zxak00TVRnSW1kMWx3bW05SktXUllvNzFCUjJqVE8zY2l0a2t1SnJoblFnel9TbW1aY28ydQ?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T15:27:00+00:00",
-   "summary": "Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on Fox Business Black Friday online spending climbs to $13.1 billion, data shows The Washington Post Black Friday Shoppers Spend Big on Tech Despite Tight Budgets The New York Times Black Frida",
-   "body": "Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on Fox Business Black Friday online spending climbs to $13.1 billion, data shows The Washington Post Black Friday Shoppers Spend Big on Tech Despite Tight Budgets The New York Times Black Friday Spending Jumps, Backed by Strong Electronics Demand Bloomberg Winners and losers of Black Friday 2026 Retail Dive",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -896,19 +1073,6 @@
    "is_war": false,
    "countries": [],
    "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "What can Michigan do about Kyle Whittingham? Ohio State debacle gives it little choice",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2h1ZHgwOGYwZUl4NzhRbVZYYmtaNXB4d0FMQXpYUnlQSHVkYkVNdUFxd0FZc05RVzExc1duQjdEc3JxRlhLS3JsSXZ5OFBlUmU0cm04NWY4MkJ5cVE4VXRwdXBxOERvY0VPaFExcEJQV2p0TTN6Z3ZxRFRJV0FVTjFQbTBKdV82TENnWjk5VEpLSXlrei1KX0NUTS1qNTA?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T15:05:00+00:00",
-   "summary": "What can Michigan do about Kyle Whittingham? Ohio State debacle gives it little choice The New York Times Kyle Whittingham focused on 'getting things fixed' after Michigan falls to 6-6 ESPN Three things we learned from Michigan's loss in season finale to Ohio State The Detroit Ne",
-   "body": "What can Michigan do about Kyle Whittingham? Ohio State debacle gives it little choice The New York Times Kyle Whittingham focused on 'getting things fixed' after Michigan falls to 6-6 ESPN Three things we learned from Michigan's loss in season finale to Ohio State The Detroit News Should Michigan fire Kyle Whittingham? Blowout loss to Ohio State provides more fuel to complicated situation CBS Sports Jim Harbaugh fallout led to Michigan football embarrassment vs OSU Detroit Free Press",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1002,19 +1166,6 @@
    "lang": "en"
   },
   {
-   "title": "Tom Fornelli's CFP Vibe Check: Committee's school-girl crush on Alabama will be tested after loss to Auburn - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTNfSnYtNDBhd0VFeHlIQlk2RjYwWlFXQnJVc3o0Q1RZYUlNRjF0eWtPTnczbktoX0FONVVfNU1QM3ktMk0yV3Y1aExpdWN4X3hTc0FkTG5XZ1hwUjIyWGZkcjBtM3huaDdLa0dHUnhJWThPX0tsbFpYZjVpTmlzLVNUb1lVRVlQQVg5Xy1lMEcwc1ZDREM3WWN3?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T14:48:39+00:00",
-   "summary": "Tom Fornelli's CFP Vibe Check: Committee's school-girl crush on Alabama will be tested after loss to Auburn CBS Sports Alabama's CFP hopes in peril after shocking loss to Auburn ESPN Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique",
-   "body": "Tom Fornelli's CFP Vibe Check: Committee's school-girl crush on Alabama will be tested after loss to Auburn CBS Sports Alabama's CFP hopes in peril after shocking loss to Auburn ESPN Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique, too Yahoo Sports Alabama makes College Football Playoff pitch after third loss and hope running thin | OutKick Fox News Oregon is done, but will CFP’s Alabama infatuation end? What we learned about the Playoff The New York Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
    "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1091,15 +1242,34 @@
    "lang": "en"
   },
   {
-   "title": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames - Bleacher Report",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVlINWhBY3JLUllScU5XTWgxTExRWlpnM3hKOFVKTXZ1U2RUWlFUTGZpbnZZblNYTlpDRlY1elBpMFlNaHFWVExxUExkc0F1QnN4aWtZWFRLemZ5bHNYLUQyajJobVBKNzV4TjFILXY3Sm5rd0p5OWh6ZFl0dDhVTzYwLXJNWk40d2hpX1BONXZOc0YwTks1UEc3NUFablJrRm9DRlZpaldnLWtVSFM5cmZVMnFQa1U0VlhFbmlIY2tIbkNYdkE?oc=5",
+   "title": "Record turnout in pivotal Spanish election - POLITICO.eu",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb20xTWFxcFpYTWtRS19EOHN2SDhOVE5mRi1pQ2w0bFlSVFRFZm9oekw5UHJHdkRyWG9Udi1EVjBYMFpCT1p1WWgtcHBhbE42ZFZoX0MxMDVnbGFuSXJRZTVzWFFFZ19nS3pEMlFtV3U1eDdFMXlsXzBWRHR6T3VHeFhUNEFFX2RTa1Rj?oc=5",
    "source": "Google News",
-   "published": "2026-11-29T14:25:54+00:00",
-   "summary": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames Bleacher Report Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title ESPN WWE Survivor Series 2026 results, grades, analysis: 946 terrorize Roman Reigns but lose WarGames; T",
-   "body": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames Bleacher Report Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title ESPN WWE Survivor Series 2026 results, grades, analysis: 946 terrorize Roman Reigns but lose WarGames; The Rock teases retirement Yahoo Sports Full Survivor Series: WarGames results WWE WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston CBS Sports",
+   "published": "2026-11-29T14:27:00+00:00",
+   "summary": "Record turnout in pivotal Spanish election POLITICO.eu Conservatives win Spain’s election but would need far right to govern, polls show CNN Spanish Right-Wing Bloc Set to Win Majority in General Election Bloomberg Live results: Spain 2026 General Election Reuters Who Is Alberto ",
+   "body": "Record turnout in pivotal Spanish election POLITICO.eu Conservatives win Spain’s election but would need far right to govern, polls show CNN Spanish Right-Wing Bloc Set to Win Majority in General Election Bloomberg Live results: Spain 2026 General Election Reuters Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader? The New York Times",
    "category": "Global",
-   "is_war": true,
-   "countries": [],
+   "is_war": false,
+   "countries": [
+    "European Union"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T14:27:00+00:00",
+   "summary": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ AP News World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia The Economist Eisenkot calls off talks to form Israeli government with Netanyahu after meeting The Wa",
+   "body": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ AP News World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia The Economist Eisenkot calls off talks to form Israeli government with Netanyahu after meeting The Washington Post Netanyahu proposes Eisenkot take first rotation as Israel’s prime minister Politico Netanyahu, Under Pressure, Offers Rival Lead in Unity Government The New York Times",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Pakistan"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1108,8 +1278,8 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3VxV1Q2OXpid003V3p2U3otdXBLMDE0Y2hoWUZuTXV3c05YWWtmOFNqbkllUm1TTmpwRDRtc09PVHFOOUdwRmhWQk56Vlc2ZFl6c0hNczNpLUNJRWhwVnRZMDUtb1NYUXhNNHREVF9BM2h3NUJUSmZodGYwMEFURUE5dw?oc=5",
    "source": "Google News",
    "published": "2026-11-29T14:15:10+00:00",
-   "summary": "The best Cyber Monday deals on Apple devices, from AirPods to iPads The Guardian New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN The best Cyber Monday Apple deals already live: AirPods, iPhones, iPads, and Apple Watches at record prices Mashable",
-   "body": "The best Cyber Monday deals on Apple devices, from AirPods to iPads The Guardian New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN The best Cyber Monday Apple deals already live: AirPods, iPhones, iPads, and Apple Watches at record prices Mashable Every Black Friday Apple Deal We’ve Found on iPads, AirPods, and More The New York Times The Best Apple Black Friday Deals, All in One Place WIRED",
+   "summary": "The best Cyber Monday deals on Apple devices, from AirPods to iPads The Guardian New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN The Best Apple Black Friday Deals, All in One Place WIRED Every Black Friday Apple Deal We’ve Found on iPads, AirPod",
+   "body": "The best Cyber Monday deals on Apple devices, from AirPods to iPads The Guardian New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN The Best Apple Black Friday Deals, All in One Place WIRED Every Black Friday Apple Deal We’ve Found on iPads, AirPods, and More The New York Times AirPods Max 2 Drop to Record Low $399 Price for Cyber Monday MacRumors",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1146,18 +1316,18 @@
    "lang": "en"
   },
   {
-   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-   "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-   "source": "NYT World",
-   "published": "2026-11-29T14:05:11+00:00",
-   "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-   "body": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-   "category": "Global",
-   "is_war": false,
+   "title": "Ukraine Ready for Ceasefire Along Current Front Line and Peace Talks, Zelenskyy Says - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaURZQndGTnVCbkg2anEtbWFoSGlOQXoybm10WExyNkRPV25VQzdWMGszZlBEZXR0a3huTGtSSDBpOWNYUnBZZTNPUkliZU53YklGSmNmcWZhbS0yMzVVWlA2ZjY4M3dQS1phY3I2TFBaQlV5V29ULU1YVkVINVNQZzE0LXk2TTdBd0phamdqY1NnSWF5NzM3OUZJTWlvTkFad1pkaGlOT0k5anI1ZDE3Vzk3SzBTYXJTclh2eHpQT1pBTHhiWDNrVjVR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-29T14:02:58+00:00",
+   "summary": "Ukraine Ready for Ceasefire Along Current Front Line and Peace Talks, Zelenskyy Says UNITED24 Media",
+   "body": "Ukraine Ready for Ceasefire Along Current Front Line and Peace Talks, Zelenskyy Says UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "United States"
+    "Ukraine"
    ],
-   "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1266,22 +1436,6 @@
    "lang": "en"
   },
   {
-   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-   "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T13:40:35+00:00",
-   "summary": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
-   "body": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
    "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
    "source": "NYT World",
@@ -1313,46 +1467,32 @@
    "lang": "en"
   },
   {
-   "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-   "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T13:26:13+00:00",
-   "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-   "body": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+   "title": "Estonian PM: \"How can you get tired of war sitting inside a heated room?\" - Українська правда",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fTkg1QVlWOHgzaTdRS0ZuM1RqNkYybWNTTFl2U1U2V1dYbEY0MXE3SHQtTEdrSjR4S0pYajZFT182d1ItRnJoSklTMEQxLXRsTGRHWUtIS19fZTBEcy1EYUJTUVTSAXBBVV95cUxQaGRGanBXU3Y4OHNFUkh1X1FzclFmd3Q4MkYxV0JnQzRYVGVYVG9JREJNUHMxR2ZRR0xfRTNkdlNhU2ZoRHFrcTNUTUxoVmRjbFlidVA1N3RWb3NtWVV1MGlVRlJMbDFWd1BfUVY1cnV0?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-29T13:21:00+00:00",
+   "summary": "Estonian PM: \"How can you get tired of war sitting inside a heated room?\" Українська правда",
+   "body": "Estonian PM: \"How can you get tired of war sitting inside a heated room?\" Українська правда",
    "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261129__D8XT3T3__v1__HighRes__FilesComboIsraelPoliticsGovernmentTalks-1795945268.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-   "link": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T13:14:03+00:00",
-   "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-   "body": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-   "category": "Africa",
-   "is_war": false,
+   "is_war": true,
    "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/4U0A1951-copy-1795935799.jpg?resize=800%2C600",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-   "link": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T13:12:25+00:00",
-   "summary": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line.",
-   "body": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line.",
-   "category": "Middle East",
+   "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUtuZW8tSzlCUlhvUDJPZVRJUEdhUE5DUzRrbXBmTnNERVNxaHRHallqWUJpYldsck5tQzM1LW1sbGhTaTYwclFFNllvMGtfNWFuSjI2bnNlWnctNjdZUTJTeXIxZHBkdlU3SVIxMk1QMHM0X3BEbTFyMFRERHg2d3lqQXJud1pYWFpibURTcUlHVzRsdzM0dHpDcmVNWnp1VHpfTzNR0gGrAUFVX3lxTE1hSmp4WUdreHhWeWN0MzJ4Q0ZsZU52U0ZEZDFPVHRJQld2Um5SX2otT3F0OGdmRmZQTGhoYWVfbkZycmFWXzkyZTkxYlNFUGxlZE9MaHQzaVJWSTc1S2ZpQk9fV2ZxQUFNVWd6dmp3Q041Sy1qR3FJeTJxNUFvQmU3TmdFWGlSaTRERzFGTUgtNEwxOFBUQU1nTzZYUnRBck9nM2JOVnZSZnY5aw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-29T13:16:00+00:00",
+   "summary": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones ABC News - Breaking News, Latest News and Videos",
+   "body": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones ABC News - Breaking News, Latest News and Videos",
+   "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
-    "Yemen"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-09-23T161511Z_681813577_RC2XONAJUBHN_RTRMADP_3_IRAN-CRISIS-YEMEN-DISPLACED-1795948173.jpg?resize=800%2C600",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1371,22 +1511,6 @@
    "lang": "en"
   },
   {
-   "title": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again - KCRA",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOal9Ld0NTZlloX1NUclZCOHlKWXNNcDNwSFJQTUphbGUxMndFbGdfZnhyekItWll3emo5WDVpQ2xkRWhLZ0JqWnZaUmNybTdZREZZUi1vbUYxYUlNUjVGUmJReTZJSXVHMTEyN3cxQV9QcTNDQXVLYXF6dHVOVF9PWmJzMklZUDY0QW80YTREam5TWXc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T13:09:00+00:00",
-   "summary": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again KCRA",
-   "body": "Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again KCRA",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Myanmar Airstrikes Kill About 50, Including Wedding Guests, Shoppers - TVC News",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORG1yY2g0bVlBV3RhNE1nVnBzWlJ6eVFpMWxOeUhvaVlZclB0alZPVFhoSU1rLUxSY3ZaclVYc25ucFdLVEd6R3lEcm90Sl9HeVlDZkhRRW5RekFEQUpqWWRaYW1BLUZGeDNtd1hIdVRTakhiV0ZpelF0cWhCY25naDZiNE4ydFlYbDVCc1lHVkR6VEgx?oc=5",
    "source": "Google News · War",
@@ -1397,6 +1521,22 @@
    "is_war": true,
    "countries": [
     "Myanmar"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "How Russia recruits African soldiers for its war in Ukraine - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1VGQndLUVpJbFhTQUNzY2RBQ19Xc0E5SE1mdUZ1MmtEQVNabFI0Um5VSEdhRkY0TkpDQy1hYlVJV2FXdG5yQU5IQUlIemR2MzJ4RUQySWNGMjRqdWhKbU1KSUg2MHJfNVZHNGlkUzlfT3hNN0tsWkwwOXNWbDNqcUFvMk1jaE5OcnJ5YWZ2a04wQQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-11-29T13:01:20+00:00",
+   "summary": "How Russia recruits African soldiers for its war in Ukraine The Kyiv Independent",
+   "body": "How Russia recruits African soldiers for its war in Ukraine The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1446,16 +1586,19 @@
    "lang": "en"
   },
   {
-   "title": "Flames rise from burning ship near Strait of Hormuz",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T12:55:00+00:00",
-   "summary": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
-   "body": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
-   "category": "Global",
+   "title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news - WTOP News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0NEeEd3dkhjMFQta3VPUDlWTFRROER5Q2JnTUotdWc5VkIzRi1QelpFTFFWaTNsNmZDSDdvcE9kWHJNSGVDS241OXBRU0hfZVpYUHlEbFk0VlpPRzJyb0VBbTVwWlFieVVOSWRLeEhpM1VTM3BBOEtRQzB6MGlGWU84bmw1WXZFVzlLZ0xVYThFRU9STnI0MlBsOVBnWXdKX0NZV3Q0aUM1Q0JlaU1yWTNXcGgzSjd2cEd3S1hCMHY?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-11-29T12:54:36+00:00",
+   "summary": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news WTOP News",
+   "body": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news WTOP News",
+   "category": "Middle East",
    "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795956768.jpg?resize=800%2C600",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1475,12 +1618,40 @@
    "lang": "en"
   },
   {
+   "title": "NFL Player Props Week 12: Best Bets for Sunday Afternoon Games - Action Network",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ha2VxT25qdklPNTdSTmZRWElXLWNFUUNnYnlfdUMxWl91ai15RXBIZWVtbmdhdE9SWXhGSFRYRUpkSXNhc2p0NjR5UU5RNE9NUmN0U1lvXzloLTdsczZnTENuLXpyWlRkYmNrYmdEdl9NNmhNdkt0NmpR?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T12:41:00+00:00",
+   "summary": "NFL Player Props Week 12: Best Bets for Sunday Afternoon Games Action Network NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more ESPN NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups CBS Sports NFL",
+   "body": "NFL Player Props Week 12: Best Bets for Sunday Afternoon Games Action Network NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more ESPN NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups CBS Sports NFL Week 12 bold predictions: Giants' Abdul Carter, Cam Skattebo go OFF; Tommy DeVito cooks Chargers NFL.com Best Plays for DFS: Week 12 (Fantasy Football) Fantasy Footballers Podcast",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Myanmar Airstrike: Military Bombs School During Ceremony, 30 Killed - theopenpress.in",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWpLUmhrcjZSeGpTdVpzOEVRUkNqS1JocjlOYWxNSnlSUWVxcjMtTEtYbjUydzlYWno1R0lDdVFWbDI3YlJMZDdfTlhOQlpMVUlvRkhHaWMzdEV3ZDlRaDNGSU41UG9EVHlKZmlhMy1WWjMxZEFreXdQek5LNjV0ZFRqSm5yRGNtR01tdUlJMng?oc=5",
    "source": "Google News · War",
    "published": "2026-11-29T12:40:11+00:00",
    "summary": "Myanmar Airstrike: Military Bombs School During Ceremony, 30 Killed theopenpress.in",
    "body": "Myanmar Airstrike: Military Bombs School During Ceremony, 30 Killed theopenpress.in",
+   "category": "Myanmar",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "🇲🇲 Myanmar's military launched an airstrike on a wedding venue in Moe Bye, a town in southern Shan State, yesterday, killing at least 21 people, including five children. The wedding was for two people displaced by the country's ongoing civil war. The tragedy - X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SW41RHZuQXNNMHRmVDlrWi0ya3FBWFhrS0JjLUFnd1MtU0JmRGN0YkloM1JVXzZJSWRSN09sY2lxMTFBVUNtSzExQXlDNWIzb1M1NVgwNUVyekZfMXpOWUpYQ05OeHFBNEtVMQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-29T12:10:00+00:00",
+   "summary": "🇲🇲 Myanmar's military launched an airstrike on a wedding venue in Moe Bye, a town in southern Shan State, yesterday, killing at least 21 people, including five children. The wedding was for two people displaced by the country's ongoing civil war. The tragedy X",
+   "body": "🇲🇲 Myanmar's military launched an airstrike on a wedding venue in Moe Bye, a town in southern Shan State, yesterday, killing at least 21 people, including five children. The wedding was for two people displaced by the country's ongoing civil war. The tragedy X",
    "category": "Myanmar",
    "is_war": true,
    "countries": [
@@ -1522,30 +1693,18 @@
    "lang": "en"
   },
   {
-   "title": "Gov. Gavin Newsom took on homelessness. As he exits, California’s crisis remains",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcWhSOVFlTlBnSDA4NFpTYzBMUWp2Zy1zREpQRllsSmxHdE5qMHh5bkZnZ05ZSUNqLWZoR1MtMWlsVENPX1VxeU1JS2JRTTMzakt0RDYzVHJpaTB0dXRaazBCNHdZUWRzaFJzZ29FYlhBX296aXg3ZU5hYjNSQ1RFa08yTnRCTzc1SUFDc29HcXJsTkJ3YWg4aA?oc=5",
+   "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZElzblBrUkdNTEpQUzNhSGhYUS1IMmRVTDB3dTFXSHZlNVJPc3VfRmNXbXhBU0lSSUdLMkNhY0xVWG90S3pHblNSS05xUFdnaU45SFlPVnNLZFZFN1RlelZfUHAteXRVbE5ZeVBOZ2g0OHZxaFIzekh6NW5qbXpBbm9MaVdiMHJvaUNtNU43ZXI2UTREbHRmcUR6OUNpY3dZenUzdUFsYWNwUG1JbGlmTjRwWWh6M2M?oc=5",
    "source": "Google News",
-   "published": "2026-11-29T12:00:00+00:00",
-   "summary": "Gov. Gavin Newsom took on homelessness. As he exits, California’s crisis remains NPR",
-   "body": "Gov. Gavin Newsom took on homelessness. As he exits, California’s crisis remains NPR",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Let’s make a deal? The 6 bipartisan-curious GOP senators to watch",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalBPLU81SXJnMWcxakxHRXRxdFlsNld5S3cyWWo3M1pPWEM2UTFKeWR5Rng1MHR4ZFMtd3VqWEhHRUhkbGhBSFNCZDkxZko3RUpGY0x1cTBncGVndEZsd1dzSDZlZUJOdXVQeHBGSWlVY0xXaHNqeWdQN3NSRUJscWRFa0lXVWI5ZENHZQ?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T12:00:00+00:00",
-   "summary": "Let’s make a deal? The 6 bipartisan-curious GOP senators to watch Politico These are the 4 Republicans most likely to go rogue next year AlterNet",
-   "body": "Let’s make a deal? The 6 bipartisan-curious GOP senators to watch Politico These are the 4 Republicans most likely to go rogue next year AlterNet",
-   "category": "Europe / NATO",
-   "is_war": false,
+   "published": "2026-11-29T11:34:50+00:00",
+   "summary": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes Euronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis The New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks ABC News - Breaking N",
+   "body": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes Euronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis The New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks ABC News - Breaking News, Latest News and Videos Pakistan deploys troops in Saudi Arabia, army says Reuters Pakistan sends troops to Saudi Arabia to boost defences against Houthis Al Jazeera",
+   "category": "Middle East",
+   "is_war": true,
    "countries": [
-    "United States",
-    "NATO"
+    "Yemen",
+    "Pakistan",
+    "Saudi Arabia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1579,16 +1738,18 @@
    "lang": "my"
   },
   {
-   "title": "Who will reap the riches of the AI Gilded Age?",
-   "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-   "source": "The Guardian",
-   "published": "2026-11-29T11:00:07+00:00",
-   "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall fro",
-   "body": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
-   "category": "Global",
+   "title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2VqRFJnUWNGQ2pqU2YzRWZjNlhfSUF2UURTUlZTdEk3OEpGY0VEdVItYVY3NWEyZmVWVFJvRkNFaVZkSEoteElkUHpiRVZKS3JfYlBnTzJwTjdpbGd2VThhVTVVSDdPb2ItREI5RUFFRzNYQlNmcVoxYWNJallQejlub0FQMk9BRV82VXIzcnJ5NTFDNEdCb2d3a1U?oc=5",
+   "source": "Google News",
+   "published": "2026-11-29T11:00:00+00:00",
+   "summary": "6 Trump Cabinet members facing intense scrutiny when Democrats take control The Hill US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress The Guardian Empowered Democrats Aim at Weakened Regulation and Corporate Corruption The New York Times A look ",
+   "body": "6 Trump Cabinet members facing intense scrutiny when Democrats take control The Hill US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress The Guardian Empowered Democrats Aim at Weakened Regulation and Corporate Corruption The New York Times A look at the key players as Democrats plan investigations Denver Gazette Democrats Target Five Trump Allies in Congressional Probes cwibc.co.id",
+   "category": "USA / Americas",
    "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=31f1c0198818522221791103493857de",
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1632,6 +1793,22 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli military kills a Palestinian in occupied West Bank, and other Mideast news - The Tribune-Democrat",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSXdXdUlqdU5Pc2NGalluOUdBSUNjOENBR1dlazl0aEszTm5rZnJOTDBKTVRtNVRpQjJXSWYzZE5hdzg5NEhVZnhydmJrYWNZekdVNFdRRWUxX1JqclhiYnYtNFJSR2U5cm1zZ0tqMDFoNGNwT3p6RmNRLUcwVEN5VFA2ZmNMcHZmM0JzZFFId2pvS2daR1BTaWdsaWVPWHluaEFkTHQ1UmpGcjlwZUpTajdZeS1fRlNFZ0pjS2Y4SzQ2eW9feUU1c1Q5NVlUVUVaZ19LMmJEcFhfVy14Rm1FSGU3ZlFpU1hYMDVnbG1zR1duNWRTZS1UYkpTNXF6aDJEQnc?oc=5",
+   "source": "Google News · War",
+   "published": "2026-11-29T10:40:00+00:00",
+   "summary": "Israeli military kills a Palestinian in occupied West Bank, and other Mideast news The Tribune-Democrat",
+   "body": "Israeli military kills a Palestinian in occupied West Bank, and other Mideast news The Tribune-Democrat",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1683,118 +1860,14 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXZzZ205STlqMXlPMkRDYjM0TGdNb3FTeDA5TkxLR29tQllQcmsyMUJfSm5NLTYwX09OeEdiaEZDT1RCT0psVWc2cGhsekVQeGZhQm9KVWxrTHBONnpWZENHVEFDaDF5ckZqX0NWNG9BOHpKdWV5Q0M4Z0N3VWxKMkdpUmRvZG1fcGtzWHpsRWozbVgySDRvZW85aXVBd2JJ0gGgAUFVX3lxTFB2eVF4V0RBOWRtV3VOTEd5WTVfVnE5MnZ6Ulp5NGd5UVVqV3VUQmlqcll4S09qdllETk5vdm5CSkNSeHVsWFhLNjRJMlZJTW1VUzJkNmJLLW9pb250SzJOZlZyYXlrbjBkSllUdk5HWGZmckhqWHJNWkx6Q0NNeDZTeHdJM1I1VkRaUk9jQjVTQVRadkVNa2tNN1NOX25IV3A?oc=5",
    "source": "Google News",
    "published": "2026-11-29T10:02:14+00:00",
-   "summary": "Argentina loses bid to stop Falklands oil project DW.com Argentina's bid to stop Falklands oil drilling rejected BBC Is a court about to rule against Britain on the Falklands? The Economist President Milei reacts after court rejects Argentina's bid to block Falklands oil drilling",
-   "body": "Argentina loses bid to stop Falklands oil project DW.com Argentina's bid to stop Falklands oil drilling rejected BBC Is a court about to rule against Britain on the Falklands? The Economist President Milei reacts after court rejects Argentina's bid to block Falklands oil drilling project Sky News Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
+   "summary": "Argentina loses bid to stop Falklands oil project DW.com Is a court about to rule against Britain on the Falklands? The Economist President Milei reacts after court rejects Argentina's bid to block Falklands oil drilling project Sky News Argentina's bid to stop Falklands oil dril",
+   "body": "Argentina loses bid to stop Falklands oil project DW.com Is a court about to rule against Britain on the Falklands? The Economist President Milei reacts after court rejects Argentina's bid to block Falklands oil drilling project Sky News Argentina's bid to stop Falklands oil drilling rejected BBC Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
    "category": "Global",
    "is_war": false,
    "countries": [
     "United Kingdom"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T10:01:50+00:00",
-   "summary": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout The New York Times The college Republicans who voted blue in the midterms Vox The Trump Personality Cult Is Finished. MAGA Is Growing Up La Voce di New York Midterm blue wave prompts soul-searching for you",
-   "body": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout The New York Times The college Republicans who voted blue in the midterms Vox The Trump Personality Cult Is Finished. MAGA Is Growing Up La Voce di New York Midterm blue wave prompts soul-searching for young MAGA acolytes Texarkana Gazette Time to move on from MAGA Rome Sentinel",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-   "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-   "source": "The Guardian",
-   "published": "2026-11-29T10:00:06+00:00",
-   "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to ",
-   "body": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression. Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic the EU would stop Russians from taking part in sports competitions under their national flag and symbols. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "European Union"
-   ],
-   "image": "https://i.guim.co.uk/img/media/448fe7dd5412d735660901676cd559405a75aa6f/225_96_4865_3892/master/4865.jpg?width=140&quality=85&auto=format&fit=max&s=fa0da0897ef04da578ab7670ce69d4e5",
-   "lang": "en"
-  },
-  {
-   "title": "5 ways states could expand voting access after Democrats' election gains",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0xjdXJvSXhhb01SbjlqRGR6TE4zYXp4a3RTMkd1cUVHS1EySzNUS1VueE5XYWpQUDVQazZjeWZEN1JtdnNWTDlvSFdzODRtbDZnaU5QRmEwbTJtU0lfUDNJdkNxU3A4ME9iS096WDJSa3BvOUpDUGhNUkh5eXJuZg?oc=5",
-   "source": "Google News",
-   "published": "2026-11-29T10:00:00+00:00",
-   "summary": "5 ways states could expand voting access after Democrats' election gains NPR Democrats won full control of 6 new states. Here's what they plan to do USA Today Visualized: how Democrats swept downballot races and tipped the balance of power in the US The Guardian Blue Wave in Stat",
-   "body": "5 ways states could expand voting access after Democrats' election gains NPR Democrats won full control of 6 new states. Here's what they plan to do USA Today Visualized: how Democrats swept downballot races and tipped the balance of power in the US The Guardian Blue Wave in States Signals Vaccine Shift After Measles Endemic Bloomberg Law News Democrats swept to power across the country. Here’s how they can make voting easier Democracy Docket",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUw3TTVXbkZHYlZONFByMEp2RTZNSmEtWDJQQi1HcnRJQS1HejhXTWtONVl3S0dCSjF6bld0UE5iWV9KWm5kUW0xZnlwck92My1YMmFzREFubnNHVzJ4Q3Y0eVdQdzMxRlZIME5KN1YxQ2pBM2JCenNmNEFoUHBEYWtzQ1h5Y1RNaUpSZUk4ei02M3lkNWIxMG81QUxoR2JEeGZySVFTYV8ydnRyN1lDZXUta3BZNzhqR0tNeTN1aDZUZzh2T1BvZnJFRHNYZ2hW0gHQAUFVX3lxTE9JWXpQYjhOSHotVUVhc01QQjRuVXVrZm5salBLZlVLWjJRaHV1VGNKc1J1UDV3Y1lsSnluUTJIWm92OVlPbE01dldVNWJjY3NIMENIVWxwSmNJN1NBa3I5NDJ6Smt0ajFCTVB3OVZGdHF3bGw4dzg5ZGk5LUFhNUdGQjRLYWFXemdkdEc1b2dRelZwdkRLQzljZnVKT1FDYlZwc1FKTzFMQjJYVHNJc25sR29ETTRWaUVrOUsyd255SzdjeGdma3dUY2IwRUhseUo?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-11-29T09:44:19+00:00",
-   "summary": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks South China Morning Post",
-   "body": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks South China Morning Post",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Japan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Le Sserafim Pureflow Singapore concert: K-pop superstars make fans’ night at new Apex @ Expo",
-   "link": "https://www.channelnewsasia.com/entertainment/le-sserafim-pureflow-singapore-review-6589701",
-   "source": "CNA World",
-   "published": "2026-11-29T09:41:00+08:00",
-   "summary": "Le Sserafim, comprising Chaewon, Sakura, Yunjin, Kazuha and Eunchae, staged their Pureflow concert at the new Apex @ Expo on Saturday (Nov 28).",
-   "body": "Le Sserafim, comprising Chaewon, Sakura, Yunjin, Kazuha and Eunchae, staged their Pureflow concert at the new Apex @ Expo on Saturday (Nov 28).",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--4B9rdr10--/c_crop,h_1125,w_2000,x_0,y_152/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/29/le_sserafim_singapore_pureflow_group_photo.jpeg?itok=FFotXvMK",
-   "lang": "en"
-  },
-  {
-   "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVlNkNDdMMFRqNUdsUS0xOEJYYVhCenhEYjJ6UF9wQl90VTRuV3pQbkUwcWVZQW5lMTVpUjNlcXpIOWx4WXN6MElGdG95SDNCWUZCM1YzTmxHRUJ5Ykp3aVhlRXRCOWhZcWRCbXhVYjQ3YVFPVExLcllaRGc5TExrVWpvd0VubW9udFhlVHpabXZkdDl6Mmh3bWRxZEQwQnVobTBJRlpsazgyVmM?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-11-29T09:32:01+00:00",
-   "summary": "China’s Military Conducts Patrols Near Scarborough Shoal Bloomberg",
-   "body": "China’s Military Conducts Patrols Near Scarborough Shoal Bloomberg",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-   "link": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-11-29T09:32:00+00:00",
-   "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
-   "body": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80090252_6.jpg",
    "lang": "en"
   },
   {
@@ -1809,87 +1882,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/11/MiniMax29Nov26feat-900x476.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Ukraine live: 10 killed as Kyiv says November deadliest month of war so far",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3FEMGJmeWRHaHBhMU1xOTZKRWlMamFsdUoxYzloc1U3WVpuWG5DNWJhTjQyTUtSRGp2RHBoSzVJN3hMSDdaOU5PSzNyV012UTNycGh2Ql9LSm5qUDJzY0pSV2lIQmFKcWFmUGhkR0dnNDBCeGhPRC1mZmxmaHJYd1ZsSmlscW9qbkxwSzc1ME0zUUt3ZWtkQnAtanlYRlFlc1Rpb3BBYUhUeVM5Z0JpN0JWZU9zbjJDMGwxTW9ianc3cTBoMkE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T09:27:01+00:00",
-   "summary": "Ukraine live: 10 killed as Kyiv says November deadliest month of war so far The Independent",
-   "body": "Ukraine live: 10 killed as Kyiv says November deadliest month of war so far The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine Wipes Out Base of Russia’s Elite Rubicon Drone Unit, Up to 100 Casualties Reported - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHRtWHFUQVd1cWRldm9QRlBJa1M5MEtHYVpzQWVGUUZKODFwVFpLSmhlUUxpT2xlZE9lWlRpcFBsVU1BOTdlWGxSM2VkV21BMmtoRUI4akNwRmJMaUwyM0pXOVNkdEdBVWxFcDhHcnBsSmRtakExeGFXN0x5czVHZHFiSkdjN3BlaXVhVUg0M0Fwd0ZVNGdTckQ2UWxNSWR3SVdlZEtKLUhwQzR2VHZPb0JNdWZ0UlhEQmxYd1J6VkpNWjFZN25BWF9ja01DQmpC?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T09:18:15+00:00",
-   "summary": "Ukraine Wipes Out Base of Russia’s Elite Rubicon Drone Unit, Up to 100 Casualties Reported UNITED24 Media",
-   "body": "Ukraine Wipes Out Base of Russia’s Elite Rubicon Drone Unit, Up to 100 Casualties Reported UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdkp6cEV4b0UwUDhaRWJFWXBGcUdsWEItV01BUmFyZlRPbTNmMTVQNWFyYk5nOV9xRGVfYWE3MU94RFcxTkdPdm9EVGU5ZnktV2V3UDRNb2VRVWViYjdrLXh3ZXBOdHFOZWZWbGoxZHI5TFZuQTNDMDlwdnpNUUFkbVl2UzRFbFI3d2JwTEU1cW5ZcG9EMWRsVWx2ZThHRDVzbTNBY2l1cTREUEtIZjB3MnI3cWtIUUpQdk1Id3Zzdi1jcENSRmg0SEhGb0hHdG5KREZkMTR6ZU41eVhjeG40QTVQNGNrazhrMjAtNDlZSkRObnlJN1QzaUh1bFlEZmJrS295adIBigJBVV95cUxPeTBEOFFsbG9PRkxLTkkyV250X2RYY21wVmpxaTA4b3FUbEk1SGdIcXNNNDdWMUNUUTZPb1Z2Qm1pSjNnSkNLbUcxYlNaaXQ2YlhhQ0FYaDcyZ09yQ1I1RDIyT3N5c242b2Y4ck93aWVYM0p6T0lrNkFvdGluWENxY3hONjdSUXFETFZJajg5U0lSWWlpbUdCWWc0aXpHbXkxN2dndXNGZ19sazd2eWJmeEp2bXBCRTZRYXh2bmhJclFZcnJJRXRMVktFZUhRZDZyVTJVc2E0NGNaVmpmV2tyWU1ZWE5mSmRtVllMZE1ZZXhMUGdCVW4zRjNFc2drX2VDcEFPMENmT1R3dw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T09:14:00+00:00",
-   "summary": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war The Times of India",
-   "body": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war The Times of India",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "India"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Germany fears war could spread to Baltic Sea following Ukrainian attacks on Russian vessels – Der Spiegel - Українська правда",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0U0tsTWloUlJyckstQjc0MVo2X3RNbmlVeFk2QXUxbFRBdlVhQkJyeFZzYjRHT2dXbTVkZS1oVm0zMjVZR19xNjBTaDJCTG9TWkZ6bUt5bTJhYmRLNVRzd3plcTfSAXBBVV95cUxQdjl6WC1iS1BDemZ5TVV3ejlTcVBhTkRUT2xuTVhVZDBMQUpEZTNOczFxS2lYOWhvcW8xeFpZTzh3MDkwSU9YUDNVWHQ3STFiVzFqaEVZR1piaV9Nbkc5eGx3OFROYmhJVWRVa3c0X2M2?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-11-29T09:10:00+00:00",
-   "summary": "Germany fears war could spread to Baltic Sea following Ukrainian attacks on Russian vessels – Der Spiegel Українська правда",
-   "body": "Germany fears war could spread to Baltic Sea following Ukrainian attacks on Russian vessels – Der Spiegel Українська правда",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "Germany"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections - Daily Mail",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmNJN2d2Ynptc2NqOUdDVTFoMXNWaS1hR0ttUFBGV2NuekVITm5rRUZxNTJDQWxVajZ6N1ZpRWFXRkIxLWw3ei1xRVdtYTlnRzFJOTBTMjAzV3IweThvRjZ2OVlNT1FVZHBkT2tiZmtOSHl0TUJfU0JBekRUSzRnLWJLNU5GSU1UelYtRDFRU3B3bktOazE1S29yNkI4VGkyNDV6eF9qZ29xTlhpcjhOMXBR0gG3AUFVX3lxTFBfdnRXVzhIaHkzNTRfdmxId3UtQ0NyS3hVM0VPTW5HMWFaUXBWc1N3dHR5QWlSdDlGa3JrYzRuVTV3UmZ5ZWVnRVZpUnJRcjRIN0RPNVd1cDNqU2Q0bG4xaGxrYkFwdDlSaHlrUC1LYm5ROXRidDVUN2RZdWhfTUpTQXlKTW82UGd1QXdRQ3pVMGZQazF4UnppeTV5UmxLNnZTWElxUWpvMEFKNXhpU1ptZFhVamJXWQ?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-11-29T08:52:21+00:00",
-   "summary": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections Daily Mail",
-   "body": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections Daily Mail",
-   "category": "Asia-Pacific",
-   "is_war": true,
-   "countries": [
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "ကိုခင်ဝမ်း လွမ်းချင်း",
@@ -2151,21 +2143,6 @@
     "Myanmar"
    ],
    "image": "https://www.rfa.org/resizer/v2/RUU77QA3IFHGPHZ2HUNSAK6YZ4.jpg?auth=747a6fc63511ef2c781a2cec6a6df9c776dbad467ec1e4b74bba37fd7ac7b426&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "မြန်မာမှာ လူ ၁၂ သန်းကျော် စားနပ်ရိက္ခာအကျပ်အတည်း ကြုံနိုင်ကြောင်း ကုလသတိပေး",
-   "link": "https://rfa.org/burmese/news/2026/11/27/myanmar-food-crisis-fao-wfp-un-warning/",
-   "source": "RFA Burmese",
-   "published": "2026-11-27T17:32:52+00:00",
-   "summary": "၂၀၂၇ မှာ စားနပ်ရိက္ခာ မလုံမလောက်ဖြစ်ပြီး လူတစ်သန်းကျော် အရေးပေါ်အခြေအနေ ကြုံနိုင်တယ်လို့ ကုလက သတိပေးထားပါတယ်။",
-   "body": "လာမယ့်နှစ် မြန်မာနိုင်ငံမှာ လူဦးရေ ၁၂ ဒသမ ၃ သန်းလောက် စားနပ်ရိက္ခာမလုံလောက်မှုနဲ့ ကြုံရနိုင်တယ်လို့ ကုလသမဂ္ဂက နိုဝင်ဘာလ ၂၇ ရက်နေ့မှာ သတိပေးလိုက်ပါတယ်။\n\n၂၀၂၇ ခုနှစ် ဇွန်လကနေ သြဂုတ်လအတွင်း စားနပ်ရိက္ခာ မလုံလောက်မှု ကြုံရနိုင်ပြီး အဲဒီထဲက ၁၃ သိန်းခွဲကျော်က အရေးပေါ်အခြေအနေအထိ ရောက်သွားနိုင်တယ်လို့ နိုဝင်ဘာလ ၂၇ ရက်နေ့မှာ ကုလသမဂ္ဂ စားနပ်ရိက္ခာနဲ့ စိုက်ပျိုးရေးအဖွဲ့ (FAO) နဲ့ ကမ္ဘာ့စားနပ်ရိက္ခာအစီအစဉ် (WFP) တို့ ပူးတွဲထုတ်ပြန်တဲ့ Hunger Hotspots အစီရင်ခံစာမှာ ဖော်ပြထားတာပါ။\n\nဒီအစီရင်ခံစာအရ မြန်မာနိုင်ငံဟာ လာမယ့်ခြောက်လအတွင်း စားနပ်ရိက္ခာ အကျပ်အတည်း အဆိုးရွားဆုံး ကြုံရနိုင်တဲ့ ကမ္ဘာ့နိုင်ငံနဲ့ ဒေသ ၁၆ ခု စာရင်းထဲမှာ​ ပါဝင်နေတာပါ။\n\nတိုက်ပွဲတွေ ပြင်းထန်လာတာ၊ အိုးအိမ်စွန့်ခွာ ထွက်ပြေးရတာ၊ အကူအညီပေးရေး လမ်းကြောင်းတွေ ပိတ်ဆို့ခံရတာတွေအပြင် ရေကြီးရေလျှံမှုတွေနဲ့ စီးပွားရေးကျဆင်းမှုတွေကြောင့် အခြေအနေ ပိုဆိုးလာဖို့ ရှိနေတယ်လို့ အစီရင်ခံစာမှာ ခန့်မှန်းထားပါတယ်။\n\nလာမယ့်နှစ် မေလအထိ နိုင်ငံအနောက်ပိုင်းမှာ တိုက်ပွဲတွေ ဆက်လက်ပြင်းထန်နေမှာဖြစ်ပြီး နိုင်ငံအလယ်ပိုင်းအထိ ပိုမိုကျယ်ပြန့်လာနိုင်တာကြောင့် စစ်ကိုင်း၊ မကွေးနဲ့ ရခိုင်ဘက်ကို အကူအညီတွေ ပို့ဖို့ ပိုခက်ခဲလာနိုင်တယ်လို့ ဆိုပါတယ်။\n\n၂ဝ၂၆ ခုနှစ် သြဂုတ်လကုန်အထိ မြန်မာနိုင်ငံမှာ ပြည်တွင်းနေရပ်စွန့်ခွာသူ လေးသန်းကျော်ရှိနေပြီး နိုင်ငံပြင်ပကို ထွက်ပြေးရသူ သုံးသိန်းရှစ်သောင်းကျော် ရှိနေတယ်လို့ FAO နဲ့ WFP ရဲ့ အစီရင်ခံစာမှာ ဖော်ပြထားပါတယ်။\n\nရခိုင်ပြည်နယ် ဘူးသီးတောင်နဲ့ မောင်တောဘက်မှာလည်း အာဟာရချို့တဲ့မှုတွေ ပိုဆိုးလာနိုင်တယ်လို့ သတိပေးထားပြီး စစ်ဘေးဒုက္ခသည်တွေ၊ ကလေးငယ်တွေနဲ့ ကိုယ်ဝန်ဆောင်မိခင်တွေအတွက် အရေးပေါ်ရိက္ခာနဲ့ အာဟာရအကူအညီတွေ အမြန်တိုးပေးဖို့၊ စိုက်ပျိုးရေးလုပ်ငန်းတွေ ပြန်ထူထောင်ပေးဖို့ ကုလသမဂ္ဂက တိုက်တွန်းထားပါတယ်။\n\nကုလသမဂ္ဂ လူသားချင်းစာနာမှုဆိုင်ရာ ညှိနှိုင်းရေးရုံး (UNOCHA) ရဲ့ ၂ဝ၂၆ ခုနှစ် စက်တင်ဘာ လကုန်အထိ အစီရင်ခံစာအရ မြန်မာနိုင်ငံမှာ လူဦးရေ ၁၆ ဒသမ ၂ သန်း လူသားချင်းစာနာမှုအကူအညီ လိုအပ်နေပြီး အဲဒီအထဲမှာ ပြည်တွင်းနေရပ်စွန့်ခွာသူ လေးသန်း ပါဝင်ပါတယ်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://www.rfa.org/resizer/v2/CQM5FN7B45FGTA3YG3Y2ER5GRY.jpg?auth=dcdb032b725a2f2e89f4d76a1f1f5a58bf7ca705b721160620a25bfdb476cbff&smart=true&width=1500",
    "lang": "my"
   }
  ]
