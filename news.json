@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T23:38:51.557165+00:00",
- "updated_yangon": "2026-12-04 06:08",
+ "updated": "2026-12-04T00:38:53.593277+00:00",
+ "updated_yangon": "2026-12-04 07:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,6 +9,7 @@
   "CNA World",
   "DW",
   "Google News",
+  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Irrawaddy Burmese",
@@ -20,46 +21,50 @@
  "countries": [
   [
    "United States",
-   38
+   42
   ],
   [
    "Russia",
-   22
+   24
   ],
   [
    "Ukraine",
-   20
+   21
   ],
   [
    "China",
-   10
+   11
   ],
   [
    "Myanmar",
    9
   ],
   [
-   "France",
-   7
-  ],
-  [
-   "Palestine",
-   7
-  ],
-  [
    "Israel",
    6
   ],
   [
-   "Germany",
-   3
+   "France",
+   5
+  ],
+  [
+   "Palestine",
+   5
+  ],
+  [
+   "Lebanon",
+   2
   ],
   [
    "Poland",
    2
   ],
   [
-   "Lebanon",
+   "Australia",
+   2
+  ],
+  [
+   "United Kingdom",
    2
   ],
   [
@@ -75,15 +80,23 @@
    2
   ],
   [
+   "Germany",
+   2
+  ],
+  [
    "India",
    2
   ],
   [
-   "United Kingdom",
+   "NATO",
    1
   ],
   [
-   "NATO",
+   "Iran",
+   1
+  ],
+  [
+   "Taiwan",
    1
   ],
   [
@@ -92,10 +105,6 @@
   ],
   [
    "Japan",
-   1
-  ],
-  [
-   "South Korea",
    1
   ]
  ],
@@ -109,7 +118,7 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 27,
+ "war_count": 28,
  "languages": {
   "my": 22,
   "en": 118
@@ -160,7 +169,7 @@
    "title": "မြန်မာမှာ ရုရှားဆောက်မယ့်လျှပ်စစ်ထုတ်အသေးစားနျူစက်ရုံဟာ ရုရှားရဲ့နျူတင်ပို့ရေးစမ်းသပ်မှုဖြစ်နိုင်- IISS",
    "link": "https://www.bbc.co.uk/burmese/live/cmkg595x54gyt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-03T23:39:05+00:00",
+   "published": "2026-12-04T00:39:11+00:00",
    "summary": "မြန်မာမှာ ရုရှားဆောက်မယ့် အသေးစားနျူကလီးယားဓာတ်အားပေးစီမံကိန်းဟာ ရုရှားရဲ့ နျူနည်းပညာတင်ပို့ရေးအတွက် စမ်းသပ်မှုဖြစ်နိုင်တယ်လို့ IISS သုံးသပ်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာတဝန်းက ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "body": "မြန်မာမှာ ရုရှားဆောက်မယ့် အသေးစားနျူကလီးယားဓာတ်အားပေးစီမံကိန်းဟာ ရုရှားရဲ့ နျူနည်းပညာတင်ပို့ရေးအတွက် စမ်းသပ်မှုဖြစ်နိုင်တယ်လို့ IISS သုံးသပ်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာတဝန်းက ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "category": "Ukraine / Russia",
@@ -171,6 +180,236 @@
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e431/live/481c58d0-eeb3-11f1-a094-5fdc692f3e33.jpg",
    "lang": "my"
+  },
+  {
+   "title": "Clashes in Beirut as Hezbollah protests enter third day",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-04T00:35:06+00:00",
+   "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
+   "body": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796344383.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "CDC director says U.S. may need years to regain measles-elimination status - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFdTTlRjU2pMWlFDeDRPMmRQbFhOT3laZmlNN3lZcDlTc2xkaE9nT1ExT0cyWVRzekVtb3d2OWlrczc2bEZmUVdsVGsyU0xoVDk5QVBSQnlpMV9VdUZuVjV6U3NxM0Q1dWNIajlPMWFwS2FoaGVtZHpFLUdZS2tvbFhjeThvS254cnNQQURFTTE4RXZ3NFBjRmZ0TDNSRF8zNUNuUFFkejdKSHlsUmRKcTBR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-04T00:32:42+00:00",
+   "summary": "CDC director says U.S. may need years to regain measles-elimination status The Washington Post CDC head outlines five-point plan to restore US measles elimination status Reuters Measles Vaccination: What Adults Need to Know CIDRAP Health officials redefine what counts as a measle",
+   "body": "CDC director says U.S. may need years to regain measles-elimination status The Washington Post CDC head outlines five-point plan to restore US measles elimination status Reuters Measles Vaccination: What Adults Need to Know CIDRAP Health officials redefine what counts as a measles death as cases mount The Washington Post How many Americans have died of measles? CDC and states disagree on the toll NBC News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-04T00:14:58+00:00",
+   "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for",
+   "body": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+   "category": "Europe / NATO",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "China",
+    "NATO"
+   ],
+   "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935",
+   "lang": "en"
+  },
+  {
+   "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+   "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+   "source": "The Guardian",
+   "published": "2026-12-04T00:00:03+00:00",
+   "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the num",
+   "body": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means that patients whose health has been badly affected by flu now occupy about 4% of the NHS’s 100,000 beds. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=140&quality=85&auto=format&fit=max&s=6e3f49b7b825f58739b7ca177fda161a",
+   "lang": "en"
+  },
+  {
+   "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+   "body": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVBkQjNzSVBKTjNXcDJLN0NsbzNOaFk5TDZwNHlNV3Y0TGFLLTBNQkNMM3BWUy1fS3lqRDBIUlhjTzh3UmszMVNfXzlnQnhzbW9lLVE1MzdFLUE0RTVtNUZ6cHItTFRITDd6Yks2SXNJTktQSGUwQllBMkZtc2VNdlZDUXJNVVNtRkkxbzB2Y3FFcWlwd1ZMNXJEcm82Zw?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China WSJ",
+   "body": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China WSJ",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3p0X2xkcTFINVc2TkY5ckIya0dqeDkzdUY0U2daWkJFWjBZc3BqWi0wWHZ5ZlFMX056NXVBcHFnMVk3WHBzZFdWdkxPZ3dUaGt6UHk4RGdaOXItQ2hWWTRaVXJHNmlyZlp5UWpvZlk0XzViRmUtb3BwQ0FaU0hPUGZJNjRNOFJwTmtKLS01SWpqYW40WHV0OWVmaDhOOTJ4T0htWkVrTXlTWXZtVk5waThiTnkyakRCZ0YwZjg3MXBZajg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-03T23:56:06+00:00",
+   "summary": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles The Independent",
+   "body": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "Poland"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump signs permitting bill for development despite environment concerns",
+   "link": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T23:54:34+00:00",
+   "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+   "body": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b11e818842f-1796335640.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+   "link": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T23:53:49+00:00",
+   "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+   "body": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b11fa1300-1796340243.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-03T23:53:47+00:00",
+   "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less t",
+   "body": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less than a year after he was hired to improve its vetting processes. Morton, who had been on leave since at least November, released a statement on Thursday announcing his resignation and thanking the party leader, Pauline Hanson, for the opportunity during a “pivotal period”. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/37a3c81f3a2f14f8b2eede1abdd8d0355da17ffa/176_0_1757_1406/master/1757.jpg?width=140&quality=85&auto=format&fit=max&s=02f1af6d7c11989f0c7077eaeeeec2fc",
+   "lang": "en"
+  },
+  {
+   "title": "Russia not serious about peace negotiations with Ukraine, Rubio tells NATO officials - report - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTJnZjZrVjMxX2Z6amMwVURMNUwtTDhBTE9BaFg2Ty1zbTQyUDhPRk93WnVQU0cwY080b2FYNHhOTFZUekFOT1dCUThMY2Q2dTBULTZRWXJjUDNHazRLd3dtTFFtLVdKMUJ6SW9Ddy13eEtvaG5UczRHUmZ1UUlBTUN4VWdFcUIwWGc?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-03T23:51:05+00:00",
+   "summary": "Russia not serious about peace negotiations with Ukraine, Rubio tells NATO officials - report The Jerusalem Post",
+   "body": "Russia not serious about peace negotiations with Ukraine, Rubio tells NATO officials - report The Jerusalem Post",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+   "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+   "source": "The Guardian",
+   "published": "2026-12-03T23:46:37+00:00",
+   "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, t",
+   "body": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=140&quality=85&auto=format&fit=max&s=d895df385eab3472d5ced90f703c5a83",
+   "lang": "en"
+  },
+  {
+   "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+   "link": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+   "source": "The Guardian",
+   "published": "2026-12-03T23:43:50+00:00",
+   "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638 , a statewide ban on transgender girls’ participation in girls’ school sports. A",
+   "body": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638 , a statewide ban on transgender girls’ participation in girls’ school sports. Approved by nearly 56% of Washington voters in November, the ballot initiative was set to go into effect Thursday, requiring all girls in the state to “verify” their “biological sex” through a medical professional’s attestation in order to participate in girls’ school sports. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/caec218d14cbe88d565a401da9681346ae52dcc0/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2c32c131114ba0c18a6931e8e67b7685",
+   "lang": "en"
+  },
+  {
+   "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+   "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T23:38:42+00:00",
+   "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
+   "body": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
+   "category": "Africa",
+   "is_war": true,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b11ed23-1796336931.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T23:32:00+00:00",
+   "summary": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates WSJ Bitcoin drops 12% as quantum security worries grow CNBC Bitcoin plummets on cryptography fears sparked by AI warnings Axios Crypto market value plunges below $2 trillion af",
+   "body": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates WSJ Bitcoin drops 12% as quantum security worries grow CNBC Bitcoin plummets on cryptography fears sparked by AI warnings Axios Crypto market value plunges below $2 trillion after big tech encryption warning Reuters Bitcoin is tanking amid rising quantum computing risks. Here's why. CBS News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
@@ -206,6 +445,21 @@
    "lang": "en"
   },
   {
+   "title": "Troy Aikman won’t return to ESPN after this NFL season, his agent says",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1pXOTJORzhZZVpzRmc1QUtNRUkwc3M1QTNYUXZBT2U4dHVBWnBndkZuOV9sd2s3VU5reDVJUjg3WGgxWWR6TmQyaEpiNVZJdGx6OE9LTTRiakp5NTdibmExZFdBUURtb09wMnlVa0I0RXFhVWVCbWlMeklZQjlQMHNIVmdFbFROVDBEN0ZWVXdBTUpPc2QtVVBTU1JqY0xVeDlVbC1zUHc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T23:21:48+00:00",
+   "summary": "Troy Aikman won’t return to ESPN after this NFL season, his agent says NBC News Famed NFL announcer team Troy Aikman and Joe Buck to break up after Super Bowl LXI, agent says CNN Troy Aikman to leave ESPN following Super Bowl LXI Yahoo Sports Disney's Super Bowl blitz CNBC Troy A",
+   "body": "Troy Aikman won’t return to ESPN after this NFL season, his agent says NBC News Famed NFL announcer team Troy Aikman and Joe Buck to break up after Super Bowl LXI, agent says CNN Troy Aikman to leave ESPN following Super Bowl LXI Yahoo Sports Disney's Super Bowl blitz CNBC Troy Aikman Will Leave ESPN After Contract Expires, Status for Super Bowl 61 With Joe Buck Revealed Bleacher Report",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
    "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
    "source": "The Guardian",
@@ -219,23 +473,6 @@
    "lang": "en"
   },
   {
-   "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-03T23:15:39+00:00",
-   "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for",
-   "body": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
-   "category": "Europe / NATO",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "China",
-    "NATO"
-   ],
-   "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935",
-   "lang": "en"
-  },
-  {
    "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
    "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -246,6 +483,34 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "US Muslim groups report bomb threat against mosques in North Carolina",
+   "link": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T23:10:25+00:00",
+   "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
+   "body": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+   "link": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T23:06:42+00:00",
+   "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+   "body": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9EN4H3__v1__HighRes__MoroccoAlgeriaCultureUnDiplomacy-1796333945.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -306,29 +571,25 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3p0X2xkcTFINVc2TkY5ckIya0dqeDkzdUY0U2daWkJFWjBZc3BqWi0wWHZ5ZlFMX056NXVBcHFnMVk3WHBzZFdWdkxPZ3dUaGt6UHk4RGdaOXItQ2hWWTRaVXJHNmlyZlp5UWpvZlk0XzViRmUtb3BwQ0FaU0hPUGZJNjRNOFJwTmtKLS01SWpqYW40WHV0OWVmaDhOOTJ4T0htWkVrTXlTWXZtVk5waThiTnkyakRCZ0YwZjg3MXBZajg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-03T22:51:28+00:00",
-   "summary": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles The Independent",
-   "body": "Ukraine war latest: Moscow responds to Poland’s threat to shoot down missiles The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "Poland"
-   ],
+   "title": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City? - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXh6TzVQLUlidnB3MmptZFpPcTNKTHBIZUJua21Yb1Ztb21wQXpMU3BScUt1SnpkN1V1Zm1sX093elJqZlVnMFp1Sk8yUFl3VU5oQVdzVUhZbjhkOTVYbDVBUjVMaWVCV0ZlOEduVnVCQmJLNDBLTnk5cEdCQlFlSnRqVlc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T22:55:00+00:00",
+   "summary": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City? CBS Sports Los Angeles Rams vs. Kansas City Chiefs: How to watch, listen to and live stream Thursday Night Football in Week 13 Rams Chiefs vs. Rams prediction, odds, time: NFL 'Thurs",
+   "body": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City? CBS Sports Los Angeles Rams vs. Kansas City Chiefs: How to watch, listen to and live stream Thursday Night Football in Week 13 Rams Chiefs vs. Rams prediction, odds, time: NFL 'Thursday Night Football' picks by proven model CBS Sports What channel is Rams-Chiefs game tonight live? How to watch Thursday Night Football NFL game today IndyStar Week 13 Thursday Night Football highlights: Chiefs to visit the Rams ESPN",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5",
+   "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5",
    "source": "Google News",
-   "published": "2026-12-03T22:48:52+00:00",
-   "summary": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ The Washington Post Jensen Huang bombs in the Senate Politico Key takeaways from Jensen Huang's heated congressional hearing ABC News - Breaking News, Latest News and Videos Jensen Huang’s Week on Capi",
-   "body": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ The Washington Post Jensen Huang bombs in the Senate Politico Key takeaways from Jensen Huang's heated congressional hearing ABC News - Breaking News, Latest News and Videos Jensen Huang’s Week on Capitol Hill The New Yorker The Myth of Jensen Huang Is Unraveling The Atlantic",
+   "published": "2026-12-03T22:52:00+00:00",
+   "summary": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment AP News ‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront The New York Times How Trump’s distaste for wind farms led to a generational policy overhaul The Washington Po",
+   "body": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment AP News ‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront The New York Times How Trump’s distaste for wind farms led to a generational policy overhaul The Washington Post Trump signs permitting bill for development despite environment concerns Al Jazeera Senate passes tweaks to permitting reform bill aimed at reducing tribal concerns The Hill",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -338,17 +599,15 @@
    "lang": "en"
   },
   {
-   "title": "Jared Kushner sues over journalist’s book, calling it ‘a work of fiction’ - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV21pNlhxT0tXcTNpMTl0WHhhOU5PS1M5TlV1TUF3dUJjM3N6dkpyT2hucFZYVGg5YlZ5ZWdsZ3lvV2Z5UFBMX3ZQY2ppWUF1TEt0WHJtZUdDTjNWLTQtVUEwTGJWV1Y4cXY5cDRURkxoYnhmdnVZOVNWV2FnbldTWUYzM2FuLUNnZHBqZzY0RkJaOTIzaXBOS01PMTlVVV9oRTZNazlvY2FINkZq?oc=5",
+   "title": "A little good, a lot bad: Tiger Woods returns once again in shaky start to Hero World Challenge - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVTVTZzhWbk9OSHNkWC1FMFNBOG5lX1dRWG5PZXJjUGJybEI4OEhxRTR3RElIYmtEM1UtdEVGT3RkWUxibEFVclNESk1oblV6a3NCLTJINXdCdHctS09QX1ptVTBLeDZiWHNTbm44dDNRWXN2R0JqVWF3bmpTS3NHYUNHUjZpSkNPbU05LWxfLW1sYXlqNTBjMmZVWVJyMndsZ21hMHJDVDNxSnlDeHVvakhGY3N0bXY0MkFjNXRfQUJzR0twbzA3NnRMaDlFNV9SYTNpTkV5N2FVZ2M?oc=5",
    "source": "Google News",
-   "published": "2026-12-03T22:46:40+00:00",
-   "summary": "Jared Kushner sues over journalist’s book, calling it ‘a work of fiction’ The Washington Post Kushner files lawsuit against publisher, author of new book that alleges he accepted billions in bribes Politico Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fict",
-   "body": "Jared Kushner sues over journalist’s book, calling it ‘a work of fiction’ The Washington Post Kushner files lawsuit against publisher, author of new book that alleges he accepted billions in bribes Politico Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’ The New York Times Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery CNN Jared Kushner Sues Simon & Schuster Over Book’s Claims; Publisher Backs Author Deadline",
+   "published": "2026-12-03T22:51:08+00:00",
+   "summary": "A little good, a lot bad: Tiger Woods returns once again in shaky start to Hero World Challenge Yahoo Sports Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge ESPN Tiger Woods returns to competitive golf, shoots first-round 77 in the Bahamas The New York ",
+   "body": "A little good, a lot bad: Tiger Woods returns once again in shaky start to Hero World Challenge Yahoo Sports Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge ESPN Tiger Woods returns to competitive golf, shoots first-round 77 in the Bahamas The New York Times Hero World Challenge: Tiger Woods shaky in his return to the course after 865-day absence Yahoo Sports What's left for Tiger Woods to accomplish in his latest comeback to golf? CBS Sports",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -379,34 +638,6 @@
    "lang": "en"
   },
   {
-   "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T22:35:00+00:00",
-   "summary": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates WSJ Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption The New York Times Bitcoin drops 12% as quantum security worries grow CNBC Bitcoin crash nears $1.5T w",
-   "body": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates WSJ Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption The New York Times Bitcoin drops 12% as quantum security worries grow CNBC Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm Yahoo Finance Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Senate panel votes to authorize subpoena for Howard Lutnick",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVBFRTBMSDBEQzZudWZzMk1lYzgxMURHZF9KTVYzTUw2RDRPOGlCQTBhaDF5N0s1U3dJdVRyeTZRVEtZVEtrWFdZMnpYMThGWWlrcUszd3FTZHVlUWROUEFpa3ZhRXR2RTZQdUNaamp2ek9RQnNVZFQyMWpDLUNSblN2cGtPRHdoUUZNNFdpYnE1M1RFQVBWZXVERXZNZFNaS2lHVDF1RVM?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T22:31:09+00:00",
-   "summary": "Senate panel votes to authorize subpoena for Howard Lutnick Politico Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal The Hill Senate Banking Committee OKs Lutnick Subpoena Forbes How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony Axios Lutnick, depu",
-   "body": "Senate panel votes to authorize subpoena for Howard Lutnick Politico Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal The Hill Senate Banking Committee OKs Lutnick Subpoena Forbes How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony Axios Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\" CBS News",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
    "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
    "source": "The Guardian",
@@ -417,19 +648,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/263fa64bd41dd5f99d16657549637d0134576c0b/48_0_3285_2628/master/3285.jpg?width=140&quality=85&auto=format&fit=max&s=ffc02d11f66ac75bdc39608a9a493bb9",
-   "lang": "en"
-  },
-  {
-   "title": "Troy Aikman will leave ESPN after Super Bowl LXI (if he lasts that long) - NBC Sports",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDMydUtBXzhLbTN6V1BRSWwxWG5kUXAxeVEzbFJBamhuSUZNUEx0NGVRQjdhVkN1MmpjakZaVkhhd0NwNzJhUUtvWExIMGtFdlNZM2NFeEVQeWhpVTdzRWdQTGZHWWZCVmZzTk8wdC1NRkFrVlBqVFhGZnRkaktxU1FRaTZqMlBsUFF4Wi1TRzJZeXRRQjBSOUR3V0trbGVsS01Ha2hyRDNZbFJaUkVQU1NBQTY0RFdjWlpqVC1XOVk4ejMycGtjVWpxVXg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T22:22:58+00:00",
-   "summary": "Troy Aikman will leave ESPN after Super Bowl LXI (if he lasts that long) NBC Sports Troy Aikman to leave ESPN following Super Bowl LXI Yahoo Sports Troy Aikman is 'not going to be returning to ESPN,' his agent says 10TV Troy Aikman to Leave ESPN After Current Football Season Bloo",
-   "body": "Troy Aikman will leave ESPN after Super Bowl LXI (if he lasts that long) NBC Sports Troy Aikman to leave ESPN following Super Bowl LXI Yahoo Sports Troy Aikman is 'not going to be returning to ESPN,' his agent says 10TV Troy Aikman to Leave ESPN After Current Football Season Bloomberg.com With Joe Buck and Troy Aikman exiled, ESPN fumbled its Super Bowl plans - The Athletic The New York Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -453,8 +671,8 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEc3RUp2RXNkUDMxQW1jbjltdzBOaUNKVXZKRENUQ2Mxd0lEVTJxN29Kc1dYb2pqZXBQclRvQ1NfSFRISThSVll1X1JpQ2JUR05uMkR2SmlLS0E5N2pqQzhxX3N3UElCOEJ2SjZTTWhZX0tXZFNKUW96TGVzOFZyQWhGUmNSaTR6N01QTmVEY2cydkZJSnltaG00VW4?oc=5",
    "source": "Google News",
    "published": "2026-12-03T22:21:00+00:00",
-   "summary": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit AP News North Korea's Kim tours Tianjin, takes cruise before ending China state visit Reuters Why Xi-Kim Is the Summit We Need Bloomberg.com The Guardian view on China and North Korea: a crowde",
-   "body": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit AP News North Korea's Kim tours Tianjin, takes cruise before ending China state visit Reuters Why Xi-Kim Is the Summit We Need Bloomberg.com The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial The Guardian Kim Jong Un wants China’s blessing of North Korea’s nukes The Economist",
+   "summary": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit AP News North Korea’s Kim tours Tianjin and takes cruise before ending China state visit NBC News North Korea's Kim says China visit advanced ties to new stage, returns home Reuters Why Xi-Kim ",
+   "body": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit AP News North Korea’s Kim tours Tianjin and takes cruise before ending China state visit NBC News North Korea's Kim says China visit advanced ties to new stage, returns home Reuters Why Xi-Kim Is the Summit We Need Bloomberg.com The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial The Guardian",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -510,15 +728,17 @@
    "lang": "en"
   },
   {
-   "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+   "title": "New COVID-19 variant Perijove is spreading in US - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMUp2ZkxaandMM3BjZmQwTEZnTGs4ZzVXMjBNc01UMmZvLW5nalBLdnBwZUtQM3RCcFNibUZ4bnViWHJkbllfY1pMcUE4M3NXQjFYOUktdC1BZHZmbUppampILTA5M0hLNmItNjU1SUM?oc=5",
    "source": "Google News",
-   "published": "2026-12-03T22:07:26+00:00",
-   "summary": "NSA and Big Tech sound alarm over AI threat to encryption Reuters NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems National Security Agency (NSA) (.gov) NSA and AI companies say data encryption is at risk. Here’s what that means N",
-   "body": "NSA and Big Tech sound alarm over AI threat to encryption Reuters NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems National Security Agency (NSA) (.gov) NSA and AI companies say data encryption is at risk. Here’s what that means NPR Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns The New York Times 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning CNBC",
-   "category": "Global",
+   "published": "2026-12-03T22:01:53+00:00",
+   "summary": "New COVID-19 variant Perijove is spreading in US NewsNation A new Covid-19 variant is driving up cases in the US. Here’s what to know CNN Global health officials eye spread of new COVID variant CIDRAP New COVID variant: Will your vaccine still work, what symptoms to watch for AL.",
+   "body": "New COVID-19 variant Perijove is spreading in US NewsNation A new Covid-19 variant is driving up cases in the US. Here’s what to know CNN Global health officials eye spread of new COVID variant CIDRAP New COVID variant: Will your vaccine still work, what symptoms to watch for AL.com What to know about 'Perijove' | A new COVID-19 variant is gaining ground in the US: WHO KATU",
+   "category": "USA / Americas",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "United States"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -542,8 +762,8 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
    "source": "Google News",
    "published": "2026-12-03T21:59:00+00:00",
-   "summary": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal AP News The US Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded WBAL-TV Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeki",
-   "body": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal AP News The US Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded WBAL-TV Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution CNN Fort Hood Shooter Set to Be Executed on Saturday by Firing Squad The New York Times The Fort Hood gunman faces execution. Families must decide whether to watch. The Washington Post",
+   "summary": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal AP News Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution CNN With another ruling, the Fort Hood shooter’s execution is ba",
+   "body": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal AP News Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution CNN With another ruling, the Fort Hood shooter’s execution is back on San Antonio Report Fort Hood Shooter Nidal Hasan Set to Be Executed Saturday by Firing Squad The New York Times The Fort Hood gunman faces execution. Families must decide whether to watch. The Washington Post",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -568,27 +788,12 @@
    "lang": "en"
   },
   {
-   "title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
-   "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
-   "source": "The Guardian",
-   "published": "2026-12-03T21:55:57+00:00",
-   "summary": "The wheel, from the $450m Viper project rover, was posted on Facebook Marketplace for $2,000 A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting to sell it online for $2,000. Christopher G",
-   "body": "The wheel, from the $450m Viper project rover, was posted on Facebook Marketplace for $2,000 A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting to sell it online for $2,000. Christopher Garcia, a 28-year-old Louisiana resident who formerly served in the air force reserve, admitted to stealing government property, according to the US attorney’s office for the southern district of Texas. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/193f67e09587fb36613a463388bfb47651039286/3676_350_1702_1363/master/1702.jpg?width=140&quality=85&auto=format&fit=max&s=35da75e5e0d80a8efd5930b40f0f1347",
-   "lang": "en"
-  },
-  {
    "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW9Hb1FOZkpuWFA1YzZwZmZQc1NjcjBkTkpRR2oxS050X3A2bFEzREFBR01BcU5KZzVELWwxc1ZRX0g3a2JJakRIZHJaNWpCUlJFbUs0dVBFOFNCMVBmOG92ZjkwTWlBWlozUTJHanAtTjNYdGNrUTZWSXVVNmpNX3cyZ1IzRFk?oc=5",
    "source": "Google News",
    "published": "2026-12-03T21:55:01+00:00",
-   "summary": "Supreme Court rules against parent challenging state vaccine laws on religious grounds NPR See more headlines & perspectives on Google News",
-   "body": "Supreme Court rules against parent challenging state vaccine laws on religious grounds NPR See more headlines & perspectives on Google News",
+   "summary": "Supreme Court rules against parent challenging state vaccine laws on religious grounds NPR The Supreme Court will decide if your neighbor’s religion trumps your child’s health Vox Supreme Court rejects another religious challenge to vaccine mandates USA Today Court declines to bl",
+   "body": "Supreme Court rules against parent challenging state vaccine laws on religious grounds NPR The Supreme Court will decide if your neighbor’s religion trumps your child’s health Vox Supreme Court rejects another religious challenge to vaccine mandates USA Today Court declines to block enforcement of school vaccine requirement SCOTUSblog Supreme Court won’t give religious parents pass on school vaccine mandate Courthouse News",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -627,12 +832,28 @@
    "lang": "en"
   },
   {
+   "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T21:46:32+00:00",
+   "summary": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ The Washington Post The 5 Most Revealing Moments From Jensen Huang’s Senate Hearing The New York Times The Unrecognizable Republican Party The Atlantic Nvidia’s Conciliatory Shift Follows Year of Megas",
+   "body": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ The Washington Post The 5 Most Revealing Moments From Jensen Huang’s Senate Hearing The New York Times The Unrecognizable Republican Party The Atlantic Nvidia’s Conciliatory Shift Follows Year of Megaspeed Deflection Bloomberg Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks PBS",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Trump issues more than 60 pardons and commutations",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZ2daOWJzRDNYVFRwYWhUS0V4UUxfeFR3TmMxYllyQ0p5NXpuXzQyejlCazNqam8zTl9xVWpMdTI2OUhyX1phZXVKMktEaHNhaV9LNEJqUGpJSXFQNE45dmw1azZsSVZjRjlj?oc=5",
    "source": "Google News",
    "published": "2026-12-03T21:40:10+00:00",
-   "summary": "Trump issues more than 60 pardons and commutations CBS News Trump issues 63 pardons and commutations, for cases including drug charges and Clean Air Act violations NBC News Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers Bloomberg.com Trump grants pardons and comm",
-   "body": "Trump issues more than 60 pardons and commutations CBS News Trump issues 63 pardons and commutations, for cases including drug charges and Clean Air Act violations NBC News Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers Bloomberg.com Trump grants pardons and commutations to more than 60 people The Guardian Trump grants pardons, commutations to 63 individuals ABC News - Breaking News, Latest News and Videos",
+   "summary": "Trump issues more than 60 pardons and commutations CBS News Trump Pardons Clean Air Act Violators, Drug Offenders The New York Times Trump grants pardons and commutations to more than 60 people The Guardian Trump issues more than 60 pardons, commutations The Hill Trump signs 63 p",
+   "body": "Trump issues more than 60 pardons and commutations CBS News Trump Pardons Clean Air Act Violators, Drug Offenders The New York Times Trump grants pardons and commutations to more than 60 people The Guardian Trump issues more than 60 pardons, commutations The Hill Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations Yahoo",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -688,6 +909,21 @@
    "lang": "en"
   },
   {
+   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhKODJJdW5QcFMwYkVyWkpNN01YZERtLTNsT0NrTzJOTXJlOWNQU1FIQmlQUjJFbUFJRzFBX3JvRjlEX2kwc1JGeFZUXzBuU1BENk9JUDJvX0lZZXY1TEJ4UG42UWloa0FMbWhtT1B6dmF6d1lFTDd4WnpCMGJrcWNFcEc4a3lNUzZNdlVZYVNEZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T21:13:16+00:00",
+   "summary": "Trump Said Fed Chairman Called Him to Laud Strong Economy The New York Times Trump says he received phone call from Warsh ahead of Fed meeting CNBC Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates Fox Business Trump Says Warsh Called Him, Talked Abo",
+   "body": "Trump Said Fed Chairman Called Him to Laud Strong Economy The New York Times Trump says he received phone call from Warsh ahead of Fed meeting CNBC Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates Fox Business Trump Says Warsh Called Him, Talked About Jobs Data WSJ 'Never been anything like it': Trump says Fed's Warsh called to gush about economy Politico",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
    "link": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
    "source": "Al Jazeera",
@@ -729,23 +965,6 @@
    "lang": "en"
   },
   {
-   "title": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime - POLITICO.eu",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjFHRzlsX0NWQ0d0NzhKSlFLTGhhUGRhaXhFSVpGVDFOMV90YlVtcjVLb0pWWlY5QTZKaEtHeTI3OVhHLVlvbTRhdE5mbDR2R3RZaC03dnlXNzU0RnN6Q3NFRHhmdlBDRVhBandlbHZlZWRUemI2X1NDZEdQWTFlbXNPTDN2WkhCQ25zbDA2a0Zkd0J3WldiTlJObC1tczVtU1g4TmR1TmFSdVNmTi1r?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T21:07:00+00:00",
-   "summary": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime POLITICO.eu Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen WSJ Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine The Guardian Russia ",
-   "body": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime POLITICO.eu Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen WSJ Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine The Guardian Russia summons UK and French ambassadors over alleged Burnham-Macron call Reuters Russia claims Europe is attempting a blockade and possible annexation of Kaliningrad Oblast Українська правда",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
    "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
    "source": "NYT World",
@@ -770,23 +989,6 @@
    "category": "Global",
    "is_war": true,
    "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T20:58:00+00:00",
-   "summary": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine WSJ Rubio says Russia not serious about Ukraine peace deal, sources say Reuters NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders WSJ Rubio warns against widening the ",
-   "body": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine WSJ Rubio says Russia not serious about Ukraine peace deal, sources say Reuters NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders WSJ Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO PBS NATO: 'No consensus' on shooting down Russian missiles over Ukraine DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
     "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -824,6 +1026,38 @@
    "lang": "en"
   },
   {
+   "title": "Judge is considering halting Washington's voter-approved ban on transgender athletes in girls sports - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T20:51:00+00:00",
+   "summary": "Judge is considering halting Washington's voter-approved ban on transgender athletes in girls sports AP News Washington state judge halts voter-approved ban on transgender girls in girls school sports CNN Judge blocks Washington’s voter-approved trans sports ban hours after it ta",
+   "body": "Judge is considering halting Washington's voter-approved ban on transgender athletes in girls sports AP News Washington state judge halts voter-approved ban on transgender girls in girls school sports CNN Judge blocks Washington’s voter-approved trans sports ban hours after it takes effect Yahoo King County judge blocks WA Initiative 638 implementation The Seattle Times Washington judge orders pause on enforcement of sex-verification law for girls’ sports The Guardian",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T20:50:07+00:00",
+   "summary": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine WSJ Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO PBS Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine The Kyiv I",
+   "body": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine WSJ Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO PBS Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine The Kyiv Independent Rubio says Russia not serious about Ukraine peace deal, sources say Reuters NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders WSJ",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
    "link": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
    "source": "Al Jazeera",
@@ -836,21 +1070,6 @@
     "Israel"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11bc4f6d55-1796324431.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhxZWFsZVNxOEpFNkdKX3g5cW9CV0tPc25OdTR5c29WMTg1SGw3dDdIZWkzYWx0emFDbXBXbEl1eGhJRDRjUXp3bW4zMEszaFVQMDFOTGZjdXJ1Uk5ib0g2U3J1c2w1QWdIYlFEVG9xTXJydEszaVp5QWZmeV9JSVR0SFY5UEpkTC1KcHlyeUkxUXVESjBwN3RReFJTYUNJYVFadzF5ZU1WTEZLek1TRGFR0gG3AUFVX3lxTE1wWHh2LUpJcE96UG56Umt5MmhDUGNlbFpOemFKWW5JNl96VXhUMEJIc2FtXy1FbFNmNkt2TlZRbHdadkNxM0VkWElBTTh1a0czN2FIcFluNi02b0d1WTFkNHFPRFpvbnZjM2R2d3hncS1yNk4taDNYYlJlMjZNQ3FmXzV5emJPZFV5TWVTb3J6a3VTdHZNTkY4SkFmVTlHT1plV3M5bllSNGd6endPSHFZVWR5SE5ITQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T20:47:39+00:00",
-   "summary": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates Fox Business 'Never been anything like it': Trump says Fed's Warsh called to gush about economy Politico Trump Said Fed Chairman Called Him to Laud Strong Economy The New York Times Trump Says Warsh C",
-   "body": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates Fox Business 'Never been anything like it': Trump says Fed's Warsh called to gush about economy Politico Trump Said Fed Chairman Called Him to Laud Strong Economy The New York Times Trump Says Warsh Called Him, Talked About Jobs Data WSJ Trump Says Warsh Called Him to Praise Strong US Economy Yahoo Finance",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -867,6 +1086,21 @@
     "China"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307466324-1796326065.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "One in three Americans have skipped medical care due to costs, survey finds",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWNCSXZzVlFCeEVwejJ0LUNHSWVLTjRULUtlcVFIdW93d1hONlFvQTMtcjNoRDFnYzR5OHpDNzJIc2tlY2tlTDR3b3lieEktT3VIV2JsanN4T0hROHk4UkFsZkdnZ0dzMmNnTzdRQ09PS0lVWjhqSXZycnlyVG5ZZGlSTk1Ya3ZGbXNkWnhn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T20:41:00+00:00",
+   "summary": "One in three Americans have skipped medical care due to costs, survey finds The Guardian Opinion | This Chart Shows How Insanely Expensive Health Care Has Become The New York Times 1 in 3 Americans say they skip medical care because of costs, survey finds CBS News Where Residents",
+   "body": "One in three Americans have skipped medical care due to costs, survey finds The Guardian Opinion | This Chart Shows How Insanely Expensive Health Care Has Become The New York Times 1 in 3 Americans say they skip medical care because of costs, survey finds CBS News Where Residents Struggle Most to Afford Healthcare in U.S. Gallup News Nearly half of Americans are cutting back on food and other necessities to pay for healthcare NBC News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -911,6 +1145,19 @@
    "lang": "en"
   },
   {
+   "title": "California attorney general says the state’s death penalty is unconstitutional",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2dSY2pNX2FWQ2xaNGRoOV9TbFhXUjl5U2piNzVpbUUzYlZRX3ZZenpyTUwtVlBYZF9rLUF0NjRGWk5TRWtXRWl2TmRpNXFPdy0tMm1MdXZUQlhLbzJkbm53cUFNNFBzbnpWZ1lXblVXaEEwSWcyd0ZtZzhXSXlIYk9KVzFYTlduTUZjWFhXQ2NDekkwZmZpNG56ZEdUUVRFSTh4S3h2OWlqX1FRdGZiVEltYy0wSkE0dHcw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T20:29:00+00:00",
+   "summary": "California attorney general says the state’s death penalty is unconstitutional Politico California’s Attorney General Won’t Defend the State’s Death Penalty Law The New York Times Death penalty challenged as Bonta brief argues California system is unconstitutional KRCR Undocument",
+   "body": "California attorney general says the state’s death penalty is unconstitutional Politico California’s Attorney General Won’t Defend the State’s Death Penalty Law The New York Times Death penalty challenged as Bonta brief argues California system is unconstitutional KRCR Undocumented health care’s new champion Politico California AG says death penalty goes against state constitution and will not be imposed The Hill",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
    "link": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -921,21 +1168,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/80113706_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’ - Variety",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGZyWWd6QUlOVldrVjBTWmJWdUQyOGVNalFVSkxPVFZTVFdTT0p1bnVXU2M1X3JQUEl2Qkp4d05XczhLX29kN0RZTHlwZVQ2azlwM2pfUE4xNFFGLUEzdl9wb0cxeHdHMnlmYUFDMDFuYnpPNkNxaXJKaVpTRWVXdkRyZ2FmYmdFWnBMYU1qSlNqSUhtQV9xSTlLUmFyRVVod0FCag?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T20:25:00+00:00",
-   "summary": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’ Variety Emma Watson Gets Emotional Honoring Harry Potter Director Chris Columbus: ‘I Am Who I Am as an Actor Because of You’ People",
-   "body": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’ Variety Emma Watson Gets Emotional Honoring Harry Potter Director Chris Columbus: ‘I Am Who I Am as an Actor Because of You’ People.com Emma Watson tears up while honoring ‘Harry Potter’ director in rare Hollywood appearance Entertainment Weekly Emma Watson honors Chris Columbus, indoor baseball caps and all Digg Chris Columbus Walk of Fame Rutland Herald",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -983,22 +1215,6 @@
    "lang": "en"
   },
   {
-   "title": "Trump signs major permitting reform bill into law",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanNBWWlxbUpfSGtRSHdILTRvT2otT2dKaTNZUHg3NEhoN2NEU2NfclFTSnBUM2RLclIwaGVJUFBjdTZhakdoNmRTV0Q3bV9IMWVUQkJPZlJfS2w5SXBuS0Q0ZXZsUU5teE4yal9wcXlsN0ExZzl3OVJQc2JlUl9pT0RPUUdJM2tCYU16WllCOG0xWDlhMGNVMTZuV21TRmFYLVHSAacBQVVfeXFMT3JFWGJULTVEa2NrankxbmRUZmlLVlNFQ01hUnFnaDhORXhDUmpwQnBETVUwWjk2UWozbllrVHhLVlpVVjVTLThNN1ZZT01RZ2dyYTVYSHBOWmZ0N2NsaFFvV1Vaay1JUW5PY3JmcGNuckpzd25VdnZTMVUybkZ5UV90X25DMDJmSXFySGx1dnU1VEdPc1pkal9hakNVU29vZGx5LTJrV2M?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T20:08:00+00:00",
-   "summary": "Trump signs major permitting reform bill into law The Hill Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment Yahoo! Finance Canada Trump signs permit reform law to speed energy projects, streamline environmental reviews CNBC Trump Signs La",
-   "body": "Trump signs major permitting reform bill into law The Hill Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment Yahoo! Finance Canada Trump signs permit reform law to speed energy projects, streamline environmental reviews CNBC Trump Signs Landmark Bill to Develop Energy Projects Faster Bloomberg.com Trump signs law to speed up energy projects that could boost renewables he opposes France 24",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
    "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
    "source": "The Guardian",
@@ -1011,6 +1227,21 @@
     "Palestine"
    ],
    "image": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=993608ec1f4ed467ea3c5b5ad749f590",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI and Anthropic disclosures triggered US encryption warning - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVkwV1hvZkFoTWRoTXJ3UThBUHl0S0ZoVEJIOVVZZEJsYm1ialBLckU5MWoxYk0tUjN2UHlOZWhfa0hNNHZMMEJad3NnWUpNTEdUSnNPLTZhb1piUWxPQUc5M0Q0SDRhSXhmMFRKNnhNbFcxaTh4TGROdzB1WTV2WEY3a0g?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T20:07:32+00:00",
+   "summary": "OpenAI and Anthropic disclosures triggered US encryption warning Financial Times NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems National Security Agency (NSA) (.gov) Amazon, Anthropic, Google and Others Urge Encryption Updates O",
+   "body": "OpenAI and Anthropic disclosures triggered US encryption warning Financial Times NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems National Security Agency (NSA) (.gov) Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns The New York Times AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake' CNBC The NSA’s six steps to prepare for post-quantum cryptography Ars Technica",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1028,32 +1259,6 @@
     "Palestine"
    ],
    "image": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=725b0fe9a937e443d5d5935ca611169f",
-   "lang": "en"
-  },
-  {
-   "title": "New COVID variant: Will your vaccine still work, what symptoms to watch for - AL.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnFJWmtXOHdnWXlQWElKWUJ6eGZFZGpGcHQ1WjhEd3E2T1JWcTZkMGVzS3QtekFWRHEtYkVlbC0wMnJlVmVnY05VcnpjTDVXQl9BMXA1Ymg4RUZOV0pPNUF3SVBBdzlKOUg1UG9yczBsS3BzdFlwTXc1djdMV1RJeFdHbzJHWlVBYUNLam1NUjNLZlc5NDZEazRJZ1V1SlNjak5ETmhjSGU4eUpMZ0FF0gHDAUFVX3lxTE9zVkdFdHUzNl9HUDhvYUlpSE91MTRwMHN2ckNBSWdzdFBuQ1AtZEVJSTV3LXh5LUVfUlFzMFZCemdfUmMzZmo5S2RRNDdJa1VkWnF1bEZ4d0llSVhZWmQ2WWY5cG5WcmtIYkR0RkdpNHJKNHZzUHF4NHFDdGJmTUxQaE9jOElodVNsY0MxanJpaWNFdkZuS0Z0OHFiVGljNnZfTXJXTTFoSEpDMjNoVzh1cXk1ZHgtYVVTLUtFY0paMGIwZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T20:06:00+00:00",
-   "summary": "New COVID variant: Will your vaccine still work, what symptoms to watch for AL.com A new Covid-19 variant is driving up cases in the US. Here’s what to know CNN New COVID Variant Perijove Spreads Rapidly Across 47 States, Experts Warn People.com New COVID-19 variant is driving up",
-   "body": "New COVID variant: Will your vaccine still work, what symptoms to watch for AL.com A new Covid-19 variant is driving up cases in the US. Here’s what to know CNN New COVID Variant Perijove Spreads Rapidly Across 47 States, Experts Warn People.com New COVID-19 variant is driving up cases. Here’s what to know KBTX News 3 This new COVID variant is spreading fast. What to know about \"Perijove\" Axios",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-   "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-   "source": "The Guardian",
-   "published": "2026-12-03T20:04:04+00:00",
-   "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the num",
-   "body": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means that patients whose health has been badly affected by flu now occupy about 4% of the NHS’s 100,000 beds. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=140&quality=85&auto=format&fit=max&s=6e3f49b7b825f58739b7ca177fda161a",
    "lang": "en"
   },
   {
@@ -1188,16 +1393,18 @@
    "lang": "en"
   },
   {
-   "title": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos - Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGpjU0R5bUU4LVg1R25DYTBwWG1VMzYtTlZtSlI5aXV6UEFHTHctMTZVWm16VE5GNGNXd29KZGVJZkFwNXo1SlNuSjNyNkdTdVZwRjJTQmxheHVDdFJUOXAwU2FLaC1BSUdQVXpZdkM2a3JmcUFTT2VMMFRscExvUEUzRGZQX00zZGhJ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T19:17:00+00:00",
-   "summary": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos Deadline ‘Kennedy’ First Look: Michael Fassbender on Powerhouse Patriarch of America’s First Family Vanity Fair ‘Kennedy’ First Look: Michael Fassbender Transforms into Joe Kennedy Sr. in Netflix Drama Chroniclin",
-   "body": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos Deadline ‘Kennedy’ First Look: Michael Fassbender on Powerhouse Patriarch of America’s First Family Vanity Fair ‘Kennedy’ First Look: Michael Fassbender Transforms into Joe Kennedy Sr. in Netflix Drama Chronicling the Rise of American Dynasty People.com ‘Kennedy’: Netflix Series About Iconic American Family Sets Release Date, Drops First Look Photos Variety Kennedy Family Tree: Who’s Who in the Series About the Iconic American Family Netflix",
-   "category": "Global",
-   "is_war": false,
+   "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYVRPZ0pRWThCSXZmQkNaNlFEamY1NnhSWGpuNDQtdHVrWlpGTE9IcGg3Ry1BRTMtYXUxenYzR2drR0hsTW5rNFJleHZzUVNsZjRVSl9SRTFLYTZmdXVIdHZ3MFpTdG1lUHdqNXpMTWFDcmQyMEtmNVhZWlAxb3J1QzFpZ3BSdFE2QkJIZ3VFSnhkTFR0d25BVk9wN3NweXdOZ18yZWJhOW5QVFI5SDRzNmxMRjFwcnVvbXd0aXhLQWdPa0EtdlhJSjZxbE4tTUJRM2E1bHFqNlE3UkVuWVE0X9IB5wFBVV95cUxPNFQ1TXpiQ2xkMWFtRnIwSWtpTUlkUWZISGdJb05tejNDXzhwbFVkX1owLWFLblQzbVZWUmVXQk9KVE5wQWgza3RpaTljWEpiZWVPdkltcTBjbncyM053dUVzNVlDMXdTR01ENEFvVERsbkxUUkpPRnRiT3BlNmE0UEVGLUpzVzBJQm9SSW51d2dkWEtBaS1ybXROUXFrY2hnUHloM1pXbkI0cWxlZ1AwNGxyWGc5VVlBM2pMSUx3WHJlclVQVjFzbmdETEROY2pKVzRaUjNrUUk4Ym1JVnJqY0pTRlUwaW8?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-03T19:21:07+00:00",
+   "summary": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war The Hindu",
+   "body": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war The Hindu",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "United States"
+    "Ukraine",
+    "Russia",
+    "United Kingdom"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1383,19 +1590,6 @@
    "lang": "en"
   },
   {
-   "title": "NFL Week 13 picks: Upset and score predictions, matchup breakdowns for every game - NFL.com",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxaFdDckt0SUFYWEtlVWJNLUV5VklEU29iUlhsREk1TnFDOU53eUJuNUNGRVlEMG1ZNXpfaDdubHBOQUZYWk5uX3lvaHl0RHllUVpPWEY3YUpaLWJVSGVQUjZoSkxHRDVFV1E?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T18:39:59+00:00",
-   "summary": "NFL Week 13 picks: Upset and score predictions, matchup breakdowns for every game NFL.com Fantasy playbook: Week 13's lineup locks and projected scores for each game ESPN NFL staff picks for Week 13: Chiefs-Rams, Bills-Patriots, Cowboys-Seahawks, more - The Athletic The New York ",
-   "body": "NFL Week 13 picks: Upset and score predictions, matchup breakdowns for every game NFL.com Fantasy playbook: Week 13's lineup locks and projected scores for each game ESPN NFL staff picks for Week 13: Chiefs-Rams, Bills-Patriots, Cowboys-Seahawks, more - The Athletic The New York Times NFL odds, picks, storylines: 2 underdogs to back in Week 13 Yahoo Sports Prisco's Week 13 NFL picks: Chiefs top Rams on 'TNF,' Bears over Jaguars in thriller CBS Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "European representatives arrive in US for talks on war in Ukraine - Українська правда",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LajdBVFU5LXZDQjZJYTQ4Ry1rcnJuWldDamRkU0VUa3BHNkFSWnliSWRhRmVNRTZsa0RUMjRLN1lfNVBxdzdramZpZC02ell4Mk9kWTBXdkstNVZpeUNKRmk2XzbSAXBBVV95cUxOMk85Z09nU2JaVVI1bTlQbWxlRVVkbHFSNUtHRFUxcDIzX1RQTGVwWHZHNDFyZFB5dTg0bkRFV3ZwTUlrbXlUNFVScmk5UnVib19ZS2FkSFRwZGx4cVNBLVBHUzZab2ZXdWp0OFNUYUFm?oc=5",
    "source": "Google News · Ukraine",
@@ -1429,19 +1623,6 @@
    "lang": "en"
   },
   {
-   "title": "FBI investigating suspected arson attacks on two mosques in Texas",
-   "link": "https://www.aljazeera.com/news/2026/12/3/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T18:32:21+00:00",
-   "summary": "An official from one of the mosques estimated more than $1m in damage had been done.",
-   "body": "An official from one of the mosques estimated more than $1m in damage had been done.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796168029.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
    "title": "မြန်မာနိုင်ငံသားတွေကို အတင်းအကျပ်ပြန်ပို့တာ ရပ်ဖို့ မလေးရှားကို HRW တောင်းဆို",
    "link": "https://rfa.org/burmese/news/2026/12/03/hrw-urges-malaysia-to-halt-forced-returns-to-myanmar/",
    "source": "RFA Burmese",
@@ -1457,40 +1638,12 @@
    "lang": "my"
   },
   {
-   "title": "Is Lebanon descending into instability?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/3/is-lebanon-descending-into-instability?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T18:16:17+00:00",
-   "summary": "Hezbollah supporters protest against referral of smuggling case to Judicial Council.",
-   "body": "Hezbollah supporters protest against referral of smuggling case to Judicial Council.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Is your smart TV spying on you? And who is it working for?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_is-your-smart-tv-spying-on-you-031226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T18:12:12+00:00",
-   "summary": "Al Jazeera's Hatem Salah explains how smart TVs quietly fingerprint what you watch and turn it into an ad profile.",
-   "body": "Al Jazeera's Hatem Salah explains how smart TVs quietly fingerprint what you watch and turn it into an ad profile.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796321525.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
    "title": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) - The Hollywood Reporter",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVZNkVsX2Nidk9aaHhGdms4eUhRaGhaOTE4eHlLVDBhekRjaFJZa0dzbzJxcURTeVBBZWIwbUdMaWRNX3lPcDcxekM2QnBCdnZoYngtWmdJSGpPUzlTYjBXSmZ3NmJuV0RGWF9RX0VNMjNSNE5fQ19TcXhwbF9zSEc1WmFmUWNSLWx2N29YOXVYcXc?oc=5",
    "source": "Google News",
    "published": "2026-12-03T18:01:18+00:00",
    "summary": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) The Hollywood Reporter Michael Caine Was the Most Impersonated Voice in the Business The New York Times Michael Caine’s Top 12 Performances The Hollywood Reporter Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And",
-   "body": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) The Hollywood Reporter Michael Caine Was the Most Impersonated Voice in the Business The New York Times Michael Caine’s Top 12 Performances The Hollywood Reporter Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93. Deadline The Sweetest Photos of Michael Caine with His Wife of 53 Years and Their Kids and Grandkids People.com",
+   "body": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) The Hollywood Reporter Michael Caine Was the Most Impersonated Voice in the Business The New York Times Michael Caine’s Top 12 Performances The Hollywood Reporter Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93. Deadline Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’ Variety",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1511,31 +1664,16 @@
    "lang": "en"
   },
   {
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI - The Verge",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa3Z0dFhEeDhaMnlZZXJOYzRJNlV4TlZiTkx4eHlNSVR4VXVHcHRCMHVORDlFUEVxRXZFQXBRSzFYYXM0Nk1naWY4ZUtKYWZoTE1kcGRsRmJQTkdSYXZ0MExpOWk0UTNMcEZ2MjM0SHVsN3lCakVCQVZJRXJnLVU5YzJBOFQ2SVI0?oc=5",
+   "title": "Google’s newest app is a collaborative game builder, Pillowfort - TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZtVEhXak1lR3JFVGFySGkxOG03a19qMWFBcTRvay1tYWFYQU12NXhuVUJHSnNvSVZNQnJyYlgzQ04yVWZoeC1wNUh3LV9VTzJzQmw0dzhFaUdrM3Rud2FkMjR2M1JWM01yTW9MUDJGV2xvV0VqS2I0bW9GNktQTHBxTC1YaWh4Nk96bDhneTJIQlMtbUtET1U0Mm8?oc=5",
    "source": "Google News",
    "published": "2026-12-03T18:00:00+00:00",
-   "summary": "Google has a new game-making tool for ‘co-creation’ with AI The Verge Try Pillowfort, an experimental game creation tool built with game creators blog.google Google’s newest app is a collaborative game builder, Pillowfort TechCrunch Ustwo Games among first studios to make games w",
-   "body": "Google has a new game-making tool for ‘co-creation’ with AI The Verge Try Pillowfort, an experimental game creation tool built with game creators blog.google Google’s newest app is a collaborative game builder, Pillowfort TechCrunch Ustwo Games among first studios to make games with Google's new AI game dev tool GameDev.net Google launches Playground in India for creating and sharing custom games MediaNews4U",
+   "summary": "Google’s newest app is a collaborative game builder, Pillowfort TechCrunch Try Pillowfort, an experimental game creation tool built with game creators blog.google Google has a new game-making tool for ‘co-creation’ with AI The Verge Ustwo Games among first studios to make games w",
+   "body": "Google’s newest app is a collaborative game builder, Pillowfort TechCrunch Try Pillowfort, an experimental game creation tool built with game creators blog.google Google has a new game-making tool for ‘co-creation’ with AI The Verge Ustwo Games among first studios to make games with Google's new AI game dev tool GameDev.net Google launches Playground in India for creating and sharing custom games MediaNews4U",
    "category": "Global",
    "is_war": false,
    "countries": [
     "India"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Health officials redefine what counts as a measles death as cases mount - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1Rwd1M2SXpteU9oVnVzNkVidjEwMGQxQXBlUXdxcFhlVVpVX3JILWJJWjM0U2tNVlpfVVJST1VnZzVvMS16MzdaU0pnZWVVREJ0TWJHaE9xWktDM24xZUMzWmk2cThWQXJwc0QwNHc1eFRud0x4SG5uYy0yNVo2SGJvbml1VVgtOVQ2OFp6MXdUN2x0bzc1dkIzYmJlOGdFQnUzeGwtYXA1eFpZWGk2TkJFdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T18:00:00+00:00",
-   "summary": "Health officials redefine what counts as a measles death as cases mount The Washington Post Health Brief: The fight over how measles deaths are counted The Washington Post CDC outlines plan to regain U.S. measles elimination status Honolulu Star-Advertiser Measles vaccines for ad",
-   "body": "Health officials redefine what counts as a measles death as cases mount The Washington Post Health Brief: The fight over how measles deaths are counted The Washington Post CDC outlines plan to regain U.S. measles elimination status Honolulu Star-Advertiser Measles vaccines for adults? Here’s what you might need PolitiFact Why Measles Is Back — and What You Can Do About It Substack",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1554,6 +1692,21 @@
     "Japan"
    ],
    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-Japan-subway-kjtl/03int-Japan-subway-kjtl-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUHEwZ09uazJ0OFZaQTNQYzJ6c1R0cExYRkdIUEJ0LWNVaFg0U0VESjNhYUxvcGpyQXAwc1FJeF91dDlhM2Q3UkVIN21HMVViUS1JR085MlBvX1JrSTkwb1RQRTlKTkNRbGtnRm4wN251OTVNSTZfMVpnUjRsVHV5el9rVjNyWVlvZ1dPUmRBMFZfMDVsQnNDMGpzT19Sa0NwczZKcDQwYkQ4RWR6eWtDLVJYaXo0NndxTHI3Q0daMTNHQdIBxwFBVV95cUxPMG9IdURiaU9qZ1hVaU5Kc0FkcDQzVk85YnpXX3ZRTVVJRndUWFhUQTZuZ20xb2k1b0swdFU2bzNCOXl1c1JoNENkOWlqdUZhMHRXamV2V0NpUlBla25nV3o1STFGclIwZkR1NTVoZUQzUi1ySFY5bm9XQlhnaEhhc2JZOFkyTk53a3Q1QXlpVUZKd1lXdWp0aTJva1kweGdfYWxESVB5T0laUG1XTnd1VlJGWVJ6UHJwaG51cEJwV1hvVFNjUHlN?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T17:51:07+00:00",
+   "summary": "Vatican finds that many nuns and friars in religious orders have been abused by superiors PBS Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns The New York Times Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims CNN Protection of M",
+   "body": "Vatican finds that many nuns and friars in religious orders have been abused by superiors PBS Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns The New York Times Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims CNN Protection of Minors: Third Safeguarding Report urges justice in truth Vatican News Vatican panel faults Catholic Church for 'gaslighting' abuse victims Reuters",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1603,22 +1756,6 @@
    "lang": "en"
   },
   {
-   "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-   "link": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T17:33:05+00:00",
-   "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-   "body": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Palestine",
-    "France"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
    "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
    "source": "The Guardian",
@@ -1632,18 +1769,16 @@
    "lang": "en"
   },
   {
-   "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-   "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T17:25:16+00:00",
-   "summary": "The UN-mandated 'stabilisation' force will include troops from several countries.",
-   "body": "The UN-mandated 'stabilisation' force will include troops from several countries.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119d7e5db4-1796316542.jpg?resize=800%2C600",
+   "title": "Arkansas Has Dozens of Lawyers Who Didn’t Pass the Bar. Now What?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3NsSTNUREpCd200dFh4MEhwakdrTFNkUm9RVUpVbkcyUmpFTTBRUVNPVzF6OGZfUkZLQ1N0UkxXT2hia3NONWJkZTVlRFhHV29OWG5vemE1dDJTM193Y2k3MFZMX0RtZ2I3eTBrV3B0c2JMbkpYcV9zc1M2T2F1cmI0SFg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-03T17:21:06+00:00",
+   "summary": "Arkansas Has Dozens of Lawyers Who Didn’t Pass the Bar. Now What? The New York Times Arkansas Supreme Court employee fired by Nancie Givens reinstated in April The Arkansas Democrat-Gazette More than 1,500 Arkansas lawyers might see asterisk Texarkana Gazette Legal experts say su",
+   "body": "Arkansas Has Dozens of Lawyers Who Didn’t Pass the Bar. Now What? The New York Times Arkansas Supreme Court employee fired by Nancie Givens reinstated in April The Arkansas Democrat-Gazette More than 1,500 Arkansas lawyers might see asterisk Texarkana Gazette Legal experts say success of Supreme Court petition over bar exam scandal unlikely El Dorado News-Times Arkansas Supreme Court Employee Reinstated After Firing SuaraGarut.ID",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1721,21 +1856,6 @@
    "lang": "en"
   },
   {
-   "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T17:11:02+00:00",
-   "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
-   "body": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-17.06.27-1796317825.png?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
    "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
    "source": "NYT World",
@@ -1750,19 +1870,6 @@
     "Saudi Arabia"
    ],
    "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Manila fire injures five people, displaces hundreds of families",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T17:08:35+00:00",
-   "summary": "A huge fire swept through Manila’s densely populated Parola community, engulfing rows of homes",
-   "body": "A huge fire swept through Manila’s densely populated Parola community, engulfing rows of homes",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317644.jpg?resize=800%2C600&quality=80",
    "lang": "en"
   },
   {
@@ -1782,101 +1889,16 @@
    "lang": "en"
   },
   {
-   "title": "Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles - Variety",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTS14NXdDUEpZTlg3VTZzVHN6Y2xfNy15QmMyazNDa09qUHV4bVl0YVRkOTBjc3owcnRBX0lTMVF6OWFWdXQ2RC13Z3k1aVlJalQ3enJtdHZCUU1faEtvZGFQRXBsTHZmVU1KUVl0S2RqQTQtTDFEMXdOWnVUU3lFTzV1VmhXSW9BZnlENDRYN0JrZmViakJCRk9ja2Q?oc=5",
+   "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans - The Verge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVFlQmhKU2tCaUlfbldlb0RCZ0wxNHJHcUJTVnJwWGVwNURmQktubHFPaXpPZUk1MWFlYm5CbE01UFBOejVhTFZkMGw0NjliTWlDNkFrTzlFWm1XVTU0TTc0Qmx4a3VoOXVkaW5Xb2JNekUtd09CVTdWbVNTamRsYXduWVgwNENHTHhmTjF3?oc=5",
    "source": "Google News",
    "published": "2026-12-03T17:05:00+00:00",
-   "summary": "Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles Variety Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans The Verge After All That, Microsoft Bought A Studio Aftermath Xbox just bought another stu",
-   "body": "Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles Variety Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans The Verge After All That, Microsoft Bought A Studio Aftermath Xbox just bought another studio to help rebuild Halo, and Activision is setting a massive goal Windows Central Activision Announces The Studio Making The Next Halo Game Game Informer",
+   "summary": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans The Verge Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles Variety After All That, Microsoft Bought A Studio Aftermath Xbox just bought another stu",
+   "body": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans The Verge Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles Variety After All That, Microsoft Bought A Studio Aftermath Xbox just bought another studio to help rebuild Halo, and Activision is setting a massive goal Windows Central Activision Announces The Studio Making The Next Halo Game Game Informer",
    "category": "Global",
    "is_war": false,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb09xNVUwZGJka0UzbHhEUzNmYkNfU2YzQTVySEdhQWNwUDA4NnlrOFh4cFRvaWVVd1ZPb1M5eDdHMGxvV1RBdjVmOFdtcWE4WTZGZ0t0YUw4a1RqUDZ6VG1wT0hoeE1uTllnZVhONTVmNGd3SVFFenlCdFUtQlMzWA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-03T17:01:53+00:00",
-   "summary": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure The New York Times Supreme Court seems split on whether assault weapons bans violate the Second Amendment FOX8 WGHP “Most effective for the number of people it can kill”: Supreme Court hears AR-15 ban case The Uni",
-   "body": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure The New York Times Supreme Court seems split on whether assault weapons bans violate the Second Amendment FOX8 WGHP “Most effective for the number of people it can kill”: Supreme Court hears AR-15 ban case The Union Star A dozen states could be affected by this Supreme Court gun case WDBJ7 Supreme Court weighs BAN on AR-15s (Plus: Congress passes new Epstein Files bill) | RISING The Hill",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "MediSave use to expand to diagnostic scans in Malaysia from mid-2027, beyond day surgeries and inpatient stays",
-   "link": "https://www.channelnewsasia.com/singapore/overseas-medisave-scheme-ong-ye-kung-malaysia-rts-6601071",
-   "source": "CNA World",
-   "published": "2026-12-03T17:00:00+08:00",
-   "summary": "The expanded overseas MediSave scheme will also aim to bring more hospitals on board, beyond the two currently participating.",
-   "body": "The expanded overseas MediSave scheme will also aim to bring more hospitals on board, beyond the two currently participating.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s----m2e4Zl--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/03/img_7567.jpg?itok=fTRKDBDl",
-   "lang": "en"
-  },
-  {
-   "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-   "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-03T16:57:33+00:00",
-   "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend",
-   "body": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "Germany"
-   ],
-   "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
-   "lang": "en"
-  },
-  {
-   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-   "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T16:46:35+00:00",
-   "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-   "body": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Mediacorp signs MOUs with South Korean VFX company and studio behind The Penthouse and Taxi Driver",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/mediacorp-mou-studio-s-westworld-story-6601051",
-   "source": "CNA World",
-   "published": "2026-12-03T16:41:46+08:00",
-   "summary": "On Thursday (Dec 3), Mediacorp announced that it has signed two Memoranda of Understanding (MOUs) with South Korean production companies Studio S and Westworld Story at the Asia TV Forum & Market 2026.",
-   "body": "On Thursday (Dec 3), Mediacorp announced that it has signed two Memoranda of Understanding (MOUs) with South Korean production companies Studio S and Westworld Story at the Asia TV Forum & Market 2026.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "South Korea"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--bNFcDSNP--/c_crop,h_567,w_1008,x_271,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/03/the_penthouse_korean_drama.jpg?itok=pEm2KYSZ",
-   "lang": "en"
-  },
-  {
-   "title": "Singapore International Marathon organisers seek to avoid repeat of 2019 traffic chaos with fewer road closures",
-   "link": "https://www.channelnewsasia.com/singapore/byd-singapore-international-marathon-evening-race-10km-5km-6601291",
-   "source": "CNA World",
-   "published": "2026-12-03T16:38:30+08:00",
-   "summary": "The return of evening races this year brings back memories of the severe traffic gridlock in 2019, though organisers are banking on later flag-off times and fewer road closures to prevent massive jams.",
-   "body": "The return of evening races this year brings back memories of the severe traffic gridlock in 2019, though organisers are banking on later flag-off times and fewer road closures to prevent massive jams.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--Ei91PFzd--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/03/dsc_3905.jpg?itok=CFuvqVOJ",
    "lang": "en"
   },
   {
