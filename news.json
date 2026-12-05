@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T10:38:54.368244+00:00",
- "updated_yangon": "2026-12-05 17:08",
+ "updated": "2026-12-05T11:38:50.161721+00:00",
+ "updated_yangon": "2026-12-05 18:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,7 +9,6 @@
   "CNA World",
   "DW",
   "Google News",
-  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
@@ -22,30 +21,34 @@
  "countries": [
   [
    "United States",
-   43
+   42
   ],
   [
    "Myanmar",
-   17
+   16
   ],
   [
    "China",
-   15
+   16
   ],
   [
    "Ukraine",
-   11
-  ],
-  [
-   "Pakistan",
-   7
-  ],
-  [
-   "Iran",
-   6
+   14
   ],
   [
    "Russia",
+   10
+  ],
+  [
+   "Iran",
+   8
+  ],
+  [
+   "Palestine",
+   6
+  ],
+  [
+   "Pakistan",
    6
   ],
   [
@@ -53,19 +56,15 @@
    6
   ],
   [
-   "Palestine",
-   3
+   "United Kingdom",
+   5
   ],
   [
    "Germany",
-   3
+   2
   ],
   [
    "Israel",
-   3
-  ],
-  [
-   "France",
    2
   ],
   [
@@ -73,8 +72,12 @@
    2
   ],
   [
-   "United Kingdom",
+   "France",
    2
+  ],
+  [
+   "Lebanon",
+   1
   ],
   [
    "Syria",
@@ -86,10 +89,6 @@
   ],
   [
    "NATO",
-   1
-  ],
-  [
-   "Taiwan",
    1
   ]
  ],
@@ -103,10 +102,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 22,
+ "war_count": 28,
  "languages": {
-  "my": 34,
-  "en": 106
+  "my": 29,
+  "en": 111
  },
  "items": [
   {
@@ -151,6 +150,21 @@
    "lang": "en"
   },
   {
+   "title": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲ ပြုလုပ်",
+   "link": "https://www.bbc.co.uk/burmese/live/cq782evex7ylt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-05T11:38:57+00:00",
+   "summary": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲပြုလုပ်၊ မယ်တော်ဆေးခန်းတည်ထောင်သူ ဒေါက်တာစင်သီယာမောင်ကို ကုလက ဆုချီးမြှင့်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာက ၂၀၂၆ ဒီဇင်ဘာ ၄ ရက်ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲပြုလုပ်၊ မယ်တော်ဆေးခန်းတည်ထောင်သူ ဒေါက်တာစင်သီယာမောင်ကို ကုလက ဆုချီးမြှင့်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာက ၂၀၂၆ ဒီဇင်ဘာ ၄ ရက်ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5577/live/4135e120-efc2-11f1-99b6-a35a62fa4264.jpg",
+   "lang": "my"
+  },
+  {
    "title": "President Tharman to make state visit to Oman from Dec 6 to 8",
    "link": "https://www.channelnewsasia.com/singapore/president-tharman-oman-state-visit-6606426",
    "source": "CNA World",
@@ -164,19 +178,301 @@
    "lang": "en"
   },
   {
-   "title": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲ ပြုလုပ်",
-   "link": "https://www.bbc.co.uk/burmese/live/cq782evex7ylt?at_medium=RSS&at_campaign=rss",
+   "title": "Use of AI in warfare is bringing ‘frontline closer to home’, warns MI6 chief",
+   "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:28:06+00:00",
+   "summary": "Blaise Metreweli says countries such as Russia are using cyber and cognitive warfare to divide and disrupt democracies The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blais",
+   "body": "Blaise Metreweli says countries such as Russia are using cyber and cognitive warfare to divide and disrupt democracies The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "Russia",
+    "United States",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2",
+   "lang": "en"
+  },
+  {
+   "title": "ဘိန်းစာရွက်ပြုတ်ရည်စွဲလမ်းမှု ပြဿနာ",
+   "link": "https://www.bbc.com/burmese/articles/cqlyk1zm7pdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-05T10:38:54+00:00",
-   "summary": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲပြုလုပ်၊ မယ်တော်ဆေးခန်းတည်ထောင်သူ ဒေါက်တာစင်သီယာမောင်ကို ကုလက ဆုချီးမြှင့်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာက ၂၀၂၆ ဒီဇင်ဘာ ၄ ရက်ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "ICJ စီရင်ချက် ကန့်ကွက်ရှုတ်ချပွဲပြုလုပ်၊ မယ်တော်ဆေးခန်းတည်ထောင်သူ ဒေါက်တာစင်သီယာမောင်ကို ကုလက ဆုချီးမြှင့်တဲ့သတင်းအပါအဝင် မြန်မာနဲ့ ကမ္ဘာက ၂၀၂၆ ဒီဇင်ဘာ ၄ ရက်ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "published": "2026-12-05T11:24:11+00:00",
+   "summary": "ထိုင်းရောက်မြန်မာအလုပ်သမားတွေကြားမှာ ကထော့လို့ခေါ်တဲ့ ဘိန်းစာရွက်ပြုတ်ရည် စွဲလမ်းပြီး ဖြတ်ရခက်တဲ့ ပြဿနာ ကြုံနေရတယ်လို့ ဘီဘီစီက မေးမြန်းခဲ့တဲ့ အလုပ်သမား ၃ ဦးက ပြောပါတယ်။",
+   "body": "ထိုင်းရောက်မြန်မာအလုပ်သမားတွေကြားမှာ ကထော့လို့ခေါ်တဲ့ ဘိန်းစာရွက်ပြုတ်ရည် စွဲလမ်းပြီး ဖြတ်ရခက်တဲ့ ပြဿနာ ကြုံနေရတယ်လို့ ဘီဘီစီက မေးမြန်းခဲ့တဲ့ အလုပ်သမား ၃ ဦးက ပြောပါတယ်။",
    "category": "Global",
    "is_war": false,
    "countries": [
     "Myanmar"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5577/live/4135e120-efc2-11f1-99b6-a35a62fa4264.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfa7/live/18389cc0-f096-11f1-99b6-a35a62fa4264.jpg",
    "lang": "my"
+  },
+  {
+   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+   "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:24:02+00:00",
+   "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-",
+   "body": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/787_77_2318_1856/master/2318.jpg?width=140&quality=85&auto=format&fit=max&s=cbd4c10097bba356242b2c2d6145eb3f",
+   "lang": "en"
+  },
+  {
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T11:20:56+00:00",
+   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "body": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "source": "NYT World",
+   "published": "2026-12-05T11:12:17+00:00",
+   "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+   "body": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+   "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T11:11:23+00:00",
+   "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+   "body": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
+   "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T11:08:45+00:00",
+   "summary": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
+   "body": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_4173-1796462823.jpeg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "US to execute Fort Hood shooter by military firing squad",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:00:25+00:00",
+   "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the first US military firing squad in 81 years as the execution approaches of Nidal Hasan, the former major",
+   "body": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the first US military firing squad in 81 years as the execution approaches of Nidal Hasan, the former major convicted of killing 13 people and wounding 32 others in a shooting spree in 2009. With no legal remedy remaining, Hasan will all but certainly face a firing squad at 1pm local time today inside Fort Hood, the same military base where he carried out his attack. His death has been hotly pursued by the defense secretary, Pete Hegseth, and by Donald Trump who hours before the pending execution called Hasan “a sick man and an evil man”. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=17c233891d6883dd81c7a58a986b2f0f",
+   "lang": "en"
+  },
+  {
+   "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+   "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:00:24+00:00",
+   "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, ac",
+   "body": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”. Continue reading...",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "China",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/8216b25658d9bebac95c8536beeb1e69e8f8cc83/320_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=072d163d034c4198e107710aa3a3524a",
+   "lang": "en"
+  },
+  {
+   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:00:24+00:00",
+   "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, minis",
+   "body": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England’s only Unesco natural world heritage site. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=140&quality=85&auto=format&fit=max&s=b5cbbde6e6a944a9ef534830f54abebf",
+   "lang": "en"
+  },
+  {
+   "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
+   "link": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
+   "source": "NYT World",
+   "published": "2026-12-05T11:00:07+00:00",
+   "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
+   "body": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T10:59:40+00:00",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "body": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Rash: In Minnesota, Ukrainians find healing and friends - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFJ2alR3QlhYWWE0WDBJLWRQTFpsMjhicXppTGVFeUNnY0dUY3FlUWlvZmNGclFDX055OExBdlpPRDVkVlJxNnBrUlpFWUVOdkpGT0tnZ19SMjRiRVR0WF8xbGs0SmVTTGxwX0QteElka2sxaU1UX19JMTNmWHJLYnVESHMwdGN5RHFSMVBTM3lZblNNam9JYVRKRWNvUENzZmdsLQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-05T10:58:00+00:00",
+   "summary": "Rash: In Minnesota, Ukrainians find healing and friends Star Tribune",
+   "body": "Rash: In Minnesota, Ukrainians find healing and friends Star Tribune",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Barrow seeking third term in Gambia's presidential election",
+   "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-05T10:56:00+00:00",
+   "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+   "body": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/80148011_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Gaza families face winter storms in fragile, flooded tents",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T10:54:13+00:00",
+   "summary": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+   "body": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Palestine"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796467992.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Don’t look away from Ukraine’s war wounded, soldier’s wife pleads",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQU9aOW5EMnJGM2hJVEhkUXpWWUxhQzlPMXZ2TWtSQUJuMWk5SHlhNmlFMGg5Vm5TR0tsZjhOLUs3YUYtdWM4bjMxSjdHaE1zR0tRSHJEUHhJRS1YY1V4MXQ3WThkNEdBQ25mUGNjc00xTW5zSmtKaWtSX3kxUm90SnlVbUh3Zk9KYUdVMWMzekFVLUZiT0ROamFNZTI4OGs?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-05T10:52:00+00:00",
+   "summary": "Don’t look away from Ukraine’s war wounded, soldier’s wife pleads The Independent",
+   "body": "Don’t look away from Ukraine’s war wounded, soldier’s wife pleads The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFBEUkNpcHpVcEo3WUN0ZnJ1bG1ldTdjS296OC1fMnBzYWNiSWdLSTBtOVdwUDNkQV8taWc2NkZRZFZSQVBCaVdkTkpJN0JwYjAtSTNHWVhya3BqWnRPOFBkbUxVc0ExYWxESFdtbkVQTGFNSC05cHBjTFI3NTRScUJGSzNrS0R0Z3Y0endPb3JUcWNIT25NQmp1TVpVeFhBSUhZeTlTMm5qOFhkcVBoanhYa3lBY0RhSTg1WEJfM0NUQ3JVZUMyd2pB?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-05T10:46:12+00:00",
+   "summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Washington Post",
+   "body": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Washington Post",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
+   "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T10:44:10+00:00",
+   "summary": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
+   "body": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307587512-1796462807_a9b14c-1796463694.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+   "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T10:42:21+00:00",
+   "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+   "body": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Iran",
+    "Lebanon"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b13cafa0c1d0-1796459258.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Stopping war in Trump’s age of hard power | Episode 3",
+   "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T10:39:19+00:00",
+   "summary": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+   "body": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796425112.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
   },
   {
    "title": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027",
@@ -192,12 +488,28 @@
    "lang": "en"
   },
   {
-   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on - Audacy",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnlEdG9uREV2aHRON2haT0lNUzY0WHY3SWxsaGg2VlgyVWQxRU9hUzRTOWFjZGV0a0hNOVVOWG9rRDNrRVNlb3l5UXByMi16eHpRNTBUSzBWaTlxWUJZRFNERTZLWHVjaklMeEVVeVdBbm5Ja2J3RDFEc3gtM29VYUl6aE1vLUF2RV90eVhPdDZOYndabDA3RVZOeE92NU1wMm9PT1RXMl8?oc=5",
+   "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T10:30:36+00:00",
+   "summary": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working' Sky News Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17 AP News Ukra",
+   "body": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working' Sky News Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17 AP News Ukrainian ballerina vows to dance on after Russian drone attack Reuters Two people killed and at least 11 wounded in Russian missile attack on Kyiv Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on - The Killeen Daily Herald",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWTFnU3pkbUVNUWZ1eEp1Sk5feUlfTFRTRjkwbkdaMjVaUDg2c1RDN0lQdzQ5TW10WEkzS204WUdaN3dadC1YZlNvd0stUUhxQTBkZXQxNlVhcElHVFZVbmdjQWdiekNnRlRnaDdzc1RIZU5INkV6a1gwLV91Z20yLVVfVFRMeENKMVFSVmkwYmV4OHNZdzA1aU4tbmJSUEFuQ3N1aE9acENyVEJsOGtfQl9VeHBfbnpuczVrZmtWRzlTaEVrVWpONGt0ZVlGZmx1SXVncGRmbGQ2Y0JZTGhkREdJYzZYbmVpQ3plVGJOekRsQQ?oc=5",
    "source": "Google News · Middle East",
-   "published": "2026-12-05T10:30:00+00:00",
-   "summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on Audacy",
-   "body": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on Audacy",
+   "published": "2026-12-05T10:30:30+00:00",
+   "summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Killeen Daily Herald",
+   "body": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Killeen Daily Herald",
    "category": "Middle East",
    "is_war": true,
    "countries": [
@@ -208,8 +520,40 @@
    "lang": "en"
   },
   {
-   "title": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
-   "link": "https://www.dw.com/en/abstentions-could-boost-far-right-afd-into-saxony-anhalt-s-government/a-80145120?maca=en-rss-en-top-1022-xml-mrss",
+   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on - Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNV9JTk5DVnJ6Q0Nqa1lrYzhDczdIQXRzLVBsa3pFSGZpbWFPdmdHRTIweEVpeURtZnJhcjZsa2xicDJuVm8tYVEzR0xOWDVaU3ZzM0wyVkRxVEY2MVlpVXF0bVlQNFhCTEpSVTBvejc2YVVNU25zR2wzVC1rVFU1ZUJJYUtaYk9LNVFhTGZBbXN1LVZpSUFNQ3N0ZDlETVFSSlFvbVd0VTRJUjliby1jRnQ0WGdyZG1VNHpaOFppLVluaEtnYXVRcFpaRDAzaG8zSndKOURocG0ycjB5SFBqV3ZPOWtaQ3g5a1hEMTMzWnBSM18zVzFub25pU2ZlNUR0ZTMzY2l5SVFyU00?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-05T10:30:30+00:00",
+   "summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on Ottumwa Courier",
+   "body": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on Ottumwa Courier",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmJKejVrVnVRRktER1NIdUtDeUNyRC1NQ3ppOE5pX2stQXlwd3J2UWVCa0xjS1ZpX1lHN19iaDNaeU5haU1WZlRVb28ycjRnMm5qa3dsM01vMmFlRUliQTZXZ0xHMG1YRzlIZDFFTHo5dmczOTRzMGJ2cU53SkVQMG1DYVE1THFSSVJ6d2hKay1aX19jMTZ5dVBGRV9zSXdCeHFyZkhn?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-05T10:30:00+00:00",
+   "summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Independent",
+   "body": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Independent",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "The far-right AfD has a pathway to power in Saxony-Anhalt",
+   "link": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-05T10:23:00+00:00",
    "summary": "Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.",
@@ -264,19 +608,6 @@
     "Pakistan"
    ],
    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "source": "NYT World",
-   "published": "2026-12-05T10:01:10+00:00",
-   "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-   "body": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -372,19 +703,6 @@
    "lang": "en"
   },
   {
-   "title": "Wordle today: The answer and hints for December 4, 2026 - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzN2N5UndLYnN2cS1laWpnYVZ6LXo5a0JrRXlsTnNCOWlERUw0Y3hINlZHVWliY3l1RjdqY2N2dW1STEd0VDBOaXpFWW1UblMxc0dhb3NKemhYOE16MjZRUHg4ZUExTkJVMU9hLWctRlhrNU5FalI0MHF3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T09:24:25+00:00",
-   "summary": "Wordle today: The answer and hints for December 4, 2026 Mashable NYT Wordle Today #1995: Hint and Answer for Saturday, December 5 Parade Magazine Today’s Wordle #1995 Hints, Clues And Answer For Saturday, December 5 Forbes Wordle hint today: Clues for December 5 2026 NYT puzzle #",
-   "body": "Wordle today: The answer and hints for December 4, 2026 Mashable NYT Wordle Today #1995: Hint and Answer for Saturday, December 5 Parade Magazine Today’s Wordle #1995 Hints, Clues And Answer For Saturday, December 5 Forbes Wordle hint today: Clues for December 5 2026 NYT puzzle #1995 USA Today Wordle hint today: Clues for December 4 2026 NYT puzzle #1994 Central Oregon Daily",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war - DW.com",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
    "source": "Google News · Ukraine",
@@ -402,17 +720,32 @@
    "lang": "en"
   },
   {
-   "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+   "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
    "source": "Google News",
    "published": "2026-12-05T09:19:38+00:00",
-   "summary": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine Al Jazeera Militants storm Barrick copper mine in Pakistan, take foreign hostages CNN At least 5 killed and around two dozen held hostage after attack on mining camp in Pakistan, officials say CBS News Mi",
-   "body": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine Al Jazeera Militants storm Barrick copper mine in Pakistan, take foreign hostages CNN At least 5 killed and around two dozen held hostage after attack on mining camp in Pakistan, officials say CBS News Militants storm Canadian-run gold mine in Pakistan, Australians among hostages DW.com Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Australians ABC News - Breaking News, Latest News and Videos",
+   "summary": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine Al Jazeera Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters Militants storm Barrick copper mine in Pakistan, take foreign hostages CNN Five killed and foreign hos",
+   "body": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine Al Jazeera Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters Militants storm Barrick copper mine in Pakistan, take foreign hostages CNN Five killed and foreign hostages seized in militant attack on Pakistan mine BBC At least two Australians among hostages taken in attack at Pakistan mine ABC News & Headlines – Australian Broadcasting Corporation",
    "category": "South Asia",
    "is_war": false,
    "countries": [
     "Pakistan",
     "Australia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T09:11:00+00:00",
+   "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News See more headlines & perspectives on Google News",
+   "body": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -431,6 +764,34 @@
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/lab5def-900x476.jpg",
    "lang": "my"
+  },
+  {
+   "title": "A Chernobyl Fungus Appears to Have Evolved an Incredible Ability - ScienceAlert",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZV9EcWdkNnNwRHl6bEFpdjRhLVdwc2NVaDJOXzJ2ZlByZUNEREJjTE90MWxYdk92WVRiNEprV1duajBoRHpqSWFCU2ZiQXBTa3RIRUdrZXJ6MFlHZ0hzSHlFV0NHZVNORldYRG1ZSVBSbElEQzhDZjdCdDFQbXo1cTU2c2F2RzRMU2hpWmJkc0NWTk11eHJZUg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T09:01:23+00:00",
+   "summary": "A Chernobyl Fungus Appears to Have Evolved an Incredible Ability ScienceAlert",
+   "body": "A Chernobyl Fungus Appears to Have Evolved an Incredible Ability ScienceAlert",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Kodak Black Facing Car Crash Lawsuit Despite Not Being Behind the Wheel - TMZ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwM1F4YUJQcEoyVWc3X1k2VldyUnV2SmRYOU5tZUVLV1lTZ3NINVROSk9HdHNWSTQtMTBtZEZUMUhCTFVRbER0TU1qeGJDSHk0OTZFWlBQcFpOTkhPUGlvd1BIWVBURTl3VTFJUlZn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T09:00:32+00:00",
+   "summary": "Kodak Black Facing Car Crash Lawsuit Despite Not Being Behind the Wheel TMZ",
+   "body": "Kodak Black Facing Car Crash Lawsuit Despite Not Being Behind the Wheel TMZ",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
@@ -463,18 +824,19 @@
    "lang": "en"
   },
   {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
+   "title": "The pilot was rescued by a drone boat, US media report.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
+   "source": "Google News",
    "published": "2026-12-05T08:40:39+00:00",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "body": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "summary": "The pilot was rescued by a drone boat, US media report. BBC Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire CNN Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ Air Force Pilot Rescued After F-16 Jet Crashes Into Strait o",
+   "body": "The pilot was rescued by a drone boat, US media report. BBC Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire CNN Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz The New York Times US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -495,12 +857,12 @@
    "lang": "en"
   },
   {
-   "title": "Utah comes back from 19 points down to win Big 12 championship over Texas Tech - The Salt Lake Tribune",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGRFMXRhNUNZVGlHYXJWNkFDSzF3N3VtLWU2azYwQ2lfeTZVbkI0MW9LbzZERGQtTmlKY0R6NGNYUTVHemJXalpsc19kcmtBSlBmWDRqb2dVOS15VFpsTWwzZzZJZ3VaSmtESllYQ1dJaHg5cTNXNUdyZFYyY09kS1ZsTUM1ZzdrODZ4Xw?oc=5",
+   "title": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTVDWERCQjM2VE5SSEkxekhuR0pzY2Z2dDFQYUFSaXA1ckd6SWMzajZqbGNoTVJXeHViOGl3X0hGbDhvM05rY2NoTmRGZ3dna2dMdk5WNXo4dzh1X0c2QzJiTTl2YjVqVWNxaWlSSFp1RkRpUVpjX0NZc0o5T0MxcDBvWUR5SEpBN0lldEp0YjdFQ0FkQ1FKU2Rtclo0SnFRX1hydkdtRVFCTlVHRzFpb0FyTVlvQVk?oc=5",
    "source": "Google News",
-   "published": "2026-12-05T08:27:57+00:00",
-   "summary": "Utah comes back from 19 points down to win Big 12 championship over Texas Tech The Salt Lake Tribune Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play ESPN Morgan Scalley reveals 1-word reason why Utah rallied to beat Texas Tech Yahoo Sports Dampier",
-   "body": "Utah comes back from 19 points down to win Big 12 championship over Texas Tech The Salt Lake Tribune Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play ESPN Morgan Scalley reveals 1-word reason why Utah rallied to beat Texas Tech Yahoo Sports Dampier’s Heisman Moment Leads No. 2 Utes to Big 12 Title University of Utah Athletics Utah already had its College Football Playoff spot, but the Big 12 title still meant everything The New York Times",
+   "published": "2026-12-05T08:30:00+00:00",
+   "summary": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play ESPN Utah already had its College Football Playoff spot, but the Big 12 title still meant everything - The Athletic The New York Times Dampier’s Heisman Moment Leads No. 2 Utes to Big 12 Title Univer",
+   "body": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play ESPN Utah already had its College Football Playoff spot, but the Big 12 title still meant everything - The Athletic The New York Times Dampier’s Heisman Moment Leads No. 2 Utes to Big 12 Title University of Utah Athletics Never a doubt: No. 2 Utah erases a double-digit deficit to claim Big 12 title over No 9 Texas Tech KSL News No. 2 Utah completes 19-point comeback with 2 seconds to go to stay undefeated and win Big 12 title over No. 9 Texas Tech Yahoo Sports",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -528,28 +890,12 @@
    "source": "Google News",
    "published": "2026-12-05T08:22:37+00:00",
    "summary": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony The New York Times Nvidia’s board faces new threat from Congress Politico Jensen Huang’s surreal testimony just made things worse for the White House CNN Jensen Huang’s brutal congressional hearing was just th",
-   "body": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony The New York Times Nvidia’s board faces new threat from Congress Politico Jensen Huang’s surreal testimony just made things worse for the White House CNN Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next CNBC Brennan: Bipartisan Huang criticism a signal to White House ‘there’s something really wrong here’ The Hill",
+   "body": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony The New York Times Nvidia’s board faces new threat from Congress Politico Jensen Huang’s surreal testimony just made things worse for the White House CNN Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next CNBC Huang Says Trump Asked for 50% of Nvidia China Chip Sales The Information",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjJpYmh3cjQySHdIM3htR3dTa3M3LWFCUFB1RDBySUxjajZTdUVUNWM5QjU3c3BoTDNkdms0c20tNFV0UTdTSGZ0SkhxZk1XRnNnNjZ5bWEzQ0xOMVFTTHdPYUdETU9sVHNvUkJUNGRIN3VOV2ZDa2dUV2U0RzBZNnBsLU1MN0pYc1NZeGJuNHdjNV9iS3RVeGpuNEdKb2lqOF9sZGFEMTBkYW0tX09lMVg4RnpHTXVm?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-05T08:12:41+00:00",
-   "summary": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement The Independent",
-   "body": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
     "United States",
-    "France"
+    "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -568,22 +914,6 @@
     "Australia"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-   "lang": "en"
-  },
-  {
-   "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T08:07:33+00:00",
-   "summary": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz CBS News Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire CNN F-16 fighter jet goes down over the Strait",
-   "body": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz CBS News Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire CNN F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot AP News US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -617,8 +947,8 @@
    "link": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-05T07:46:00+00:00",
-   "summary": "Most of the victims were on board a bus which got blocked inside the tunnel after the truck caught fire, local media reported.",
-   "body": "Most of the victims were on board a bus which got blocked inside the tunnel after the truck caught fire, local media reported.",
+   "summary": "Most of the victims were on a bus that got blocked inside the tunnel after the truck caught fire, media reported.",
+   "body": "Most of the victims were on a bus that got blocked inside the tunnel after the truck caught fire, media reported.",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -659,6 +989,22 @@
    "lang": "en"
   },
   {
+   "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-05T07:17:20+00:00",
+   "summary": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv Al Jazeera",
+   "body": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Donald Trump could work with Gadi Eisenkot as well as Benjamin Netanyahu, ex-envoy says - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZXNKNUtNaU5pWjA5bUlZeUpBZTRqVFFwTUoydDdBUS1fbXd4cWMteERqeDc2Mmp1aGs3djd1VklLWkQ0UGpxT3c5QWF4SXJsc181ZU9wUDFSODhoMmEyVXBVS0NXeHVURW1Yck9iSXpxNHR1MHA0cUZjVQ?oc=5",
    "source": "Google News · Middle East",
@@ -679,8 +1025,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
    "source": "Google News",
    "published": "2026-12-05T07:01:13+00:00",
-   "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting NBC News Supreme Court denies Fort Hood shooter's request to put his execution on hold SCOTUSblog ‘I want to stare him down’: Surviv",
-   "body": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting NBC News Supreme Court denies Fort Hood shooter's request to put his execution on hold SCOTUSblog ‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution CNN Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad The New York Times",
+   "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad The New York Times Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting NBC News Supreme Court denies Fort Hood shoot",
+   "body": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad The New York Times Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting NBC News Supreme Court denies Fort Hood shooter's request to put his execution on hold SCOTUSblog Even without a livestream, military execution of Hasan for killing 13 people is a media event AP News",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -733,19 +1079,6 @@
    "lang": "en"
   },
   {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T06:57:02+00:00",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "body": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Meet the face behind a viral AI chatbot",
    "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -774,21 +1107,6 @@
    "lang": "my"
   },
   {
-   "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T06:35:00+00:00",
-   "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News See more headlines & perspectives on Google News",
-   "body": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News See more headlines & perspectives on Google News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
    "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
    "source": "The Guardian",
@@ -814,6 +1132,21 @@
     "India"
    ],
    "image": "https://static.dw.com/image/80147431_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Russia: At least 5 killed in nuclear research center blast. What really happened? - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T06:27:45+00:00",
+   "summary": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com Five killed in explosion at Russian nuclear centre, officials say BBC Russia’s Nuclear Weapons Center Explosion Kills Five—Why Is State TV Looking Away? UNITED24 Media Sarov: five killed in i",
+   "body": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com Five killed in explosion at Russian nuclear centre, officials say BBC Russia’s Nuclear Weapons Center Explosion Kills Five—Why Is State TV Looking Away? UNITED24 Media Sarov: five killed in incident at Russian nuclear research facility, authorities say CNN Five dead at Russian nuclear arms research facility after ammunition explosion Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -851,8 +1184,8 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSU5QMUdYNTc4QnNvSmprWlpMYzh3aGlvR1IzVmdDbGItcXo5dnV3RUJLQTJkaTA1QmYwMmg1ZzgydjVjQm5iUF9FWGhZdW1sbU5RdjlzRURiZVIyU3lCZHRJNVJYaWpvZHZZZUNJUEtva0sxMWd3cENtT0dlY0JiYUNTSzJpZlpoUm5STlFaMWtNSEFOLVpJa9IBngFBVV95cUxPMHNySEhIcEpsSUttVFczcHlqcmtnM09mRW4wUlNsVGdUY3U1Y3BMNlV5VTVMVVh4NDFjTXN0LWIzajNqaE5rNHQ0MjZ4cldGS09LTkRKQkVrd0ZUOVI0M2JLVGtnTklWeVNLdHpPMTVnSnpBODNpaXhFN3BuMTdQNmV5a25LV0k5dUE0akVsTW5tblFmaVBQZ0JId2dWdw?oc=5",
    "source": "Google News",
    "published": "2026-12-05T06:23:33+00:00",
-   "summary": "Trump names Michael Waltz as White House press secretary CNBC Trump picks Mike Waltz as next White House press secretary The Guardian From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? Yahoo US Ambassador to UN Mike Waltz named as new White",
-   "body": "Trump names Michael Waltz as White House press secretary CNBC Trump picks Mike Waltz as next White House press secretary The Guardian From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? Yahoo US Ambassador to UN Mike Waltz named as new White House press secretary BBC Trump names UN ambassador Mike Waltz as next White House press secretary CNN",
+   "summary": "Trump names Michael Waltz as White House press secretary CNBC Trump Chooses Michael Waltz to Be White House Press Secretary The New York Times Trump names UN ambassador Mike Waltz as White House Press Secretary Yahoo Trump picks Mike Waltz as next White House press secretary The ",
+   "body": "Trump names Michael Waltz as White House press secretary CNBC Trump Chooses Michael Waltz to Be White House Press Secretary The New York Times Trump names UN ambassador Mike Waltz as White House Press Secretary Yahoo Trump picks Mike Waltz as next White House press secretary The Guardian Trump appoints Michael Waltz as White House press secretary Reuters",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -872,6 +1205,23 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-04-20T174324Z_2021606816_RC2FI0A40S2K_RTRMADP_3_USA-CONGRESS-CLIMATE-1796451338.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXVwUWFqaGFyZHo4SjE0SDdTQlIyM1ktbEJHNXRnOThyX21MV2FWWDc4czNlaGNqdFY1dDBRUHhHVWFXVWVVZHhvWDA3MVdleXhhbXJCT3VBdVdZMGxxak9qMXNQMGhlZWtrbF9QYjNHSWpsMVVkZUhsWm10c2owNHd0NEhsM0NPZDlXS01CTURxMWFDcWFTZk9iVGZkMnVXNDJoeFN0eXl5Y0JjZlVMRV9LTmYyRUhpTC1N?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-05T06:11:12+00:00",
+   "summary": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement The Independent",
+   "body": "Ukraine latest: UK and France ‘vehemently’ deny call in furious joint statement The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States",
+    "France"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -903,6 +1253,19 @@
    "lang": "en"
   },
   {
+   "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T06:03:00+00:00",
+   "summary": "ICE officer shoots a man near a San Antonio strip mall AP News ICE Agent Shoots a Man in San Antonio, the Police Say The New York Times Man shot by ICE in San Antonio identified KXAN Austin What we know about ICE shooting that injured man on North Side KSAT ICE officer shoots man",
+   "body": "ICE officer shoots a man near a San Antonio strip mall AP News ICE Agent Shoots a Man in San Antonio, the Police Say The New York Times Man shot by ICE in San Antonio identified KXAN Austin What we know about ICE shooting that injured man on North Side KSAT ICE officer shoots man at San Antonio shopping center, police say CNN",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -913,6 +1276,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Horoscope for Saturday, December 05, 2026 - Chicago Sun-Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0xSM1h4MU1OdmdjVF9LbnJLM2Y4UW5mQUxpNndCeFJWSnpUS0JuMGttUUlJdjVvUVNzMlVPeDQxbE9XZlJwbUFaOTd2Qjc1bmtVOVRQY0JVT2NLTzFEU19LQ1BLTS16bExPRmlHajk3bmxITEZSVU5fMTAwNmJac3o0VEhzRklmLVZ2NUstUzFfQ2o4M2hJMg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T06:01:00+00:00",
+   "summary": "Horoscope for Saturday, December 05, 2026 Chicago Sun-Times Today’s horoscope: Is today your birthday? - Be open to suggestions, but not a follower (Dec. 5, 2026) OregonLive.com Your Daily Horoscope: December 5, 2026 Baltimore Sun Horoscopes Today, December 5, 2026 USA Today Dail",
+   "body": "Horoscope for Saturday, December 05, 2026 Chicago Sun-Times Today’s horoscope: Is today your birthday? - Be open to suggestions, but not a follower (Dec. 5, 2026) OregonLive.com Your Daily Horoscope: December 5, 2026 Baltimore Sun Horoscopes Today, December 5, 2026 USA Today Daily Horoscope for December 05, 2026 Chicago Tribune",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -973,6 +1349,19 @@
    "lang": "en"
   },
   {
+   "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5",
+   "source": "Google News",
+   "published": "2026-12-05T05:56:00+00:00",
+   "summary": "Warren Buffett was buried in a small ceremony, his son tells the AP AP News Warren Buffett's net worth was $157 billion —here's where his fortune goes now Yahoo Finance The Warren Buffett guide to estate planning Business Insider Opinion | Warren Buffett’s Idea of Investing The N",
+   "body": "Warren Buffett was buried in a small ceremony, his son tells the AP AP News Warren Buffett's net worth was $157 billion —here's where his fortune goes now Yahoo Finance The Warren Buffett guide to estate planning Business Insider Opinion | Warren Buffett’s Idea of Investing The New York Times Buffett's best advice for most individual investors CNBC",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "တရုတ်က စက်ရုပ် စစ်သားတွေ ထုတ်ပြ",
    "link": "https://burma.irrawaddy.com/news/2026/12/05/418093.html",
    "source": "Irrawaddy Burmese",
@@ -988,14 +1377,14 @@
    "lang": "my"
   },
   {
-   "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+   "title": "At least four people killed in Russian attack on Ukraine",
    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-05T05:28:55+00:00",
-   "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
-   "body": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+   "summary": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
+   "body": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
    "category": "Ukraine / Russia",
-   "is_war": true,
+   "is_war": false,
    "countries": [
     "Ukraine",
     "Russia"
@@ -1034,46 +1423,17 @@
    "lang": "en"
   },
   {
-   "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T05:18:45+00:00",
-   "summary": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Russia, failing on the front lines, hits Ukraine’s cities instead The Economist Double Bassist Oleksandr Melnyk Killed in Attack on Ukraine National Opera The Violin Channel In Kyi",
-   "body": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Russia, failing on the front lines, hits Ukraine’s cities instead The Economist Double Bassist Oleksandr Melnyk Killed in Attack on Ukraine National Opera The Violin Channel In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives The New York Times Russian missile attack kills two, injures at least 11 in Kyiv, officials say Reuters",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Second child in New York State dies from measles outbreak - WSTM",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5",
    "source": "Google News",
    "published": "2026-12-05T05:16:42+00:00",
    "summary": "Second child in New York State dies from measles outbreak WSTM A Second Child in New York Dies After Contracting Measles The New York Times U.S. measles cases near 7,000 as New York reports a second death The Washington Post Hochul extends measles emergency after second unvaccina",
-   "body": "Second child in New York State dies from measles outbreak WSTM A Second Child in New York Dies After Contracting Measles The New York Times U.S. measles cases near 7,000 as New York reports a second death The Washington Post Hochul extends measles emergency after second unvaccinated child dies in New York NEWS10 ABC Second New York Child Dies Of Measles As 2026 Outbreaks Continue Forbes",
+   "body": "Second child in New York State dies from measles outbreak WSTM A Second Child in New York Dies After Contracting Measles The New York Times U.S. measles cases near 7,000 as New York reports a second death The Washington Post Hochul extends measles emergency after second unvaccinated child dies in New York NEWS10 ABC Measles death of child is 2nd in NYS; Hochul allows midwives to vaccinate Newsday",
    "category": "Global",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "APOD: 2026 December 5 - MESSENGER's First Day - NASA Science (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhENm5hSVFOLVA5TDFUYlhpdU83a2M0UnREazdjWXRIOGFJdjRrT0dXR2pfd2pjMnZUYkVHRkhWMDRLLVJCQjZtdDFud0xTWjZsWTl3eHVLQW9yMFlQTEFncDJkT2FnMFE3cFNpU1NyRzhpcTZkVGQ0ZXNnalVSTGRlZmJJaG5ub2c?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T05:05:00+00:00",
-   "summary": "APOD: 2026 December 5 - MESSENGER's First Day NASA Science (.gov)",
-   "body": "APOD: 2026 December 5 - MESSENGER's First Day NASA Science (.gov)",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1174,6 +1534,21 @@
    "body": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield CNN",
    "category": "Ukraine / Russia",
    "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-05T05:00:00+00:00",
+   "summary": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News",
+   "body": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News",
+   "category": "Global",
+   "is_war": false,
    "countries": [
     "Ukraine"
    ],
@@ -1284,21 +1659,6 @@
    "lang": "en"
   },
   {
-   "title": "Trump can proceed with Kennedy Center closure — but not its renaming - Axios",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xcTV1cTFwbHJxWlUyYU50UWNSUEI1RHdaQkU3bWU3UWttUGI3T194b1pHUXlZam5jdHd2NldiTHFrelhuWXk5TWxVX3pCbmtVQmpwbnhXSUd0Y2hqbXdqUFRveFFHQnpmWTV3Rk5nZk5ENnZXT1RyRFB3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T04:04:18+00:00",
-   "summary": "Trump can proceed with Kennedy Center closure — but not its renaming Axios Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan The New York Times Judge allows Trump administration to close Kennedy Center for repairs CNN Judge allows Kennedy Center to close for two ",
-   "body": "Trump can proceed with Kennedy Center closure — but not its renaming Axios Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan The New York Times Judge allows Trump administration to close Kennedy Center for repairs CNN Judge allows Kennedy Center to close for two years for renovations NBC News Federal court allows Kennedy Center's main building to close for renovations NPR",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Pakistan: Militants storm mining project and take foreign hostages",
    "link": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1315,7 +1675,7 @@
    "lang": "en"
   },
   {
-   "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+   "title": "In closed-door testimony, Nvidia’s Huang said ‘I don’t know’ 122 times",
    "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-05T03:48:59+00:00",
@@ -1377,7 +1737,7 @@
    "source": "Google News",
    "published": "2026-12-05T03:33:00+00:00",
    "summary": "President Trump renames San Bernardino National Forest after John Wayne Los Angeles Times President Trump renames California national forest after John Wayne CNN Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in ",
-   "body": "President Trump renames San Bernardino National Forest after John Wayne Los Angeles Times President Trump renames California national forest after John Wayne CNN Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley ABC7 Los Angeles Trump signs order to rename national forest for John Wayne after airport dispute The Guardian Federal Dept. of Transportation Balks at John Wayne Airport Name Change Voice of OC",
+   "body": "President Trump renames San Bernardino National Forest after John Wayne Los Angeles Times President Trump renames California national forest after John Wayne CNN Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley ABC7 Los Angeles Trump Administration Vows to Save John Wayne’s Name in Airport Standoff The New York Times Orange County’s airport will keep John Wayne name on federal charts, Secretary Duffy says Orange County Register",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1406,8 +1766,8 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
    "source": "Google News",
    "published": "2026-12-05T03:11:56+00:00",
-   "summary": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War The New York Times See more headlines & perspectives on Google News",
-   "body": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War The New York Times See more headlines & perspectives on Google News",
+   "summary": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War The New York Times Tensions flare outside Reagan Library in Southern California ahead of Trump’s defense forum speech KTLA Trump strongly defends war with Iran even after midterms drubbing Th",
+   "body": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War The New York Times Tensions flare outside Reagan Library in Southern California ahead of Trump’s defense forum speech KTLA Trump strongly defends war with Iran even after midterms drubbing The Guardian As GOP searches for its future, Trump focuses on past Politico Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches AP News",
    "category": "Middle East",
    "is_war": true,
    "countries": [
@@ -1415,34 +1775,6 @@
     "Iran"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-   "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T03:10:28+00:00",
-   "summary": "The separatist Balochistan Liberation Front (BLF) has claimed responsibility for the attack.",
-   "body": "The separatist Balochistan Liberation Front (BLF) has claimed responsibility for the attack.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/ap_69ef8889cb5a1-1777305737.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T03:04:37+00:00",
-   "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
-   "body": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1796439467.jpg?resize=800%2C600&quality=80",
    "lang": "en"
   },
   {
@@ -1518,35 +1850,6 @@
    "lang": "en"
   },
   {
-   "title": "ICC hears testimony linking ex-Philippines president to death squads",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T02:27:54+00:00",
-   "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
-   "body": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-02.17.25-1796437213.png?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-   "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T02:14:48+00:00",
-   "summary": "Iran says the US fighter jet was downed by friendly fire from another F-16.",
-   "body": "Iran says the US fighter jet was downed by friendly fire from another F-16.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b135ebeee-1796431550.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "The biggest revelations of Jensen Huang's week in Washington",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1559,19 +1862,6 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Man shot by ICE agent in San Antonio identified - Texas Public Radio | TPR",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWE2QV94aDdVMGhXYWpGQ1g2cDZQZWpVOGJxakF2ak9VOTFabElUaTBKbzAxcHFUbXAxT3JZT290eWwtd2p6ZWZoRVJXOWppTDRNRkZuMjNDZ3ZOR0hPWmJBVVoyQ0lhS1pMYWtaZ0Y5OGgyQnNweGdzTmRzRTZKTTJEZlR5T05hNWo1ajV6UFU5TXpzSndqQ3NTclpQZGs?oc=5",
-   "source": "Google News",
-   "published": "2026-12-05T02:07:57+00:00",
-   "summary": "Man shot by ICE agent in San Antonio identified Texas Public Radio | TPR ICE Agent Shoots a Man in San Antonio, the Police Say The New York Times Man shot by ICE in San Antonio identified KXAN Austin Person shot by ICE officer in Texas amid scrutiny of immigration enforcement The",
-   "body": "Man shot by ICE agent in San Antonio identified Texas Public Radio | TPR ICE Agent Shoots a Man in San Antonio, the Police Say The New York Times Man shot by ICE in San Antonio identified KXAN Austin Person shot by ICE officer in Texas amid scrutiny of immigration enforcement The Guardian What we know about ICE shooting that injured man on North Side KSAT",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1604,21 +1894,6 @@
    "lang": "my"
   },
   {
-   "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
-   "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-   "source": "The Guardian",
-   "published": "2026-12-05T02:04:44+00:00",
-   "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange Fruit. The 1939 pro",
-   "body": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange Fruit. The 1939 protest anthem, arriving years before the formation of the civil rights movement, rankled law enforcement. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/e86e89e8f73e67bbbd3124c28cc02eb53dc4c55f/216_0_2414_1930/master/2414.jpg?width=140&quality=85&auto=format&fit=max&s=e442d0489ae4d889a913d116408fc3f3",
-   "lang": "en"
-  },
-  {
    "title": "နိုင်ငံကို “မီးလောင်မြေ” ဖြစ်စေတဲ့ စစ်အစိုးရ",
    "link": "https://burma.irrawaddy.com/video/2026/12/05/418084.html",
    "source": "Irrawaddy Burmese",
@@ -1630,75 +1905,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/EDT-Dec4-900x506.jpg",
    "lang": "my"
-  },
-  {
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T02:00:24+00:00",
-   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "body": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-   "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T01:42:21+00:00",
-   "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-   "body": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "A seat at someone else’s table: The charm of private home dining in Singapore",
-   "link": "https://www.channelnewsasia.com/luxury/experiences/private-home-dining-singapore-6584396",
-   "source": "CNA World",
-   "published": "2026-12-05T01:37:00+08:00",
-   "summary": "A violin performance for newlyweds, a personalised birthday feast and hands-on cooking workshops – Singapore’s home cooks and chefs are finding creative ways to make special occasions even more memorable.",
-   "body": "A violin performance for newlyweds, a personalised birthday feast and hands-on cooking workshops – Singapore’s home cooks and chefs are finding creative ways to make special occasions even more memorable.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--pM4en9qi--/c_crop,h_702,w_1248,x_0,y_98/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/h-private-dining_singapore.jpg?itok=-6JLtr-o",
-   "lang": "en"
-  },
-  {
-   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T01:32:28+00:00",
-   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-   "body": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Second US judge blocks Trump's plan to build giant arch",
-   "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T01:32:05+00:00",
-   "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-   "body": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
-   "lang": "en"
   },
   {
    "title": "အသုဘအခမ်းအနားဖြစ်သွားရတဲ့ မင်္ဂလာပွဲ",
@@ -1716,51 +1922,6 @@
    "lang": "my"
   },
   {
-   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-   "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-   "source": "NYT World",
-   "published": "2026-12-05T01:27:50+00:00",
-   "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-   "body": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T01:21:19+00:00",
-   "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-   "body": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-07T073040Z_797516516_RC25YNAQ6XSR_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796429437.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Germany: Support for Ukraine aid falls - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EeVRKQ1pWeWJ6cDhaamk0bTgtVWRPLWg5eFM4MnRWemRtSWxRR1VEWmZsaW1QTzA1SGlDcFZ6cHVmVGFOb080WGplNVNOaUFaRXBIeWMta1l2VjNDbU55UEhOakUxZlR1alptWXpfcFBfblhJb0Z1MWl2Y1hmTHc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-05T01:01:24+00:00",
-   "summary": "Germany: Support for Ukraine aid falls DW.com",
-   "body": "Germany: Support for Ukraine aid falls DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Germany"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "အမျိုးသားနေ့၊ စာဆိုတော်လ၊ ပြီးတော့ … ကမ္ဘာ့ နှစ်သစ်ကူး",
    "link": "https://burma.irrawaddy.com/article/2026/12/05/418058.html",
    "source": "Irrawaddy Burmese",
@@ -1774,53 +1935,6 @@
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Mg-Thit-Design-final-900x476.jpg",
    "lang": "my"
-  },
-  {
-   "title": "New chief of outlying Taiwanese island wastes no time in reaching out to Beijing - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmoxRGI2eXlpQmwtSm1hWThQOUFfQUF6a0hva2N6blJCNXROb285b3ZoNnJvb054a01weW5UU25aUlFDY2pWWTlRek0yeUxkUHNIVWV1STdKSTEwcWxobVNKZlZHelhfSjZJa1FJeVNOMXlMMVhMTkR2MnhpT3Uyb2d2RURuZEYwamJrZ3FfSnpZc1ZBN3VhLU1fNnI3STkzVERQVm9pU182N3VnODlnWXEzM0V2ZkpGZXZmNWV6UFllbjJIbnVuSmxlVi1nN2R10gHQAUFVX3lxTFBLWlhVRV9nRGxueEV6WVNhME93TkRFNHpiS2tfS3p2Q1N1WXJhMmlXdDhXOTZ2SWVrQ3NLT3N3cTRRay1GZVJoTkVSYVQtWDY2UmtNWDhLMjBBNG1jZ0JSY1lSTzkybER3b3ZRcHJWWEttd1JFYjl6M3NTV3Nmam9nSzREbWdSRk1ySkgwN3BiZTBVS1Z2WWsyQ21MZzlHbndjbHJtRXhXYVhUWkVkdTh3aC1JYXd2RjF1SXpZNEJVV09BZWdnQVZuM0FrMjVqeVU?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-05T01:00:13+00:00",
-   "summary": "New chief of outlying Taiwanese island wastes no time in reaching out to Beijing South China Morning Post",
-   "body": "New chief of outlying Taiwanese island wastes no time in reaching out to Beijing South China Morning Post",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-   "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-   "source": "NYT World",
-   "published": "2026-12-05T00:49:20+00:00",
-   "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
-   "body": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-   "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-05T00:33:00+00:00",
-   "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
-   "body": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://static.dw.com/image/64683126_6.jpg",
-   "lang": "en"
   },
   {
    "title": "အခွင့်အလမ်းနည်းလာတဲ့ အမျိုးသမီးတွေအကြောင်းနဲ့ ဒီဇင်ဘာ ၅ RFA အထူးအစီအစဥ်",
@@ -1850,19 +1964,6 @@
    ],
    "image": "https://www.rfa.org/resizer/v2/CPTQBCQD35D5BE7PC2XK3KE34E.jpg?auth=98d796ff122eb6cec665c16be40e12d57af6480350027274f4f245ba8e5ce04b&smart=true&width=1500",
    "lang": "my"
-  },
-  {
-   "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-   "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T00:11:33+00:00",
-   "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-   "body": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
-   "lang": "en"
   },
   {
    "title": "ရခိုင်မှာ သုံးလအတွင်း ဗုံးကြဲမှုကြောင့် အရပ်သား ၁၈၀ သေဆုံး၊ ၂၈၀ ဒဏ်ရာရ",
@@ -2062,92 +2163,6 @@
     "Myanmar"
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/army11-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "အာဏာပြတဲ့ CEO ဇာတ်ကောင်တွေနဲ့ အချိန်ခရီးသွားဇာတ်လမ်းတွေ – တရုတ်မှာ မိုက်ခရို ဒရာမာစီးရီးတွေကို စတင်ကန့်သတ်",
-   "link": "https://www.bbc.com/burmese/articles/c67021y4d5pzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-04T10:20:03+00:00",
-   "summary": "တရုတ်အာဏာပိုင်တွေက အဆင့်နိမ့်တဲ့ ဒါမှမဟုတ် ဇာတ်ကွက်ပုံစံ ထပ်တလဲလဲဖြစ်နေတယ်လို့ သတ်မှတ်ထားတဲ့ မိုက်ခရိုဒရာမာ ဇာတ်လမ်းတို အပုဒ်ရေ ငါးသိန်းကို ဖယ်ရှားလိုက်ပြီလို့ပြောပါတယ်။",
-   "body": "တရုတ်အာဏာပိုင်တွေက အဆင့်နိမ့်တဲ့ ဒါမှမဟုတ် ဇာတ်ကွက်ပုံစံ ထပ်တလဲလဲဖြစ်နေတယ်လို့ သတ်မှတ်ထားတဲ့ မိုက်ခရိုဒရာမာ ဇာတ်လမ်းတို အပုဒ်ရေ ငါးသိန်းကို ဖယ်ရှားလိုက်ပြီလို့ပြောပါတယ်။",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "မိခင်နိုင်ငံ၌လုံခြုံမှုမရှိသော်ငြား မြန်မာ ရွှေ့ပြောင်းများကို ပြန်ပို့ရန် မလေးရှား ရှေ့ဆက်လုပ်ဆောင်",
-   "link": "https://myanmar-now.org/mm/news/82786/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-04T09:28:41+00:00",
-   "summary": "မြန်မာနိုင်ငံတွင် ဘေးကင်းလုံခြုံမှု မရှိသည့် အခြေအနေများ ရှိနေသည့်ကြားမှ နောက်ထပ် ဒုက္ခသည် ၁,၅၀၀ ကို မလေးရှားက မြန်မာသို့ ပြန်လည်ပို့ဆောင်မည့် အစီအစဉ်ကို ချက်ချင်းရပ်တန့်ရန် လူ့အခွင့်အရေးအဖွဲ့များက မလေးရှားနိုင်ငံကို တောင်းဆိုခဲ့ကြသည်။",
-   "body": "မြန်မာနိုင်ငံတွင် ဘေးကင်းလုံခြုံမှု မရှိသည့် အခြေအနေများ ရှိနေသည့်ကြားမှ နောက်ထပ် ဒုက္ခသည် ၁,၅၀၀ ကို မလေးရှားက မြန်မာသို့ ပြန်လည်ပို့ဆောင်မည့် အစီအစဉ်ကို ချက်ချင်းရပ်တန့်ရန် လူ့အခွင့်အရေးအဖွဲ့များက မလေးရှားနိုင်ငံကို တောင်းဆိုခဲ့ကြသည်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/AFP__20260929__C9LZ22G__v2__HighRes__MalaysiaMyanmarRefugeeRohingya-2048x1363-1-1024x682.jpeg",
-   "lang": "my"
-  },
-  {
-   "title": "လူကုန်ကူး တိုက်ဖျက် စံနှုန်းမပြည့်သည့် စစ်အုပ်စုကို နိုင်ငံတကာချေးငွေများ အမေရိကန် ဆက်ကန့်သတ်မည်",
-   "link": "https://myanmar-now.org/mm/news/82783/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-04T08:45:07+00:00",
-   "summary": "လူသားချင်းစာနာထောက်ထားမှု၊ ကုန်သွယ်ရေး၊ ပြည်သူများ၏ အခြေခံလိုအပ်ချက်များကို တိုက်ရိုက်ဖြည့်ဆည်းပေးသည့် ဖွံ့ဖြိုးရေးအကူအညီများမှာ ယခု ချေးငွေနှင့် ရန်ပုံငွေရရှိရေး ကန့်သတ်ချက်တွင် အကျုံးမဝင်ပေ။",
-   "body": "လူသားချင်းစာနာထောက်ထားမှု၊ ကုန်သွယ်ရေး၊ ပြည်သူများ၏ အခြေခံလိုအပ်ချက်များကို တိုက်ရိုက်ဖြည့်ဆည်းပေးသည့် ဖွံ့ဖြိုးရေးအကူအညီများမှာ ယခု ချေးငွေနှင့် ရန်ပုံငွေရရှိရေး ကန့်သတ်ချက်တွင် အကျုံးမဝင်ပေ။",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/AFP__20261203__D9F34JK__v1__HighRes__UsPoliticsTrump-1024x683.jpeg",
-   "lang": "my"
-  },
-  {
-   "title": "လူမျိုးသုဉ်းသတ်ဖြတ်သူများ အုပ်ချုပ်နေသည့်နိုင်ငံဖြစ်၍ဟုဆိုကာ မြန်မာရှိ ကာဗွန်ခရက်ဒစ် စီမံကိန်း ဝေဖန်ခံနေရ",
-   "link": "https://myanmar-now.org/mm/news/82779/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-04T07:27:19+00:00",
-   "summary": "စစ်အာဏာသိမ်းမှုကြောင့် ပြည်တွင်းစစ်မီး တောက်လောင်နေသည့် နိုင်ငံတခုမှ ထွက်ပေါ်လာသော ကာဗွန် ခရက်ဒစ်များကို အတည်ပြုပေးသော သဘောထားအပေါ်တွင် မေးခွန်းထုတ်မှုများ အပြင်၊ အငြင်းပွားဖွယ် နည်းပညာကို အသုံးပြုခြင်းနှင့် ပတ်သက်၍ မေးခွန်းထုတ်မှုများလည်း ထွက်ပေါ်လာခဲ့သည်။",
-   "body": "စစ်အာဏာသိမ်းမှုကြောင့် ပြည်တွင်းစစ်မီး တောက်လောင်နေသည့် နိုင်ငံတခုမှ ထွက်ပေါ်လာသော ကာဗွန် ခရက်ဒစ်များကို အတည်ပြုပေးသော သဘောထားအပေါ်တွင် မေးခွန်းထုတ်မှုများ အပြင်၊ အငြင်းပွားဖွယ် နည်းပညာကို အသုံးပြုခြင်းနှင့် ပတ်သက်၍ မေးခွန်းထုတ်မှုများလည်း ထွက်ပေါ်လာခဲ့သည်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/0016_0.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "အမေ့ရင်ခွင်ဆီ ပြန်မလာနိုင်တော့တဲ့ သားထွေးလေး",
-   "link": "https://burma.irrawaddy.com/video/2026/12/04/418052.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-04T06:54:40+00:00",
-   "summary": "ရခိုင်ပြည်နယ်၊ မြောက်ဦးမြို့မှာ နိုဝင်ဘာလ ၂၈ ရက်နေ့က လေကြောင်းတိုက်ခိုက်မှု ဖြစ်ရပ်ဆိုးကြောင့် သေဆုံးခဲ့ ရသူ ၃၁ ဦးထဲမှာ အသက် ၂၃ နှစ်အရွယ် ချင်းလူမျိုး ကိုကောင်းကင်စံ (ခ) မောရှည်တယောက်လည်း ပါဝင်ပါတယ်။",
-   "body": "ရခိုင်ပြည်နယ်၊ မြောက်ဦးမြို့မှာ နိုဝင်ဘာလ ၂၈ ရက်နေ့က လေကြောင်းတိုက်ခိုက်မှု ဖြစ်ရပ်ဆိုးကြောင့် သေဆုံးခဲ့ ရသူ ၃၁ ဦးထဲမှာ အသက် ၂၃ နှစ်အရွယ် ချင်းလူမျိုး ကိုကောင်းကင်စံ (ခ) မောရှည်တယောက်လည်း ပါဝင်ပါတယ်။\n\nမွေးချင်း ၅ ယောက်အနက် အထွေးဆုံးသားဖြစ်ပြီး မိဘတွေ အသက်ကြီးမှ မွေးခဲ့တဲ့သူ၊ ကျန်းမာရေးလည်းချူချာသူဖြစ်တာကြောင့် မိဘတွေရဲ့ ကရုဏာနဲ့အချစ်ကိုပိုရခဲ့တဲ့ အထွေးဆုံးသား တဦးလည်း ဖြစ်ပါတယ်။\n\nမိသားစုအသိုက်အမြုံတခု၊ လူ့အဖွဲ့အစည်းတခုစတဲ့နေရာတွေအတွက် တန်ဖိုးထားရတဲ့ အဖိုးတန်လူသားတွေရဲ့ အသက်ဝိညာဥ်တွေဟာ အာဏာသိမ်းစစ်တပ်ရဲ့ လက်ရဲဇက်ရဲ လေကြောင်း ဗုံးကြဲမှုတွေအောက်မှာ ကြက်ကလေးငှက်လေးတွေကို သေကြေပျက်စီးနေကြရပါတယ်။\n\nအခုတော့ အထွေးဆုံးသားလေးရဲ့ မြင်ရက်စရာမရှိတဲ့ ရုပ်လောင်းဟာ မြောက်ဦးကနေ မိဘတွေနေထိုင်တဲ့ မြေပုံမြို့နယ်ကို ပြန်သယ်လာချိန်မှာတော့ မိဘတွေအဖို့ ရင်ကွဲ ပက်လက် ဝမ်းနည်းရင်နင့်စရာပါ။\n\n#မြန်မာ #ဧရာဝတီ #ဗုံးကြဲ #မြောက်ဦး #WhatsHappensInMyanmar",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Mg-Kaung-Kin1-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "ကချင် တနိုင်းဒေသတွင် တိုက်ပွဲပြင်းထန်၊ စစ်တပ်စခန်းငယ် ၂ ခု KIA ရ",
-   "link": "https://myanmar-now.org/mm/news/82774/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-04T05:40:33+00:00",
-   "summary": "KIA ထိန်းချုပ်နယ်မြေအတွင်း ဝင်ရောက်လာသော စစ်တပ်၊ SNA၊ ဝါရာဇွပ်ပြည်သူ့စစ်အဖွဲ့ ပူးပေါင်းအဖွဲ့နှင့် KIA ၊ KPDFတို့ တိုက်ပွဲများပြင်းထန်နေပြီး ဒရုန်းနှင့် လက်နက်ကြီးအများအပြား စစ်တပ်က သုံးစွဲနေသည်ဟု သိရသည်။",
-   "body": "KIA ထိန်းချုပ်နယ်မြေအတွင်း ဝင်ရောက်လာသော စစ်တပ်၊ SNA၊ ဝါရာဇွပ်ပြည်သူ့စစ်အဖွဲ့ ပူးပေါင်းအဖွဲ့နှင့် KIA ၊ KPDFတို့ တိုက်ပွဲများပြင်းထန်နေပြီး ဒရုန်းနှင့် လက်နက်ကြီးအများအပြား စစ်တပ်က သုံးစွဲနေသည်ဟု သိရသည်။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/IMG_9846-1024x683.jpeg",
    "lang": "my"
   }
  ]
