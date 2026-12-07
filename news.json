@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:38:51.765404+00:00",
- "updated_yangon": "2026-12-08 02:08",
+ "updated": "2026-12-07T20:38:50.477819+00:00",
+ "updated_yangon": "2026-12-08 03:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -12,6 +12,7 @@
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
   "Myanmar Now Burmese",
@@ -21,20 +22,16 @@
  ],
  "countries": [
   [
-   "Ukraine",
-   24
+   "United States",
+   33
   ],
   [
-   "United States",
-   24
+   "Ukraine",
+   26
   ],
   [
    "Russia",
-   16
-  ],
-  [
-   "Israel",
-   16
+   18
   ],
   [
    "Myanmar",
@@ -42,42 +39,46 @@
   ],
   [
    "China",
-   10
+   12
   ],
   [
-   "Iran",
-   7
-  ],
-  [
-   "Palestine",
-   7
-  ],
-  [
-   "France",
-   5
+   "Israel",
+   12
   ],
   [
    "United Kingdom",
    5
   ],
   [
+   "Iran",
+   4
+  ],
+  [
+   "France",
+   4
+  ],
+  [
+   "Palestine",
+   4
+  ],
+  [
    "Germany",
    3
+  ],
+  [
+   "NATO",
+   3
+  ],
+  [
+   "Pakistan",
+   2
   ],
   [
    "European Union",
    2
   ],
   [
-   "NATO",
-   1
-  ],
-  [
    "Taiwan",
-   1
-  ],
-  [
-   "Pakistan",
    1
   ],
   [
@@ -85,15 +86,7 @@
    1
   ],
   [
-   "Australia",
-   1
-  ],
-  [
    "North Korea",
-   1
-  ],
-  [
-   "India",
    1
   ]
  ],
@@ -108,12 +101,449 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 25,
+ "war_count": 26,
  "languages": {
   "my": 26,
   "en": 114
  },
  "items": [
+  {
+   "title": "ဗိုလ်မှူးကြီးကျော်ဟန်ကို မြန်မာကိုပြန်မလွှဲဖို့ ထိုင်းလူ့အခွင့်အရေးကော်မရှင်တိုက်တွန်း",
+   "link": "https://www.bbc.co.uk/burmese/live/cqlykj2411rpt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-07T20:38:59+00:00",
+   "summary": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e066/live/00fcd280-f215-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Gadi Eisenkot told Donald Trump Iran chemical weapons threat is emerging, not immediate - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XLUZhYXhYcEUxeGZkNWZJZ2x4ZS1JUWFOTVpGZ29MQWViTExIQUdYVTJRR0k2UmdxLVVtYlpSUktuX1RmNVFuRmFmRUFBMmZJZlgzOU14Nll4ZWFw?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-07T20:32:20+00:00",
+   "summary": "Gadi Eisenkot told Donald Trump Iran chemical weapons threat is emerging, not immediate The Jerusalem Post",
+   "body": "Gadi Eisenkot told Donald Trump Iran chemical weapons threat is emerging, not immediate The Jerusalem Post",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Mexico raises minimum wage by 10.5 percent for 2027",
+   "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T20:28:30+00:00",
+   "summary": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+   "body": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T161328Z_1672927035_RC22BOAFV5FV_RTRMADP_3_MEXICO-POLITICS-CHINA-1796670384.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "New York sues to block ICE from opening upstate detention center",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
+   "source": "The Guardian",
+   "published": "2026-12-07T20:27:51+00:00",
+   "summary": "The state cites well-being and safety concerns over a new ‘tent-like’ immigration facility for women in Batavia The state of New York is suing to block US Immigration and Customs Enforcement ( ICE ) from opening a new “tent-like” immigration detention facility for women in Batavi",
+   "body": "The state cites well-being and safety concerns over a new ‘tent-like’ immigration facility for women in Batavia The state of New York is suing to block US Immigration and Customs Enforcement ( ICE ) from opening a new “tent-like” immigration detention facility for women in Batavia, which sits upstate between Lake Erie and Lake Ontario and experiences very cold and snowy winter conditions. The lawsuit, filed by Kathy Hochul, the New York governor, and Letitia James, the state attorney general, both Democrats, cited concerns over the safety and wellbeing of detainees the federal agency plans to house them in. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/9895e38f983feba82c9989d09775190514354fc0/0_0_5355_4284/master/5355.jpg?width=140&quality=85&auto=format&fit=max&s=a9a96a10690e34db5921edfe1144917b",
+   "lang": "en"
+  },
+  {
+   "title": "White House uses $300m in settlement funds for Trump's DC projects",
+   "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T20:26:16+00:00",
+   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+   "body": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVdlX2xKV2pNNFE4OWF5elpoRTZsYkh2ZWcyRGExX3dEaFgtaHJLMUxEV3F1aEh1dzBqMldFZmswbzlxemlmeXY5VDJ0LWJ3Y2k5T3lDalN3cXBtc0xHWU9ld0VMNWhlTWdqQnN2aGh1ejlNUDdVVU5xc1VEbU5HaUNYOGR4TFRfUlJMeno2Tk94bDJhNnNMdEpLWWhNUjdjTlJqcnVEeVlUV2RnTzZUQy03WQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T20:24:51+00:00",
+   "summary": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’ The Independent",
+   "body": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’ The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "မြန်မာနိုင်ငံအရေး လုံခြုံရေးကောင်စီ အထူးအစည်းအဝေးကျင်းပ",
+   "link": "https://rfa.org/burmese/news/2026/12/07/myanmar-military-un-security-council-meeting-icj-genocide/",
+   "source": "RFA Burmese",
+   "published": "2026-12-07T20:21:55+00:00",
+   "summary": "ဗြိတိန်၊ ပြင်သစ်က ICJ စီရင်ချက် ဆွေးနွေးဖို့ တွန်းအားပေး၊ တရုတ်ရုရှားက မြန်မာစစ်တပ်ခန့်အစိုးရဘက်က ရပ်တည်ကာကွယ်ခဲ့။",
+   "body": "အပြည်ပြည်ဆိုင်ရာတရားရုံး (ICJ) က လူမျိုးတုံးသတ်ဖြတ်မှုဆိုင်ရာ သမိုင်းဝင်စီရင်ချက် ချမှတ်အပြီး တစ်ဆက်တည်းဆိုလို မြန်မာနိုင်ငံအတွင်း စစ်တပ်က အရပ်သားတွေအပေါ် လေကြောင်းတိုက်ခိုက်မှုတွေ ပိုမိုပြင်းထန်လာနေချိန်မှာ ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီက နှစ်နှစ်ကျော်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် မြန်မာ့အရေး ရှင်းလင်းဆွေးနွေးပွဲကို ဒီဇင်ဘာလ ၇ ရက် တနင်္လာနေ့က တံခါးဖွင့် အစည်းအဝေးအဖြစ် ကျင်းပပါတယ်။\n\nအစည်းအဝေးမှာ ကုလသမဂ္ဂ အတွင်းရေးမှူးချုပ်ရဲ့ မြန်မာနိုင်ငံဆိုင်ရာ အထူးကိုယ်စားလှယ် ဂျူလီ ဘစ်ရှော့ (Julie Bishop) နဲ့ အာဆီယံ အထူးကိုယ်စားလှယ် ထရီဆာ လာဇာရို (Theresa Lazaro) တို့က မြန်မာနိုင်ငံရဲ့ နောက်ဆုံးအခြေအနေတွေကို တင်ပြခဲ့ကြသလို၊ ဒီအစည်းအဝေးကို ကျင်းပဖို့ ဦးဆောင်ခေါ်ယူတဲ့ ဗြိတိန်၊ ပြင်သစ်၊ တရုတ်၊ ရုရှားနိုင်ငံတွေက ကိုယ်စားလှယ်တွေကလည်း အခြေအနေတွေကို တင်ပြဆွေးနွေးခဲ့ပါတယ်။\n\nအထူးကိုယ်စားလှယ် ဂျူလီ ဘစ်ရှော့က… ICJ စီရင်ချက် ချမှတ်အပြီး ရက်ပိုင်းအတွင်းမှာတင် လေကြောင်းတိုက်ခိုက်မှုတွေ ပိုမိုပြင်းထန်လာပြီး လူစုလူဝေးနေရာတွေ၊ ဘာသာရေးအဆောက်အအုံတွေ၊ စာသင်ကျောင်းနဲ့ ဆေးရုံတွေ ပစ်မှတ်ထား တိုက်ခိုက်ခံနေရတာကို သတိပေးခဲ့သလို၊ ဒေါ်အောင်ဆန်းစုကြည် အပါအဝင် မတရား ဖမ်းဆီးထိန်းသိမ်းခံထားရသူတွေကို ပြန်လွှတ်ပေးဖို့လည်း တိုက်တွန်းခဲ့ပါတယ်။\n\n“လူမျိုးတုံးသတ်ဖြတ်မှု ကျူးလွန်ခံရသူတွေဟာ တရားရုံးရဲ့ စီရင်ချက်အပေါ် ဒီကောင်စီအနေနဲ့ ဘက်စုံထောင့်စုံကနေ ထိထိရောက်ရောက် တုံ့ပြန်ဆောင်ရွက်ပေးဖို့ မျှော်လင့်စောင့်စားနေကြပါတယ်”\n\nအာဆီယံနိုင်ငံခြားရေးဝန်ကြီးများ ထိပ်သီးညီလာခံတွင် မြန်မာနိုင်ငံဆိုင်ရာ အထူးကိုယ်စားလှယ်နှင့် ဖိလစ်ပိုင်နိုင်ငံခြားရေးဝန်ကြီး ထရီစာ လာဇရို (Theresa Lazaro) အား ၂၀၂၆ ဇူလိုင် ၂၃ ရက်နေ့က ဖိလစ်ပိုင်နိုင်ငံ မနီလာမြို့ သတင်းစာရှင်းလင်းပွဲ၌ တွေ့ရစဉ်။ (Eloisa Lopez/Reuters) ဗြိတိန်နိုင်ငံ အင်ဒို-ပစိဖိတ်ရေးရာ လက်ထောက်နိုင်ငံခြားရေးဝန်ကြီး ရိုဆာလီ ဝင်တာတန် (Rosalie Winterton) က ICJ စီရင်ချက်ဟာ ၁၉၄၈ ခုနှစ် လူမျိုးတုံးသတ်ဖြတ်မှု တားဆီးရေးစာချုပ်အောက်မှာ နိုင်ငံတစ်နိုင်ငံကို တာဝန်ရှိကြောင်း ပထမဆုံးအကြိမ် ဆုံးဖြတ်လိုက်တဲ့ သမိုင်းဝင်အလှည့်အပြောင်း ဖြစ်တယ်လို့ ပြောကြားခဲ့ပါတယ်။ ဒါပေမဲ့ စီရင်ချက်ထွက်အပြီး ရက်ပိုင်းအတွင်းမှာပဲ စစ်တပ်က လေကြောင်းတိုက်ခိုက်မှုတွေ ဆက်လက်လုပ်ဆောင်ခဲ့တာကို ထောက်ပြပြီး လုံခြုံရေးကောင်စီဆုံးဖြတ်ချက် (အမှတ် ၂၆၆၉ ) နဲ့အညီ အကြမ်းဖက်မှုတွေ ရပ်တန့်ဖို့၊ လူသားချင်းစာနာမှု အကူအညီတွေ ဝင်ရောက်ခွင့်ပြုဖို့နဲ့ ICJ ဆုံးဖြတ်ချက်ကို အကောင်အထည်ဖော်ဖို့ တောင်းဆိုခဲ့ပါတယ်။\n\nမြန်မာစစ်တပ်ရဲ့ အဓိကမဟာမိတ်တွေဖြစ်တဲ့ တရုတ်နဲ့ ရုရှားနိုင်ငံ ကိုယ်စားလှယ်တွေကတော့ စစ်တပ်ခန့်အစိုးရကို ဝေဖန်ပြစ်တင်တာမရှိဘဲ မြန်မာနိုင်ငံရေးအကျပ်အတည်းဟာ အချုပ်အခြာ အာဏာပိုင်နိုင်ငံ တနိုင်ငံရဲ့ ပြည်တွင်းရေးဖြစ်ကြောင်း၊ မြန်မာ့အရေးကို မြန်မာတွေ ဦးဆောင်တဲ့ လုပ်ငန်းစဥ်အဖြစ် လုပ်ဆောင်စေသင့်ကြောင်း၊ နိုင်ငံတကာက ဝင်ရောက်ဖြေရှင်းတာဟာ ပြဿနာကို ပိုရှုပ်ထွေးစေကြောင်း ပြောကြားခဲ့ပါတယ်။\n\nဒီအစည်းအဝေးမှာ ဗြိတိန်နဲ့ ပြင်သစ်တို့က ICJ စီရင်ချက်ကို လုံခြုံရေးကောင်စီမှာ ထောက်ခံဆွေးနွေးဖို့ တွန်းအားပေးနေပေမဲ့ တရုတ်နိုင်ငံကတော့ အခုစီရင်ချက်ဟာ မြန်မာ့ပြဿနာကို ပိုမို ရှုပ်ထွေးစေနိုင်တယ်လို့ သဘောထား ပေးခဲ့ပါတယ်။ ဒါ့အပြင် လွတ်လပ်မှုမရှိ၊ တရားမျှတမှုမရှိတဲ့ ရွေးကောက်ပွဲနဲ့ စစ်တပ်ခန့်အစိုးရအဖြစ် နိုင်ငံတကာက ဝေဖန်နေပေမယ့်… ရွေးကောက်ပွဲဟာ တည်ငြိမ်ပြီး စနစ်တကျ ရှိခဲ့ကြောင်းနဲ့ တရားဝင်အစိုးရသစ်တစ်ရပ် အုပ်ချုပ်နေတယ်လို့ တရုတ်ကိုယ်စားလှယ်က ထောက်ခံပြောဆိုခဲ့ပါတယ်။\n\nရုရှားနိုင်ငံ ကိုယ်စားလှယ်ကလည်း မြန်မာရွေးကောက်ပွဲဟာ “နိုင်ငံတကာဥပဒေနဲ့အညီ ကျင်းပခဲ့တာ ဖြစ်တယ်” လို့ ထောက်ခံပြောကြားခဲ့ပါတယ်။\n\nတစ်ချိန်တည်းမှာပဲ ဆွစ်ဇာလန်နိုင်ငံ ဂျီနီဗာမြို့က ကုလသမဂ္ဂ လူ့အခွင့်အရေးကောင်စီမှာ မြန်မာနိုင်ငံနဲ့ ပတ်သက်လို့ ရိုဟင်ဂျာနဲ့ လူနည်းစုအခွင့်အရေးဆိုင်ရာ အထူးအစည်းအဝေး ကျင်းပခဲ့ပါတယ်။ ပြီးခဲ့တဲ့ နိုဝင်ဘာ ၁၉ ရက်နေ့က မြန်မာနိုင်ငံဟာ ရိုဟင်ဂျာတွေအပေါ် လူမျိုးတုံးသတ်ဖြတ်မှု တားဆီးရေးစာချုပ်ကို ချိုးဖောက်ခဲ့ပြီး နစ်နာကြေးပေးဆောင်ရမယ်လို့ ICJ တရားရုံးက ဆုံးဖြတ်ခဲ့ပြီးနောက် အခုလို ကုလသမဂ္ဂ အစည်းအဝေးနှစ်ခု ပေါ်ပေါက်လာတာ ဖြစ်ပါတယ်။\n\nICJ ဆုံးဖြတ်ချက်ထွက်အပြီး နိုဝင်ဘာ ၂၀ ရက်ကနေ ၂၈ ရက်နေ့အတွင်း မြန်မာနိုင်ငံမှာ လေကြောင်းတိုက်ခိုက်မှု အကြိမ် ၁၁၄ ကြိမ်ခန့် ရှိခဲ့ပြီး အရပ်သား ၈၀ ဦး သေဆုံးခဲ့တယ်လို့ ကုလသမဂ္ဂ တာဝန်ရှိသူတွေက အစည်းအဝေးမှာ ထည့်သွင်းပြောကြားခဲ့ပါတယ်။ ဒါ့အပြင် မြန်မာနိုင်ငံအတွင်း နေရပ်စွန့်ခွာထွက်ပြေးရသူ လေးသန်းနီးပါး ရှိလာနေပြီး၊ လာမယ့် ၂၀၂၇ ခုနှစ်မှာ လူသားချင်း စာနာထောက်ထားမှု အကူအညီ လိုအပ်သူဦးရေ ၁၅ သန်းနီးပါးအထိ ရှိလာနိုင်တယ်လို့လည်း ခန့်မှန်းထားပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "China",
+    "Myanmar"
+   ],
+   "image": "https://www.rfa.org/resizer/v2/U4OJCDIAQVFUPBMEXUWQR6XCDY.jpg?auth=89cf2846a5764e49ecbe4729b1e2a66c17075efa3b43a4a6fded62b73c8b30ad&smart=true&width=1500",
+   "lang": "my"
+  },
+  {
+   "title": "Founders of Tennessee whiskey brand charged in $250m fraud scheme",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
+   "source": "The Guardian",
+   "published": "2026-12-07T20:20:11+00:00",
+   "summary": "Fawn and Keith Weaver of Uncle Nearest federally indicted over claims of defrauding investors and lenders The founders of a Tennessee whiskey maker once valued at $1.1bn were federally charged on Monday with defrauding investors and lenders of more $250m in order to present the c",
+   "body": "Fawn and Keith Weaver of Uncle Nearest federally indicted over claims of defrauding investors and lenders The founders of a Tennessee whiskey maker once valued at $1.1bn were federally charged on Monday with defrauding investors and lenders of more $250m in order to present the company as a high-growth business while diverting money from it for personal expenses. Fawn Weaver and Keith Weaver, spouses and Uncle Nearest whiskey brand co-founders, were indicted by federal prosecutors in New York on six counts encompassing charges of securities fraud, wire fraud, money laundering and conspiracy. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/8f10b551f11b18922034d4fb9f29b72836f4f92d/253_0_2525_2020/master/2525.jpg?width=140&quality=85&auto=format&fit=max&s=681d675f33c404554d2953a6e66d521e",
+   "lang": "en"
+  },
+  {
+   "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-07T20:18:43+00:00",
+   "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a r",
+   "body": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1",
+   "lang": "en"
+  },
+  {
+   "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+   "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T20:17:46+00:00",
+   "summary": "The latest fast-growing COVID-19 variant has been detected in at least 18 countries and 30 US states.",
+   "body": "The latest fast-growing COVID-19 variant has been detected in at least 18 countries and 30 US states.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26292808580913-1796669111.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Legal weddings will be held at Stonehenge for the first time next year - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1hkRHlsQkpLSVllVmwtM0Q0OUZFWnNaZDZHcjB4VzRGMTNSX0pHaHVCXzJYUkJKajF4N05fVmlqeDFNMFBQZ29CMUJYZmJwN29QM3p5Z01BeGhFb3lkV2h1Q3JEdFQtd0hvVUFqMkM0YXF2MWxSMmwwcGhyLXhwSjQyelFIWlFHa2dLRndsRGZCYWxNOXZRUWZ5Q2hQV2R2NzBPYUlpMWVCdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T20:16:31+00:00",
+   "summary": "Legal weddings will be held at Stonehenge for the first time next year The Washington Post Stonehenge to host legally binding weddings for first time in 2027 Yahoo The Hottest Destination Wedding of 2027: Stonehenge The New York Times Couples to get married at Stonehenge for firs",
+   "body": "Legal weddings will be held at Stonehenge for the first time next year The Washington Post Stonehenge to host legally binding weddings for first time in 2027 Yahoo The Hottest Destination Wedding of 2027: Stonehenge The New York Times Couples to get married at Stonehenge for first time in 2027 CNN Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies Los Angeles Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjdNdG51RWN0a0h2SFhPSEtDekxrRU1TRFQtV1Y5U0lNa1E4THNxY0lYbjVsaGh4UnJxaDdWdmtrclRZQTdiakZyZFl5ajBueE40VGp5Skc2b3dlNmk1ZUF0TV9oTU1sNmpRZUNIbWhWS0ZtZ3BsMXNXZm1KVGhNdDhYdmpsTUdyM2NUczlJRzhxM05CeHEtLUlzM1gwT3M2dzZrSExkWlYtMkllbXc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T20:16:00+00:00",
+   "summary": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair The Guardian Golden Globes 2027 Snubs: The Stars of ‘Dune: Part Three’ Are Shut Out The New York Times Golden Globe nominations 2027: Biggest snubs and surprises ABC News - Brea",
+   "body": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair The Guardian Golden Globes 2027 Snubs: The Stars of ‘Dune: Part Three’ Are Shut Out The New York Times Golden Globe nominations 2027: Biggest snubs and surprises ABC News - Breaking News, Latest News and Videos Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes Golden Globes ‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV AP News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T20:12:22+00:00",
+   "summary": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10 Sky News",
+   "body": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10 Sky News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Is Pakistan able to stem rising security threats in Balochistan?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T20:07:33+00:00",
+   "summary": "Questions persist over Balochistan's ability to prevent separatist violence after an attack on a major mining project.",
+   "body": "Questions persist over Balochistan's ability to prevent separatist violence after an attack on a major mining project.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796672082.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Audi greenlights US plant amid German auto sector woes",
+   "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-07T20:07:00+00:00",
+   "summary": "Audi CEO Gernot Döllner had announced the plant in Georgia alongside US President Donald Trump at a rally, drawing criticism. At the same time, Audi proposed to continue production at its German Neckarsulm factory.",
+   "body": "Audi CEO Gernot Döllner had announced the plant in Georgia alongside US President Donald Trump at a rally, drawing criticism. At the same time, Audi proposed to continue production at its German Neckarsulm factory.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/71956698_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T20:04:54+00:00",
+   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "body": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Could France's Presidential election determine the future of the War in Ukraine?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU1DNi1RVlRTMFQ4eDdWNnowbkY1VTdtSUJITnpKMkxldnJFeTA5NkNwZDRNbGliWjBtS3hKQnlLUndSaUxNd1BETnhGY21QMzFSUVlVUUF5cUthMTUya2EzaWVMVWh6Tlp4NTBjeThSZTFOd29VQmhYbnhCWVQxUG9tUFI2N2NaNXZyMU1sem1CRE95bWIzYkVKbjFXLUQ2OFIzblZ4cmduTllOcWlYVVJSSWo?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T20:02:46+00:00",
+   "summary": "Could France's Presidential election determine the future of the War in Ukraine? Sky News",
+   "body": "Could France's Presidential election determine the future of the War in Ukraine? Sky News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "France"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T20:01:39+00:00",
+   "summary": "French billionaire Bollore slapped on entering court as corruption trial begins Reuters Billionaire Bolloré Tried for Bribery Over African Port Deal Bloomberg.com Man slaps billionaire Bolloré before corruption trial Le Monde.fr Billionaire Le Pen backer slapped by protester on f",
+   "body": "French billionaire Bollore slapped on entering court as corruption trial begins Reuters Billionaire Bolloré Tried for Bribery Over African Port Deal Bloomberg.com Man slaps billionaire Bolloré before corruption trial Le Monde.fr Billionaire Le Pen backer slapped by protester on first day of corruption trial The Telegraph Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial Deadline",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
+   "link": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T20:01:14+00:00",
+   "summary": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
+   "body": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-14T211935Z_9900292_RC2CXMA81AIS_RTRMADP_3_USA-TRUMP-GRAND-PRIX-TRUMP-1796671524.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Trial begins for US soldier in Maduro betting scandal",
+   "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T20:00:21+00:00",
+   "summary": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
+   "body": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b170548-1796670792.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+   "source": "The Guardian",
+   "published": "2026-12-07T19:59:22+00:00",
+   "summary": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had suc",
+   "body": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had successfully asked Donald Trump for travel visas for the family of the slain Chinese chef. A social media post from the New York City mayor said he was “grateful” that the US president had granted that request and one for family members of the eight people who were killed in a recent building collapse in the Flatbush area of Brooklyn. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://i.guim.co.uk/img/media/0b7a278d6fd8a88a7d08f38c118fed0615ffd72c/1010_0_5842_4672/master/5842.jpg?width=140&quality=85&auto=format&fit=max&s=897ae3b6d58d924b79fbae2a7d084089",
+   "lang": "en"
+  },
+  {
+   "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelensky visits - Inquirer.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU29mRXRwZnNBNEdBY2E0dVVJVG1fVjlpOE1GcC1UamZkREVEZjFiWlNrM3RhR2xCdHlDYkgwdjlxalB4eGxNdzR2aV8zM1pmUzlSV21jazh3OEVWajRDVXhnaUdTczBVV2dfdWJMbHBIN0syZFhYb1ZnN0E4dFYxUlVSQXlEMmNuVl92emhaVzJOX3NPNENaRGo1V1oyR2ZhT2d1bGVKejMyNlQxa1Q1Z1ZCdkE1Y2pwRVllMlg1cHZHc3dsNXZZTTI2bDVmZHJTMG9FVQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T19:59:21+00:00",
+   "summary": "Britain to give Ukraine more long-range missiles, Burnham says as Zelensky visits Inquirer.com",
+   "body": "Britain to give Ukraine more long-range missiles, Burnham says as Zelensky visits Inquirer.com",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Murderer swaps places with daughter to escape Belgian prison",
+   "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T19:55:59+00:00",
+   "summary": "The 44-year-old Jessica Lancini walked out of the prison after swapping clothes with her 15-year-old daughter.",
+   "body": "The 44-year-old Jessica Lancini walked out of the prison after swapping clothes with her 15-year-old daughter.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1701d8-1796669912.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Senator? President? AOC’s plans in the spotlight as Schumer readies to retire",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/aoc-2028-campaign-plan-president-senate",
+   "source": "The Guardian",
+   "published": "2026-12-07T19:55:36+00:00",
+   "summary": "The New York congresswoman could seek Schumer’s Senate seat or run for president, either of which would shape the Democratic party’s future Chuck Schumer’s decision not to seek re-election immediately raised questions about whether Alexandria Ocasio-Cortez will run for his New Yo",
+   "body": "The New York congresswoman could seek Schumer’s Senate seat or run for president, either of which would shape the Democratic party’s future Chuck Schumer’s decision not to seek re-election immediately raised questions about whether Alexandria Ocasio-Cortez will run for his New York Senate seat in 2028 – or seek even higher office. What the progressive US representative from New York City, who is seen as one of the Democratic party’s most prominent voices and the state’s most recognizable elected officials, does affects a lot of other decisions – who will run for Senate or who will run for president. Continue reading...",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "NATO"
+   ],
+   "image": "https://i.guim.co.uk/img/media/8c4c1c7a1ecf2e710d6fc16ccb39cdcaa1c5fe4a/375_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=fea36a0bdd3e99820910b1e1b180a36f",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine Compass: The Two Zelenskys, Part II - War on the Rocks",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0WGR3bENpUTUyUWh2NjlYNVZYT09nSmx6SGZfRWZrNV8tUm1LajMybmVNNlM1dTFOVDR4ekZaZ1lFQmVEUk1kakJrcHdJMkpiNjZUZU8zbGZfWTZhOHdhZnd4Ym1uWm5VYXNWOVRMd0w2M2ZEX0FJ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T19:54:11+00:00",
+   "summary": "Ukraine Compass: The Two Zelenskys, Part II War on the Rocks",
+   "body": "Ukraine Compass: The Two Zelenskys, Part II War on the Rocks",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
+   "source": "The Guardian",
+   "published": "2026-12-07T19:52:31+00:00",
+   "summary": "First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found at a military barracks in Oxfordshire, a day after another suspicious package was found at the same locat",
+   "body": "First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found at a military barracks in Oxfordshire, a day after another suspicious package was found at the same location, counter-terrorism police have said. Counter Terrorism Policing South East (CTPSE) said it were leading the investigation, and forensic experts were examining the packages found at Vauxhall barracks in Didcot. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/1443c139c4d16b4fbb0aacc579ebf2f0ec49bb9f/0_1_2907_2326/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=3ef48f17ed62c59362fb7e9636b143a6",
+   "lang": "en"
+  },
+  {
+   "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+   "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+   "source": "NYT World",
+   "published": "2026-12-07T19:48:55+00:00",
+   "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
+   "body": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump warns Democrats against a shutdown",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGdQSU5RSEM0SHV0WFpiQnZibzJLUUhIVU93SXV5d20xZkd4TU16ZEVGUlg4SzZJRzZ2VjIzTEdUbUk3RVNYbWdLTExPY0U4UmVnS3V2TnZ4WkNGWEd6SmsxNnd0Ym42RlVuQXZVdTFwMlE2V2tsZFR0ckdSdnZpSTFMTGc5SGZNS1NvdXhVTmZDNnY3eGk1a3JZY20?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T19:48:14+00:00",
+   "summary": "Trump warns Democrats against a shutdown Politico Trump threatens to cut off Ukraine, pull troops from around world if government shuts down CNN Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live The Guardian Trump threaten",
+   "body": "Trump warns Democrats against a shutdown Politico Trump threatens to cut off Ukraine, pull troops from around world if government shuts down CNN Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live The Guardian Trump threatens troop withdrawals, ending Ukraine aid under shutdown USA Today With a government shutdown looming, Congress remains divided and Trump threatens to end foreign aid Yahoo",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T19:46:00+00:00",
+   "summary": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price AP News Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail CNBC SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth Ars Technic",
+   "body": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price AP News Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail CNBC SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth Ars Technica Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger Barron's After failing to agree on a price, Tesla and SpaceX call off what would have been biggest merger ever Anchorage Daily News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
   {
    "title": "Ex-EDB manager admits to retaining government documents for new job in breach of Official Secrets Act",
    "link": "https://www.channelnewsasia.com/singapore/ex-edb-manager-official-secrets-act-6616646",
@@ -128,19 +558,17 @@
    "lang": "en"
   },
   {
-   "title": "ဗိုလ်မှူးကြီးကျော်ဟန်ကို မြန်မာကိုပြန်မလွှဲဖို့ ထိုင်းလူ့အခွင့်အရေးကော်မရှင်တိုက်တွန်း",
-   "link": "https://www.bbc.co.uk/burmese/live/cqlykj2411rpt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-07T19:39:04+00:00",
-   "summary": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
+   "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
+   "source": "The Guardian",
+   "published": "2026-12-07T19:38:37+00:00",
+   "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email , free app or daily news podcast Health authorities has confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with ",
+   "body": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email , free app or daily news podcast Health authorities has confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with symptoms. On Tuesday morning, NSW Health said the patient being treated at the NSW Biocontainment Centre at Westmead had tested negative for Ebola. Continue reading...",
+   "category": "USA / Americas",
    "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e066/live/00fcd280-f215-11f1-a094-5fdc692f3e33.jpg",
-   "lang": "my"
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/7f6ccb70c68123b1105cb58ed26ba74c82e56d52/393_33_1665_1333/master/1665.jpg?width=140&quality=85&auto=format&fit=max&s=4ec4bc7a23dbe2b3de099e7c4561124b",
+   "lang": "en"
   },
   {
    "title": "ကုလလုံခြုံရေးကောင်စီတွင် ရုရှားက စစ်အုပ်စု၏ ဝါဒဖြန့်စကားများကို ပြန်လည်ပြောဆိုပြီး NUG နှင့် AA ကို အပြစ်တင်",
@@ -180,8 +608,8 @@
    "link": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
    "source": "The Guardian",
    "published": "2026-12-07T19:22:27+00:00",
-   "summary": "Swedish activist was expelled from France after authorities accused him of supporting radical ecology and celebrating Palestinian violence The Swedish academic Andreas Malm who was deported last week by French police has called their claims against him “pure slander and fabricati",
-   "body": "Swedish activist was expelled from France after authorities accused him of supporting radical ecology and celebrating Palestinian violence The Swedish academic Andreas Malm who was deported last week by French police has called their claims against him “pure slander and fabrication”. Malm was detained in Paris on Thursday after authorities accused him of being a “proponent of radical ecology” and celebrating Palestinian violence, according to official documents. Continue reading...",
+   "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabri",
+   "body": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”. Malm was detained in Paris on Thursday after authorities accused him of being a “proponent of radical ecology” and celebrating Palestinian violence, according to official documents. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -192,42 +620,10 @@
    "lang": "en"
   },
   {
-   "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-07T19:21:44+00:00",
-   "summary": "President claims US would ‘not be in a position’ to provide aid ti Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a r",
-   "body": "President claims US would ‘not be in a position’ to provide aid ti Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1",
-   "lang": "en"
-  },
-  {
-   "title": "Could France's Presidential election determine the future of the War in Ukraine?",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU1DNi1RVlRTMFQ4eDdWNnowbkY1VTdtSUJITnpKMkxldnJFeTA5NkNwZDRNbGliWjBtS3hKQnlLUndSaUxNd1BETnhGY21QMzFSUVlVUUF5cUthMTUya2EzaWVMVWh6Tlp4NTBjeThSZTFOd29VQmhYbnhCWVQxUG9tUFI2N2NaNXZyMU1sem1CRE95bWIzYkVKbjFXLUQ2OFIzblZ4cmduTllOcWlYVVJSSWo?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T19:19:59+00:00",
-   "summary": "Could France's Presidential election determine the future of the War in Ukraine? Sky News",
-   "body": "Could France's Presidential election determine the future of the War in Ukraine? Sky News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Chinese Professor Stirs up a Storm With South China Sea Proposal - The Diplomat – Asia-Pacific Current Affairs Magazine",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzc0eXlDNU9WSEFucjdLT3NNYjhiTE5vUHQ3a08ydWZtcXcwdHpnNE1FR3NXcHpMVTFoQjhnVFVra1pTRVhqR0d1QzdBTzNaRFZ2R3JVaVo0NFhKbWJTVHdFZ2l3aUlKVVdVNWU5X3g4ZmJRZlQtT3Bia2RMUnYwRUlEUVdnaElqY09sQk56RWE5MUJpeEw0WmpSVEV6QQ?oc=5",
    "source": "Google News · China Taiwan",
-   "published": "2026-12-07T19:18:45+00:00",
+   "published": "2026-12-07T19:19:12+00:00",
    "summary": "Chinese Professor Stirs up a Storm With South China Sea Proposal The Diplomat – Asia-Pacific Current Affairs Magazine",
    "body": "Chinese Professor Stirs up a Storm With South China Sea Proposal The Diplomat – Asia-Pacific Current Affairs Magazine",
    "category": "Asia-Pacific",
@@ -236,21 +632,6 @@
     "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-   "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
-   "source": "The Guardian",
-   "published": "2026-12-07T19:18:09+00:00",
-   "summary": "Administration seeks to use TikTok settlement money to advance Trump’s 250ft triumphal arch construction project The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washingt",
-   "body": "Administration seeks to use TikTok settlement money to advance Trump’s 250ft triumphal arch construction project The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out the settlement earlier this year to resolve allegations it had violated children’s privacy and illegally collected their information. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=3ce227d0a652dd466d38a99aac0e3c19",
    "lang": "en"
   },
   {
@@ -271,6 +652,22 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks - Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUVlLXJ2ZXNwRUpRT0RIMGsxc29lWWF1ZTktc19iTEFaakFib2tBcm9sdUM0Q2REcEVWTHFrSk5IX3RrSnY2LTVvQTVfdUxoVTZRUmlYZDVRVVVmVkNDTG55akh2YjZ5V3BUYUh5UUVNNGdLRnNpZzVmLTFtZS1qNg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T19:15:40+00:00",
+   "summary": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks Yahoo News UK",
+   "body": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks Yahoo News UK",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Dozens reported killed in second day of clashes in Somalia",
    "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
    "source": "Al Jazeera",
@@ -284,18 +681,15 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVdlX2xKV2pNNFE4OWF5elpoRTZsYkh2ZWcyRGExX3dEaFgtaHJLMUxEV3F1aEh1dzBqMldFZmswbzlxemlmeXY5VDJ0LWJ3Y2k5T3lDalN3cXBtc0xHWU9ld0VMNWhlTWdqQnN2aGh1ejlNUDdVVU5xc1VEbU5HaUNYOGR4TFRfUlJMeno2Tk94bDJhNnNMdEpLWWhNUjdjTlJqcnVEeVlUV2RnTzZUQy03WQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T19:12:34+00:00",
-   "summary": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’ The Independent",
-   "body": "Ukraine war live: Zelensky says Moscow ‘weakest it’s been in years’ The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
+   "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T19:13:00+00:00",
+   "summary": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates MarketWatch Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates CNBC Wall Street drops as AI growth worries mou",
+   "body": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates MarketWatch Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates CNBC Wall Street drops as AI growth worries mount, Tesla tumbles Honolulu Star-Advertiser Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap Bloomberg Volatility is edging higher as some Big Tech stocks gain despite broader equities retreat MarketWatch",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -310,6 +704,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796670384.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Cindy Crawford shares gut-wrenching statement about 27-year-old son Presley’s death: ‘I feel shattered’ - Page Six",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2xza2RQVmZNLUtuaFN2TUlGdGtTZ2VkbDFmSW1oMEJYbUhfeVlzYTRCN183cWNwWm9xNWotTU4yc1M3bkpxaFJWbXlVQWJfcjdiR3FDa0FjMTZPNkswR1NNLW1YNUN6MFhUdDNkdjRQcXRLVVJnS1lXbk0zdTNGSmtXNEZLcEhsUWwzZDBIWlptb2MtSGJHMG9JZ3Z4VDktZ1RXYlZMS2FyQlFUU05acUljRmRtek5lX2JlT0syVQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T19:05:00+00:00",
+   "summary": "Cindy Crawford shares gut-wrenching statement about 27-year-old son Presley’s death: ‘I feel shattered’ Page Six Cindy Crawford Shares Her ‘Brutal’ Grief 2 Months After Son Presley’s Death, Pleads Not to Be Asked ‘How I’m Doing’ People.com Grieving Her Son, Cindy Crawford Shares ",
+   "body": "Cindy Crawford shares gut-wrenching statement about 27-year-old son Presley’s death: ‘I feel shattered’ Page Six Cindy Crawford Shares Her ‘Brutal’ Grief 2 Months After Son Presley’s Death, Pleads Not to Be Asked ‘How I’m Doing’ People.com Grieving Her Son, Cindy Crawford Shares What Not to Ask Her — And What to Do Instead TODAY.com Cindy Crawford “Shattered” Over Death of Son Presley Gerber, Reveals She’ll “Never Be the Same” The Hollywood Reporter Cindy Crawford Reveals New Dark Reality After Son’s Death at 27 The Daily Beast",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -359,18 +766,19 @@
    "lang": "en"
   },
   {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
+   "title": "What we know about New York subway killing of chef Jacky Liang",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiUkZiU3BYZjRoRVM4TFlQTVVHN3J6Z1p2ZWxVRDlNakRhUkVabzBOVzdIMktBNTBmVEVvSTdDWUJ5S0hfMmR2dzVjNWtPZXBKUENxMkYxUDE1VGc?oc=5",
+   "source": "Google News",
    "published": "2026-12-07T19:03:43+00:00",
-   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-   "body": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "summary": "What we know about New York subway killing of chef Jacky Liang BBC Charges against 17-year-old in subway attack of Brooklyn chef upgraded to murder NBC News Prosecutors plan murder charges against 2 boys in fatal Brooklyn subway beating Gothamist Mamdani says Trump agrees to give",
+   "body": "What we know about New York subway killing of chef Jacky Liang BBC Charges against 17-year-old in subway attack of Brooklyn chef upgraded to murder NBC News Prosecutors plan murder charges against 2 boys in fatal Brooklyn subway beating Gothamist Mamdani says Trump agrees to give visas to family of chef Jacky Jie Cai Liang who died after NYC subway attack Yahoo Subway beating death of Chinese chef sparks protests : Here & Now Anytime NPR",
    "category": "Global",
    "is_war": false,
    "countries": [
+    "United States",
     "China"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -404,46 +812,18 @@
    "lang": "en"
   },
   {
-   "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEVIT3N4LS1MMVNTSzk3Rk1mUk45Tm1LYUwxVGlXaHd5MEJRZ25LODM4ZE8wdkVkd0N1Tl9QdUIzS252VGppWmNueHFSN0lLekxDUUpNTDhjMDFtR281aVFWYk9vTG9RaW1pX0hxcHZCZzViWVktRWRUdDdIYVV5dXFZM01FOWExTHc?oc=5",
+   "title": "US soldier faces trial on charges of gambling on Maduro ouster",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0Fvb2JtalQwemN2ckdaR21NZF9sbFVnT2ppVkp1a0dvenRhanVRSHA5RkZoc2VMeG9Ec21sV2FNNGU1cV9zUjRMc2tFdHJYM2p6MU9HY19OVVRQVjF5Y3cycUtEUzhYZkRSU3RWaW5YNlhjdE1DaG05N205Y2x1RW5VUzYweEZmSEwyNEZqdmtkVG02eTE2RFkyMlpzSFAwWUV3RzRfV0NRQQ?oc=5",
    "source": "Google News",
-   "published": "2026-12-07T18:38:00+00:00",
-   "summary": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway The Guardian Jacky Liang killing: Charges upgraded to murder against two teens Brooklyn subway assault ABC7 New York Deadly New York subway beating sparks a protest from China PBS Community calls f",
-   "body": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway The Guardian Jacky Liang killing: Charges upgraded to murder against two teens Brooklyn subway assault ABC7 New York Deadly New York subway beating sparks a protest from China PBS Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN Thousands march demanding justice for chef killed in New York City subway attack ABC News - Breaking News, Latest News and Videos",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T18:36:00+00:00",
-   "summary": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates MarketWatch Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes Yahoo Finance What’s Moving Markets Today? WS",
-   "body": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates MarketWatch Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes Yahoo Finance What’s Moving Markets Today? WSJ Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10% AP News Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap Bloomberg",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
-   "source": "The Guardian",
-   "published": "2026-12-07T18:32:49+00:00",
-   "summary": "First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found at a military barracks in Oxfordshire, a day after another suspicious package was found at the same locat",
-   "body": "First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found at a military barracks in Oxfordshire, a day after another suspicious package was found at the same location, counter-terrorism police have said. Counter Terrorism Policing South East (CTPSE) said they were leading the investigation, and forensic experts were examining the packages found at Vauxhall barracks in Didcot. Continue reading...",
+   "published": "2026-12-07T18:41:30+00:00",
+   "summary": "US soldier faces trial on charges of gambling on Maduro ouster Reuters Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week CNN Trial begins for US soldier in Maduro betting scandal Al Jazeera Soldier Accused of Lucrative Betting on Maduro’s Captu",
+   "body": "US soldier faces trial on charges of gambling on Maduro ouster Reuters Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week CNN Trial begins for US soldier in Maduro betting scandal Al Jazeera Soldier Accused of Lucrative Betting on Maduro’s Capture Goes on Trial The New York Times Jury selection starts in trial of soldier who placed Polymarket bets on Maduro raid ABC News - Breaking News, Latest News and Videos",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/1443c139c4d16b4fbb0aacc579ebf2f0ec49bb9f/0_1_2907_2326/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=3ef48f17ed62c59362fb7e9636b143a6",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -494,6 +874,19 @@
    "lang": "en"
   },
   {
+   "title": "Apple releases iOS 27.3 RC for iPhone - 9to5Mac",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tWUZSdEJtdEJybFM1Zl93Z0o1ZkJpcDhhbV9za3BxWlBYeHotU2U3OFBlVGItTlRfa3VYUHExd25NZzVHb2tEMFNQVmxSb3RsY3B1X0NKMDNOQUkzVGxVbUpoUjFUQTFLY1N6RHcySkt0cTVBQU42Zw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T18:20:00+00:00",
+   "summary": "Apple releases iOS 27.3 RC for iPhone 9to5Mac Apple releases macOS 27.3 RC, here’s what’s coming 9to5Mac Apple Seeds iOS 27.3 and iPadOS 27.3 Release Candidates MacRumors iOS 27.3 Will Add Two Handy Upgrades To Your Apple Calendar App SlashGear Apple Releases watchOS 27.3, tvOS 2",
+   "body": "Apple releases iOS 27.3 RC for iPhone 9to5Mac Apple releases macOS 27.3 RC, here’s what’s coming 9to5Mac Apple Seeds iOS 27.3 and iPadOS 27.3 Release Candidates MacRumors iOS 27.3 Will Add Two Handy Upgrades To Your Apple Calendar App SlashGear Apple Releases watchOS 27.3, tvOS 27.3, and visionOS 27.3 Release Candidates [Download] iClarified",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
    "link": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
    "source": "Al Jazeera",
@@ -524,12 +917,12 @@
    "lang": "en"
   },
   {
-   "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+   "title": "Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTk5OQ3dOMWlZdGRaelRiS0pfWF94aTNEUDdiU0dSNVFHS0wyRklLLWxUc1lkMUJkSGgwWG41R0pIbEIzRXJkRFJLZHEyT1poWnk4bks1SHI4ODl4blI5M0tnRTdMQndhN0RfU2R5a0h4LWxVWlBsZmxBRUdlQVVjRC02dDNXc2xzTnZzQWJ2bGI3SXly?oc=5",
    "source": "Google News",
    "published": "2026-12-07T18:11:46+00:00",
-   "summary": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care The New York Times N.Y. Gov. Kathy Hochul proposes $3B tax increase on wealthy for child care Yahoo Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as jus",
-   "body": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care The New York Times N.Y. Gov. Kathy Hochul proposes $3B tax increase on wealthy for child care Yahoo Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification Fox News New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan Bloomberg Hochul child care plan would raise taxes on top earners ABC7 New York",
+   "summary": "Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care The New York Times New York governor wants to raise taxes on big businesses and the wealthy to pay for free child care WRAL Hochul proposes tax hikes on rich New Yorkers and corporations to fund child care P",
+   "body": "Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care The New York Times New York governor wants to raise taxes on big businesses and the wealthy to pay for free child care WRAL Hochul proposes tax hikes on rich New Yorkers and corporations to fund child care Politico Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification Fox News Hochul child care plan would raise taxes on top earners ABC7 New York",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -569,19 +962,6 @@
    "lang": "my"
   },
   {
-   "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjdNdG51RWN0a0h2SFhPSEtDekxrRU1TRFQtV1Y5U0lNa1E4THNxY0lYbjVsaGh4UnJxaDdWdmtrclRZQTdiakZyZFl5ajBueE40VGp5Skc2b3dlNmk1ZUF0TV9oTU1sNmpRZUNIbWhWS0ZtZ3BsMXNXZm1KVGhNdDhYdmpsTUdyM2NUczlJRzhxM05CeHEtLUlzM1gwT3M2dzZrSExkWlYtMkllbXc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T18:09:00+00:00",
-   "summary": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair The Guardian Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More The New York Times Cara Delevingne and Mike Colter to Present Nominees in A",
-   "body": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair The Guardian Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More The New York Times Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes Golden Globes ‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV AP News 2027 Golden Globes Nominations: Complete List of Nominees Rotten Tomatoes",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Elon Musk’s Tesla and SpaceX end merger talks",
    "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
    "source": "The Guardian",
@@ -597,18 +977,16 @@
    "lang": "en"
   },
   {
-   "title": "US supreme court weighs challenge to trans youth protection law",
-   "link": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
-   "source": "The Guardian",
-   "published": "2026-12-07T18:07:49+00:00",
-   "summary": "Supreme court hears arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court heard arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and pub",
-   "body": "Supreme court hears arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court heard arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and public policy. At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended to protect transgender kids – and also those seeking reproductive healthcare – in the state’s youth shelter system. Continue reading...",
-   "category": "USA / Americas",
+   "title": "Halle Berry's Ex Olivier Martinez Says She Made Fun of Son's Court Testimony - TMZ",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3RucEQ2Wk5wYUNDR2pKbms0eWZUeGtDYU9UMURXeVhhQndMdE15RFpVLXRxVExPWXlSM2xEUjhDMmFYOEdqaDVROVYxbWZCNWZIOXFETkVzNHFVQUcyb0wyeXBkTXZ3T0Y3U1duRm83RnpUeEZ3bGNlNXdKdjJ4bXZnVXRkbmxjQVE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T18:07:56+00:00",
+   "summary": "Halle Berry's Ex Olivier Martinez Says She Made Fun of Son's Court Testimony TMZ Olivier Martinez accuses Halle Berry of ‘pitting’ kids against each other, demands court bar actress from being with son alone Page Six Halle Berry’s Ex Claims She Mocked Son’s Court Testimony at Tha",
+   "body": "Halle Berry's Ex Olivier Martinez Says She Made Fun of Son's Court Testimony TMZ Olivier Martinez accuses Halle Berry of ‘pitting’ kids against each other, demands court bar actress from being with son alone Page Six Halle Berry’s Ex Claims She Mocked Son’s Court Testimony at Thanksgiving Dinner Baller Alert EXCLUSIVE: Halle Berry's Ex Demands More Money in Child Support Fight AOL.com Halle Berry’s ex Olivier Martinez accuses actress of mocking son Maceo’s court testimony during awkward Thanksgiving Page Six",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ea420cc87787ba3b7a965eb0343ca90e97b2bfb6/568_0_4585_3668/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=d27b7955b06e065c088498f32f859d2b",
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -642,18 +1020,30 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T17:57:50+00:00",
-   "summary": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10 Sky News",
-   "body": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No 10 Sky News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
+   "title": "Supreme Court case could let states tighten voter proof-of-citizenship laws - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjBaN2dvVUV6d2V0RzB5SU04d1p6TGlwTFFCaTJtSUlTdk9oU1dfREJVekM3QXJqN1QxbjZVek9IX1pZWEpjdHFGUS1ZWVFaTzdodDkwcDBOTHdaYWVyNVQ1YUo2cUxyZHBkeUpmUUxhNnVzbzBfZjlCaEpHNU5PTW5UMloyT0FSOS1jcG9TVFh2Rm1NSXE4SWRDNzZYRGNVUGFRbWJrTkpDRUYxSmhZYWh3WEZySFl5b0VEbEstdXpieHZDUVE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T18:00:00+00:00",
+   "summary": "Supreme Court case could let states tighten voter proof-of-citizenship laws The Washington Post Proof of citizenship case puts Thomas and Alito’s influence to the test CNN Supreme Court to hear fight over Arizona voting laws CBS News Justices to consider voting requirements in Ar",
+   "body": "Supreme Court case could let states tighten voter proof-of-citizenship laws The Washington Post Proof of citizenship case puts Thomas and Alito’s influence to the test CNN Supreme Court to hear fight over Arizona voting laws CBS News Justices to consider voting requirements in Arizona SCOTUSblog An easy voting case the Supreme Court could still get dangerously wrong Democracy Docket",
+   "category": "Global",
+   "is_war": false,
    "countries": [
-    "Ukraine",
-    "Russia"
+    "United States"
    ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Xbox now lets you sign in with a Google or Apple account - The Verge",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T17:57:56+00:00",
+   "summary": "Xbox now lets you sign in with a Google or Apple account The Verge Faster, Simpler Ways to Sign In with XBOX XBOX Wire Xbox Announces Two New Ways To Create And Sign Into Accounts Pure Xbox Xbox says Apple and Google sign-ups are rolling out—eligible adults get first dibs Digg XB",
+   "body": "Xbox now lets you sign in with a Google or Apple account The Verge Faster, Simpler Ways to Sign In with XBOX XBOX Wire Xbox Announces Two New Ways To Create And Sign Into Accounts Pure Xbox Xbox says Apple and Google sign-ups are rolling out—eligible adults get first dibs Digg XBOX announces it has cut the time needed to create a new account in half Instant Gaming News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -705,32 +1095,6 @@
    "lang": "my"
   },
   {
-   "title": "Sunday Aftermath: The Bills’ speed bump, Shedeur Sanders’ big day, and more - NBC Sports",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGxlTWNucHBOV3hfMmluOVhHMmFnYlQ2cWRDWEFXMXF5a0tKUnBpdm5QMUhOQXA5a0l2S3AzME14NU5tTFgxdUZfdEV1SnlZc0J1akpwaHl1T2NWdEt0bXNQNUlRMHdfVERuRU9mWnY4U1l6a2pVVVFfVVhHN0xJN29YUlFwUUU5cmEwejlSM1dqRlNKak1zODZ0dVZnVXJKS0Y3eEVpYlpVWVVnOW5aWGQ3OFBnZTJQT1E?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:54:33+00:00",
-   "summary": "Sunday Aftermath: The Bills’ speed bump, Shedeur Sanders’ big day, and more NBC Sports Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more ESPN Everything The Bengals Said After Week 13 Against the Browns Cincinnati Bengals Shedeur Sanders and Tommy DeVito",
-   "body": "Sunday Aftermath: The Bills’ speed bump, Shedeur Sanders’ big day, and more NBC Sports Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more ESPN Everything The Bengals Said After Week 13 Against the Browns Cincinnati Bengals Shedeur Sanders and Tommy DeVito upstaged Joe Burrow and Josh Allen, 5 division leaders lose AP News Jon Gruden Drops Eye-Opening Take on Shedeur Sanders After Browns’ Win Yahoo Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkMtUkNqOVJrQ2tCd01tS19OcXdMZmRtNUdTSTMzLWNVdy0wQnl4OUtNakhtWmc0MDI0Mm1vN0xZQWd0UGhybWlLTFJ3Ym9GQ29HZWhjdU84R25kSm4xVklLWVdXNFlBSmxZUHRtVlNBZUdoN3Zjc0Z1QmFXRlItbXBJQ1ROTFVOMFprME42WTlncUV4SXNqMjRfT29pZHlBVXl2SXhoQjJSbjB4NE41enJQOFg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:52:54+00:00",
-   "summary": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing Ars Technica Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly Kotaku Crusader Kings III director admits AI-assisted writing shipped without a second r",
-   "body": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing Ars Technica Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly Kotaku Crusader Kings III director admits AI-assisted writing shipped without a second review Superpower Daily Paradox to rewrite CK3 Silk & Silver events after AI use admission A 90s Kid CK3 Director Admits Using AI on Silk & Silver DLC Writing Everything Edinburgh",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
    "source": "Al Jazeera",
@@ -775,47 +1139,6 @@
    "lang": "en"
   },
   {
-   "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
-   "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T17:38:53+00:00",
-   "summary": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
-   "body": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5a6/live/efe7a040-f261-11f1-96a0-edd3735fea89.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Latest odds to be Michigan's next coach: You won't believe who's 100-1 - The Detroit News",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTFcyQU1xakVFcGRVUWhpOXdTd1E3UFd5cVY3ajQzNk5OaFgzVHN0M1daeUNoZWFZQUpXeWhPTC1UT3JaaDI4SktkTlREWmc4TWVTQnlVTHVINkcxa2lyV2hrd2hXcV9MWjhoUVh0RWEyOHVJR1prb083YU9oSmZYRVBKR3hNdnhQQ0M1WEpYTFYyMkVhMlcwQWZEU0ZTNlYtVDVRMS1VZm03NTNVZ01YX0tKUGFRdUg3TlJSVjdjMlFWVXZZR1dNRV9TemF1Q1VzS09BUDNGcU56RXhCS0RaOFRWZlFHY2oteWgtbktWc0xjR2hacjZJdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:37:00+00:00",
-   "summary": "Latest odds to be Michigan's next coach: You won't believe who's 100-1 The Detroit News Running Updates: What Bama247 is hearing on Kalen DeBoer's future at Alabama, potential move to Michigan 247Sports Why Jake Dickert is a great fit to be Michigan Football’s next head coach Mai",
-   "body": "Latest odds to be Michigan's next coach: You won't believe who's 100-1 The Detroit News Running Updates: What Bama247 is hearing on Kalen DeBoer's future at Alabama, potential move to Michigan 247Sports Why Jake Dickert is a great fit to be Michigan Football’s next head coach Maize n Brew Kalen DeBoer is a top candidate for Michigan coaching job. What other names are in the mix? The New York Times Joel Klatt Confidently Names 3 Candidates to Replace Kyle Whittingham at Michigan Yahoo Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Kelly Ripa and Mark Consuelos reveal son Michael secretly tied the knot with his longtime love: ‘Such a perfect couple’ - Page Six",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSXJhOVBOMGpZMnJmd2twanRwcjhuTGdyWGFmWk5CMWlrNU9fTUk5WF9JSXZnQUxJTmphQVI0Qm16LUhpRklqQ0c5OC1Fa25zVk1tVVh1M1lULXl2MURUZ1BaUFozR2x4TzVJRzNCdEs3UldaNDlJTmVEWmFib2tHY1Y0WC1GZkkwdkJIMG5DYThHSWpMc2wyaEFWYnZJdHRreEhDdk5sckpMMWpoR2xmVUp4bFduVDBIMlAwa2lJSkZRWXl2aDNCamtfUFd4dHJ0aTYw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:36:00+00:00",
-   "summary": "Kelly Ripa and Mark Consuelos reveal son Michael secretly tied the knot with his longtime love: ‘Such a perfect couple’ Page Six Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali IMDb Kelly Ripa, Mark Consuelos Reveal Son Michael Consuelos",
-   "body": "Kelly Ripa and Mark Consuelos reveal son Michael secretly tied the knot with his longtime love: ‘Such a perfect couple’ Page Six Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali IMDb Kelly Ripa, Mark Consuelos Reveal Son Michael Consuelos Got Married E! News Kelly Ripa, Mark Consuelos’ Son Joaquin, 23, Gave Best Man Speech at Brother’s Wedding People.com Kelly Ripa and Mark Consuelos announce son’s marriage on ‘Live!’ New York Daily News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
    "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
    "source": "The Guardian",
@@ -828,6 +1151,35 @@
     "France"
    ],
    "image": "https://i.guim.co.uk/img/media/629a92487e0d2b8cb12221255a34d6d04c74f6a2/631_0_6312_5050/master/6312.jpg?width=140&quality=85&auto=format&fit=max&s=dc69fd0610128ed970cf3c039164ef01",
+   "lang": "en"
+  },
+  {
+   "title": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMGlkc1ZXN1V6VXdVM20xOExOZlJiajRZWUU1OWVibjVQUWNxN0xRQTk5UjFxZ3FOa2IyQ2JsbWpfdk8yMVNLaTVQT3lEekgzclVpTWJQeExxdkhDUHFBVGp5cHhYN055ZmhmWEN0S1BHN09nNmdURU9La2pLd3NLUHJvendTNklUZ1E?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T17:30:17+00:00",
+   "summary": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe Time Magazine",
+   "body": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe Time Magazine",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "The Middle East in photos: A year of war, loss and the resilience of the human spirit - New Haven Register",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHNOZzFKQzQzM090bV9FZFhjWnpQUlNCcFJhdXhMSUdyV3Jpbm1tdVFadXcwa2hpeE1yVk44Ty10eHFpLTNyazktZ2hlUWdJenI5azlUVFJKcUxUbWhzNnF1bXZBcXQ1M0U2S1hXa1p4UDA0cFBwV292TWpWQU9qZmFWdDQyTG81anl0Z0lxY2t0NXJuSzVrX3FmNjIwQQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-07T17:27:52+00:00",
+   "summary": "The Middle East in photos: A year of war, loss and the resilience of the human spirit New Haven Register",
+   "body": "The Middle East in photos: A year of war, loss and the resilience of the human spirit New Haven Register",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -859,19 +1211,6 @@
    "lang": "en"
   },
   {
-   "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:18:00+00:00",
-   "summary": "Tesla and SpaceX call off merger talks after failing to agree to terms AP News Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail CNBC Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality Yaho",
-   "body": "Tesla and SpaceX call off merger talks after failing to agree to terms AP News Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail CNBC Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality Yahoo Finance SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth Ars Technica Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger Barron's",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Venus May Have Lost Its Habitability Far Earlier Than Scientists Thought - Gizmodo",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazViTzlSMVpiZTIxN29jSkVOQzQxLXZrQ1Izb3dnQ1RCNl9XTFdycXdMYTZ6X0djMzdFZGw2Tmdqbk8zVjg1bjhmZDY3Ty16TjA2SV9tNHZkX24tSFFfWmZPemhCcWZVQ0tLV25uM293Z1ZuZzlxQ3Z3cHNJQTZCVnBQdHVTSDUtZno4V0xEcW5CMzNCM2RSZnRia1RBSW9DUDNwNXlRcWFmMjRab1JycW8wLWp1RUpuTlpKdTE3QlBVSkVXb3c?oc=5",
    "source": "Google News",
@@ -887,16 +1226,17 @@
    "lang": "en"
   },
   {
-   "title": "House GOP leaders prepare to advance bare-bones funding bill",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaURZZ0xIc3ZNQnpYbkM0VlFlSEJYNVRWcUdSUDlZYzNHV2FrTHpDVjNsTXNXeUdRQWRmVm1FS2FzR0N0WTVLRjAyNDdlX3BEVWxWZnR4SjhYVDhkZFhON3pobEZPQjJ4bDRRU2N2N2lZMnhWYjQ5ZW10NFhYM2JJMnZPTGppV2VvZnhwZA?oc=5",
+   "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGkyanhzTFU5TzhNblExYTIzSG9leWxwVDh6ZUV6RVpkTjV0Nm83LWhXWlBDLXpBN3ltY05lYzlscFJxd1RlTEVKeHZaWTFTV2RnYmY2SDRnOV8xblFhaFNrZHdOU0Y5LWk4YS1IUTZ0ejJXWGNCUTBPZEpZSkpLUFJxWFNVdjFMNFE?oc=5",
    "source": "Google News",
-   "published": "2026-12-07T17:11:08+00:00",
-   "summary": "House GOP leaders prepare to advance bare-bones funding bill Politico Live updates: Senate returns as government shutdown deadline looms The Hill How a government shutdown could affect holiday travel Yahoo Lawmakers race to reach deal on Iran, avoid painful holiday shutdown USA T",
-   "body": "House GOP leaders prepare to advance bare-bones funding bill Politico Live updates: Senate returns as government shutdown deadline looms The Hill How a government shutdown could affect holiday travel Yahoo Lawmakers race to reach deal on Iran, avoid painful holiday shutdown USA Today This week: Funding deadline sets stage for end-of-year legislative frenzy Roll Call",
+   "published": "2026-12-07T17:15:00+00:00",
+   "summary": "Woeful Chargers fire OC Mike McDaniel amid first season with team ESPN Chargers fire offensive coordinator Mike McDaniel just 12 games into disastrous debut season Baltimore Sun Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost s",
+   "body": "Woeful Chargers fire OC Mike McDaniel amid first season with team ESPN Chargers fire offensive coordinator Mike McDaniel just 12 games into disastrous debut season Baltimore Sun Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season CBS Sports NFL rumors: Chargers radio analyst Daniel Jeremiah makes 49ers, Rams prediction for Mike McDaniel after firing Yahoo Sports Shane Day is expected to serve as Chargers’ interim offensive coordinator NBC Sports",
    "category": "Global",
    "is_war": false,
    "countries": [
-    "Iran"
+    "United States",
+    "NATO"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -933,16 +1273,17 @@
    "lang": "en"
   },
   {
-   "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T17:06:36+00:00",
-   "summary": "French billionaire Bollore slapped on entering court as corruption trial begins Reuters Billionaire Bolloré Tried for Bribery Over African Port Deal Bloomberg Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial Deadline Billionaire Le Pen backer s",
-   "body": "French billionaire Bollore slapped on entering court as corruption trial begins Reuters Billionaire Bolloré Tried for Bribery Over African Port Deal Bloomberg Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial Deadline Billionaire Le Pen backer slapped by protester on first day of corruption trial The Telegraph Man slaps billionaire Bolloré before corruption trial Le Monde.fr",
-   "category": "Global",
-   "is_war": false,
+   "title": "Bromance In Jeopardy? Kremlin Hits Back After CIA Casts Doubt On Putin's Read Of Ukraine War - HuffPost UK",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWQ1MkJ6QkJsMXpSelJSZkJUcTJvT3VJWjdxZkdxQTk4ZXZHV3l3SmhkQWRlNmVIQmM2OVdtakFIYklLT0kxcFBWNWs3aG9JckcwQUM2bHROdUo2YkZGYkI5OU1McE10a0RPak1mZTNpQmNIQk9DbzU1RDV5NFBORTYyZ1lSWnktQ1V4Y3lmNmNCQktESzMyakFVbnl3aHloRTlJ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T17:04:00+00:00",
+   "summary": "Bromance In Jeopardy? Kremlin Hits Back After CIA Casts Doubt On Putin's Read Of Ukraine War HuffPost UK",
+   "body": "Bromance In Jeopardy? Kremlin Hits Back After CIA Casts Doubt On Putin's Read Of Ukraine War HuffPost UK",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "France"
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -978,27 +1319,12 @@
    "lang": "en"
   },
   {
-   "title": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss - TODAY.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTR3bi1GLUM2Y2wyLXdLZjdWQ1FnUU5TY3Q0d3pyUWUyZTNQNElabmluamJoWTNtRGtHNjdCWEdNOGlBRUdWMUQwcXJBdjB4TUxzUnJKNkw4dUY4cm8wekphdGl2VXhDMnpJQWIwWHlYbC1NeUNCZTZqRGNJUnN6NVd1NUVoZWxpYTNGa1VFRkg5UE0yM2FVS3dXS0w?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T16:57:58+00:00",
-   "summary": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss TODAY.com Mindy Kaling opens up about weight loss scrutiny, GLP-1 treatment Yahoo Mindy Kaling weight loss medication revealed: ‘Only thing that’s really helped me’ Jang Mindy Kaling, 47, shows off results of 40",
-   "body": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss TODAY.com Mindy Kaling opens up about weight loss scrutiny, GLP-1 treatment Yahoo Mindy Kaling weight loss medication revealed: ‘Only thing that’s really helped me’ Jang Mindy Kaling, 47, shows off results of 40lb weight loss as she ignites Ozempic rumors The Mirror US - News, Sports, Celebrities and Showbiz",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "BBC holds urgent talks after public backlash over licence fee plans",
    "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
    "source": "The Guardian",
    "published": "2026-12-07T16:53:29+00:00",
-   "summary": "Some insiders believe idea of extending fee to Netflix and other streaming services is in danger of backfiring UK politics live – latest updates The BBC’s board has held urgent talks amid a growing public backlash over controversial plans for the corporation’s future funding. Wit",
-   "body": "Some insiders believe idea of extending fee to Netflix and other streaming services is in danger of backfiring UK politics live – latest updates The BBC’s board has held urgent talks amid a growing public backlash over controversial plans for the corporation’s future funding. With ministers still poised to announce their preferred funding model for the BBC, its board held a call that touched on the opposition to the idea of extending the licence fee to streaming services. Continue reading...",
+   "summary": "Some insiders believe idea of extending fee to Netflix and other streaming services is in danger of backfiring The BBC’s board has held urgent talks amid a growing public backlash over controversial plans for the corporation’s future funding. With ministers still poised to announ",
+   "body": "Some insiders believe idea of extending fee to Netflix and other streaming services is in danger of backfiring The BBC’s board has held urgent talks amid a growing public backlash over controversial plans for the corporation’s future funding. With ministers still poised to announce their preferred funding model for the BBC, its board held a call that touched on the opposition to the idea of extending the licence fee to streaming services. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1034,21 +1360,6 @@
    "lang": "my"
   },
   {
-   "title": "US soldier faces trial on charges of gambling on Maduro ouster",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0Fvb2JtalQwemN2ckdaR21NZF9sbFVnT2ppVkp1a0dvenRhanVRSHA5RkZoc2VMeG9Ec21sV2FNNGU1cV9zUjRMc2tFdHJYM2p6MU9HY19OVVRQVjF5Y3cycUtEUzhYZkRSU3RWaW5YNlhjdE1DaG05N205Y2x1RW5VUzYweEZmSEwyNEZqdmtkVG02eTE2RFkyMlpzSFAwWUV3RzRfV0NRQQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T16:48:55+00:00",
-   "summary": "US soldier faces trial on charges of gambling on Maduro ouster Reuters Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week CNN Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says The New York Times Jury selection starts in",
-   "body": "US soldier faces trial on charges of gambling on Maduro ouster Reuters Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week CNN Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says The New York Times Jury selection starts in trial of soldier who placed Polymarket bets on Maduro raid ABC News - Breaking News, Latest News and Videos Maduro Raid Soldier's Trial Is First of Its Kind Newser",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Body of missing man, 35, found in Punggol Waterway canal",
    "link": "https://www.channelnewsasia.com/singapore/punggol-waterway-canal-man-swimming-missing-dead-6613421",
    "source": "CNA World",
@@ -1062,22 +1373,6 @@
    "lang": "en"
   },
   {
-   "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit - PBS",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWRjUnNBMmJEY1M5M285eXY3Mkx5bVE0TkhmeUZTbmJXWkFYNFhldlhBN1U2YV90Mm81bXRsd1h5a3V0SGJrOGt3endqWUxLM2VoUE53N1JadmdreDZERXBFYUlXWGRKcUlNRXFrMFZJTzYwT2dNd18zbWZhWTZ1eERtZmE0VEpieFNwV2FPY3FCd2VtOW1mRmJPVWM4R2w4MV9WMFNDQnlFcnNxUjZzc2lSWk51RTVTdWRINDVmUWdyNmRC0gHKAUFVX3lxTFBmak5teXFnUXJ0b3pqN1dNMjQwLUN4MTlMN25IbGJxYkQ5NjRScWVUT3BZcl9LWTU0Z3FkUXNYRVFLWEhEb1NfMlgxNUZxUG5Kc3lpTy13WWpNM2llYXJhLTdadzM4Q0FqMVhPUzQyaUY4a2YyZ2swMF82LTR1Rkp3LVkwN25YVHZkMHMyU3hyWFRxbk1qNlR5a1pSUThtcU5rbi1MQUltb3prUG9WS0xtV1ZPOHMycXRNcHBWRFEwcWRkTHdmaUl0ZlE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T16:39:35+00:00",
-   "summary": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit PBS",
-   "body": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit PBS",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Israel’s leadership shift and regional fronts - TV7 Israel News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSlZVVGRjRXh1eFFzYVk3SURHTC04WHdCdldzNzZTZnlVRkpXMlhZR2h2SmZIbDdvZ2QtU0xaTDNzOG9mX0UtWlRrQmNJdzZKOTEwVFFlcEhpOGRJYzgtUjRsVktvLWlIQmlxN000WmNEemRpOFd3?oc=5",
    "source": "Google News · Middle East",
@@ -1088,6 +1383,21 @@
    "is_war": false,
    "countries": [
     "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump still putting his name to Kennedy Center despite court order",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnNKRGp2a2ljRlg5dno1cVNObVNaRUZQcGNrYm5BT1kxMS1hR3Zqam50Mm9Qc3VWZmhhVkF3VXB6eFAxN3F1WmdXcXN5NEpFR1JDbDE3bFpobjFqRmJxaTRBaHoxaHk3RlZrb3k4TU9xN09xYXpBQlhTUFlyUUlXalVZbHo0emFTYlBERkVjblFKUHlBYndGYXdGRFJIWHlSbEpSQ082UHowcFRKcFZVYndIdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T16:32:00+00:00",
+   "summary": "Trump still putting his name to Kennedy Center despite court order The Independent Trump Posts Renderings of a Transformed Kennedy Center to Truth Social The New York Times Trump will attend Kennedy Center Honors, White House confirms The Washington Post Trump posts images that a",
+   "body": "Trump still putting his name to Kennedy Center despite court order The Independent Trump Posts Renderings of a Transformed Kennedy Center to Truth Social The New York Times Trump will attend Kennedy Center Honors, White House confirms The Washington Post Trump posts images that appear to show Kennedy Center post-renovation NBC4 Washington First off-site Kennedy Center Honors held amid building renovations FOX 5 DC",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1123,19 +1433,6 @@
    "lang": "en"
   },
   {
-   "title": "Hochul proposes raising taxes on New York’s wealthy and businesses to fund universal childcare",
-   "link": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
-   "source": "The Guardian",
-   "published": "2026-12-07T16:29:38+00:00",
-   "summary": "New York governor proposes $3bn in tax increases and unveils plan in New York Post op-ed The New York governor, Kathy Hochul, has proposed $3bn worth of tax increases for corporations and wealthy residents to pay for an expansion of universal childcare. The newly re-elected gover",
-   "body": "New York governor proposes $3bn in tax increases and unveils plan in New York Post op-ed The New York governor, Kathy Hochul, has proposed $3bn worth of tax increases for corporations and wealthy residents to pay for an expansion of universal childcare. The newly re-elected governor unveiled what she billed as “two targeted tax increases” in an opinion piece in the New York Post as part of her upcoming state budget. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/94d4718f57d4f74d4be134fbf41807415804a874/307_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=d41b7921b3ef105012815b2edd1ff72d",
-   "lang": "en"
-  },
-  {
    "title": "Government declares Nigeria Ebola-free after 42 days without infection",
    "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1149,6 +1446,21 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDZ2a1o1LXgtalJfM1dGUDIxTFBBeGhKUE1JNzRVZmRrQk5lb2JLMTZsU25kS2F4TFVhM1dqZDZHU0tQQzVmUEg1SHV3R1FEWHZkTzVtWUIwUmJHVTNfaDhVeEJPUGZxOGE3UVdfTlZ6ZUExakhKS0ZERGFCeGlxRlZUUU05YjA2cjZMbTBjcGcxWTROZ3JwNl9rOVdaZEdGREgwT2ZqN3I2Vkk?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T16:21:20+00:00",
+   "summary": "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war The Kyiv Independent",
+   "body": "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "CNA Explains: What is biomass and why can it pose an explosion risk?",
    "link": "https://www.channelnewsasia.com/singapore/cna-explains-biomass-explosion-risk-6611166",
    "source": "CNA World",
@@ -1159,6 +1471,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--yWRTJ_1g--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/biomass_boom_environmental_justice_70422.jpg?itok=IdYpdVBz",
+   "lang": "en"
+  },
+  {
+   "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T16:19:06+00:00",
+   "summary": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects NBC News Trump officials dismiss criticism of TikTok settlement paying for pet projects Yahoo Vance defends use of TikTok settlement funds for arch The Hill Trump’s DOJ Has Been Cagey About",
+   "body": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects NBC News Trump officials dismiss criticism of TikTok settlement paying for pet projects Yahoo Vance defends use of TikTok settlement funds for arch The Hill Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months WIRED White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington Baltimore Sun",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1269,19 +1596,6 @@
    "lang": "en"
   },
   {
-   "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘‘No ICE, no genocide’",
-   "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
-   "source": "The Guardian",
-   "published": "2026-12-07T15:57:22+00:00",
-   "summary": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled out A Brooklyn non-profit venue is facing backlash after hosting a holiday party for the data company Palantir . The live music and art exhibition space Pioneer Works has seen ",
-   "body": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled out A Brooklyn non-profit venue is facing backlash after hosting a holiday party for the data company Palantir . The live music and art exhibition space Pioneer Works has seen events cancelled including an upcoming books fair, two art exhibitions and live musical performances as a result of artists boycotting the venue. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/3c9e1476964151cfe6bd90923fc75a70812e293f/189_0_1855_1484/master/1855.jpg?width=140&quality=85&auto=format&fit=max&s=bbe6569a202ec6b5e52b29ea8e9a6959",
-   "lang": "en"
-  },
-  {
    "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
    "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1294,6 +1608,21 @@
     "Pakistan"
    ],
    "image": "https://static.dw.com/image/62562102_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features - 404 Media",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbG41TWwxWHZUQk5YTjR3ajFDUHVKMV9PaDJTUWlRUXZ6X3ZJdVloSVd3bTJJYzl2RmlYRFhzeVdVWTNhQmk3VnJoVlNZVy1RbWViWmZrYjZnM25oWkkwbTB4MDJCSGVCMlp6dXhlWmR2OUtTcEE3NXhTVFlYNEVwYXc1X2h2UG1jMDJjTmtEcE9lbTlyYUtJdjM4VjRHY0RDd3VqTGZhSmt0UFU?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T15:51:45+00:00",
+   "summary": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features 404 Media Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea? The New York Times State Attorneys General Launch Probe Into Apple Watch’s Always-Listening AI Features Yahoo A",
+   "body": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features 404 Media Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea? The New York Times State Attorneys General Launch Probe Into Apple Watch’s Always-Listening AI Features Yahoo Apple Watch owners face a legal gray area when using Audio Intelligence AppleInsider Does Apple have a privacy problem? Tech Brew",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1327,8 +1656,8 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcF9ZSkpIcWt3T011cU9EeGtpTWo5cTI5dUIzU3JEdzhJREZMWGxCTkNNWXlXYW1mMDBRelZETUgxcGFTazFPWUE4NTEtbmdlcGp6U20zWnlsa3ZFb2J4d2FlZzRmY3lIaEZjSWxvbkhoTlRVcGdsdlFqTXgwaXdaZUpB0gGHAUFVX3lxTFBySXhGclB3SUlTZGx6dUFWbmNGSEVJRG9RdWczM2s2YlhkTEhJYWVPdk1haEs5aGNQaC1fVHZGN2h2VmZSLTY1TTVDVUUzcGNtSmh4R1Fvam1OZEZIWkY5UTN0YmtQNDIxdkFkdW5SaF9UbGJ1Q0ZuX25qN3dESno1Q3V1ekhwbw?oc=5",
    "source": "Google News",
    "published": "2026-12-07T15:47:04+00:00",
-   "summary": "Uncle Nearest whiskey founders charged in $250M fraud CNBC Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested The New York Times It was once the hottest brand in whiskey. Now its founder is facing charges USA Today Uncle Nearest whiskey founder Fawn Weaver held i",
-   "body": "Uncle Nearest whiskey founders charged in $250M fraud CNBC Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested The New York Times It was once the hottest brand in whiskey. Now its founder is facing charges USA Today Uncle Nearest whiskey founder Fawn Weaver held in Irving jail Dallas News Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case Forbes",
+   "summary": "Uncle Nearest whiskey founders charged in $250M fraud CNBC Founders of Tennessee whiskey brand charged in $250m fraud scheme The Guardian It was once the hottest brand in whiskey. Now its founder is facing charges USA Today Founder of Troubled Whiskey Company Is Charged With Frau",
+   "body": "Uncle Nearest whiskey founders charged in $250M fraud CNBC Founders of Tennessee whiskey brand charged in $250m fraud scheme The Guardian It was once the hottest brand in whiskey. Now its founder is facing charges USA Today Founder of Troubled Whiskey Company Is Charged With Fraud The New York Times Uncle Nearest Whiskey’s Founders Have Been Arrested and Indicted on Fraud Charges Yahoo",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1368,18 +1697,15 @@
    "lang": "en"
   },
   {
-   "title": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0gxbmtmTkVvckIwRDhFVGhJNDJWLVNtUXI2WHpkVkZlQk43b3d4RzQwV0JvcU9RSldXNXRsY09nLXY4MHdBUzFuYTZxTzVnUEw1cmwzTU9jZ0ZrenBrenhMbi12WV9hU00td1RSSHllT3E1SkllUlJSYTFJaUNoWGdhVkVyZ9IBiwFBVV95cUxPWVJrSnJDZ212T0haMFQwUGIxejd3eFAtVjZsTGVQMEtLbnI3VUQyNDdyNlQtbEJkcS1VY1ZfendNVWxtVEU2TVBDZWxIVzNNNFJsZHM4NHZHT2ZPZDRWODNKRFdmQWphaEM3ZnNnTFRXUzJGU3BJQlEwN1NlSmVEMmpteW04UGZ1NWVF?oc=5",
+   "title": "Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali - IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0cjZ2SEVYU3AzSi04Nm8wSWZrR0I0dUROaFJkWjdONUMxMjdYWklNOUtDQ1hsZWd4c2cyUTJxWWdDZ1BRYjZFcDlHR0Y3V0dhNW9temtwek1fUExkNmstMkNmei0zZw?oc=5",
    "source": "Google News",
-   "published": "2026-12-07T15:42:00+00:00",
-   "summary": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed The Hill ‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz The New York Times Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ US military says friendly fire likely d",
-   "body": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed The Hill ‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz The New York Times Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat WSJ US military says friendly fire likely downed fighter jet near Strait of Hormuz CNN US pilot ejects after apparent ‘friendly fire’ incident. But the Pentagon won’t be calling it that. Politico",
-   "category": "USA / Americas",
+   "published": "2026-12-07T15:39:32+00:00",
+   "summary": "Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali IMDb Kelly Ripa, Mark Consuelos Reveal Their Son Michael Consuelos Got Married E! News Kelly Ripa, Mark Consuelos’ Son Joaquin, 23, Gave Best Man Speech at Brother’s Wedding People.com Kell",
+   "body": "Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali IMDb Kelly Ripa, Mark Consuelos Reveal Their Son Michael Consuelos Got Married E! News Kelly Ripa, Mark Consuelos’ Son Joaquin, 23, Gave Best Man Speech at Brother’s Wedding People.com Kelly Ripa and Mark Consuelos announce son’s marriage on ‘Live!’ New York Daily News Kelly Ripa and Mark Consuelos reveal son Michael secretly tied the knot with his longtime love: ‘Such a perfect couple’ Page Six",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1388,8 +1714,8 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VXRnZtUlpXUTVpNEphb1kxdFV4dnRJQmhXeG85eHVsY1l6M2kxa1MxTUhBOGkxNi1ES0UxblNXY1VXamppLU1qVElidkZIelBVQWNXend4LVRKbmt5QjRoVnozcFFiaVVsUHk2YWtNMTFpandDVGc3SngtSnNhQ2l6cUZ6R1Y0OXdBUQ?oc=5",
    "source": "Google News",
    "published": "2026-12-07T15:38:13+00:00",
-   "summary": "As Germany's far-right AfD prepares to govern its first state, resistance is growing NPR German parties hunt for consensus candidate to block AfD's Siegmund becoming state leader Reuters Far-right AfD on verge of governing first German state as vote for premier looms The Guardian",
-   "body": "As Germany's far-right AfD prepares to govern its first state, resistance is growing NPR German parties hunt for consensus candidate to block AfD's Siegmund becoming state leader Reuters Far-right AfD on verge of governing first German state as vote for premier looms The Guardian Three votes could give Germany its first far-right state premier Haaretz Inside the German far right’s plan to take real power and humiliate Merz POLITICO.eu",
+   "summary": "As Germany's far-right AfD prepares to govern its first state, resistance is growing NPR German parties hunt for consensus candidate to block AfD's Siegmund becoming state leader Reuters German States Bracing for Far-Right Control Change Voting Rules Bloomberg.com Far-right AfD o",
+   "body": "As Germany's far-right AfD prepares to govern its first state, resistance is growing NPR German parties hunt for consensus candidate to block AfD's Siegmund becoming state leader Reuters German States Bracing for Far-Right Control Change Voting Rules Bloomberg.com Far-right AfD on verge of governing first German state as vote for premier looms The Guardian Inside the German far right’s plan to take real power and humiliate Merz POLITICO.eu",
    "category": "Europe / NATO",
    "is_war": false,
    "countries": [
@@ -1397,6 +1723,19 @@
     "Germany"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+   "source": "The Guardian",
+   "published": "2026-12-07T15:38:03+00:00",
+   "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a w",
+   "body": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car reportedly drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed down an embankment. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/24da6c85f4306b2087b0d2a142c8a008d99f51e9/263_4_1192_954/master/1192.jpg?width=140&quality=85&auto=format&fit=max&s=b3cb8e2ef227676738acfb1f5a9c9bb9",
    "lang": "en"
   },
   {
@@ -1408,22 +1747,6 @@
    "body": "Why Can't Ukraine Just Stop Fighting? Because Russia Won't UNITED24 Media",
    "category": "Ukraine / Russia",
    "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine-Russia war latest: Zelensky says Moscow ‘weakest it’s been in years’ as he begins Burnham talks - Yahoo News UK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUVlLXJ2ZXNwRUpRT0RIMGsxc29lWWF1ZTktc19iTEFaakFib2tBcm9sdUM0Q2REcEVWTHFrSk5IX3RrSnY2LTVvQTVfdUxoVTZRUmlYZDVRVVVmVkNDTG55akh2YjZ5V3BUYUh5UUVNNGdLRnNpZzVmLTFtZS1qNg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T15:33:12+00:00",
-   "summary": "Ukraine-Russia war latest: Zelensky says Moscow ‘weakest it’s been in years’ as he begins Burnham talks Yahoo News UK",
-   "body": "Ukraine-Russia war latest: Zelensky says Moscow ‘weakest it’s been in years’ as he begins Burnham talks Yahoo News UK",
-   "category": "Ukraine / Russia",
-   "is_war": true,
    "countries": [
     "Ukraine",
     "Russia"
@@ -1564,256 +1887,6 @@
    "lang": "en"
   },
   {
-   "title": "French billionaire Bollore slapped as he arrives at court for trial",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T14:50:04+00:00",
-   "summary": "French billionaire Vincent Bollore was slapped as he arrived at court in Paris to face corruption charges.",
-   "body": "French billionaire Vincent Bollore was slapped as he arrived at court in Paris to face corruption charges.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796654972.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "The Hottest Destination Wedding of 2027: Stonehenge",
-   "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-   "source": "NYT World",
-   "published": "2026-12-07T14:40:07+00:00",
-   "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
-   "body": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07uk-stonehenge-weddings-01-ltmk/07uk-stonehenge-weddings-01-ltmk-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "A love letter to arcades: How I helped make Arcade Dreams - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNuWm9iUVpIaFplT21qQWl2dXJvVUVnUE1fLVhqUnEtX25PcFo1MTQyY3M5djJGWk8tXzh2bU9tZWYzeUc3bXhxdWt6dUlJVFlNUERjQXdZc0IzeDBCa21zRUtaY2J6SXlDX04xVFlnYzBkMlZJbGx0dlFiaTFLclRKLWVHY05Zc3VwQ1JRQXhaUDBsbk82SklNTmM2bllvYnc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T14:37:31+00:00",
-   "summary": "A love letter to arcades: How I helped make Arcade Dreams Ars Technica",
-   "body": "A love letter to arcades: How I helped make Arcade Dreams Ars Technica",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "New York Times Co. to Buy Letterboxd for $330 Million",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z4R0ZMMHd3ZWdCZ25sdFZYMVVPU2lRQm9pT3kzOWZiNU5lbnZLbUZsZkZYblFyLXc4ZDIxWEtHUUdBdDFHVnBLN0JqRi1fc29RTThuS3ZzZjNkMkpvQ0tFNkI3d0xKNnlMWkpyd1pCZERILWhBUTJ1cHRsOVJvRUN4Y1ZqcFdLY2VBV28tdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T14:26:44+00:00",
-   "summary": "New York Times Co. to Buy Letterboxd for $330 Million The New York Times Letterboxd's founders started it as a side project. Now the New York Times is paying $330 million Fortune NYT to acquire film social platform Letterboxd for $330M Axios Letterboxd has transformed how people ",
-   "body": "New York Times Co. to Buy Letterboxd for $330 Million The New York Times Letterboxd's founders started it as a side project. Now the New York Times is paying $330 million Fortune NYT to acquire film social platform Letterboxd for $330M Axios Letterboxd has transformed how people watch movies The Economist New York Times Clinches Deal to Acquire Letterboxd For $330 Million Deadline",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T14:24:12+00:00",
-   "summary": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.",
-   "body": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796653402.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T14:23:52+00:00",
-   "summary": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law.",
-   "body": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796653420.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Devastation from a strong tornado that tore through a small city in Arkansas, in photos - AP News",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVRPN3A1ZGdtVU83WWFUeGp1RVpsYURpaDlPYnhiRmJZUTh1djJJWFVYaEJfRDZMbTc1ZEp0c3RtOS1ydGYyeGd6OWE3ZDI0LVl1Y2J4dlVqRVJhb0F5czVoVEk3Mi1oVXlrUV9NNGh3TktndXh0QXhXd0oxN1ZuUkp4cmx3QzNsaXdENDVPc3hDVUpzRFZ6X1lVR2ItcDlfVU9FMDRvX2lZd0VJMkRWOHRHUjdnQ1oxVHItaXlwX19mZGVrVzlOQnBRVTZOcjBGY1VV?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T14:23:00+00:00",
-   "summary": "Devastation from a strong tornado that tore through a small city in Arkansas, in photos AP News Tornado in Siloam Springs causes 'significant' damage | Live updates 5newsonline.com Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
-   "body": "Devastation from a strong tornado that tore through a small city in Arkansas, in photos AP News Tornado in Siloam Springs causes 'significant' damage | Live updates 5newsonline.com Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency CNN Days of severe weather leave destruction across the south Spectrum News Tracking the path of the Siloam Springs EF3 tornado khbs",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T14:21:37+00:00",
-   "summary": "At the Doha Forum, Qatar Red Crescent Society says they've overcome challenges to get medical aid to people in Sudan.",
-   "body": "At the Doha Forum, Qatar Red Crescent Society says they've overcome challenges to get medical aid to people in Sudan.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796653242.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T14:21:02+00:00",
-   "summary": "World facing ‘full-scale assault’ on humanitarian law warns UN chief Al Jazeera Israel skips Jordan's conference on humanity in war as Gaza takes center stage The Jerusalem Post More Than 100 States Sign Declaration to Uphold Rules of War Amid Rising Global Violations U.S. News &",
-   "body": "World facing ‘full-scale assault’ on humanitarian law warns UN chief Al Jazeera Israel skips Jordan's conference on humanity in war as Gaza takes center stage The Jerusalem Post More Than 100 States Sign Declaration to Uphold Rules of War Amid Rising Global Violations U.S. News & World Report Egypt urges global cooperation to safeguard maritime trade during armed conflicts Egypt Today Belgian king calls for accountability for war crimes in Gaza, Lebanon Middle East Monitor",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-   "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T14:13:15+00:00",
-   "summary": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
-   "body": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13d48cc152-1796461708.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine Reclaimed 17 Villages in Donetsk. What Lies Beneath Them Could Be Just as Important - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbS00QV81akZ4clc0Z1phYUtId29wT0FKR2NqNWJxanFmbGZINUQ1UjQ4Q3lZV1JuejBQSjJicWpRX2gwaW5aZkxNY1hMUklJX0dqMXV1YWFaSHJSSENFNHdjZHk3WlEyY3AyZmZKLVpwV2FKbE5GVDlTR1g0Uk03dVRDVHdYV0xTdUJiTXljQ2dkWjVvZFBBeTZQM2ZIUVFQTmE1cnJCbmFvbFpqYnFxWHRWRWNHNkNmaGpVRElvVnA1S0VUQ2FLbmwtcVdtZzEzLUNF?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T14:08:20+00:00",
-   "summary": "Ukraine Reclaimed 17 Villages in Donetsk. What Lies Beneath Them Could Be Just as Important UNITED24 Media",
-   "body": "Ukraine Reclaimed 17 Villages in Donetsk. What Lies Beneath Them Could Be Just as Important UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-   "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-   "source": "NYT World",
-   "published": "2026-12-07T14:01:59+00:00",
-   "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
-   "body": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
-   "source": "The Guardian",
-   "published": "2026-12-07T14:00:27+00:00",
-   "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “",
-   "body": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test” for whether the Albanese government plans to use a revamped national environment law to protect nature. The environment minister, Murray Watt, is expected to make a decision on whether to approve the Browse gas proposal near Scott Reef, about 300km off the Kimberley coast, next year. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/1a86bc8117c2bf6e29fcfddb0da5c9cd9d467ac4/7_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=c226f885b8a8507c6df714983500cbdc",
-   "lang": "en"
-  },
-  {
-   "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-   "source": "The Guardian",
-   "published": "2026-12-07T14:00:27+00:00",
-   "summary": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in West",
-   "body": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show. The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied natural gas (LNG) development off the Pilbara coast had also been releasing large methane plumes to ease pressure building in its struggling carbon capture and storage (CCS) system. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/faa5166a612505751e3a7e17e9e3171134d7b3e3/0_0_3478_2782/master/3478.jpg?width=140&quality=85&auto=format&fit=max&s=9e08a56d0179dfbc7eeb7a5c26b0b9b9",
-   "lang": "en"
-  },
-  {
-   "title": "Far-right AfD takes aim at Germany's Holocaust remembrance culture",
-   "link": "https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-07T13:58:00+00:00",
-   "summary": "Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups say the past is being questioned.",
-   "body": "Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups say the past is being questioned.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/76974085_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Russia Will Lose the War, Ukraine’s Top General Says. Here Are the Numbers - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHkya1ZzamtoSTl5Wnp4UkE1YjhNbmx6VVBJRzA0UFVxMTBBUkcyWkQyY0lEcHhzaE1KNENEc055ajZMSXB4blhUbXVXNEhaRjdZYXJNaWt3M1ZkVm9fSm9YcnpiTllMTW1KY3VrdXVvRTFCUkxvS1VIVEhRcTNiVWRiaDZDQWRzM2JUbzYyS2ZYZjJpR1hWSy1GNHIydjM3S2hNSVhFSHJPLVFKYldCTXZqaWozb19lUnc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T13:52:10+00:00",
-   "summary": "Russia Will Lose the War, Ukraine’s Top General Says. Here Are the Numbers UNITED24 Media",
-   "body": "Russia Will Lose the War, Ukraine’s Top General Says. Here Are the Numbers UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Digging Below the Death Zone: The Underground War in Ukraine - Modern War Institute -",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHdoX0pKSjJXam5GcFlFcG1jYmtHbFdXdGNZY01JbGxZMVVVX09DZUZDWkszcmV1X1ZEVFVvaXpjTXJTVG9YMHI5QzVEaERhOHc4RFhLSzFscHpDeVczMGxraVBfUWpnZ01vVWRqdnk4NnV3dTdSNDBMMllhSGtvR2JlUmt6eV9YejRDVGk1cw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T13:46:09+00:00",
-   "summary": "Digging Below the Death Zone: The Underground War in Ukraine Modern War Institute -",
-   "body": "Digging Below the Death Zone: The Underground War in Ukraine Modern War Institute -",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "မြန်မာက တယ်လီဂရမ် အမှောင်ကမ္ဘာသို့မဟုတ် လိင်ရုပ်သံတွေနဲ့ငွေရှာခြင်း",
    "link": "https://www.bbc.com/burmese/articles/cmq8le9z8k9do?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
@@ -1827,63 +1900,6 @@
    ],
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c83/live/d73df7a0-f23f-11f1-a094-5fdc692f3e33.jpg",
    "lang": "my"
-  },
-  {
-   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-   "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T13:43:25+00:00",
-   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-   "body": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWlZRUpCZVNqaDNpVVRMbmljc2c3NnJtQ1JZUFllTGIwZXRXU3JpaTVTc2hHNkhQWUpFXzlSWU50TnJ1d3AtQlllSm5HS0I2UFlzYjNOcUJfcU1oWFcybVNwbUtBMmk2cmpIM1lnOTQ1SUw5cDdTbGdTYVBvTjZ0YndxMjBDUnNjUjhlbmRkUmhzamdkZ2hRRjRuYTZfM202dHk2bE9QU1hBWUxrZmJHQXMtYnDSAboBQVVfeXFMT3FMemEzai01RFFhQ0Y5WE5MU1EyaHhobHREZFRWNV93QU1MV1pkeDdWZ0JwczNseVptY3BkNEZ4S0lTTHdQb2pJWFg4N2xfTTRKWW5ESXhOaG1OV052M1ZINFpfZ3lzNVFOU2them9JTllXNk5UZVF2bHVueHNieEhWVTR0TjY1SGx0bWJBUXZDbzNpNWNJRnJfZi04YWZEczE1RXBLbUgyWWpEMXhPUW0zQ2cxTk1XQ01R?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T13:40:51+00:00",
-   "summary": "Who is Israel’s Gadi Eisenkot, and who might be in his government? Al Jazeera 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader The New York Times Palestinians in Gaza wary of new Israeli government CBC Israeli Opposition Leader Gambles on a High-Stakes Vote to Ou",
-   "body": "Who is Israel’s Gadi Eisenkot, and who might be in his government? Al Jazeera 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader The New York Times Palestinians in Gaza wary of new Israeli government CBC Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu WSJ Fragile coalition will make or break Eisenkot’s bid to replace Israel’s Netanyahu NBC News",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Payments firm iChange says card services still down after Dec 4 cybersecurity incident",
-   "link": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166",
-   "source": "CNA World",
-   "published": "2026-12-07T13:32:00+08:00",
-   "summary": "The firm, offering services such as allowing users to compare multiple currencies, said access to the iChange app and wallet had been restored, along with remittance services.",
-   "body": "The firm, offering services such as allowing users to compare multiple currencies, said access to the iChange app and wallet had been restored, along with remittance services.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--TlocWi_k--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2024-06-27t213805z_2_lynxmpek5q0by_rtroptp_3_cdk-global-cyberattack-group-1-automotive.jpg?itok=5U6I4ot2",
-   "lang": "en"
-  },
-  {
-   "title": "Europe drives global arms sales to a record high",
-   "link": "https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-07T13:21:00+00:00",
-   "summary": "Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.",
-   "body": "Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static.dw.com/image/75314141_6.jpg",
-   "lang": "en"
   },
   {
    "title": "ဗိုလ်မှူးချုပ်ကျော်ဟန်ကို ပြန်လွှတ်ဖို့ ထိုင်းလူ့အခွင့်အရေးကော်မရှင် တောင်းဆို",
@@ -2154,22 +2170,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/MAH_0671-mya-900x600.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "မင်းအောင်လှိုင်က ဖက်ဒရယ်ပေးမှာတဲ့လား",
-   "link": "https://burma.irrawaddy.com/video/2026/12/05/418080.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-05T02:06:28+00:00",
-   "summary": "မြန်မာစစ်အစိုးရဘက်က ချင်းတော်လှန်ရေးအဖွဲ့တွေနဲ့ ငြိမ်းချမ်းရေးဆွေးနွေးနိုင်ဖို့ ကြားဝင်အကျိုးဆောင်ပေးရန် မိမိထံ ချဉ်းကပ်ခဲ့ပြီး၊ ချင်းတပ်ဖွဲ့တွေအနေနဲ့ ပြည်ထောင်စုကနေ ခွဲမထွက်ဘူးဆိုရင် လိုလားတဲ့ ဖက်ဒရယ်စနစ်ကို ပေးမှာဖြစ်ကြောင်း ပြောကြားခဲ့တယ်လို့ အိန္ဒိယနိုင်ငံ မီဇိုရမ်ပြည်နယ် ဝန်",
-   "body": "မြန်မာစစ်အစိုးရဘက်က ချင်းတော်လှန်ရေးအဖွဲ့တွေနဲ့ ငြိမ်းချမ်းရေးဆွေးနွေးနိုင်ဖို့ ကြားဝင်အကျိုးဆောင်ပေးရန် မိမိထံ ချဉ်းကပ်ခဲ့ပြီး၊ ချင်းတပ်ဖွဲ့တွေအနေနဲ့ ပြည်ထောင်စုကနေ ခွဲမထွက်ဘူးဆိုရင် လိုလားတဲ့ ဖက်ဒရယ်စနစ်ကို ပေးမှာဖြစ်ကြောင်း ပြောကြားခဲ့တယ်လို့ အိန္ဒိယနိုင်ငံ မီဇိုရမ်ပြည်နယ် ဝန်ကြီးချုပ် ပူးလာလ်ဒိုအောမ်မာက ပြီးခဲ့တဲ့ နိုဝင်ဘာ ၂၇ ရက်နေ့ ခါဝီဟိုင်ကျေးရွာ ငြိမ်းချမ်းရေးပွဲတော်မှာ ထုတ်ဖော်ပြောဆိုခဲ့ပါတယ်။\n\nတဖက်မှာလည်း အာဏာသိမ်းအစိုးရက ဆက်လက်ကျင့်သုံးကိုင်စွဲနေဆဲဖြစ်တဲ့ ၂၀၀၈ ဖွဲ့စည်းပုံအခြေခံဥပဒေဟာ ဗဟိုချုပ်ကိုင်မှုစနစ်ကိုအခြေခံထားတဲ့အတွက် ဒီ ၂၀၀၈ အခြေခံဥပဒေအောက်မှာ ဖက်ဒရယ်စနစ်ကိုသွားဖို့ မဖြစ်နိုင်ဘူးလို့ နိုင်ငံရေးနဲ့ တိုင်းရင်းသားအရေးလေ့လာနေသူတွေက သုံးသပ်ကြပါတယ်။\n\nဖက်ဒရယ်စနစ်ဆိုတာ အာဏာကို ခွဲဝေကျင့်သုံးတဲ့ စနစ်ဖြစ်ပြီး ၂၀၀၈ ဖွဲ့စည်းပုံအခြေခံဥပဒေအရ တိုင်းဒေသကြီးနဲ့ ပြည်နယ်တွေကို လုပ်ပိုင်ခွင့်တွေ ခွဲဝေပေးထားပြီးဖြစ်တယ်လို့ ဦးမင်းအောင်လှိုင်ကိုယ်တိုင် မိန့်ခွန်းတွေမှာ ထည့်သွင်းပြောဆိုလေ့ရှိပေမယ့် လက်တွေ့မှာတော့ နိုင်ငံရေးနဲ့အုပ်ချုပ်ရေး အာဏာအရပ်ရပ်ကို သူတဦးတည်းကသာ ဆက်လက်ချုပ်ကိုင်ထားတာ ဖြစ်တယ်လို့ နိုင်ငံရေးအကဲခတ်တွေက ထောက်ပြဝေဖန်ကြပါတယ်။\n\n#မြန်မာ #ဧရာဝတီ #ဖဒရယ် #ချင်း #မင်းအောင်လှိုင် #WhatsHappensInMyanmar",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Myanmar",
-    "India"
-   ],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Federal-MAL-Dec-4-Cover-900x506.jpg",
    "lang": "my"
   }
  ]
