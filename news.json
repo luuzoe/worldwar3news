@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T12:38:51.094219+00:00",
- "updated_yangon": "2026-12-07 19:08",
+ "updated": "2026-12-07T13:38:49.912169+00:00",
+ "updated_yangon": "2026-12-07 20:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,10 +9,10 @@
   "CNA World",
   "DW",
   "Google News",
+  "Google News · China Taiwan",
+  "Google News · Middle East",
   "Google News · Ukraine",
-  "Google News · War",
   "Irrawaddy Burmese",
-  "Myanmar Now",
   "Myanmar Now Burmese",
   "NYT World",
   "RFA Burmese",
@@ -25,54 +25,46 @@
   ],
   [
    "Ukraine",
-   19
-  ],
-  [
-   "Myanmar",
-   14
+   22
   ],
   [
    "Israel",
-   14
+   15
   ],
   [
    "Russia",
-   11
+   15
   ],
   [
-   "Palestine",
-   7
+   "Myanmar",
+   10
   ],
   [
    "Iran",
-   6
+   8
   ],
   [
    "China",
-   6
-  ],
-  [
-   "India",
-   5
+   7
   ],
   [
    "United Kingdom",
-   4
-  ],
-  [
-   "Australia",
-   4
-  ],
-  [
-   "NATO",
-   3
+   6
   ],
   [
    "Germany",
-   3
+   5
+  ],
+  [
+   "India",
+   4
   ],
   [
    "Japan",
+   4
+  ],
+  [
+   "Palestine",
    3
   ],
   [
@@ -80,7 +72,15 @@
    2
   ],
   [
+   "Pakistan",
+   2
+  ],
+  [
    "North Korea",
+   2
+  ],
+  [
+   "Australia",
    2
   ],
   [
@@ -88,19 +88,19 @@
    2
   ],
   [
-   "Poland",
+   "Lebanon",
    1
   ],
   [
-   "Pakistan",
+   "Taiwan",
+   1
+  ],
+  [
+   "Egypt",
    1
   ],
   [
    "South Korea",
-   1
-  ],
-  [
-   "European Union",
    1
   ]
  ],
@@ -115,10 +115,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 28,
+ "war_count": 25,
  "languages": {
-  "my": 24,
-  "en": 116
+  "my": 23,
+  "en": 117
  },
  "items": [
   {
@@ -174,6 +174,83 @@
    "lang": "en"
   },
   {
+   "title": "ဗိုလ်မှူးကြီးကျော်ဟန်ကို မြန်မာကိုပြန်မလွှဲဖို့ ထိုင်းလူ့အခွင့်အရေးကော်မရှင်တိုက်တွန်း",
+   "link": "https://www.bbc.co.uk/burmese/live/cqlykj2411rpt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-07T13:38:52+00:00",
+   "summary": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e066/live/00fcd280-f215-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "China flaunts military hardware in biggest air show",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T13:35:56+00:00",
+   "summary": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
+   "body": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "China"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796650523.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
+   "link": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T13:33:19+00:00",
+   "summary": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat.",
+   "body": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/AFP__20240708__363C7JM__v1__HighRes__LebanonIsraelPalestinianConflictBorder-1720448664.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "PH urges support for peaceful China-Taiwan reunification - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXlhaUxpbnMwM0FxTzNtbTV4UWVwZXZ6Y2JtejYyTVJna2NOVE1JaWkyVTNoQlVwQ2lVYjFNU2lpZHhXcDFnbTYzaURMYXB1NHpOcFpsbF9XZktYamdYSHk1YjduSTBKSTJYQ3djZEhyTzJ0ZS0xZm9BeTM4RHU2R0pYb0tGV2tTcHl2M25yLVVUcmxjcUxBeEtYT09mM0pJNEctaXJGX3h3Xy1TNnQzSHp5YkJZOVBT0gG-AUFVX3lxTFBMcVAxZjd1SkdsWWZweC1sb2Q4Zy1SSlpBdVg0ZDBxdXJnRHlIYXhOMlNweE4yX0JvN1FXMzI1bEhRaWtaWExWOGlMRUoyS0t0TTA0TXY5dm5MemdBbUMyR3E0d3ZZNER0RUMxajlFd24teEhNbnRiZ1F5bVU2YVYyWVZuWmEydUxONktpNlJFd1BNZ3FGSVAxeUZhTmppTHRsWXd4dlYxNG5IbHpWNTNkZG1XbVk1eWh4MUpnTFE?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-07T13:33:00+00:00",
+   "summary": "PH urges support for peaceful China-Taiwan reunification The Manila Times",
+   "body": "PH urges support for peaceful China-Taiwan reunification The Manila Times",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+   "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+   "source": "NYT World",
+   "published": "2026-12-07T13:32:46+00:00",
+   "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
+   "body": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
    "title": "Payments firm iChange says card services still down after Dec 4 cybersecurity incident",
    "link": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166",
    "source": "CNA World",
@@ -184,6 +261,202 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--TlocWi_k--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2024-06-27t213805z_2_lynxmpek5q0by_rtroptp_3_cdk-global-cyberattack-group-1-automotive.jpg?itok=5U6I4ot2",
+   "lang": "en"
+  },
+  {
+   "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
+   "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T13:29:16+00:00",
+   "summary": "Of Iran's nearly 88 million people, approximately 3.5 million are university students.",
+   "body": "Of Iran's nearly 88 million people, approximately 3.5 million are university students.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2019/06/34dd6a7bf8164b9883dbb78f41be78ed_18.jpeg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Eight-year-old boy seen ‘surfing’ on train sparks concern in Egypt",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eight-year-old-boy-seen-surfing-on-train-sparks-concern-in-egypt?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T13:22:47+00:00",
+   "summary": "An eight-year-old child was filmed running along the roof of a moving train in Alexandria, Egypt.",
+   "body": "An eight-year-old child was filmed running along the roof of a moving train in Alexandria, Egypt.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Egypt"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796649725.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Europe drives global arms sales to a record high",
+   "link": "https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-07T13:21:00+00:00",
+   "summary": "Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.",
+   "body": "Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static.dw.com/image/75314141_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-07T13:19:27+00:00",
+   "summary": "Incident comes as Gulf mediators urge US Democrats not to oppose Iran war in way that allows Tehran to believe pressure is lifting Sign up for the Breaking News US email Donald Trump is in Washington today. He’ll begin his day in closed-door meetings before hosting the Kennedy Ce",
+   "body": "Incident comes as Gulf mediators urge US Democrats not to oppose Iran war in way that allows Tehran to believe pressure is lifting Sign up for the Breaking News US email Donald Trump is in Washington today. He’ll begin his day in closed-door meetings before hosting the Kennedy Center medallion ceremony at the White House at 3pm ET. As of now that’s closed to the press, but we’ll let you know if that changes. Later, at 7pm ET, Trump and first lady Melania Trump will attend the Kennedy Center honors ceremony at the Capitol One Arena , while the Kennedy Center itself remains shuttered temporarily for renovations. I just got off the phone with President Trump. I requested that he grant visas to the families of the New Yorkers who tragically lost their lives in the Flatbush building collapse and to the family and son of Liang Jie Cai, also known as Jacky, who died after he was brutally assaulted in our subway system. I am grateful that the President granted both requests. While there is still so much work to do to deliver justice, I am thankful these families will soon reunite with their loved ones in our city to grieve together. That is the least they deserve. The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME! It will disappear, almost overnight. If Mayor Mamdani would call, we will act, IMMEDIATELY. Two years ago I did this in Washington, D.C., where Violent Crime and Murders were running rampant and completely out of control. Now it’s down to the Lowest Levels Ever Recorded, and we have a Free, Open, and Wonderful Capital once again. It is thriving like never before. I can do the same thing for New York, Chicago, and LA — All they have to do is ask! Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=805165874cd397b763e373305096d468",
+   "lang": "en"
+  },
+  {
+   "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
+   "link": "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T13:19:18+00:00",
+   "summary": "Group, named ​1892 Holdings, has received formal approval to buy minority stakes in the Premier League football club.",
+   "body": "Group, named ​1892 Holdings, has received formal approval to buy minority stakes in the Premier League football club.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2010-04-16T120000Z_16202252_LM1E64G14H601_RTRMADP_3_SOCCER-ENGLAND-LIVERPOOL-SALE-1796648003.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Taliban crackdown forces Afghan women into informal jobs",
+   "link": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-07T13:15:00+00:00",
+   "summary": "Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses, helping support families.",
+   "body": "Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses, helping support families.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/77332394_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-07T13:13:45+00:00",
+   "summary": "Ukrainian president is in London for International Crimea Platform’s annual parliamentary summit Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do",
+   "body": "Ukrainian president is in London for International Crimea Platform’s annual parliamentary summit Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine defend itself against Russia’s war. Please remember, it’s Ukraine that now stands in the way of those killers who don’t care whose life they destroy, who don’t care whether there is a child beneath their drone or not. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/b3a3e80b40d08271203ecf978f60885e6b4cca82/1178_193_2959_2367/master/2959.jpg?width=140&quality=85&auto=format&fit=max&s=416b32481e8c8b38d397e1e1c7a6a12c",
+   "lang": "en"
+  },
+  {
+   "title": "Tesla, SpaceX end merger talks over valuation deadlock",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T13:12:33+00:00",
+   "summary": "Tesla, SpaceX end merger talks over valuation deadlock Reuters Tesla and SpaceX Abandon Merger Talks The New York Times Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? Yahoo Finance Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates WSJ T",
+   "body": "Tesla, SpaceX end merger talks over valuation deadlock Reuters Tesla and SpaceX Abandon Merger Talks The New York Times Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? Yahoo Finance Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates WSJ Tesla and SpaceX call off talks for history’s biggest corporate merger | CNN Business CNN",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVdlX2xKV2pNNFE4OWF5elpoRTZsYkh2ZWcyRGExX3dEaFgtaHJLMUxEV3F1aEh1dzBqMldFZmswbzlxemlmeXY5VDJ0LWJ3Y2k5T3lDalN3cXBtc0xHWU9ld0VMNWhlTWdqQnN2aGh1ejlNUDdVVU5xc1VEbU5HaUNYOGR4TFRfUlJMeno2Tk94bDJhNnNMdEpLWWhNUjdjTlJqcnVEeVlUV2RnTzZUQy03WQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T13:10:18+00:00",
+   "summary": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat The Independent",
+   "body": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+   "link": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-07T13:09:00+00:00",
+   "summary": "Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.",
+   "body": "Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "China",
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/80155006_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2RzMVNwQVZvVjFDYVBYYnlIQ2ExaEFZdjdmT19xZExvRTNvOWxoR1RFeFB3TDA5T2I2SEdhOExKNUp3Sk9MU2RuOFJRUUwya3JQbncwWV84ZWxsT0ZtcFN3Slc0N24xaUVfY2xiQjAyQ2RDS0MwcG00R1o5ZVI4bWNpb3BIS3I0?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T13:05:51+00:00",
+   "summary": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says Sky News",
+   "body": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says Sky News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T13:04:24+00:00",
+   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "body": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Study shows US population may take a dive for only second time since 1970",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+   "source": "The Guardian",
+   "published": "2026-12-07T13:00:25+00:00",
+   "summary": "Researchers attribute the potential drop largely to Donald Trump’s policies toward legal and illegal immigration Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may ",
+   "body": "Researchers attribute the potential drop largely to Donald Trump’s policies toward legal and illegal immigration Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year, and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4036dfac2ffbe170d70f850ab61f09c65333198c/906_0_4528_3623/master/4528.jpg?width=140&quality=85&auto=format&fit=max&s=88519e1ed7507341a2804d78a85ef4d0",
    "lang": "en"
   },
   {
@@ -200,19 +473,138 @@
    "lang": "en"
   },
   {
-   "title": "ဗိုလ်မှူးကြီးကျော်ဟန်ကို မြန်မာကိုပြန်မလွှဲဖို့ ထိုင်းလူ့အခွင့်အရေးကော်မရှင်တိုက်တွန်း",
-   "link": "https://www.bbc.co.uk/burmese/live/cqlykj2411rpt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-07T12:39:00+00:00",
-   "summary": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "မြန်မာ့အရေး ဆွေးနွေးမယ့် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီနဲ့ လူ့အခွင့်အရေးကောင်စီ အစည်းအဝေးတွေက နေပြည်တော်အပေါ် ဖိအားဖြစ်စေမလားဆိုတဲ့ သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက် ကမ္ဘာနဲ့ မြန်မာ ထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
+   "title": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T12:51:49+00:00",
+   "summary": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap Bloomberg Stocks ease as caution prevails before Nvidia earnings, Fed meeting Reuters Global shares mostly decline as caution sets in over AI-related shares AP News Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, an",
+   "body": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap Bloomberg Stocks ease as caution prevails before Nvidia earnings, Fed meeting Reuters Global shares mostly decline as caution sets in over AI-related shares AP News Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today’s Market Barron's Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates MarketWatch",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-07T12:51:17+00:00",
+   "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron , has urged the incoming government to maintain relations",
+   "body": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron , has urged the incoming government to maintain relationships with key trading partners to prevent the imposition of more sanctions. Continue reading...",
+   "category": "Middle East",
    "is_war": false,
    "countries": [
-    "Myanmar"
+    "United States",
+    "Israel",
+    "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e066/live/00fcd280-f215-11f1-a094-5fdc692f3e33.jpg",
-   "lang": "my"
+   "image": "https://i.guim.co.uk/img/media/b42611a41bdf6244b8312289a15ecdf173fc0dff/410_222_2918_2335/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=643ee5c53d36be9404d5a4897a4bb6d7",
+   "lang": "en"
+  },
+  {
+   "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+   "link": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-07T12:50:00+00:00",
+   "summary": "The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.",
+   "body": "The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/80159261_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T12:48:42+00:00",
+   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "body": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60fc/live/5bc5e9e0-f23d-11f1-9dd6-fbf6818d6ef3.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
+   "source": "The Guardian",
+   "published": "2026-12-07T12:43:46+00:00",
+   "summary": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November A 16-year-old girl who was allegedly killed by her stepfather in east London died from compression of the neck, her inquest has been told. Wania Islam was discovered ",
+   "body": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November A 16-year-old girl who was allegedly killed by her stepfather in east London died from compression of the neck, her inquest has been told. Wania Islam was discovered unresponsive at her home in Newham, east London on 27 November. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4015e62194e8668b8914fb74182cf0b143e0ab24/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61ec891247ecd7d24e207bfa84942840",
+   "lang": "en"
+  },
+  {
+   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+   "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+   "source": "The Guardian",
+   "published": "2026-12-07T12:43:41+00:00",
+   "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the worl",
+   "body": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said that both companies have been “unable to reach agreement” on the terms of a combination. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
+   "lang": "en"
+  },
+  {
+   "title": "Gloom deepens in German car industry as orders slump",
+   "link": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+   "source": "The Guardian",
+   "published": "2026-12-07T12:41:43+00:00",
+   "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, i",
+   "body": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, in the latest sign of gloom for a sector long considered the backbone of the country’s economy. Automotive industry orders fell by 7.9% in October compared with the previous month, according to official data, pulling the wider factory sector down with it, which declined by 3.1% during the same period. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Germany"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4d2553f2b92aae86c9ecd4884f384655968aef78/209_0_1862_1490/master/1862.jpg?width=140&quality=85&auto=format&fit=max&s=7e6e041796e00659d72fc95a09ffb6ca",
+   "lang": "en"
+  },
+  {
+   "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+   "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "source": "NYT World",
+   "published": "2026-12-07T12:39:15+00:00",
+   "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "body": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Is Gadi Eisenkot really Israel's anti-Netanyahu? The surprising similarities between the two leaders on Ga - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNQk5oYjlfTmpaemNhU0l5alJELXpBMlY4TExiYmxsXzk4MmhUTVRKZFFCdlJRZ0IxaVZaM3NpOXJKVzV2LWVjbDFUcXlxRXpKSkJRV21vTWZJZ3BDRUtxNE5jMU1USElRcG9WSGc0N2lXSzNEYVFXSWoxMXB6Q0ZJeFhXWEEzV29DT1FLSmNpVGhvX3gyRFdvUGVkZUd2RG04V1JzaEJMd1dYSWN4UmItc01PVTVVS2poS3hUa2t2M0pBUnFFNDhIQVZZSlY1cUZVakRNN1UwMkJ1RDZva0s5eWlRWTdiZFBKRTl4WGZtNkJHbEYtUEdyMm54Qy1rLXhOaXhHXzBzMC1rRUVOUGJNTHNvZEVvXzRsZnkwcWtmaGV5dm80dVFZS3ZEQWzSAbICQVVfeXFMTTZGNlV3SUpCWk9hM2Y1SUdrMDB6dWZBU3IzZ1FTUDBMQUxBN3dXZTAwWmV5ODhUVV9OajFuUVJSVV9WZ1N4cmVXMnUzc1E5UndrZjJqOGc3aXkxS2V5SjFDQzZnRU9QajUyUUNRYy1ySi1kZElDemUzVldxRl9oWVVVOXFxZ2tZOFpSQWhubG91enRtYWNLc05zRTdJWE9TREV3bExGYnpWUFRHc0VJN2dmWHNmV09qbDlPblhNU3l0VGlIdl9JZ0U0TTFOMF9MV05fNFFTVkhOVFBFSWlVT0syeEgtNkthcGJRMVctYWQ2ai1oaGdBZ0diZHdwNUdzdlJPUDl6eG4ybFZSMWlYZTc4V0Rvd0xEaTFXM2ZXc0Jjb3VKT2k4M29BZEVONFpoUWVB?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-07T12:37:52+00:00",
+   "summary": "Is Gadi Eisenkot really Israel's anti-Netanyahu? The surprising similarities between the two leaders on Ga The Economic Times",
+   "body": "Is Gadi Eisenkot really Israel's anti-Netanyahu? The surprising similarities between the two leaders on Ga The Economic Times",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "The Deadly Business of Fishing in Yemen",
@@ -244,6 +636,22 @@
    "lang": "my"
   },
   {
+   "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T12:33:25+00:00",
+   "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+   "body": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "India",
+    "Pakistan"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/14501246-1796634130.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
    "title": "Malaysia begins deporting 1,450 Myanmar nationals",
    "link": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -259,20 +667,19 @@
    "lang": "en"
   },
   {
-   "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-07T12:32:18+00:00",
-   "summary": "Incident comes as Gulf mediators urge US Democrats not to oppose Iran war in way that allows Tehran to believe pressure is lifting New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for gene",
-   "body": "Incident comes as Gulf mediators urge US Democrats not to oppose Iran war in way that allows Tehran to believe pressure is lifting New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his decades-long run as a dominant force in the party. “It’s time to pass the torch,” Schumer told the New York Times . Schumer’s office also confirmed his retirement plans to the Associated Press . Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated. Continue reading...",
-   "category": "USA / Americas",
+   "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNk05UHNRYWFOV1ppZlNKS1hxMW5nTXh2X2xZSkRMZ0ZCRVBuX19sdU1MRUlNcXU5bmlQUHdrMTlhalJUX0w1cDRJeGtKMzRsellmR3J6REVOT0RKNnFnbVpEWkxjYVo5SDhtQTZ4SnVJMHFYdlNzLTdKeTlLSHpGa1RqMkZnZjMtNktwSWpjQXVEMVM3dXVuZg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T12:32:14+00:00",
+   "summary": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London DW.com",
+   "body": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London DW.com",
+   "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
-    "United States",
-    "Iran",
-    "NATO"
+    "Ukraine",
+    "United Kingdom"
    ],
-   "image": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=805165874cd397b763e373305096d468",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -304,67 +711,18 @@
    "lang": "en"
   },
   {
-   "title": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-07T12:31:01+00:00",
-   "summary": "Ukrainian president in London for International Crimea Platform’s annual parliamentary summit Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do no",
-   "body": "Ukrainian president in London for International Crimea Platform’s annual parliamentary summit Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine defend itself against Russia’s war. Please remember, it’s Ukraine that now stands in the way of those killers who don’t care whose life they destroy, who don’t care whether there is a child beneath their drone or not. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/809cf0568c52554639c1a00e8e653c22d1e50ff4/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6d14e46abdb6e9365ab37cc50f19954b",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVdlX2xKV2pNNFE4OWF5elpoRTZsYkh2ZWcyRGExX3dEaFgtaHJLMUxEV3F1aEh1dzBqMldFZmswbzlxemlmeXY5VDJ0LWJ3Y2k5T3lDalN3cXBtc0xHWU9ld0VMNWhlTWdqQnN2aGh1ejlNUDdVVU5xc1VEbU5HaUNYOGR4TFRfUlJMeno2Tk94bDJhNnNMdEpLWWhNUjdjTlJqcnVEeVlUV2RnTzZUQy03WQ?oc=5",
+   "title": "Zelenskyy: US 'can stop' war by putting pressure on Russia - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-07T12:25:59+00:00",
-   "summary": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat The Independent",
-   "body": "Ukraine-Russia war latest: Trump’s team has ‘taken in’ all of Putin’s lies, says Europe’s top diplomat The Independent",
+   "published": "2026-12-07T12:26:03+00:00",
+   "summary": "Zelenskyy: US 'can stop' war by putting pressure on Russia Euronews.com",
+   "body": "Zelenskyy: US 'can stop' war by putting pressure on Russia Euronews.com",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
     "Ukraine",
     "Russia",
     "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-07T12:25:26+00:00",
-   "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran While much of the recent media attention has centred on internal Israeli politics, Israel has carried out near-daily strikes on Gaza since agreeing to a US-mediated ceasefire i",
-   "body": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran While much of the recent media attention has centred on internal Israeli politics, Israel has carried out near-daily strikes on Gaza since agreeing to a US-mediated ceasefire in October 2025 that was supposed to protect civilians in the territory. Gaza’s health ministry said in its latest update that at least six people have been killed and 16 others injured in Israeli attacks across the territory over the past day. An Israeli strike on a Gaza apartment on Monday killed a teenage girl, according to emergency services. The health ministry says 1,745 people have been killed in Israeli attacks since the ‘ceasefire’ last year. Continue reading...",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://i.guim.co.uk/img/media/b42611a41bdf6244b8312289a15ecdf173fc0dff/410_222_2918_2335/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=643ee5c53d36be9404d5a4897a4bb6d7",
-   "lang": "en"
-  },
-  {
-   "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T12:18:24+00:00",
-   "summary": "Tesla, SpaceX call off merger talks over valuation deadlock Reuters Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA) Bloomberg Here's What Tesla Shares Could Be Worth After a SpaceX Merger Yahoo Finance Jensen Huang Just Gave Tesla Shareholders a Very Good Re",
-   "body": "Tesla, SpaceX call off merger talks over valuation deadlock Reuters Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA) Bloomberg Here's What Tesla Shares Could Be Worth After a SpaceX Merger Yahoo Finance Jensen Huang Just Gave Tesla Shareholders a Very Good Reason to Worry About a SpaceX Merger Inc.com Does Tesla have to dispose of its Shanghai assembly amid SpaceX merger talks? South China Morning Post",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -416,21 +774,6 @@
    "lang": "en"
   },
   {
-   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-   "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "source": "The Guardian",
-   "published": "2026-12-07T12:14:14+00:00",
-   "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the worl",
-   "body": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said that both companies have been “unable to reach agreement” on the terms of a business combination. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
-   "lang": "en"
-  },
-  {
    "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
    "link": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
    "source": "The Guardian",
@@ -445,7 +788,7 @@
   },
   {
    "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-   "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
    "source": "NYT World",
    "published": "2026-12-07T11:57:37+00:00",
    "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
@@ -471,23 +814,6 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-   "lang": "en"
-  },
-  {
-   "title": "Zelenskyy says Russia hates the UK and warns of threats to London's financial system by Moscow - Newsday",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZEa3p0OUY0ZjI4Y1lEX1luX0VZdnJsLXY1UU1zNmFrZElfU3VlNjR1U2thN3JsNEVMX3d4ZlZvQ3ZjZ2pnYVhHcWNSX0NDQ2JqZ0VZaHhzQnAtRDczbWpRNS1PQVRhcFJWY0tTTW5xVU5QcVk3U0ZhSTVTclU5UVZmVHpZM19V?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T11:54:21+00:00",
-   "summary": "Zelenskyy says Russia hates the UK and warns of threats to London's financial system by Moscow Newsday",
-   "body": "Zelenskyy says Russia hates the UK and warns of threats to London's financial system by Moscow Newsday",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United Kingdom"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -566,21 +892,6 @@
    "lang": "en"
   },
   {
-   "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
-   "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-   "source": "NYT World",
-   "published": "2026-12-07T11:47:50+00:00",
-   "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
-   "body": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
    "link": "https://www.theguardian.com/world/2026/dec/07/thomas-begay-second-world-war-navajo-code-talkers-dies",
    "source": "The Guardian",
@@ -596,18 +907,19 @@
    "lang": "en"
   },
   {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T11:46:54+00:00",
-   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "body": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "category": "Middle East",
+   "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T11:47:00+00:00",
+   "summary": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News When word of Pearl Harbor reached SLC's Japantown Axios Why are flags at half-staff? 12News Wakefield veterans and residents gather to remember the Pearl Harbor attack WJAR Witness ",
+   "body": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News When word of Pearl Harbor reached SLC's Japantown Axios Why are flags at half-staff? 12News Wakefield veterans and residents gather to remember the Pearl Harbor attack WJAR Witness to history: North St. Paul man recalls Pearl Harbor attack. ‘At that moment, we knew this was the real thing.’ Pioneer Press",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Israel"
+    "United States",
+    "Japan"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/738e/live/7d65a6e0-f22d-11f1-9783-c7064e7ae82a.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -624,35 +936,15 @@
    "lang": "en"
   },
   {
-   "title": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
+   "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWV4MVp2ZXdJM2xwNmF3M3R4dFlyZ0Fpd0FaTzR2by1XQVB0VGpoSWpobG5JeVZ0Zm1LenhhcmFNN0ItME1Wb2xQVjFOaEdrYUlXajVLbnpDSXBvT3loQzNvS0szYnBKdmlfZUkyamdJLUxaRUVmRzZGSU01Nk5tb25Id2xpMXphTXk3b3BHTDNSZzJTdzlBVEY3Y19lZG9STWloVEEyM3l3SjA5ang0NktsbFRiN03SAbwBQVVfeXFMTUdzWmpUTTJkcGtwaGtqc2FUWkhaSm52YUlQaVNoN3QtSW1qeUg1ZmdYS3FnS1hBdDNiYnVkckttWE1EQ3c5WWt2aE1vMHJIdk1SNGhyUHM0Z2ZQSndwZ2prQlFTRE1zb2IxWkNobGhTbzAzajY0Rmw2bUdhcnp4NVg4Y2RqaGxyaHFhbWMtMHRQUFpiZnhRWi1aN0RnLV8zOEt4aG1Fck93ejRkakEzNFVoUTZJY1BiQmQ4VEM?oc=5",
    "source": "Google News",
-   "published": "2026-12-07T11:42:00+00:00",
-   "summary": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office The New York Times Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run. The New York Times Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morni",
-   "body": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office The New York Times Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run. The New York Times Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown NBC News Chuck Schumer latest: Democratic Senate leader makes speech after announcing plans to retire in 2028 | CNN Politics CNN ‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge Politico",
-   "category": "USA / Americas",
+   "published": "2026-12-07T11:38:17+00:00",
+   "summary": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low CNBC See more headlines & perspectives on Google News",
+   "body": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low CNBC See more headlines & perspectives on Google News",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "NATO"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Zelensky warns UK that Russia 'hates you'",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZHp1ekVfV2x6UkVzcXV1WlRtM09YY2xHQjhfZjEyQUNzMC1qMHI1NEdMYWpXNFYyaFBZbXNVOUkxc29peXU0NnR2Y1JXaEtRa05USHlCX0g1VFU?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T11:38:45+00:00",
-   "summary": "Zelensky warns UK that Russia 'hates you' BBC",
-   "body": "Zelensky warns UK that Russia 'hates you' BBC",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -662,7 +954,7 @@
    "source": "Google News",
    "published": "2026-12-07T11:35:36+00:00",
    "summary": "Shedeur Sanders: High stepping wasn’t predetermined, but hope it made my Dad smile NBC Sports Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more ESPN The Browns’ Shedeur Sanders Era is here and it looks … promising? The Guardian Tension is building around",
-   "body": "Shedeur Sanders: High stepping wasn’t predetermined, but hope it made my Dad smile NBC Sports Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more ESPN The Browns’ Shedeur Sanders Era is here and it looks … promising? The Guardian Tension is building around Joe Burrow and Bengals’ one-dimensional offense The New York Times Bengals News: More Questions than Answers Yahoo Sports",
+   "body": "Shedeur Sanders: High stepping wasn’t predetermined, but hope it made my Dad smile NBC Sports Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more ESPN The Browns’ Shedeur Sanders Era is here and it looks … promising? The Guardian Tension is building around Joe Burrow and Bengals’ one-dimensional offense The New York Times Cleveland Browns News and Rumors 12/7/26: Mud, Blood and a Buck Sweep Yahoo Sports",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -696,6 +988,23 @@
    "is_war": false,
    "countries": [],
    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00israel-blog-1990-vwpg/00israel-blog-1990-vwpg-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1RwNDFqRk5ra2Uzby1rZ0hCbFBIQmVvMHJsWlNZX1ItUU05MGtjSjdXcXdJRXprc2QybXJVXzFLQ2dmY3VDN2x0Y1duc1dsRTl1anZuZWZUYzk5a0FEdkNmZTFuMmdWeGU0YWJUQlFlOWlQUkRfTGpDN3Voak55X0JsRDUwdlB0Y2IyZGdTM1Z5bklhajhxcWpJNmlFSnllbEQxeHVUVUhXYzY0YnlmY0NEX0U3VElKOHVzLWQxdV9qcWpTQ0hxY0NHT3czaklJN3g4bl9n?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T11:34:25+00:00",
+   "summary": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia UNITED24 Media",
+   "body": "Zelenskyy Backs Extending Britain’s Nuclear Umbrella to Ukraine as a Deterrent Against Russia UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United Kingdom"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -776,12 +1085,12 @@
    "lang": "en"
   },
   {
-   "title": "Norway's government limits future Arctic oil drilling to secure backing for budget",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
+   "title": "Tornadoes tear across South, injuring dozens and destroying buildings",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1FzTmtlb2hOV0l1Ym5YV1R5NWZhcTg5ZWZsdktlOXR4SU41cmlseVJUSUdfQkdDS1E2Y0E5S0FvQkY1TnN0QmhHTVpUMlFlUVp5RE94THgyc2ZhUmFlVU8tTjBINC1PSHlqdlI0ZkpISkNSOUxRaEZRdzZJa2lqUlkxWkY5UlF6REpPNURtVzU2U19HSmdXdjRPODlIbVhOOEViM1JRdXhPclk3Rlo1WURzQVowTWg3?oc=5",
    "source": "Google News",
-   "published": "2026-12-07T11:24:58+00:00",
-   "summary": "Norway's government limits future Arctic oil drilling to secure backing for budget Reuters Norway Steps Back From the Brink as Greens Join Budget Deal Bloomberg Norway Government Secures Backing for Its Budget, Averting Collapse, Norwegian Media Report U.S. News & World Report No",
-   "body": "Norway's government limits future Arctic oil drilling to secure backing for budget Reuters Norway Steps Back From the Brink as Greens Join Budget Deal Bloomberg Norway Government Secures Backing for Its Budget, Averting Collapse, Norwegian Media Report U.S. News & World Report Norway government in last-minute budget talks to avert collapse TradingView Morning briefing: budget short by 5 votes, attack on hairdresser bookings, up to 25 cm of snow Moja Norwegia",
+   "published": "2026-12-07T11:28:00+00:00",
+   "summary": "Tornadoes tear across South, injuring dozens and destroying buildings USA Today Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency CNN Photos: Siloam Springs tornado damage 5newsonline.com Nearly 5 million under tornado watch in US",
+   "body": "Tornadoes tear across South, injuring dozens and destroying buildings USA Today Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency CNN Photos: Siloam Springs tornado damage 5newsonline.com Nearly 5 million under tornado watch in US amid severe weather in south The Guardian Severe threat lingers in South after Arkansas EF3 tornado The Weather Channel",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -806,22 +1115,6 @@
    "lang": "en"
   },
   {
-   "title": "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T11:14:02+00:00",
-   "summary": "In Poland, the Ukraine War Feels Closer Than Ever Before WSJ",
-   "body": "In Poland, the Ukraine War Feels Closer Than Ever Before WSJ",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Poland"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -838,19 +1131,6 @@
    "lang": "en"
   },
   {
-   "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T11:11:00+00:00",
-   "summary": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session WSJ Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low CNBC Wall Street Enters a New Sleepless Era Bloomberg Wall Street's 23-hour trading era ramps up pressure on rivals Reuter",
-   "body": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session WSJ Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low CNBC Wall Street Enters a New Sleepless Era Bloomberg Wall Street's 23-hour trading era ramps up pressure on rivals Reuters Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning. WSJ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
    "link": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -863,6 +1143,19 @@
     "Syria"
    ],
    "image": "https://static.dw.com/image/80069783_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXF6cjdiVGdKdVQtVktZTDZRYnloZU8zMUFOSFBkNmlhclZkOXNmbjVkaks2MGZXRl94MmxSaTBQWDhHSUg0Q2l5WlNtOW14RUxUb21IdEhGd1JPOHBqWkI2QWVRYWh0cGpXbGJxQ3FGV01QbzBnZVRDRWFOQjBjWFBJcHRQOXlJelRZVU4tVG0tQ0RxdE1UanUxRzRDb1VmTzZMXzZHcw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T11:06:00+00:00",
+   "summary": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues NBC News NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt Fox",
+   "body": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues NBC News NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt Fox News Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-' CBS Sports NFL live updates: The latest news, injury updates and reaction to all the results from Week 13 The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -897,6 +1190,19 @@
    "lang": "en"
   },
   {
+   "title": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey’ and ‘Dune: Part Three’",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObURzRTFtTTE0N1RYZl9xUVNhQVNxMVltUzVrMjFoRXdvdFU0dTFENkxOOXdYbExlN1cwMlRzMjJNbVpSejVaejdmY3BfNm5BOTRPNkM5MGxZaUFjSGdzaVBoYXhfc0dFZWl6c0pYMUtEVWhYUFB0emZMcnVaUHRWd0Q3cUhPMXQ1c0Voc21FR1lIeGJpcDNZLVZzbkJGeFVTZWprb1JPb1RYRUZsbnBDVXZZUjVYZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T11:00:40+00:00",
+   "summary": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey’ and ‘Dune: Part Three’ NBC News See the Golden Globes 2027 nominations (updating live) CNN Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes Golden Globes Golden Glo",
+   "body": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey’ and ‘Dune: Part Three’ NBC News See the Golden Globes 2027 nominations (updating live) CNN Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes Golden Globes Golden Globes Nominations List (Updating Live) Deadline Golden Globes Nominations 2027 (Updating Live) Variety",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
    "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
    "source": "The Guardian",
@@ -923,34 +1229,6 @@
    "lang": "en"
   },
   {
-   "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T10:59:00+00:00",
-   "summary": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News See more headlines & perspectives on Google News",
-   "body": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News See more headlines & perspectives on Google News",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T10:58:18+00:00",
-   "summary": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap Bloomberg Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market Barron's Global shares mostly decline as caution sets in over AI-related shares AP News Potato Chips Are Trouncing Microchips",
-   "body": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap Bloomberg Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market Barron's Global shares mostly decline as caution sets in over AI-related shares AP News Potato Chips Are Trouncing Microchips. Don’t Overpay. WSJ Nasdaq Dips Over 2% As Nvidia Shares Plunge; Investor Sentiment Weakens, Fear & Greed Index In ‘Fear’ Zone Benzinga",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "8,000 vehicles still without on-board units ahead of ERP 2 transition on Jan 1",
    "link": "https://www.channelnewsasia.com/singapore/lta-erp-2-obu-8000-vehicles-6608666",
    "source": "CNA World",
@@ -964,17 +1242,16 @@
    "lang": "en"
   },
   {
-   "title": "Trump’s War on Friendly Fire Should Extend to Ukraine - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGlrQW5aeFFNT0ZRNUpTZkxGaXdxUUFmS3FvQ3pkYVI2eGZmTHJBdUlhaDdLTHZ0QTFMQUpyUGVGOG5Dd3ZpUjhtVUpMMzFlLVk1SzJfWFYxOXBLZHRNSHBfOWh2eThCMHh2S0V3QkM4SnVoTktxMTRDYUhFbWNHOUFYUk8?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T10:53:00+00:00",
-   "summary": "Trump’s War on Friendly Fire Should Extend to Ukraine Newsweek",
-   "body": "Trump’s War on Friendly Fire Should Extend to Ukraine Newsweek",
-   "category": "Ukraine / Russia",
-   "is_war": true,
+   "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWE5R2dUYzlCSTBkckF5cVhRVFFHMTFGMXg3cWd6bmwySDBBNk5iWjhsWDhsaFQxRzlJSXRKUmkyRU9ES3IzRWJtMVNTTzczREZ0NnRfV2ZsZDlMTjVWdU5oU3NmdFVIcTg4bVladHdEeHFfMmN2dEp0V1B1NkptbVc2cWNLdXFwcXJrUVUwdjFVamZqRmw5NXFBaWdtZzkyVGEza3VtWXjSAa4BQVVfeXFMTTdjTzZrNGEycGdKc2JTQml6NDFaM3VueVJ1cUhaQS1Za0RuTWtSVTlzWkI3WEczRnY2TERBUlNxZXlNb3MyQkVYZE5wbFFmb200cTItbV9yMmFXWjJjX3hBaXlNMG9adHNBZ3pPV2YzUXd5TXlyTEZITWZudXlXNW91Y1pyWE1WRFRoUml1Y1RCU2hxdnlwOGhIMUh2VkNDMGg3SmF5RURTLUIyZnhR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T10:52:30+00:00",
+   "summary": "Ex-general Eisenkot forms Israeli government. What’s next? Al Jazeera 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader The New York Times Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t? Al Jazeera Israel's Eisenkot says he's formed a gover",
+   "body": "Ex-general Eisenkot forms Israeli government. What’s next? Al Jazeera 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader The New York Times Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t? Al Jazeera Israel's Eisenkot says he's formed a government, vote expected this week Axios Israel's Eisenkot seeks to expand support after announcing new government Reuters",
+   "category": "Middle East",
+   "is_war": false,
    "countries": [
-    "Ukraine",
-    "United States"
+    "Israel"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1023,6 +1300,50 @@
     "Germany"
    ],
    "image": "https://static.dw.com/image/75453612_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "'I know that we will win' — Commander-in-Chief Drapatyi wants to reclaim all of Ukraine - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVk5NZTMxT3A0UlN6Ti1ldElDU1FyaG93eVF2dk83elZsZW5tQnYwbTJoaU9ydl9UbW1CblVMZFZaY3dMemVmWWlEWkEzVEVJSm1pbm5YU3RfMGZURUd5a19Bb2syd0luTDJLSkNCTUxwNnp6RjU2MDN5WkRvNXFXTjZNVm9sSEdHd3VseDV0ejNKY3dnTjZGQTl3OEZaUzU0NUhfVjNwdUFQLWdFRHB3MlVn?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T10:46:02+00:00",
+   "summary": "'I know that we will win' — Commander-in-Chief Drapatyi wants to reclaim all of Ukraine The Kyiv Independent",
+   "body": "'I know that we will win' — Commander-in-Chief Drapatyi wants to reclaim all of Ukraine The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T10:44:00+00:00",
+   "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died AP News See more headlines & perspectives on Google News",
+   "body": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died AP News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine’s New Campaign Targets Russia’s Missile Arsenal—From Factories to 13 Ballistic Missile Launchers - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOFZJZ3pDTXhHaWl5XzBTcXR2OUtVU00wbERPUnNBbVZzMTlMak5vd2RpQXFYcE91eElFd0h1NTZWY0JhRnFmZXZHTk56dE5kNXFKMlc3TGhfQ1c2Sk1kNDdFSHBNSDhHS1l5b2hOS0hvTFgwSzNwSTBlQ01HaG1NNHdWRE9ZeUphLXhueS1jREtlRndXVkZlYjBEZF9vQ3UwNEdMVVdzX3piRjR0SGVETGhydWQ1dkQ4SF9QT1NxT0FHa1phMlgzV09XVmM4VER3WVdoMTctRng3WjlTWHJRT1FyZw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T10:42:49+00:00",
+   "summary": "Ukraine’s New Campaign Targets Russia’s Missile Arsenal—From Factories to 13 Ballistic Missile Launchers UNITED24 Media",
+   "body": "Ukraine’s New Campaign Targets Russia’s Missile Arsenal—From Factories to 13 Ballistic Missile Launchers UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1086,6 +1407,22 @@
    "lang": "en"
   },
   {
+   "title": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T10:15:00+00:00",
+   "summary": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit AP News See more headlines & perspectives on Google News",
+   "body": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit AP News See more headlines & perspectives on Google News",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Israeli air strike in Gaza kills at least two Palestinians",
    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1132,6 +1469,19 @@
    "lang": "en"
   },
   {
+   "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTU9wZTZWWnJiaXBrTDlfd3FfeWw3OHFVMExrc2NZSjRXYzVOY3ByVFl6UWwtRkcxR2hqcFBGSDFTREMyQ1RLUHRLazlfRHJIU0taQVEyVl93WThrUEtUUU4zbkZjT3JYWTFMMktZZlNld3FDOE5QZTBvdHdRUFU0SWR0ckhfYkU2WlE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-07T10:00:58+00:00",
+   "summary": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline The New York Times",
+   "body": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Is There Life Beyond Earth?",
    "link": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
    "source": "NYT World",
@@ -1149,8 +1499,8 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnpXdVc4UzNQOGE0UTFJRTZubHR0dGc4YURlSHVJRGVMWmpVeW1uVG9VbnJfeXFYamkxX0RzZGZOX3NvSUsxQURQbDdoQktFejJENGJKSktobm5MRGJpbURTR2ZLU0ptQWs5dkc0MmNjejhCYU5FWjZ3MVpxUURNNkRPMzhjX3NPMkpV?oc=5",
    "source": "Google News",
    "published": "2026-12-07T10:00:00+00:00",
-   "summary": "Inside the playbook of aggressive skincare stores, according to former employees NPR See more headlines & perspectives on Google News",
-   "body": "Inside the playbook of aggressive skincare stores, according to former employees NPR See more headlines & perspectives on Google News",
+   "summary": "Inside the playbook of aggressive skincare stores, according to former employees NPR",
+   "body": "Inside the playbook of aggressive skincare stores, according to former employees NPR",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1203,6 +1553,21 @@
    "lang": "en"
   },
   {
+   "title": "Digging Below the Death Zone: The Underground War in Ukraine - Modern War Institute -",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHdoX0pKSjJXam5GcFlFcG1jYmtHbFdXdGNZY01JbGxZMVVVX09DZUZDWkszcmV1X1ZEVFVvaXpjTXJTVG9YMHI5QzVEaERhOHc4RFhLSzFscHpDeVczMGxraVBfUWpnZ01vVWRqdnk4NnV3dTdSNDBMMllhSGtvR2JlUmt6eV9YejRDVGk1cw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-07T09:41:03+00:00",
+   "summary": "Digging Below the Death Zone: The Underground War in Ukraine Modern War Institute -",
+   "body": "Digging Below the Death Zone: The Underground War in Ukraine Modern War Institute -",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5",
    "source": "Google News · Ukraine",
@@ -1224,8 +1589,8 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zU0tSbHEwZkhDSWljQWF1UWhRV2VBWnUxdUg4T2tlNXA5OUFhLVN6SGxSQjNWUUpFLTk0dEdfNXFlNUtMaF9ndEozWmxRdEdmaDJid2RaZ19mSGx0aGgxOUJzNThnSEhxN21IeGVISmpialRkeGdvdGNR?oc=5",
    "source": "Google News",
    "published": "2026-12-07T09:37:35+00:00",
-   "summary": "Wordle today: The answer and hints for December 6, 2026 Mashable Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7 Forbes Wordle hint today: Clues for December 7 2026 NYT puzzle #1997 USA Today NYT Wordle Today #1996: Hint and Answer for Sunday, December 6 AOL.c",
-   "body": "Wordle today: The answer and hints for December 6, 2026 Mashable Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7 Forbes Wordle hint today: Clues for December 7 2026 NYT puzzle #1997 USA Today NYT Wordle Today #1996: Hint and Answer for Sunday, December 6 AOL.com Today’s Wordle answer, hints, and clues for December 5 (puzzle #1995) PC Guide",
+   "summary": "Wordle today: The answer and hints for December 6, 2026 Mashable Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7 Forbes Wordle hint today: Clues for December 7 2026 NYT puzzle #1997 USA Today NYT Wordle Today #1996: Hint and Answer for Sunday, December 6 Parad",
+   "body": "Wordle today: The answer and hints for December 6, 2026 Mashable Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7 Forbes Wordle hint today: Clues for December 7 2026 NYT puzzle #1997 USA Today NYT Wordle Today #1996: Hint and Answer for Sunday, December 6 Parade Magazine Wordle hint today: Clues for December 5 2026 NYT puzzle #1995 Fresno Bee",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1267,12 +1632,12 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZndZOFVDR1NmOVM1WnBNemNLV1I1QndoNUoydVJMUlJNVV9naUR4bFZtemVNWVZUMDdtbDIzaHFRS1FVTzRNei0xaWk5eU93NGVpbWN6RTdKRVl3TXdqSHZsX3JaMFBlVGYyZ0JQTTkwdl9mN3JpanpfV29nbzZFZFV5UUxRbGZUZjByaTUtS18zVEk?oc=5",
    "source": "Google News",
    "published": "2026-12-07T09:34:00+00:00",
-   "summary": "Outrage grows over death of Brooklyn chef following subway attack NBC News Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN A fatal New York subway beating sparks a protest from China AP News Fatal Beating of Chef o",
-   "body": "Outrage grows over death of Brooklyn chef following subway attack NBC News Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN A fatal New York subway beating sparks a protest from China AP News Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears The New York Times Mayor Mamdani says visas approved for son, family of chef killed in Brooklyn, families of building collapse ABC7 New York",
+   "summary": "Outrage grows over death of Brooklyn chef following subway attack NBC News Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN 12-year-old suspect in killing of Brooklyn chef due in court; Trump approves family visas W",
+   "body": "Outrage grows over death of Brooklyn chef following subway attack NBC News Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN 12-year-old suspect in killing of Brooklyn chef due in court; Trump approves family visas WJLA Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears The New York Times Mamdani says Trump agrees to give visas to family of chef who died after NYC subway attack Yahoo",
    "category": "Global",
    "is_war": false,
    "countries": [
-    "China"
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1398,6 +1763,21 @@
    "lang": "en"
   },
   {
+   "title": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVmw3VTZKdGMtX3E3RjEwdGlGdTRzc1BxUzB4MnpwRWNGYzJseVQ3V01qeHNTcGVLY25TQm1BUmRFdVhLTVlLLVl6eEhhY08yTXk5MjMxQ0JJV014MXF5SndoMF9naS00cEVJVUFlNjF6ZjZsQWdONjJWdlBQdWdaSzlGbUZkS0VqT3FDbQ?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-07T09:10:03+00:00",
+   "summary": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era? CNN",
+   "body": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era? CNN",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Warning ticket prices will rise if more budget airlines collapse",
    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1411,33 +1791,19 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine’s Campaign to Isolate Crimea Has Only Just Begun, Commander-in-Chief Warns - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnFDYnVzdGQzLXFDbjJELW5xMzh0NExUQkdVa1otSEd5ZDg1YWM0elItT3JaLXpteTJjZ3gzNVBfVVRPQTVFQ3NybWgyb1EyQ0tTdjdyeHNlQTZPaGlIV2s3aThEdUJCTEw3YTNQOE5DNWI4UmpqVnhhbUp2UTVyS2FXTnp6MWtpMERhLWpiQ0JuSVpfWHMxdFotaGxvQnhVa0Nub0pLd3V6MmZTMWRNWFUwNmFsX252bVROZ2pILWthelhCZVE?oc=5",
+   "title": "Former commander-in-chief assesses balance of forces between Russia and Ukraine for this winter - Українська правда",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3YjN3akxfeTZZdFYyWThFX1NBbWVWcEt3OGtQXzVfWmsyekptYkV6OXpldmdDd0RuYVIyWVdDd01RV1RFdFh4blZiNk01SjFWb01FaWpuRllEMy1qRVMzUFpoTmXSAXBBVV95cUxObWVvZ2Vfd21UQ3pMRVhDY3g5MGxEX3k5RE9yNWVGTGlOY3lGd19yRWlwZmc1X0xPLXh0REJ1Y05QVVBnYXB2d2JQeHk5UndkckhsbGU2UEJoQU95SHNJZ3VkU2dJQ2stZU1TdGNIbWJB?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-07T09:08:26+00:00",
-   "summary": "Ukraine’s Campaign to Isolate Crimea Has Only Just Begun, Commander-in-Chief Warns UNITED24 Media",
-   "body": "Ukraine’s Campaign to Isolate Crimea Has Only Just Begun, Commander-in-Chief Warns UNITED24 Media",
+   "published": "2026-12-07T09:07:00+00:00",
+   "summary": "Former commander-in-chief assesses balance of forces between Russia and Ukraine for this winter Українська правда",
+   "body": "Former commander-in-chief assesses balance of forces between Russia and Ukraine for this winter Українська правда",
    "category": "Ukraine / Russia",
-   "is_war": true,
+   "is_war": false,
    "countries": [
-    "Ukraine"
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Spring-like warmth sweeps across central and eastern US",
-   "link": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
-   "source": "The Guardian",
-   "published": "2026-12-07T09:04:34+00:00",
-   "summary": "Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on record Unseasonably warm weather across much of the central and eastern US has pushed temperatures to 10-15C above the seasonal norm, bringing a spring-like ",
-   "body": "Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on record Unseasonably warm weather across much of the central and eastern US has pushed temperatures to 10-15C above the seasonal norm, bringing a spring-like feel to the start of December. Temperatures have reached the mid- to high- teens celsius farther north in cities such as New York and Chicago, while southern states have experienced summer-like warmth with temperatures approaching 30C (86F). Continue reading...",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/e08167ab8b280dd6d1b7247dcd99530379b1a897/367_0_4444_3556/master/4444.jpg?width=140&quality=85&auto=format&fit=max&s=eafcab7c9abbb0c3161ea9f70b476694",
    "lang": "en"
   },
   {
@@ -1503,8 +1869,8 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXdrLVlianNaWnhTa1pJUVd1d0FlNTJaaVdMTE1OaG90WVZTRk1VX3FIQ3d0RXU2aGNaY1RKQUg2aFBZdWxUOFNjNUZ4QU10WkQtdkd0Wm03dGF0cEJKZ0RrTVJVd3EwQ3lOVEdnbWxSaUVvRGo3UnFIRVFFSGFiSjBydnRudC1VZDAzbFA3R3Y0Smd3YW03X0hUNkV3anZYNnFzTzhySQ?oc=5",
    "source": "Google News",
    "published": "2026-12-07T08:49:35+00:00",
-   "summary": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father The Hollywood Reporter 'Spider-Man: Beyond the Spider-Verse' 1st trailer teases an emotional end to the trilogy Yahoo It's been a long wait, but here's the Beyond the ",
-   "body": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father The Hollywood Reporter 'Spider-Man: Beyond the Spider-Verse' 1st trailer teases an emotional end to the trilogy Yahoo It's been a long wait, but here's the Beyond the Spider-Verse trailer Ars Technica Watch: ‘Spider-Man: Beyond the Spider-Verse’ Official Poster and Teaser Revealed Animation Magazine 'Spider-Man: Beyond the Spider-Verse' Trailer: Miles Morales Is Back Variety",
+   "summary": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father The Hollywood Reporter It's been a long wait, but here's the Beyond the Spider-Verse trailer Ars Technica 'Spider-Man: Beyond the Spider-Verse' 1st trailer teases an e",
+   "body": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father The Hollywood Reporter It's been a long wait, but here's the Beyond the Spider-Verse trailer Ars Technica 'Spider-Man: Beyond the Spider-Verse' 1st trailer teases an emotional end to the trilogy Yahoo ‘Spider-Man: Beyond the Spider-Verse’ Trailer: Miles Morales Tries to Save His Father in Final Chapter of Animated Trilogy Variety Watch: ‘Spider-Man: Beyond the Spider-Verse’ Official Poster and Teaser Revealed Animation Magazine",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1527,339 +1893,6 @@
    "lang": "en"
   },
   {
-   "title": "India: Supreme Court allows Bilkis Bano to join convicts' appeals",
-   "link": "https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-07T08:42:00+00:00",
-   "summary": "The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.",
-   "body": "The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static.dw.com/image/68000143_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Thailand: PM Anutin faces no-confidence motion",
-   "link": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-07T08:41:00+00:00",
-   "summary": "The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.",
-   "body": "The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/77089410_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "South Africa's ports face fresh disruption after cyber threat",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T08:37:10+00:00",
-   "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-   "body": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e2/live/97c73750-f210-11f1-aa37-a9310bdd8731.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "UNESCO honours Myanmar’s Thanakha tradition as war uproots the families who sustain it - Myanmar Now",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGM4TnViV2xFN1luWUsxNi0wLTdEdmRnSGd1VDVmYkdmakU0ZFNvcHEtbWVtaE91V0s4Ny1hS01aeE90RXpudkV5UW1hV082b3hKR08xbjk0bGtSZUJ0NVluWW5JSXFIa2xEbC1qWHFHUXpfQkYxLUNnOC1MeGhObW9uMGdsMTFKM3FXMkdLcXZCRUZEcXhtcGZkNWxSVENpbjJhSEpGMm01TzVDalJubDlzNFdJVWVIZEE?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-07T08:25:49+00:00",
-   "summary": "UNESCO honours Myanmar’s Thanakha tradition as war uproots the families who sustain it Myanmar Now",
-   "body": "UNESCO honours Myanmar’s Thanakha tradition as war uproots the families who sustain it Myanmar Now",
-   "category": "Myanmar",
-   "is_war": true,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "UNESCO honours Myanmar’s Thanakha tradition as war uproots the families who sustain it",
-   "link": "https://myanmar-now.org/en/news/unesco-honours-myanmars-thanakha-tradition-as-war-uproots-the-families-who-sustain-it/",
-   "source": "Myanmar Now",
-   "published": "2026-12-07T08:21:23+00:00",
-   "summary": "Thanakha paid for Saya Htwe’s education from primary school through to university. When he was a boy in Myaing Township in central Myanmar, even a piece of the fragrant wood the size of a knife handle fetched a good price. Now, with buyers scarce and junta attacks forcing familie",
-   "body": "Thanakha paid for Saya Htwe’s education from primary school through to university. When he was a boy in Myaing Township in central Myanmar, even a piece of the fragrant wood the size of a knife handle fetched a good price. Now, with buyers scarce and junta attacks forcing families from their villages, he says it’s …",
-   "category": "Myanmar",
-   "is_war": true,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/mm-ch-1024x666.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "UK house prices rise but market remains subdued, says Lloyds",
-   "link": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
-   "source": "The Guardian",
-   "published": "2026-12-07T08:10:28+00:00",
-   "summary": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 Business live – latest updates The UK housing market returned to growth in November, after four consecutive months of falling prices, but is expected to remain “",
-   "body": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 Business live – latest updates The UK housing market returned to growth in November, after four consecutive months of falling prices, but is expected to remain “subdued” into next year, according to the lender Lloyds. House prices nudged up by 0.2% in November compared with the month before, Lloyds found, with the average property price now standing at £297,055. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/f56346c6848eb430025c1560dea036bda93e918d/467_0_4376_3501/master/4376.jpg?width=140&quality=85&auto=format&fit=max&s=3912e67651e55000a02e5fe9d9756538",
-   "lang": "en"
-  },
-  {
-   "title": "US military attacks LPG tanker in Gulf of Oman",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T08:07:35+00:00",
-   "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
-   "body": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796630826.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T08:05:00+00:00",
-   "summary": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears CBS News Search for MH370 plane which vanished 12 years ago resumes as families cling to hope BBC Search for missing MH370 plane resumes Yahoo Flight MH370 vanished 12 years ago. The searc",
-   "body": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears CBS News Search for MH370 plane which vanished 12 years ago resumes as families cling to hope BBC Search for missing MH370 plane resumes Yahoo Flight MH370 vanished 12 years ago. The search has just resumed CNN Search for missing Malaysia Airlines Flight MH370 resumes Al Jazeera",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-   "source": "The Guardian",
-   "published": "2026-12-07T08:02:43+00:00",
-   "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in d",
-   "body": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release. The Central Land Council chief executive, Lesley Turner, sued Price over a July 2024 media release that claimed there was a no-confidence motion against him. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Australia",
-    "NATO"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ed53f29219f20fe7fee78cf8bf1067d103cf170f/644_0_6415_5135/master/6415.jpg?width=140&quality=85&auto=format&fit=max&s=ff3986feb5fcd5edce2128b704e01d0b",
-   "lang": "en"
-  },
-  {
-   "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
-   "link": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
-   "source": "The Guardian",
-   "published": "2026-12-07T08:01:07+00:00",
-   "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned ",
-   "body": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned that deep cuts to a home battery subsidy program could mean hundreds of thousands of Australians miss out on the chance to reduce their energy bills. The federal government’s Cheaper Home Batteries program, which has made Australia a global leader in residential energy storage, is one of several areas facing an uncertain future as the federal government plans what the treasurer, Jim Chalmers, has described as “quite substantial” savings in the mid-year budget update on Friday. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/faf1fef92db6c1a603933155272640d41c889540/464_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=a86211b79387ed20363383483e474c4a",
-   "lang": "en"
-  },
-  {
-   "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-   "link": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T07:47:59+00:00",
-   "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-   "body": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261125__D8KZ93E__v1__HighRes__IsraelPoliticsParliament-1796287566.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T07:26:23+00:00",
-   "summary": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
-   "body": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/a3074_06122026_1080p.mp4.00_00_00_00.Still002-1796628363.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "1748 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnlTYkNPTFpiR1NMYjVKVkk5aDlZMWFDOUhZWmEyMVpjVDlSM2JvczFfVjRUSld3N0xrS0laem9jMGc3SS03bXd1WEZBR1B5Y3lKY0hwYXhxaHpHaGtnVnNtd3M3bmxtMDFVNE9QdkpPUWJEYm5uQUNrb3NDcHZzdHZOdXFZOGkzZUNCYUk5UzBicXQ2aVpWM1U3MERlbmtFaklCMDBn?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-07T07:22:01+00:00",
-   "summary": "1748 Days of russia-Ukraine War – russian Casualties in Ukraine Defense Express",
-   "body": "1748 Days of russia-Ukraine War – russian Casualties in Ukraine Defense Express",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-   "source": "The Guardian",
-   "published": "2026-12-07T07:20:56+00:00",
-   "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a dome",
-   "body": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/250ac9f6414d08b08c7f2089f564578513e719a0/288_0_5282_4225/master/5282.jpg?width=140&quality=85&auto=format&fit=max&s=3514b5d41ed9dd153ea6f91d7d188695",
-   "lang": "en"
-  },
-  {
-   "title": "Back to school in their late 40s and 50s: These women are scoring As while juggling work and family",
-   "link": "https://www.channelnewsasia.com/lifestyle/women/women-return-school-part-time-polytechnic-diploma-6574211",
-   "source": "CNA World",
-   "published": "2026-12-07T07:20:00+08:00",
-   "summary": "Two sisters and a fellow student formed a friendship while pursuing a part-time polytechnic diploma. With two other women, they started The Incredible Mommies study group, helping one another overcome self-doubt and gain confidence.",
-   "body": "Two sisters and a fellow student formed a friendship while pursuing a part-time polytechnic diploma. With two other women, they started The Incredible Mommies study group, helping one another overcome self-doubt and gain confidence.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--WfM82Fp---/c_crop,h_720,w_1280,x_0,y_23/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/23/herni-halipah-norleza-mohamed-hassan-zarina-halipah.jpg?itok=DMUwEDxv",
-   "lang": "en"
-  },
-  {
-   "title": "Dominant defense fuels Steelers to second straight win, AFC North lead - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVpYb01xalF3V2VudGxwUmRfQThCWWtuYmlvdlNpb0NxV29JZVJhYUNudEZEaDYzQktqYl9xaVlzd24tRnh2Y1dTM08yLXNxTWJncWQ5Nlpya2pLa3VDWkRfOXVuUF8wSEc3MnNQZ3pMTzhMUm8wN1hzR1VXeldpay1YNklZRFg1dVVtdlItY3hnb0paQ0w5bV9XQzU?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T07:12:00+00:00",
-   "summary": "Dominant defense fuels Steelers to second straight win, AFC North lead ESPN Labriola on the win over the Texans Steelers.com Steelers report card: Mason Rudolph erases a ‘foolish’ decision with a strong final drive Pittsburgh Post-Gazette 5 things we learned from another Steelers",
-   "body": "Dominant defense fuels Steelers to second straight win, AFC North lead ESPN Labriola on the win over the Texans Steelers.com Steelers report card: Mason Rudolph erases a ‘foolish’ decision with a strong final drive Pittsburgh Post-Gazette 5 things we learned from another Steelers’ home win: the playoffs are a near-lock TribLIVE.com PHOTOS: Best of Week 13 vs Texans Steelers.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-   "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T07:11:13+00:00",
-   "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-   "body": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "European Union"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T07:09:40+00:00",
-   "summary": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
-   "body": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796627197.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Malaysia starts second round of repatriations to Myanmar",
-   "link": "https://myanmar-now.org/en/news/malaysia-starts-second-round-of-repatriations-to-myanmar/",
-   "source": "Myanmar Now",
-   "published": "2026-12-07T07:07:06+00:00",
-   "summary": "Malaysia started a second round of repatriations to Myanmar on Monday, AFP reporters saw, in a scheme that rights groups worry may endanger migrants by returning them to the war-torn country. Police convoys escorting buses were seen entering the Lumut naval base in western Malays",
-   "body": "Malaysia started a second round of repatriations to Myanmar on Monday, AFP reporters saw, in a scheme that rights groups worry may endanger migrants by returning them to the war-torn country. Police convoys escorting buses were seen entering the Lumut naval base in western Malaysia, from where the group is expected to board Myanmar navy …",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/AFP__20261207__D9P36KE__v1__HighRes__MalaysiaMyanmarMigrantsRohingya-1024x683.webp",
-   "lang": "en"
-  },
-  {
-   "title": "Nipah virus alert issued in southern India amid new infections",
-   "link": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T07:06:04+00:00",
-   "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-   "body": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-07-20T000000Z_273274256_RC26Z8AKMZNL_RTRMADP_3_INDIA-VIRUS-1796624300.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Gaza Latest News | Israel Airstrike | Palestine Crisis | Gaza Update - Aaj News - Aaj English TV",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazkyQzJXbmxkZl9TNjcwVmVDazZqeUxUbXNKNHNmT2dNQ3MyV1JQVk40N0l1enpuZ1V4d1ZyNDVINlBzWlRIcWZ5b3VDTU1RYkE5UXVnbE5RSm5OQlRrSGdDS2t5WkQzSkg5MFRiSklNa0ZuaGVvemNSQ3B5SGdkSkwydWVfMXJzZUtmelBWV056VEVqSnFTYVd1TE1vR0ltSmxoNnp0ZWtYOXR2M0HSAVNBVV95cUxQUU9JWWpCMjZWQmxqSVlwdTJjZFNBcUdxRXVrZHZZenJJUjEzUFpfeURJTklGWngwbTc3cU1MQWRrZWV3cUUxQmpmY0dGTktLMHEwTQ?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-07T06:42:11+00:00",
-   "summary": "Gaza Latest News | Israel Airstrike | Palestine Crisis | Gaza Update - Aaj News Aaj English TV",
-   "body": "Gaza Latest News | Israel Airstrike | Palestine Crisis | Gaza Update - Aaj News Aaj English TV",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "The Democrats have a chance to rebuild US higher education",
-   "link": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T06:38:16+00:00",
-   "summary": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
-   "body": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2024-04-29T190913Z_1461273627_RC2JG7AU7RDM_RTRMADP_3_ISRAEL-PALESTINIANS-USA-PROTEST-1796568948.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "A force cannot peacekeep in Gaza without a peace to keep",
-   "link": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T06:36:03+00:00",
-   "summary": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any.",
-   "body": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-19T124352Z_766846587_RC2AMNA6LTP0_RTRMADP_3_IRAN-CRISIS-LEBANON-UN-1796625193.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "ဗိုလ်မှူးချုပ် ကျော်ဟန်နှင့် ထိုင်းနိုင်ငံသား ၈၀၀ ကျော် အလဲအလှယ်လုပ်ရန် ညှိနှိုင်းနေခြင်းမရှိဟု ထိုင်းနိုင်ငံခြားရေးဝန်ကြီး ပြော",
    "link": "https://myanmar-now.org/mm/news/82822/",
    "source": "Myanmar Now Burmese",
@@ -1873,19 +1906,6 @@
    ],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/aa_1.jpg",
    "lang": "my"
-  },
-  {
-   "title": "The Winners and Losers of the NFL Week 13 - The Ringer",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS01rUENvOEFMRjZfbTlmTmJIMElfWXEtWUF4cHE4aTExQmljZWdPbUhiVXNjb21kX01GV3hRS1FyZ3FSSDZRcUFITTR1d1JZbkVzWTl4RTNaMlUxMWoxQWxhTm1KdzE5SkgzRHB0Xzh3V1hyYjNGdzB0Z05wR3lNVzJMTXpkYUhrQzYtZEdMaGpFS0JFaEhRQUF5TDdkdDBZNmpEbEdiSXM?oc=5",
-   "source": "Google News",
-   "published": "2026-12-07T06:24:28+00:00",
-   "summary": "The Winners and Losers of the NFL Week 13 The Ringer 2026 NFL season, Week 13: What We Learned from Sunday's games NFL.com NFL Wake-up Call: Week 13 offered crushing injuries and defiant responses The New York Times Week 13 grades for every team: Bengals get failing grade, 49ers ",
-   "body": "The Winners and Losers of the NFL Week 13 The Ringer 2026 NFL season, Week 13: What We Learned from Sunday's games NFL.com NFL Wake-up Call: Week 13 offered crushing injuries and defiant responses The New York Times Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-' CBS Sports NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games ESPN",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "ဒေါ်အောင်ဆန်းစုကြည်၊ ဗိုလ်ချုပ်ကြီးများနှင့် သံတမန်တဦး၏ ကိုယ်တွေ့မှတ်တမ်း",
@@ -2155,21 +2175,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/EDT-Dec4-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "အသုဘအခမ်းအနားဖြစ်သွားရတဲ့ မင်္ဂလာပွဲ",
-   "link": "https://rfa.org/burmese/news/2026/12/05/podcast-ep-44-aung-kyi-moebyel/",
-   "source": "RFA Burmese",
-   "published": "2026-12-05T01:30:00+00:00",
-   "summary": "စိန်ခေါ်ချက်များနဲ့မြန်မာလူငယ်-အပိုင်း(၄၄)",
-   "body": "ဒီတစ်ပတ်အစီအစဉ်မှာ ရှမ်းပြည်နယ်တောင်ပိုင်း၊ မိုးဗြဲမြို့ လကျီလုံရွာမှာ နိုဝင်ဘာလ ၂၈ ရက်က မင်္ဂလာပွဲအခမ်းအနား ပြင်ဆင်နေချိန်မှာ စစ်တပ်က ဗုံးကြဲတိုက်ခိုက်လို့ ဒဏ်ရာရတဲ့ မိန်းကလေးကိုကယ်ပြီး ဆေးရုံလိုက်ပို့ခဲ့တဲ့ ကိုအောင်ကြည်နဲ့ စကားပြောထားပါတယ်။\n\nဗုံးဒဏ်ကြောင့် လူ ၂၀ ကျော်သေဆုံး၊ ၆၀ နီးပါး ဒဏ်ရာရခဲ့ရာမှာ ကိုအောင်ကြည်က ဒဏ်ရာရသူတွေကို တတ်နိုင်သလောက် ကူညီကယ်ဆယ်ခဲ့ပါတယ်။\n\nစစ်အာဏာသိမ်းမှုနောက်ဆက်တွဲ ဒုက္ခသုက္ခတွေထဲ ခက်ခဲကြမ်းတမ်းစွာ ကြိုးစားရုန်းကန်နေရတဲ့ မြန်မာလူငယ်တွေရဲ့ ဘ၀တွေအကြောင်း ပြောပြနေတဲ့ “စိန်ခေါ်ချက်များနဲ့ မြန်မာလူငယ်” ပေါ့ကတ်ကို အပတ်စဉ် စနေနေ့တိုင်း ထုတ်လွှင့်နေပါပြီ။\n\nဒီအစီအစဉ်ကို RFA ရဲ့ Facebook နဲ့ YouTube တွေကနေလည်း ကြည့်ရှု နားဆင်နိုင်ပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://www.rfa.org/resizer/v2/OLWITIOOCZEYHDQLCRZZ2HOTRQ.jpg?auth=6c8345aa379b789e426386dc9dade4e29f0a41c13b431dbb6768e09f03af8b40&smart=true&width=1500",
    "lang": "my"
   }
  ]
