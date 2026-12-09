@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T13:38:52.676197+00:00",
- "updated_yangon": "2026-12-09 20:08",
+ "updated": "2026-12-09T14:38:57.409431+00:00",
+ "updated_yangon": "2026-12-09 21:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -11,6 +11,7 @@
   "Google News",
   "Google News · China Taiwan",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
   "Myanmar Now Burmese",
@@ -21,22 +22,30 @@
  "countries": [
   [
    "United States",
-   35
+   38
   ],
   [
    "Ukraine",
-   18
+   19
   ],
   [
    "Russia",
-   16
+   17
   ],
   [
    "Iran",
-   13
+   14
   ],
   [
    "Myanmar",
+   9
+  ],
+  [
+   "Israel",
+   9
+  ],
+  [
+   "China",
    8
   ],
   [
@@ -44,11 +53,7 @@
    7
   ],
   [
-   "China",
-   6
-  ],
-  [
-   "Israel",
+   "Yemen",
    5
   ],
   [
@@ -60,16 +65,8 @@
    5
   ],
   [
-   "Yemen",
-   5
-  ],
-  [
    "India",
-   4
-  ],
-  [
-   "Australia",
-   4
+   5
   ],
   [
    "Palestine",
@@ -81,7 +78,15 @@
   ],
   [
    "European Union",
-   2
+   3
+  ],
+  [
+   "Australia",
+   3
+  ],
+  [
+   "Japan",
+   1
   ],
   [
    "France",
@@ -92,11 +97,7 @@
    1
   ],
   [
-   "Japan",
-   1
-  ],
-  [
-   "Pakistan",
+   "Syria",
    1
   ]
  ],
@@ -111,10 +112,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 30,
+ "war_count": 32,
  "languages": {
-  "my": 27,
-  "en": 113
+  "my": 25,
+  "en": 115
  },
  "items": [
   {
@@ -209,6 +210,132 @@
    "lang": "en"
   },
   {
+   "title": "မြန်မာ့စီးပွားရေး ၁ ရာခိုင်နှုန်းပဲ တက်မယ်လို့ ကမ္ဘာ့ဘဏ်ပြော",
+   "link": "https://www.bbc.co.uk/burmese/live/ck1ew2d4p4pnt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-09T14:39:08+00:00",
+   "summary": "လောင်စာဆီစျေးမြင့်တာနဲ့ ပြည်တွင်း ပဋိပက္ခကြောင့် မြန်မာ့စီးပွားရေးတိုးတက်နှုန်းကို ကမ္ဘာ့ဘဏ်က လျှော့ချခန့်မှန်းလိုက်တဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၉ ရက်နောက်ဆုံးရသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။​",
+   "body": "လောင်စာဆီစျေးမြင့်တာနဲ့ ပြည်တွင်း ပဋိပက္ခကြောင့် မြန်မာ့စီးပွားရေးတိုးတက်နှုန်းကို ကမ္ဘာ့ဘဏ်က လျှော့ချခန့်မှန်းလိုက်တဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၉ ရက်နောက်ဆုံးရသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။​",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8710/live/de892b20-f3ce-11f1-b3ea-7d6e4c523b25.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Bayern Munich reeling as problems pile up",
+   "link": "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-09T14:34:00+00:00",
+   "summary": "Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.",
+   "body": "Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/80181109_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+   "link": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-09T14:31:00+00:00",
+   "summary": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.",
+   "body": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://static.dw.com/image/80163333_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelpyMjdxXzlwalkxbGtySkYxWEtmei03bWZMazFScXpxYVd2TTdTTmZNcVBkS2lDM1BWYTRGajlhcTZveEpfVVFuTzNhQ3lzLS1RZUxUQmIxdlI2ZXJ3ejJiQllZTl82VDRZN19TMWgxZWpCSmx4d2J1RzNtSmhEVTBFQmxWcmFUTTJVMHRJLUFudVpibV84UHdQSXFqRUhjLTR0WGZEUjRKdzhwbVJ4WkFFemwwbzRq?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-09T14:28:52+00:00",
+   "summary": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments Arab News",
+   "body": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments Arab News",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "source": "NYT World",
+   "published": "2026-12-09T14:26:59+00:00",
+   "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+   "body": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T14:26:27+00:00",
+   "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say The New York Times Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials Time Magazine Hou",
+   "body": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say The New York Times Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials Time Magazine Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions CNBC Houthis hit Saudi landmark after warning Yahoo",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran",
+    "Yemen"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:18:02+00:00",
+   "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europ",
+   "body": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States",
+    "Germany"
+   ],
+   "image": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=140&quality=85&auto=format&fit=max&s=04ebfca013a720d7c12c29a9079626c0",
+   "lang": "en"
+  },
+  {
+   "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T14:17:31+00:00",
+   "summary": "Fed rate decision live updates: Interest rates and 2027 outlook in focus CNBC Liesman: Fed's Warsh is set to defy Trump on rates…again CNBC Fed poised to unveil rate hike, updated policymakers' projections The Detroit News What to Watch at the Federal Reserve’s December Meeting T",
+   "body": "Fed rate decision live updates: Interest rates and 2027 outlook in focus CNBC Liesman: Fed's Warsh is set to defy Trump on rates…again CNBC Fed poised to unveil rate hike, updated policymakers' projections The Detroit News What to Watch at the Federal Reserve’s December Meeting The New York Times Morning Bid: Poised for 25 basis points Reuters",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Nurses beyond borders",
    "link": "https://www.channelnewsasia.com/interactive/nurses-beyond-borders/%2E",
    "source": "CNA World",
@@ -222,19 +349,297 @@
    "lang": "en"
   },
   {
-   "title": "မြန်မာ့စီးပွားရေး ၁ ရာခိုင်နှုန်းပဲ တက်မယ်လို့ ကမ္ဘာ့ဘဏ်ပြော",
-   "link": "https://www.bbc.co.uk/burmese/live/ck1ew2d4p4pnt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-09T13:39:16+00:00",
-   "summary": "လောင်စာဆီစျေးမြင့်တာနဲ့ ပြည်တွင်း ပဋိပက္ခကြောင့် မြန်မာ့စီးပွားရေးတိုးတက်နှုန်းကို ကမ္ဘာ့ဘဏ်က လျှော့ချခန့်မှန်းလိုက်တဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၉ ရက်နောက်ဆုံးရသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။​",
-   "body": "လောင်စာဆီစျေးမြင့်တာနဲ့ ပြည်တွင်း ပဋိပက္ခကြောင့် မြန်မာ့စီးပွားရေးတိုးတက်နှုန်းကို ကမ္ဘာ့ဘဏ်က လျှော့ချခန့်မှန်းလိုက်တဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၉ ရက်နောက်ဆုံးရသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။​",
-   "category": "Myanmar",
+   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T14:14:29+00:00",
+   "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+   "body": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f31/live/94f0ff60-f3dd-11f1-a11e-7d1d67700488.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:14:26+00:00",
+   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email Alexandria Ocasio-Cortez , the Democra",
+   "body": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email Alexandria Ocasio-Cortez , the Democratic congresswoman and progressive firebrand who recently announced her bid for US Senate in 2028, said that she was “deeply honored” by the “the amount of people” that wanted to see her run for president in 2028. “I heard it. I waited very seriously. I’m not quite ready to leave New York, and I don’t think that our work is done in the state,” she told reporters on Tuesday at the US Capitol, while outlining her decision to run for the seat currently held by incoming majority leader Chuck Schumer . Continue reading...",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Myanmar"
+    "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8710/live/de892b20-f3ce-11f1-b3ea-7d6e4c523b25.jpg",
-   "lang": "my"
+   "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=140&quality=85&auto=format&fit=max&s=c6f5f389c7fad39b39d2e6198c0ed629",
+   "lang": "en"
+  },
+  {
+   "title": "Burnham and Badenoch clash over BBC funding plan at PMQs – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:07:44+00:00",
+   "summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "body": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can trust. It’s called Reform UK. Its previous name was the Brexit party. This, of course, follows on from the farce of the Kemi covenant , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three. It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she? Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "European Union"
+   ],
+   "image": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edb7e67f569d62fa9a3e45e7160cfea5",
+   "lang": "en"
+  },
+  {
+   "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T14:04:52+00:00",
+   "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+   "body": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Fed Meeting Today: Tech Stocks Under Pressure Again Ahead of Interest Rate Decision — Live Updates - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T14:02:00+00:00",
+   "summary": "Fed Meeting Today: Tech Stocks Under Pressure Again Ahead of Interest Rate Decision — Live Updates WSJ Stocks slip as traders brace for a likely Fed hike: Live updates CNBC Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report Yahoo Finance Wall",
+   "body": "Fed Meeting Today: Tech Stocks Under Pressure Again Ahead of Interest Rate Decision — Live Updates WSJ Stocks slip as traders brace for a likely Fed hike: Live updates CNBC Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report Yahoo Finance Wall Street futures slip after tech rebound; Fed in focus Reuters Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap Bloomberg.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:01:40+00:00",
+   "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nomina",
+   "body": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus , have dominated the film categories with 16 and 14 nominations each respectively. Continue reading...",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/7c98790a315852b490961b307e4dc98137037362/453_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=91f80a8e22ed7dfd07517b952e553e80",
+   "lang": "en"
+  },
+  {
+   "title": "Healey pledges to strip ‘unnecessary cost’ from multibillion-pound repair bill for parliament",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:00:40+00:00",
+   "summary": "Chancellor says he is ‘hugely conscious of cost pressures on government’ as MPs commit £3bn for preliminary work UK politics live – latest updates John Healey has pledged to strip out “unnecessary cost” from the £11bn to £40bn plan to repair the Houses of Parliament after MPs vot",
+   "body": "Chancellor says he is ‘hugely conscious of cost pressures on government’ as MPs commit £3bn for preliminary work UK politics live – latest updates John Healey has pledged to strip out “unnecessary cost” from the £11bn to £40bn plan to repair the Houses of Parliament after MPs voted on Tuesday to proceed with billions of pounds in preliminary work. The chancellor was pressed for his views on the programme after an outcry among Conservative, Reform UK and a handful of Labour MPs about the spiralling estimates for how much renovating parliament could cost. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/82626722ad3a2a82813d1ff8863a274571a8d8dc/1125_111_2466_1975/master/2466.jpg?width=140&quality=85&auto=format&fit=max&s=a3854f170caffb1a803d35058f6cfb10",
+   "lang": "en"
+  },
+  {
+   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+   "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:56:16+00:00",
+   "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. Th",
+   "body": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme. Continue reading...",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/37965adb53ea81fd6bca74da8d3a3d7b3ecf72ec/82_0_1640_1312/master/1640.jpg?width=140&quality=85&auto=format&fit=max&s=938a0965d1d160885fbddd40f815245b",
+   "lang": "en"
+  },
+  {
+   "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNakFLVGR4MjBMYXBueGRCTW1objBhUmhZTjRfVUlfSDNaM003VXlxUGhaSlFvcTJvSTdBQWNYd2RIQUNRam83bDA2Z1RiSjBXcHQ1bllwbmcxT043cTdwdXR1OGF3MU16ZFdXWUdnMmdkM3pBNXJET0V4LVhleWg3Tm11UGRkdklmdGFOdVlJbTVpazRfajhONnFhN1ZVWnU2a3UyNVV1ZnVDeWlPZ1ZVX0ZrZ0JCQTI2NUN0REVXRk85SERNTTJxbFJqYXgzTUdwRTJnTnNhUUF1b3kxSWlz?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-09T13:55:13+00:00",
+   "summary": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances The Washington Post",
+   "body": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances The Washington Post",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "source": "NYT World",
+   "published": "2026-12-09T13:54:25+00:00",
+   "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+   "body": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
+   "link": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T13:51:48+00:00",
+   "summary": "Former world champions Fury and Joshua meet in a blockbuster heavyweight bout in Cardiff, Wales. Here's what to know.",
+   "body": "Former world champions Fury and Joshua meet in a blockbuster heavyweight bout in Cardiff, Wales. Here's what to know.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260930__C9UU4FD__v1__HighRes__BoxHeavyGbrFuryJoshua-1790858563-1796815912.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+   "link": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:51:44+00:00",
+   "summary": "Woman allegedly admits firing gun at girls aged 12 and 14 involved in fistfight outside elementary school in Columbus A mother shot dead two girls, aged 12 and 14, who were engaged in an after-school fistfight with her daughter, authorities in Columbus, Ohio, said. The incident t",
+   "body": "Woman allegedly admits firing gun at girls aged 12 and 14 involved in fistfight outside elementary school in Columbus A mother shot dead two girls, aged 12 and 14, who were engaged in an after-school fistfight with her daughter, authorities in Columbus, Ohio, said. The incident took place on Tuesday afternoon outside an elementary school in the city that the students did not attend, James Fuqua, a Columbus police sergeant, told reporters. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/2fe55a756bcf2285429218cc8be1f15ef8375881/338_0_3384_2708/master/3384.jpg?width=140&quality=85&auto=format&fit=max&s=977979ae3206be54815ecc4758f834b5",
+   "lang": "en"
+  },
+  {
+   "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T13:51:15+00:00",
+   "summary": "Israel’s parliament has passed a bill that reverses a key measure introduced by Prime Minister Benjamin Netanyahu.",
+   "body": "Israel’s parliament has passed a bill that reverses a key measure introduced by Prime Minister Benjamin Netanyahu.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796824222.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
+   "link": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:50:44+00:00",
+   "summary": "Advent and Bain make proposed offer for company behind GKN Aerospace that could lead to another loss for FTSE 100 Business live – latest updates An industrial takeover specialist once accused of “robber baron capitalism” during a hostile takeover of a British engineering stalwart",
+   "body": "Advent and Bain make proposed offer for company behind GKN Aerospace that could lead to another loss for FTSE 100 Business live – latest updates An industrial takeover specialist once accused of “robber baron capitalism” during a hostile takeover of a British engineering stalwart has itself received a near-£9bn possible takeover bid. Melrose Industries, the company behind GKN Aerospace, said a £8.8bn offer had been made, in a deal that could mark yet another loss for the FTSE 100. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/cda109379310ea513413fb4bc77a29491bf1fe5d/667_238_2969_2376/master/2969.jpg?width=140&quality=85&auto=format&fit=max&s=34bc4db3e20dfeca43a2c2a2753f8180",
+   "lang": "en"
+  },
+  {
+   "title": "Is there a mystery virus going around? - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rMG04WFF6OV9CR1NqemJabW9LXzVibHNOUDZjaC1wcFpWQjJyWUp0N0pxOHp2SHpDbmFUYVFqWTVkTUx3LVlHc2dKTWUyOFc3WWljV0gtVXhGNWlBZUNrQmc4dWhyUkNyaEY4SnZoNWNkQdIBd0FVX3lxTE5lTUJrR2poS2xqQXQtRFFJcUI4ZUtwUVZ6a3FDb2ZBSmJhU1ZJQktTc01hMXJUZlRrZUZtZGRURlN6cWpVZGt6T2VGUFJvSVlISkQxVWlxWGpuZ0JxTzVRMURGcXF5SmZVZkJqM2tKeEJEck0wT1Rn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T13:47:37+00:00",
+   "summary": "Is there a mystery virus going around? NewsNation Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think CNN The 'mystery illness of 2026' has the internet stumped. The cause may surprise you. Yahoo Health Sick but testing negative for COVID-19, flu? Doctors e",
+   "body": "Is there a mystery virus going around? NewsNation Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think CNN The 'mystery illness of 2026' has the internet stumped. The cause may surprise you. Yahoo Health Sick but testing negative for COVID-19, flu? Doctors explain what could be behind ‘mystery virus’ FOX 8 News Why it seems everyone’s sick with a mystery virus that isn’t covid or flu The Washington Post",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Man charged with spying on UK Foreign Office staff for Iran",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:42:15+00:00",
+   "summary": "British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security Act The Iranian ambassador to the UK has been summoned by the foreign secretary after a man was charged by police with spying for Iran. It is alleged that Siavash Rastini",
+   "body": "British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security Act The Iranian ambassador to the UK has been summoned by the foreign secretary after a man was charged by police with spying for Iran. It is alleged that Siavash Rastinifard, a British-Iranian national, carried out surveillance on staff at the Foreign, Commonwealth and Development Office (FCDO). The 45-year-old from Borehamwood, Hertfordshire, is accused of conduct that is likely to assist a foreign intelligence service and charged under the National Security Act. Continue reading...",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Iran",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/b3ccd425b125b2748a99b638f980b805674ad23e/382_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=91a851196816118e514028eff9fb5db5",
+   "lang": "en"
+  },
+  {
+   "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
+   "link": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T13:40:11+00:00",
+   "summary": "Olimpio Guajajara leads Indigenous fighters against illegal loggers in Brazil's Amazon. Al Jazeera follows them.",
+   "body": "Olimpio Guajajara leads Indigenous fighters against illegal loggers in Brazil's Amazon. Al Jazeera follows them.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Picture3-1796812960.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
+   "link": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:39:06+00:00",
+   "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort against Ukraine. Liam",
+   "body": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort against Ukraine. Liam Byrne, the MP who chairs the business committee, has written to Graeme Macdonald requesting he appear on 12 January 2027 “in relation to the serious allegations raised by Channel 4 News”. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=140&quality=85&auto=format&fit=max&s=f9d1cdaefa5a249b9be9a7eecdc8dceb",
+   "lang": "en"
+  },
+  {
+   "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanRtdFFpQkNYaGpPZ3JxdlBZRXlxUm5XOHh3SUNJMmxKZjQwUUdfSWpqSGFhZjM4NmZIZ0FxbmpZN09JVTlEc3pJdUtzQjNQY3FmdzBiS0xfTW96MThPTnI2NWxVVTYwV1Z1a3Y1VEI4Y3hXd2I0ZkZYMDZfYV9WMDhNV2x6X243YU1LUk9DcEs4LUEzbDVDZVFqYnYzUDd0TXZlclV1SWV3cmNtMlFfMWMyWGhEc3J4bS1Fc01YZm5mR2Z4YWpjeHhJc0ppVUJ5?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-09T13:38:59+00:00",
+   "summary": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live The Guardian",
+   "body": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live The Guardian",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
@@ -265,6 +670,22 @@
    "lang": "my"
   },
   {
+   "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnVoc21hdnhKZDBCdWNQMGNqOUlOSzRSNkNPZjFqemFoUmxqbjhEYVlFNzFNdlRlRU40RnBackpkOFg4b056THRyWUd6U2dYYWgya19WNFc0YmxzNTZoYUd2ZERJVEVoZ1p3MW83MmJYY2JZZUVmeXNtS3hNcXZyT05Ha1lJbGlrUVlRQjk1cXhvVFBjdkZQWGNpMA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T13:36:16+00:00",
+   "summary": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports WSJ EU’s trade ‘kill switch’: A deterrent or a step towards a trade war? Al Jazeera EU to target magnets, inverters as first step to cut reliance on China Reuters European Commission reveals rapid-action trade war tools incl",
+   "body": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports WSJ EU’s trade ‘kill switch’: A deterrent or a step towards a trade war? Al Jazeera EU to target magnets, inverters as first step to cut reliance on China Reuters European Commission reveals rapid-action trade war tools including ‘kill switch’ The Guardian Brussels Flexes Trade Muscle But China Challenge Remains Bloomberg.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "China",
+    "European Union"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
    "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -275,36 +696,6 @@
    "is_war": true,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250702__64JY8WE__v1__HighRes__BelgiumEuChinaDiplomacy-1751491880-1796819303.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T13:30:57+00:00",
-   "summary": "Fed rate decision live updates: Interest rates and 2027 outlook in focus CNBC Liesman: Fed's Warsh is set to defy Trump on rates…again CNBC What to Watch at the Federal Reserve’s December Meeting The New York Times The Federal Reserve is poised to hike interest rates for the seco",
-   "body": "Fed rate decision live updates: Interest rates and 2027 outlook in focus CNBC Liesman: Fed's Warsh is set to defy Trump on rates…again CNBC What to Watch at the Federal Reserve’s December Meeting The New York Times The Federal Reserve is poised to hike interest rates for the second time this year NBC News Fed poised to unveil rate hike, updated policymaker projections Reuters",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
-   "link": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-   "source": "The Guardian",
-   "published": "2026-12-09T13:29:01+00:00",
-   "summary": "Company behind GKN Aerospace receives offer from Advent and Bain that could mean another loss for FTSE 100 Business live – latest updates An industrial takeover specialist once accused of “robber baron capitalism” during a hostile takeover of a British engineering stalwart has it",
-   "body": "Company behind GKN Aerospace receives offer from Advent and Bain that could mean another loss for FTSE 100 Business live – latest updates An industrial takeover specialist once accused of “robber baron capitalism” during a hostile takeover of a British engineering stalwart has itself received a near-£9bn takeover bid. Melrose Industries, the company behind GKN Aerospace, said a £8.8bn offer had been made, in a deal that could mark yet another loss for the FTSE 100. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/cda109379310ea513413fb4bc77a29491bf1fe5d/667_238_2969_2376/master/2969.jpg?width=140&quality=85&auto=format&fit=max&s=34bc4db3e20dfeca43a2c2a2753f8180",
    "lang": "en"
   },
   {
@@ -323,18 +714,19 @@
    "lang": "en"
   },
   {
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "source": "The Guardian",
+   "title": "Zelensky claims Trump doesn’t want Ukraine to win war and warns of ‘horrifying’ winter ahead",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlVsZ3E4QW50NHdfQThpeEZYakl6OFZGazRqRnFfQzJWUXA5OVpTSERqSngyS2VhNHowSGdDU21TOE1zS2FZd3VuMFpMR3VtSkhkejA5cG1nbm1PSnVGcTBkWlhXRzBvTkhnRFJyaHRyMVViNHRmcW9NNHJSb1E0a1F3bUQyTm9qQm5JYnc4RldJWDM5QXc?oc=5",
+   "source": "Google News · Ukraine",
    "published": "2026-12-09T13:26:00+00:00",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email Donald Trump will be in Washington tod",
-   "body": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email Donald Trump will be in Washington today. As of now he’ll spend the day in closed door meetings, but we’ll let you know if anything changes or opens up. We’ll be monitoring the president’s reaction when the Federal Reserve announces its interest rate decision at 2pm ET. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
+   "summary": "Zelensky claims Trump doesn’t want Ukraine to win war and warns of ‘horrifying’ winter ahead The Independent",
+   "body": "Zelensky claims Trump doesn’t want Ukraine to win war and warns of ‘horrifying’ winter ahead The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
+    "Ukraine",
     "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=140&quality=85&auto=format&fit=max&s=c6f5f389c7fad39b39d2e6198c0ed629",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -351,19 +743,34 @@
    "lang": "en"
   },
   {
-   "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-09T13:13:30+00:00",
-   "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, whic",
-   "body": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
+   "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - Newsday",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnJ4aDhmME5VU29PSFpqdmdqa2JCR29KV1VmY2dxSVo5ekZQM21QN1Zka3hndV8weUtMRWprMFd2Z2VCUl9mY2VTOHBLLTRLWVFRUDRIV1VpOXVna1FHTExGNS04SWNYa25HUGs1V0ZuOGpZRTUtYXAzaFcxT1liWUdkYjFoa2REQ0VmRW5CWjNRbl9EVUZ4dg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-09T13:13:32+00:00",
+   "summary": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances Newsday",
+   "body": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances Newsday",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
     "Ukraine",
-    "United States"
+    "Russia"
    ],
-   "image": "https://i.guim.co.uk/img/media/40c27ca29bf2cc04a8e15fad97365a6f66285a67/620_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=80fada74567c6df2a578ae77db97b1cf",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "When will war be over, some Russians ask before Putin's marathon Q+A",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWZkOW54bC05Q3FOaERKX0d6UG1ZazRpRU9CbzU5X1B1a1dRbFZ2YjROWk9kUEJiRFJZUnZCMlRscWNQS0hFSXpnbW4wVzJxSHpsME5zT2ZiX2NLX0VKRG5qMlppMHRfUV9HR3g1OS1OR0JWZXQ3QllXa1NTUklYYUVQSWpFeWI0RERtU1RZTl8wVkRFMHhNRlJMdERmdFNYNFpNaFpCU2RWZWt4YlpCUXhIM18?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-09T13:09:27+00:00",
+   "summary": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters",
+   "body": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -487,21 +894,6 @@
    "lang": "en"
   },
   {
-   "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision — Live Updates - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T13:00:00+00:00",
-   "summary": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision — Live Updates WSJ Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision Yahoo Finance Watch Stocks Fall Ahead of Fed Decision as Trump Demands Rate Cut Bloomberg.com W",
-   "body": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision — Live Updates WSJ Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision Yahoo Finance Watch Stocks Fall Ahead of Fed Decision as Trump Demands Rate Cut Bloomberg.com World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision AP News Wall Street indexes advance as tech rebounds, investors await Fed decision Reuters",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "India boasts growth in 2026 report card, but who benefits?",
    "link": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -546,22 +938,6 @@
    "lang": "en"
   },
   {
-   "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-09T12:50:59+00:00",
-   "summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
-   "body": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can trust. It’s called Reform UK. Its previous name was the Brexit party. This, of course, follows on from the farce of the Kemi covenant , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three. It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she? Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "European Union"
-   ],
-   "image": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edb7e67f569d62fa9a3e45e7160cfea5",
-   "lang": "en"
-  },
-  {
    "title": "Iran in public shutdown over flu outbreak and gas shortages",
    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -574,7 +950,7 @@
     "United States",
     "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ee1/live/3c8c1f50-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
    "lang": "en"
   },
   {
@@ -590,21 +966,6 @@
     "Lebanon"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4c8d72b992-1792329943.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Selling price of builder Berkeley’s London homes falls by almost £100,000",
-   "link": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
-   "source": "The Guardian",
-   "published": "2026-12-09T12:41:18+00:00",
-   "summary": "Firm’s average price in capital and south-east was £473,000 in six months to 31 October as market slowdown continues A leading London housebuilder has said the average selling price of its homes has slumped by almost £100,000, as a slowdown in the capital’s property market deepen",
-   "body": "Firm’s average price in capital and south-east was £473,000 in six months to 31 October as market slowdown continues A leading London housebuilder has said the average selling price of its homes has slumped by almost £100,000, as a slowdown in the capital’s property market deepens . Berkeley said its average selling price in London and south-east England was £473,000 during the six months to 31 October, down from £570,000 for the same period last year. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/e3efe6b3eeebf24bd9c51eaefa05fc6ef55de8a2/751_15_2803_2244/master/2803.jpg?width=140&quality=85&auto=format&fit=max&s=d516c938ca6d3b71423dc08c4901537d",
    "lang": "en"
   },
   {
@@ -625,17 +986,18 @@
    "lang": "en"
   },
   {
-   "title": "Zelensky: Trump administration does not want Ukraine to win the war - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmp3SV9GWXBadW1CYXBNWWpBOVdDN3YzbUNWQWhvV1B3LXVaWjhvaXVmVDRtUjU2cFBNQW9LVTQ0SzFTRFM0cFdQRHdDMTJ6d2xXNC1pSU1BSDN6QmYwVlc1SE5HbkZIZDZWX244Mk85Z1NOQmc1SjdocG9faURjTm1POWtBSEFiZDlhZ3VoR05JcnNVU1FSbURLajFvLUk?oc=5",
+   "title": "Taking lessons from Ukraine war, China unveils new generation of one-way attack drones - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMmg4b1A3bkp6ZVVOaTNuc0V3VXFJcVBlN19wUlZmYmtkcS1OWGF0bHdwYXdZYU5SMXM3bjBtVU9YSmhPSU5QS3ExYTBPWTVycnVic1ZqTUxFX085QUpmUTZ0Zk44bDFHekV5UnV1QndFb3Ytc0lLX3c4cUdnaGlxaU9FYkVJQ3BucHNJN0Y5dFYxcmt1RGVjdWtzeFZrXzJTeS1yRDNPS2d5QXB1bVFnT0ItdTc4LU50VlhCRENvYWk2b2swUGNHWjN0emFhZzVPbVE1WDR1TGFXa05ERWtYajRrUXNMZ1FHeXlZdnZYcmdTUm5lUkNMcFBfSWlEQdIBgwJBVV95cUxOaElibW93UXJqWURXZTRHSHNvQS05SnZpSjlsR2J2WjZSVDZ0czhNdXQxYXIzTlhDWVBfaU5IODQ0eDNab0NDaFlIRnI4UGkzN2ZMbFBuczF3aDBldjZFSEE5NkZpSnJuSTdfUzBpR1cyOS1XV2ZuMzNJdXhPdURPbFJwdVFEWWMxRTJEUFNvU3RGVVZMQ3pzMjFFcGdNTTg5MzI2TndHclBJbGJRNmNhTzhEcXZ1MlpRYml6OWJfNU1GbnVUNjIxQ3VRS0RuSk9vT1JRVmZTYk53RUx5aWNVTWtPWjhIeC1uVmhzV2Fwa2VOZE5BSHhZOXRsb1pDT0o2djFn?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-09T12:33:37+00:00",
-   "summary": "Zelensky: Trump administration does not want Ukraine to win the war Yahoo",
-   "body": "Zelensky: Trump administration does not want Ukraine to win the war Yahoo",
+   "published": "2026-12-09T12:36:00+00:00",
+   "summary": "Taking lessons from Ukraine war, China unveils new generation of one-way attack drones The Times of India",
+   "body": "Taking lessons from Ukraine war, China unveils new generation of one-way attack drones The Times of India",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
     "Ukraine",
-    "United States"
+    "China",
+    "India"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -722,11 +1084,12 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHB6OGRoa19aTjQyWEVsTjJNTVNuYzlEd1Vjd0pmUG0tX2d1NXFKZnQtWm8tSTh3cDF1c3RRR0Z6RmhqQmx6VVlfLWhxZVdHVHlsMExJdWlDeDJEc1pQVFRuUUZqeGlNNHRydS14dmRoOS00SzZqLU54dTBhdWxSQm9ZX0hZeGxZd2pZd25UVDNZVUtzeEJFc2szSGxHdw?oc=5",
    "source": "Google News",
    "published": "2026-12-09T12:17:00+00:00",
-   "summary": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News The Far-Right AfD’s Win in Germany Rattles Europe The New York Times AfD's Weidel sets sights on federal power after Saxony-Anhalt win Euronews.com AfD rule in Saxony-Anhalt: depo",
-   "body": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News The Far-Right AfD’s Win in Germany Rattles Europe The New York Times AfD's Weidel sets sights on federal power after Saxony-Anhalt win Euronews.com AfD rule in Saxony-Anhalt: deportations, rainbow flag bans and a shrinking state DW.com The AfD is turning German politics upside-down The Economist",
+   "summary": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News Germany: Merz vows to protect rights of everyone, including minorities DW.com As AfD takes power in Saxony-Anhalt, Jewish leaders weigh how to engage without legitimizing it The T",
+   "body": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News Germany: Merz vows to protect rights of everyone, including minorities DW.com As AfD takes power in Saxony-Anhalt, Jewish leaders weigh how to engage without legitimizing it The Times of Israel AfD: Far-right politician elected to lead German state for first time since World War II CNN When the Far Right Wins in Germany, It’s Different The New York Times",
    "category": "Europe / NATO",
    "is_war": false,
    "countries": [
+    "Israel",
     "Germany"
    ],
    "image": "",
@@ -746,40 +1109,10 @@
    "lang": "en"
   },
   {
-   "title": "Louise Minchin had toes amputated after suffering frostbite in Arctic",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/09/louise-minchin-toes-amputated-frostbite-arctic-charity-bike-race",
-   "source": "The Guardian",
-   "published": "2026-12-09T12:14:37+00:00",
-   "summary": "Ex-BBC Breakfast presenter says tops of four toes removed after charity bike race in temperatures as low as -40C The former BBC Breakfast presenter Louise Minchin had the tops of four toes amputated after suffering frostbite during a charity bike race in the Arctic. The broadcast",
-   "body": "Ex-BBC Breakfast presenter says tops of four toes removed after charity bike race in temperatures as low as -40C The former BBC Breakfast presenter Louise Minchin had the tops of four toes amputated after suffering frostbite during a charity bike race in the Arctic. The broadcaster, 58, described the ordeal after attempting to cycle 300 miles in three days along the Dempster Highway in Canada’s Northwest Territories in March, raising money for the Duke of Edinburgh award. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/b3ec8a91d687c3d50a5e0668002e65ff3e3b5480/197_0_914_731/master/914.jpg?width=140&quality=85&auto=format&fit=max&s=b6192245343e4796fcba7d3d6f7c0e1a",
-   "lang": "en"
-  },
-  {
-   "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-   "link": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-   "source": "The Guardian",
-   "published": "2026-12-09T12:13:40+00:00",
-   "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort against Ukraine. Liam",
-   "body": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort against Ukraine. Liam Byrne, the MP who chairs the business committee, has written to Graeme Macdonald requesting he appear on 12 January 2027 “in relation to the serious allegations raised by Channel 4 News”. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=140&quality=85&auto=format&fit=max&s=f9d1cdaefa5a249b9be9a7eecdc8dceb",
-   "lang": "en"
-  },
-  {
    "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
    "source": "NYT World",
-   "published": "2026-12-09T12:11:26+00:00",
+   "published": "2026-12-09T12:11:27+00:00",
    "summary": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
    "body": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
    "category": "Middle East",
@@ -788,21 +1121,6 @@
     "Iran"
    ],
    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "When will war be over, some Russians ask before Putin's marathon Q+A",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWZkOW54bC05Q3FOaERKX0d6UG1ZazRpRU9CbzU5X1B1a1dRbFZ2YjROWk9kUEJiRFJZUnZCMlRscWNQS0hFSXpnbW4wVzJxSHpsME5zT2ZiX2NLX0VKRG5qMlppMHRfUV9HR3g1OS1OR0JWZXQ3QllXa1NTUklYYUVQSWpFeWI0RERtU1RZTl8wVkRFMHhNRlJMdERmdFNYNFpNaFpCU2RWZWt4YlpCUXhIM18?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-09T12:09:59+00:00",
-   "summary": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters",
-   "body": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -835,16 +1153,32 @@
    "lang": "en"
   },
   {
-   "title": "AOC's Senate bid leaves Big Tech in limbo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlc0al9vVFJJYlh3RmhzSzdLTDhrOU9iTThQYmxKZnNfcDIzdVVmOEZEa05XNUJPUkFqbnpZekpDVTdwb2ZZdHo0Z1ZVNFA1NWdONEFzZFlWVDAwc1hMaU9LMlRuOURwbzZ6Y3QySzJxVFZpV3Zqa29zQmxRMy1pZEl5N3NOYVV3T1ZWeG9jblN5YUU2?oc=5",
+   "title": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFBtTzRYbjFwc21PbmpCdkdMbXRiTUJBcngxc0NhdEhYM3VNT1JuT2pKaWVDcUZ2QXJ5MS0zUlRLbDAwQUxJNnQ4a25pNURwWGZuWWgzWVpzalNFYXFOaU9TMmRiVXJRNTFHc2Vvd3VoSVJHNkZGWXV6QzhGeTVGRU9XcF8wemNuZmw1Qkt0XzNzTmt1dUo3N1IxbmlJT2FCYzJjQkhYV0g4TkFmS3AwdWQtd3NaeWVtWVE?oc=5",
    "source": "Google News",
-   "published": "2026-12-09T11:56:00+00:00",
-   "summary": "AOC's Senate bid leaves Big Tech in limbo Politico America’s political future is happening now CNN Does Anyone Out There Want to Be President? The Atlantic As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male AP News A ‘Generational",
-   "body": "AOC's Senate bid leaves Big Tech in limbo Politico America’s political future is happening now CNN Does Anyone Out There Want to Be President? The Atlantic As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male AP News A ‘Generational Talent’ The New York Times",
+   "published": "2026-12-09T12:00:24+00:00",
+   "summary": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown NBC News Supreme Court to Consider Trump’s Rapid Deportations to Third Countries: Live Updates The New York Times Supreme Court to hear arguments on part of Trump’s depor",
+   "body": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown NBC News Supreme Court to Consider Trump’s Rapid Deportations to Third Countries: Live Updates The New York Times Supreme Court to hear arguments on part of Trump’s deportation policy: Live updates CNN Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties AP News 'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy NPR",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
     "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "AOC's Senate bid leaves Big Tech in limbo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlc0al9vVFJJYlh3RmhzSzdLTDhrOU9iTThQYmxKZnNfcDIzdVVmOEZEa05XNUJPUkFqbnpZekpDVTdwb2ZZdHo0Z1ZVNFA1NWdONEFzZFlWVDAwc1hMaU9LMlRuOURwbzZ6Y3QySzJxVFZpV3Zqa29zQmxRMy1pZEl5N3NOYVV3T1ZWeG9jblN5YUU2?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T11:56:00+00:00",
+   "summary": "AOC's Senate bid leaves Big Tech in limbo Politico Newsom’s AOC appreciation day Politico What does AOC’s Senate run mean for Democratic frontrunners in 2028? | Sunrise The Hill With Ocasio-Cortez out of 2028 US presidential race, other progressives eye White House bids The Times",
+   "body": "AOC's Senate bid leaves Big Tech in limbo Politico Newsom’s AOC appreciation day Politico What does AOC’s Senate run mean for Democratic frontrunners in 2028? | Sunrise The Hill With Ocasio-Cortez out of 2028 US presidential race, other progressives eye White House bids The Times of Israel Republicans see uphill climb ahead in New York Senate race against Ocasio-Cortez Yahoo",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -883,7 +1217,7 @@
    "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
    "source": "NYT World",
-   "published": "2026-12-09T11:47:25+00:00",
+   "published": "2026-12-09T11:47:26+00:00",
    "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
    "body": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
    "category": "Global",
@@ -893,22 +1227,6 @@
     "Palestine"
    ],
    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "source": "NYT World",
-   "published": "2026-12-09T11:46:57+00:00",
-   "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-   "body": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -1030,14 +1348,14 @@
    "lang": "en"
   },
   {
-   "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+   "title": "Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war",
    "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-09T11:33:10+00:00",
    "summary": "Top military commander tells Putin that Russian troops are preparing to storm Zaporizhzhia city.",
    "body": "Top military commander tells Putin that Russian troops are preparing to storm Zaporizhzhia city.",
    "category": "Ukraine / Russia",
-   "is_war": false,
+   "is_war": true,
    "countries": [
     "Ukraine",
     "Russia"
@@ -1072,21 +1390,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/78580680_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "2 girls, ages 12 and 14, die at hospital after being shot outside elementary school - WSYX",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWEJYdUMzZHlENTBPRUkwUERaZUUxX2c0Ul9QVzVGaUR3QWhkLVAwM0k4dmJHcmZHc0RiYUZiYVFWWGJZWl9CekRTR3ZCdWVxeGV5NUVUeENTV3U5cmdVazdoU25rVEMzaEttVFpTTUpEeFlnVHJQdE5reGo2V0ZKTk5tVWRrVHA4WDAwZDA4V2V4QW8tRFRVVlpJd0VraDk1V2tvMUZmNTY1YUd2RmRTdEowWlA2VEZuZVllanRYdHpQSmpITXdkV21laHRKbnBRaEhQZElTcWxnY2t3SWRF?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T11:25:43+00:00",
-   "summary": "2 girls, ages 12 and 14, die at hospital after being shot outside elementary school WSYX Two girls dead in shooting near Columbus elementary school NBC4 WCMH-TV 2 girls are fatally shot after a fight near an Ohio school and a woman is arrested, police say 10tv.com Two victims, su",
-   "body": "2 girls, ages 12 and 14, die at hospital after being shot outside elementary school WSYX Two girls dead in shooting near Columbus elementary school NBC4 WCMH-TV 2 girls are fatally shot after a fight near an Ohio school and a woman is arrested, police say 10tv.com Two victims, suspect in Weinland Park Elementary shooting identified by police The Columbus Dispatch Columbus police say woman admitted firing gun after physical altercation WSYX",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1153,6 +1456,22 @@
    "lang": "en"
   },
   {
+   "title": "Ukrainian FPV Drones Detonate Ammunition of Camouflaged Russian Self-Propelled Gun, Video - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZm43Uk4xdFB5eDNxT0hHTzBuRVBmVGxZYnktbnJNYTJwU3hKcXpvVlAzUU9OakxWZEVxdkwyaG9GaUxoZWVoLTZESkhmejFyeFdydWFnVF9IUHRycUlUNjlsMTNsT2JzT0ZYX1NxQVhQZ1FvMERDcXFpRWdWQXQtQnJRaVJRRzJMdGFYajlLMkpZSDE5UGpmaWc0MU00S21yY1BUUFJZcWFWVC1uVEE4U3g2SDA5aTZ4Mng1V3VPUld3NmhTc1VYZzgxYzJnYXlf?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-09T11:14:01+00:00",
+   "summary": "Ukrainian FPV Drones Detonate Ammunition of Camouflaged Russian Self-Propelled Gun, Video UNITED24 Media",
+   "body": "Ukrainian FPV Drones Detonate Ammunition of Camouflaged Russian Self-Propelled Gun, Video UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Netanyahu turns to the streets as his grip on power fades",
    "link": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1180,21 +1499,6 @@
     "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "source": "The Guardian",
-   "published": "2026-12-09T11:06:49+00:00",
-   "summary": "Reports say Natalie Harp contacted members of central bank’s board days before vote that is expected to raise rates An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, accord",
-   "body": "Reports say Natalie Harp contacted members of central bank’s board days before vote that is expected to raise rates An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports. Natalie Harp, the US president’s executive assistant , emailed members of the Federal Reserve’s board over the weekend, according to CNBC. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76",
    "lang": "en"
   },
   {
@@ -1245,21 +1549,8 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
    "source": "Google News",
    "published": "2026-12-09T11:00:15+00:00",
-   "summary": "Will the government shut down? What to know as funding deadline looms CNN House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal CBS News Republicans pursue different paths to avoid a government shutdown, complicating prospects AP News Congress scramb",
-   "body": "Will the government shut down? What to know as funding deadline looms CNN House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal CBS News Republicans pursue different paths to avoid a government shutdown, complicating prospects AP News Congress scrambles to avoid government shutdown looming days away CNBC What to know about potential government shutdown as funding deadline approaches ABC News - Breaking News, Latest News and Videos",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfLXJkSUFJaGdYNnFqNzZTNGU2aGlFNmlqc3ROQk13SXZSbkl6NUJSUDhTUWItZ1o5dndoTjJhd2tzNXplNmdUTzJlcUlwUjg4YVN2c0tYckdEVzBvbGlKVURBNlBzQS1xYUtDNnVoUjExaWdYTkE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T11:00:15+00:00",
-   "summary": "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think CNN Is there a mystery virus going around? NewsNation Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026 CBC Sick but testing negative for flu and COVID? Doctors explain the ‘myst",
-   "body": "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think CNN Is there a mystery virus going around? NewsNation Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026 CBC Sick but testing negative for flu and COVID? Doctors explain the ‘mystery virus’ Cleveland.com Why it seems everyone’s sick with a mystery virus that isn’t covid or flu The Washington Post",
+   "summary": "Will the government shut down? What to know as funding deadline looms CNN Republicans pursue different paths to avoid a government shutdown, complicating prospects AP News Capitol agenda: Chambers race on rival funding plans Politico US House tees up vote to avert shutdown, but S",
+   "body": "Will the government shut down? What to know as funding deadline looms CNN Republicans pursue different paths to avoid a government shutdown, complicating prospects AP News Capitol agenda: Chambers race on rival funding plans Politico US House tees up vote to avert shutdown, but Senate pursues a different approach Reuters Congress scrambles to avoid government shutdown looming days away CNBC",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -1350,30 +1641,13 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
    "source": "Google News",
    "published": "2026-12-09T10:38:05+00:00",
-   "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency The New York Times Former FBI deputy director on new indictments in Nvidia chip smuggling case NPR Megaspeed exec",
-   "body": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency The New York Times Former FBI deputy director on new indictments in Nvidia chip smuggling case NPR Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges CNBC Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China Department of Justice (.gov)",
+   "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters Megaspeed Says It Never Authorized Sam Shao to Act on Its Behalf Bloomberg.com Megaspeed denies working with Chinese national charged with chip smuggling NBC News Megaspeed executives report",
+   "body": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters Megaspeed Says It Never Authorized Sam Shao to Act on Its Behalf Bloomberg.com Megaspeed denies working with Chinese national charged with chip smuggling NBC News Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges CNBC Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency The New York Times",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
     "United States",
     "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T10:38:00+00:00",
-   "summary": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week AP News 13 Injured in Houthi Attack on Iconic Saudi Skyscraper, Officials Say The New York Times A 99-story skyscraper is struck as Houthis attack symbol of Saudi power The Washington Pos",
-   "body": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week AP News 13 Injured in Houthi Attack on Iconic Saudi Skyscraper, Officials Say The New York Times A 99-story skyscraper is struck as Houthis attack symbol of Saudi power The Washington Post Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions CNBC Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran",
-    "Yemen"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1412,21 +1686,6 @@
    "lang": "en"
   },
   {
-   "title": "Thousands protest AfD’s historic rise to power in German state",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-09T10:26:34+00:00",
-   "summary": "Thousands took to the streets across Germany to protest the far-right AfD’s rise to power in Saxony-Anhalt.",
-   "body": "Thousands took to the streets across Germany to protest the far-right AfD’s rise to power in Saxony-Anhalt.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796811983.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
    "title": "You May Not Realize Just How Bad November Was for the Russian Military - UNITED24 Media",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0p1VzJPMGdvNllCZWVRM1dKZkNWU3R2SVJoVmpHUkxSZ0JLM1NkYU0xbmRPVTgzZXhHb0d5RUlMNGdaYWYzd0dnSjBsaVQtVGoybVlrNE8zbnQwTnFQVU43ZnZRaHpPZXVROGVYT1hUUWgwNXlnTjM5d0Y4aWJGVzNhN0l5dGp1Y2JOODRPQXU1ZU1kMTJFTXUwcWhvSjFlcUZzQ2tBSzI4cHloVFVGV0UwUUJlTE9x?oc=5",
    "source": "Google News · Ukraine",
@@ -1439,22 +1698,6 @@
     "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T10:23:58+00:00",
-   "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-   "body": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-   "category": "Asia-Pacific",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Japan"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bd6/live/7240fac0-f3b4-11f1-a20d-45780e565f8f.jpg",
    "lang": "en"
   },
   {
@@ -1529,21 +1772,6 @@
    "lang": "en"
   },
   {
-   "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
-   "link": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-09T10:03:46+00:00",
-   "summary": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
-   "body": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2018-01-15T140324Z_974821408_RC1EEDF8E240_RTRMADP_3_PAKISTAN-DAILYLIFE-1796729309.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "In Ukraine, the ‘King of Battle’ Fights for Its Crown - Foreign Policy",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVm5nR0RsbFVrWXRBSDRaMGxJRlZsNGRXNkEySlkyQk5VSUZJR05SYTd1RXhKSkdNUFR1dF9CVndDUHl6TTBCN0RJUXZ0Q3FZVXR4bFFYNXZ1bTA3QklSRTVzZnhDN2wxVmR0eElzdFlQdm5DcHRPQVNZT3VjeE10RXZnaE1PLURf?oc=5",
    "source": "Google News · Ukraine",
@@ -1563,8 +1791,36 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEsyaC1OR3M4MTNCQURVcDBBZy10QnpRbEdna0c0Tlp5cElLOG51a3dxOXE2MDFjOHlzMzlzdTJSY3ZudGlGNXBSNF9mUlc4MVl6bkVtUnNXbmh6TjQyWURhMFc5TmlyakY0SXVVekVJeEZtblNBeERrNmlRNXdib0dIV1U?oc=5",
    "source": "Google News",
    "published": "2026-12-09T10:00:43+00:00",
-   "summary": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case. The New York Times Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case AP News Is the Supreme Court protecting — or expanding — religious freedom? Harvard Law School University He",
-   "body": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case. The New York Times Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case AP News Is the Supreme Court protecting — or expanding — religious freedom? Harvard Law School University Heights once blocked a Jewish orphanage. Now it’s fighting over religious rights again Cleveland.com Praying in your home should not require a permit The Hill",
+   "summary": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case. The New York Times Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case AP News Court to hear argument on whether man’s religious-rights case can go forward SCOTUSblog An email ove",
+   "body": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case. The New York Times Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case AP News Court to hear argument on whether man’s religious-rights case can go forward SCOTUSblog An email over a University Heights prayer group sparked a legal battle now before the Supreme Court Cleveland.com Praying in your home should not require a permit The Hill",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Syrians celebrate the anniversary of the fall of a dictator",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2JnRUtsdU5DcG02SlpQNm9kc2VhbEVrekxkMHNxbjVrV01VQVVKNWlnZkdZdU1kdnRnNkpqVTNaTllHYTNMZ3dhQ3ZQZFRVXzgzZm5DTWdqSDB6aEZaY29maDlkWC1Ja1JTUGpQeS0zZ3p2TWpnSldzVmMyZ1dGVFpXdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T10:00:00+00:00",
+   "summary": "Syrians celebrate the anniversary of the fall of a dictator NPR Syrians mark second anniversary of revolution, but huge challenges remain Al Jazeera Two Years On: Syria's Transition in Six Charts CSIS | Center for Strategic and International Studies Syrians brave winter cold to c",
+   "body": "Syrians celebrate the anniversary of the fall of a dictator NPR Syrians mark second anniversary of revolution, but huge challenges remain Al Jazeera Two Years On: Syria's Transition in Six Charts CSIS | Center for Strategic and International Studies Syrians brave winter cold to celebrate two years since Assad's fall Reuters Opinion | The West Is Rushing to Normalize the New Syria. At What Cost? The New York Times",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Syria"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation - Variety",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdmX3lhaS1MdnlRQWFSZHJxUnU0dDlBTXljSDV2eXdGRFlGdjJMaFpFZE15bmd4eWlVNDRCd0NPY0NVem1UX1dZRDhzYlRTZnhtajhqZTZlM1BfUFFMR3o5cVMyUEdpRnEyal9SQ1JxVk8xc3dxUEhLUzJrMU5QdTlNdFBUWVVHNzVNdzIxZmcwU1o0TVE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-09T10:00:00+00:00",
+   "summary": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation Variety National Film Registry Adds ‘The Avengers’, ‘9 To 5’, ‘Stand By Me’, ‘Blair Witch Project’ & More Deadline Library Names 25 Films to the National Film Registry for",
+   "body": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation Variety National Film Registry Adds ‘The Avengers’, ‘9 To 5’, ‘Stand By Me’, ‘Blair Witch Project’ & More Deadline Library Names 25 Films to the National Film Registry for Preservation Library of Congress (.gov) Dolly Parton, Rob Reiner movies added to the National Film Registry The Washington Post US film archive adds '9 to 5,' 'Coming to America' and 'Blair Witch Project' ABC News - Breaking News, Latest News and Videos",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -1574,27 +1830,12 @@
    "lang": "en"
   },
   {
-   "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMktwVEg5UzJZMHptY1hsQWVlZVVZOGJxX0x4VXg4ZTlYVjVybGl4VU1veVdnaEVhd2hRSy1tSl9mODZkc250WEVQTFBoNzFSOU9VbXg0a0F3dkcxaWl1YXVzTFRadTdkZWhxWk9POXU0TkxyWVo0MkgzczU5NDdHS21fVnV1U2dZd2FPNg?oc=5",
+   "title": "2027 NFL Mock Draft 4.0: Four Quarterbacks Are Selected in the First 11 Picks - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObE1VdHktWjZSWU9GbWpCbnVlSVU1ZzVCRV9HSGk5ZWhyVEhwcGpRZUtnclNRRGluSGNEY0NIWTZ1RENTcGtLRlNXaGhHczZPNlQ5TnJ6UUwyWmk2NWItaV9ZZHRuM1hZbHNNX3hXVkszYmlSMEZMdXlYejdpbVhoa0RMUHFhM2wyMndaUA?oc=5",
    "source": "Google News",
    "published": "2026-12-09T10:00:00+00:00",
-   "summary": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy NPR Supreme Court to Hear Challenge to Rapid Third-Country Deportations The New York Times U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations CBC SCOTUS wei",
-   "body": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy NPR Supreme Court to Hear Challenge to Rapid Third-Country Deportations The New York Times U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations CBC SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown NBC News The Latest: Supreme Court to weigh deportations of people to countries other than their own WRAL",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "The subtle message in Pope Leo's Nativity scene",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHAxYUVIQUd5Zi00MWdPQXYzM21IZFZOYlRRZUFGaGZLcU4xVGhyN09zWEpXUkVITkhfX09fM0NIemYtMnpmSkFJRk9LS3V4MnAwcktxcGw4OVpvYlpFMFNlLTB4dVBmMzhqME5oNnlfOWo5VTd6cXpxYnRJalpQbVM4cnZLZUhEcUF0ODRnSndibHRxNUE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T10:00:00+00:00",
-   "summary": "The subtle message in Pope Leo's Nativity scene NPR Pope: Even in a divided world, we have reason to hope Vatican News Pope Leo XIV explains the Christian symbolism behind the Christmas tree National Catholic Reporter Child cancer patients light Christmas tree to begin holiday se",
-   "body": "The subtle message in Pope Leo's Nativity scene NPR Pope: Even in a divided world, we have reason to hope Vatican News Pope Leo XIV explains the Christian symbolism behind the Christmas tree National Catholic Reporter Child cancer patients light Christmas tree to begin holiday season at the Vatican EWTN News Morning Keys: Leo’s Nativity speaks of second chances Where Peter Is",
+   "summary": "2027 NFL Mock Draft 4.0: Four Quarterbacks Are Selected in the First 11 Picks Sports Illustrated 2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks ESPN Updated 2027 NFL Draft Order After Titans Win Over Commanders Yahoo Sports 2027 NFL draft order ",
+   "body": "2027 NFL Mock Draft 4.0: Four Quarterbacks Are Selected in the First 11 Picks Sports Illustrated 2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks ESPN Updated 2027 NFL Draft Order After Titans Win Over Commanders Yahoo Sports 2027 NFL draft order after Week 13: Browns, Rams selecting back-to-back after MNF Dawgs By Nature 7-Round 2027 NFL Mock Draft for Playoff Eliminated Teams After Week 13 Bleacher Report",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1612,21 +1853,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--prStHcaj--/c_crop,h_1125,w_2000,x_0,y_125/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/08/img_9646.jpeg?itok=FJiWT3Pt",
-   "lang": "en"
-  },
-  {
-   "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
-   "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-09T09:51:31+00:00",
-   "summary": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
-   "body": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b15dca924e3-1796594857.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -1690,126 +1916,6 @@
    "lang": "en"
   },
   {
-   "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-   "source": "The Guardian",
-   "published": "2026-12-09T09:25:32+00:00",
-   "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock woul",
-   "body": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds. Continue reading...",
-   "category": "Asia-Pacific",
-   "is_war": true,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=140&quality=85&auto=format&fit=max&s=c9ac7c6a5965887338df992f019d6b0d",
-   "lang": "en"
-  },
-  {
-   "title": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
-   "link": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-09T09:22:00+00:00",
-   "summary": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.",
-   "body": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/73870802_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Zelensky says US does not want Kyiv to win its war with Russia as Putin ally warns UK 'will unleash nuclear WW3' if it extends umbrella across Ukraine - Daily Mail",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc0ZrN29USEc5LS0zdGQtS2hIaWZGYmYtcHhnWkljTnVCMnoxQjREbVB0dm5KRC11MHc2Y0x3VHlXTV9JZ2ZncU5iWlkzdG5FSlZOR1pQR2h4OVNFY28xV2xFQzF0bWlRd3ExSVJUTmt3aUNqUTQ1am5YZUFBM1p0NFJobEV6WnppdWRsX19sdUR4a3l5Z004eFlSUXZBc2o3MGZpZHZFOFZQTnZZb09lSzBqc0pGTGJrUXpPN0Q3WGQtOElMRWkxRllvRkpBUVhMeEhrVmt0MzU0dmdXcTZtSnNabXFTSzBxY1JOdjZkZnBiaGdTeE9ScHB3UWLSAYICQVVfeXFMTXhwTFZndXo5WVhKWGJiMVlwQVRxLWtQbVVjcDd5emY1OVh6d1hueGkzVjlNMnRGZGlVTEFIeEZEcHVLOVo0Y015b0x1MWxoUnZfd2k0UUkzYTdUbHdiY1BPSG5DYnpyMWJBcTZsUUltbHptS2hWdGNqNk5JeWptRGFWZU16NHpZS0NNdmFnblA5anl3em5peHZfN1Jya0F2d1hWc2JUaGZqWUdPcmVlMnhYYzgzU3RyMVlIRVpoTEsyQzg2VkNVQ0ItS0VvcHdKczNRaTA4ZzlPbl9YRktFdW9CY09SZ2Fnd0lNT2ZfeU9FZk9vSFBVNmR0a2IwcGRRUTNR?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-09T09:15:56+00:00",
-   "summary": "Zelensky says US does not want Kyiv to win its war with Russia as Putin ally warns UK 'will unleash nuclear WW3' if it extends umbrella across Ukraine Daily Mail",
-   "body": "Zelensky says US does not want Kyiv to win its war with Russia as Putin ally warns UK 'will unleash nuclear WW3' if it extends umbrella across Ukraine Daily Mail",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "CNA Now: Some police hotlines may be disrupted on Dec 10 and 11, plus other news as it happens",
-   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-9-live-blog-6635751",
-   "source": "CNA World",
-   "published": "2026-12-09T09:09:00+08:00",
-   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-   "body": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--u-jKQgmv--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/singapore-police-crime---614834.png?itok=mVVR5SKV",
-   "lang": "en"
-  },
-  {
-   "title": "Aaron Carter's Death Scene: Prescription Bottle With Other Person’s Name Allegedly Found - TMZ",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmJVSEF6Z3J3WFluQm1sMW5rbWZVWE5abjI3aFNDY3l0cnVEeEE1UVJFVGRuck04T00xV2FvVkdTcWFHRVFQeUk3dzYwcUcxcllVMENYYjZabi1uYnZpTDNPcG9FeTNqNElBNi15UWZLR1FTckdrRWw2UlNzOTIzd3JGcHg3NGNqd3BSWnhMQmdSeFpoRkRTQmpQeFBONjRp?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T09:00:32+00:00",
-   "summary": "Aaron Carter's Death Scene: Prescription Bottle With Other Person’s Name Allegedly Found TMZ",
-   "body": "Aaron Carter's Death Scene: Prescription Bottle With Other Person’s Name Allegedly Found TMZ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Deadly attacks against journalists declined in 2026 — RSF report shows",
-   "link": "https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-09T08:58:00+00:00",
-   "summary": "A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.",
-   "body": "A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Palestine"
-   ],
-   "image": "https://static.dw.com/image/80174596_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "‘The Batman’ Filmmaker Matt Reeves Signs Multiyear First-Look Deal With Warner Bros. Pictures (Exclusive) - The Hollywood Reporter",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcjFMc2F1ZTlFNlU3RkNVcmdJZWlxRXNTN3FLdFM0WW1VdzVGVkRaWlVua1RVOTM5eksxRGVBZGxSc25Cd0RzZ1ZIeS1TaENrM1JKVThHTnFtTFJGclJVMVVteEl4VUlBS2c4WlpUcEkyNU1ER1JmdnhGbGFLLTUxcUxkM2VfSXBsNVQxNldYMVFyOWQ1MG9xSENVR1NqVFE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T08:56:53+00:00",
-   "summary": "‘The Batman’ Filmmaker Matt Reeves Signs Multiyear First-Look Deal With Warner Bros. Pictures (Exclusive) The Hollywood Reporter James Gunn reportedly wanted Robert Pattinson's Batman to appear in \"certain Superman projects\" Yahoo Matt Reeves Signs Multi-Year First-Look Film Deal",
-   "body": "‘The Batman’ Filmmaker Matt Reeves Signs Multiyear First-Look Deal With Warner Bros. Pictures (Exclusive) The Hollywood Reporter James Gunn reportedly wanted Robert Pattinson's Batman to appear in \"certain Superman projects\" Yahoo Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros. IndieWire Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner Variety 'Batman' Matt Reeves Signs Multi-Year First Look With Warner Bros Deadline",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump doesn’t want Ukraine to win the war, Zelensky says",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-09T08:48:53+00:00",
-   "summary": "Trump doesn’t want Ukraine to win the war, Zelensky says CNN",
-   "body": "Trump doesn’t want Ukraine to win the war, Zelensky says CNN",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "ပြင်ဦးလွင်“ဗိုလ်ချုပ်ရွာ”အထိ ခြေဆန့်လာသည့် တရုတ်ကျားဖြန့်",
    "link": "https://burma.irrawaddy.com/news/2026/12/09/418291.html",
    "source": "Irrawaddy Burmese",
@@ -1825,49 +1931,6 @@
    "lang": "my"
   },
   {
-   "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
-   "link": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
-   "source": "NYT World",
-   "published": "2026-12-09T08:23:30+00:00",
-   "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
-   "body": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins - Africanews",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlVXTG9ka1dZVDZxakNDOHJJaXEtX1dEbnQ5TnJ5Mng3OXlqUmF2bWVaOEc3NWdJTkVmUWR0SS1oeUU3TlRZTHJselBBeXlwYl9sVnJ5dWpINnRtMENYRUU5SXppNmx1RFI4RDBVYk1lb0Fud2tGNWtqZGM1LV80eUV4Z3dLWFVEb0ZEV0JwT2tXUEhXakZNbGZaTTBZaE9yc1FBdGNObHhsOGdRSXBN0gG0AUFVX3lxTE9wZVRCTjIwLXVaSndYWnRRYUdsZDFQQkUxaTduSHJ5ZVgxZnJiTDROcHozQjFYTU9qRl9PdmNlYjVfdjVXM2g0a3JjYzB6NFQwMFJSN1ZmSFkzMi1KWnZYblkxdlU2TzZ5LWU4ODhVSFNkcFA5VnNGanV5QTRKR0JMdzBCQXV2MjlJYnJMd3c4bEpPMkRIQ3RFTmxHMVQ4NGNSQzZHdTZrTmFZVDNkU01TZ3g4YQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-09T08:13:37+00:00",
-   "summary": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins Africanews",
-   "body": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins Africanews",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-   "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-   "source": "NYT World",
-   "published": "2026-12-09T08:11:57+00:00",
-   "summary": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
-   "body": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Oz-Hack-01-kfgj/09int-Oz-Hack-01-kfgj-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "ရေတပ်၏ အမဲလိုက်ခြင်းခံနေရသည့် ရခိုင်ပင်လယ်ပြင်မှ ငါးဖမ်းလှေသမားများ",
    "link": "https://myanmar-now.org/mm/news/82954/",
    "source": "Myanmar Now Burmese",
@@ -1879,19 +1942,6 @@
    "countries": [],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/batch_9f7e0f13-2f58-4fe5-b9fb-74f8d0b4827f-1024x768.jpeg",
    "lang": "my"
-  },
-  {
-   "title": "Kalen DeBoer Won’t Scare Ohio State. Here’s Who Would. - Cleveland.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa19xaXg2QURneXJIVnctakNWN3J1YW5sRFBfaUtES21oek9YMFBJUlJfYUktWm9Nd1N0MXRPS3J1RjUwcFZOUlZQYlppODRlVzBnWlVWZXdxSW41VGstZ0FQYkI4WjZWSWVaMWR0TUZlTnRyTWtIajdzWlhjcVVaQUNBTGE4ejJoVU9GUHhXZTJYX2dERGl6ZkZfSVBqU3RJQVdKd3VKYk5SdEZ1MVFv?oc=5",
-   "source": "Google News",
-   "published": "2026-12-09T08:00:00+00:00",
-   "summary": "Kalen DeBoer Won’t Scare Ohio State. Here’s Who Would. Cleveland.com Always College Football with Greg McElroy - Why DeBoer stayed at Alabama & what’s next for Michigan? | Always College Football ESPN 3R Report: The DeBoer Post-Mortem, Two Confirmed Michigan Coaching Candidates &",
-   "body": "Kalen DeBoer Won’t Scare Ohio State. Here’s Who Would. Cleveland.com Always College Football with Greg McElroy - Why DeBoer stayed at Alabama & what’s next for Michigan? | Always College Football ESPN 3R Report: The DeBoer Post-Mortem, Two Confirmed Michigan Coaching Candidates & Intriguing NFL Possibilities 247Sports Sources Say Alabama's Locker Room Is More Than Broken Yahoo Sports 5 most important things Kalen DeBoer must do next at Alabama after Michigan situation AL.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "နိုင်ငံတော်ကို တာဝန်ယူဖို့ ICJ က ဆုံးဖြတ်လိုက်တာ",
@@ -2144,36 +2194,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/ChinDwinGold8Dec26feat-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "မင်းအောင်လှိုင် အာဏာခိုင်မာရေး ကျားကန်ပေးနေသည့် လျှို့ဝှက်ကွန်ရက်",
-   "link": "https://burma.irrawaddy.com/video/2026/12/08/418260.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-08T00:31:24+00:00",
-   "summary": "နိုင်ငံခြားဆက်ဆံရေးတွင် မင်းအောင်လှိုင်သည် ရုရှားနိုင်ငံနှင့် သိသိသာသာ ပိုမိုနီးကပ်လာသကဲ့သို့ တရုတ်နိုင်ငံကို တန်ပြန်ထိန်းညှိရန်အတွက် အမေရိကန်ပြည်ထောင်စုဘက်သို့ ယိမ်းနေပုံရသည်။",
-   "body": "နိုင်ငံခြားဆက်ဆံရေးတွင် မင်းအောင်လှိုင်သည် ရုရှားနိုင်ငံနှင့် သိသိသာသာ ပိုမိုနီးကပ်လာသကဲ့သို့ တရုတ်နိုင်ငံကို တန်ပြန်ထိန်းညှိရန်အတွက် အမေရိကန်ပြည်ထောင်စုဘက်သို့ ယိမ်းနေပုံရသည်။\n\n၎င်းသည် တရုတ်နိုင်ငံကို ပေါ်ပေါ်ထင်ထင် အဖက်မလုပ်သကဲ့သို့ ပြုမူနေပုံရပြီး ပေကျင်းကို ဆန့်ကျင်ရန်စခြင်းသည် ၎င်း၏ ကိုယ်ပိုင်အကျိုးစီးပွားအတွက်ရော မြန်မာနိုင်ငံ၏ လက်ရှိအကျပ်အတည်းကို ဖြေရှင်းရန် ကြိုးပမ်းမှုများအတွက်ပါ အကျိုးမရှိကြောင်းကို သဘောပေါက်နားလည်ရန် ပျက်ကွက်နေသည်ဟု သံတမန်အချို့က ပြောသည်။\n\n၎င်း၏ ပြည်ပခရီးစဉ်များသည်လည်း လက်ဆုပ်လက်ကိုင်ပြနိုင်သည့် ရလဒ်များ ထွက်ပေါ်လာပေါ်လာခြင်း မရှိပေ။ နိုင်ငံတကာ မိတ်ဖက်များနှင့် သဘောတူညီချက်များ၊ ကတိကဝတ်များ ရရှိခဲ့သော်လည်း လက်တွေ့အကောင်အထည်ဖော်နိုင်မှုမှာ အနည်းငယ်သာ ရှိသည်။\n\nဤအခြေအနေသည် ၎င်းအား အကြံပေးနေသူများ၏ အရည်အချင်း အကန့်အသတ်ရှိမှုကို ထင်ဟပ်နေဖွယ်ရှိပြီး ၎င်းတို့သည် သံတမန်ရေးရာ သဘောတူညီချက်များကို နိုင်ငံ့အကျိုးစီးပွား ဖြစ်ထွန်းစေမည့် လက်တွေ့ကျသော ရလဒ်များအဖြစ် ပြောင်းလဲပေးနိုင်ရန် လိုအပ်သည့် နားလည်သဘောပေါက်မှုနှင့် ကျွမ်းကျင်မှု ကင်းမဲ့နေပုံရကြောင်း အတွင်းသိများက ပြောသည်။\n\n(ဧရာဝတီ အင်္ဂလိပ်ပိုင်းပါ Inside the Shadow Networks Helping Min Aung Hlaing Consolidate Power ကို ရုပ်သံသတင်းအဖြစ် ပြန်လည်ဖော်ပြခြင်းဖြစ်သည်။)",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States",
-    "China"
-   ],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Shadow8Dec26feat-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "AA ခေါင်းဆောင် ထိုင်းမှာ အဖမ်းခံရတဲ့အကြောင်းနဲ့ ဒီဇင်ဘာ ၈ RFA အထူးအစီအစဥ်",
-   "link": "https://rfa.org/burmese/video/2026/12/08/myanmar-burmese-radio-show-december-08-2026/",
-   "source": "RFA Burmese",
-   "published": "2026-12-08T00:30:00+00:00",
-   "summary": "RFA ရေဒီယိုနဲ့ရုပ်သံ အထူးအစီအစဉ် - (၂ဝ၂၆ ဒီဇင်ဘာ ၈ ရက်၊ အင်္ဂါနေ့)",
-   "body": "ထိုင်းနိုင်ငံဘန်ကောက်မြို့လေဆိပ်မှာ အာရက္ခတပ်တော် AA ရဲ့ ထိပ်တန်းခေါင်းဆောင်တစ်ဦးတစ်ဦးဖြစ်တဲ့ ဗိုလ်မှုးချုပ်ကျော်ဟန် ထိုင်းနိုင်ငံလေဆိပ်မှာ ဖမ်းဆီးခံရပြီး နောက်ဆက်တွဲအခြေအနေအကြောင်း သတင်းပေးပို့ချက်နဲ့ ထူးခြားတဲ့ သတင်းတွေကို တင်ပြထားပါတယ်။\n\nRFA ရေဒီယိုနဲ့ရုပ်သံ အထူး အစီအစဉ်ကို RFA Burmese YouTube နဲ့ Facebook စာမျက်နှာတွေက တဆင့် အင်္ဂါ၊ ကြာသပတေးနဲ့ စနေနေ့မနက်ခင်းမှာ အသစ် လွှင့်တင်ထားမှာဖြစ်ပြီး ညစဥ် ညနေ ၇ နာရီကနေ ၇ နာရီ ၃၀ မိနစ်အထိ ရေဒီယို လှိုင်းတို မီတာ ၁၉၊ ကီလိုဟတ်စ် ၁၅၂၄၅ ကနေ ထုတ်လွှင့်နေပါတယ်။ ။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/UEAWPTQVL5EKFKGUXL3LXSE45A.jpg?auth=bc55b0b1427e9b1b26c3ace460e275ec402988810a07e7a320d0b644be2db650&smart=true&width=1500",
    "lang": "my"
   }
  ]
