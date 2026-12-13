@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T13:38:55.388749+00:00",
- "updated_yangon": "2026-12-13 20:08",
+ "updated": "2026-12-13T14:38:52.918028+00:00",
+ "updated_yangon": "2026-12-13 21:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,11 +8,11 @@
   "BBC News",
   "CNA World",
   "DW",
+  "Google News",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
   "Irrawaddy Burmese",
-  "Myanmar Now Burmese",
   "NYT World",
   "RFA Burmese",
   "The Guardian"
@@ -20,34 +20,26 @@
  "countries": [
   [
    "United States",
-   32
+   29
   ],
   [
    "Russia",
-   19
+   16
   ],
   [
    "Ukraine",
-   18
+   14
   ],
   [
    "Israel",
-   11
+   10
   ],
   [
    "Australia",
-   9
-  ],
-  [
-   "United Kingdom",
    8
   ],
   [
    "India",
-   8
-  ],
-  [
-   "Palestine",
    7
   ],
   [
@@ -55,16 +47,28 @@
    7
   ],
   [
-   "China",
+   "United Kingdom",
    6
+  ],
+  [
+   "China",
+   5
+  ],
+  [
+   "Yemen",
+   4
+  ],
+  [
+   "Palestine",
+   4
   ],
   [
    "Iran",
    4
   ],
   [
-   "Yemen",
-   4
+   "Saudi Arabia",
+   3
   ],
   [
    "European Union",
@@ -79,6 +83,10 @@
    2
   ],
   [
+   "Japan",
+   1
+  ],
+  [
    "Lebanon",
    1
   ],
@@ -88,14 +96,6 @@
   ],
   [
    "Poland",
-   1
-  ],
-  [
-   "NATO",
-   1
-  ],
-  [
-   "Saudi Arabia",
    1
   ]
  ],
@@ -110,10 +110,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 28,
+ "war_count": 18,
  "languages": {
-  "my": 25,
-  "en": 115
+  "my": 24,
+  "en": 116
  },
  "items": [
   {
@@ -202,7 +202,7 @@
    "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
    "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
    "source": "The Guardian",
-   "published": "2026-12-13T13:34:17+00:00",
+   "published": "2026-12-13T14:34:19+00:00",
    "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with wi",
    "body": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
    "category": "Global",
@@ -212,12 +212,217 @@
    "lang": "en"
   },
   {
+   "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+   "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+   "source": "NYT World",
+   "published": "2026-12-13T14:33:53+00:00",
+   "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+   "body": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
+   "source": "The Guardian",
+   "published": "2026-12-13T14:24:40+00:00",
+   "summary": "Labour to announce new formulas for housing vulnerable groups, with wealthier areas to accept higher proportion Wealthier areas will house a larger share of asylum seekers, homeless families and children in care under plans to tackle what Andy Burnham has called “HMO Britain”. At",
+   "body": "Labour to announce new formulas for housing vulnerable groups, with wealthier areas to accept higher proportion Wealthier areas will house a larger share of asylum seekers, homeless families and children in care under plans to tackle what Andy Burnham has called “HMO Britain”. At present, a disproportionate share of these groups are housed to some of the poorest parts of the country, largely in the north of England and the Midlands. Continue reading...",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/695a6431fe2e7b78ffe681e171e15126f6ac3fee/274_0_4120_3296/master/4120.jpg?width=140&quality=85&auto=format&fit=max&s=8e308bfdced733577165d932537caad6",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+   "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+   "source": "NYT World",
+   "published": "2026-12-13T14:21:35+00:00",
+   "summary": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
+   "body": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T14:13:37+00:00",
+   "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+   "body": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b013c0851-1795243016.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Why Japan’s male-only royal succession rules are sparking protests",
+   "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T14:12:06+00:00",
+   "summary": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+   "body": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Japan"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1e8427b22a8-1797162023.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
+   "link": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T14:10:35+00:00",
+   "summary": "Within hours of attack, attacker's video was seen millions of times on Elon Musk's X platform",
+   "body": "Within hours of attack, attacker's video was seen millions of times on Elon Musk's X platform",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ce18b732d-1797054859.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/bosco-bakery-the-daily-bread-that-supports-a-nigerian-childrens-centre?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T14:06:59+00:00",
+   "summary": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+   "body": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/basco-horizontal-thumb-1797169151.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Trump, Obama and the fight over racial segregation in US",
+   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T14:06:03+00:00",
+   "summary": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights.",
+   "body": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797170742.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T14:04:00+00:00",
+   "summary": "Houthis say Saudi strike killed 6 children, and other Mideast news AP News Israel’s Eisenkot to establish inquiry into October 7 attack failures Al Jazeera Analysis • Netanyahu has lost power, but he has defeated the Israeli state Haaretz Can Eisenkot's expanded October 7 probe p",
+   "body": "Houthis say Saudi strike killed 6 children, and other Mideast news AP News Israel’s Eisenkot to establish inquiry into October 7 attack failures Al Jazeera Analysis • Netanyahu has lost power, but he has defeated the Israeli state Haaretz Can Eisenkot's expanded October 7 probe put the brakes on ICC, ICJ proceedings? - analysis The Jerusalem Post Retired High Court chief Hayut said favored to chair Oct. 7 state inquiry The Times of Israel",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Zelenskyy urges allies not to embrace Russia as attacks continue",
+   "link": "https://www.dw.com/en/zelenskyy-urges-allies-not-to-embrace-russia-as-attacks-continue/a-80212564?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-13T13:55:00+00:00",
+   "summary": "On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called on allies not to overlook Moscow's continued attacks on Ukraine. He also urged them to remember that Russia started the war.",
+   "body": "On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called on allies not to overlook Moscow's continued attacks on Ukraine. He also urged them to remember that Russia started the war.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T13:54:56+00:00",
+   "summary": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+   "body": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e78563e8f-1797158998.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Residents remain in shock after Serbia’s Baric explosion",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T13:52:09+00:00",
+   "summary": "Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.",
+   "body": "Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797169921.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T13:37:59+00:00",
+   "summary": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters Ukraine Sends Russia a Ballooning Butcher’s Bill Center for European Policy Analysis (CEPA) Military analyst Michael Kofman: Not only has the front line stabilised, Ukraine has gained much of the initi",
+   "body": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters Ukraine Sends Russia a Ballooning Butcher’s Bill Center for European Policy Analysis (CEPA) Military analyst Michael Kofman: Not only has the front line stabilised, Ukraine has gained much of the initiative Українська правда Ukraine’s Army Chief Sees ‘No Sense’ in Negotiating With Russia The New York Times Russian Offensive Campaign Assessment, December 7, 2026 Institute for the Study of War",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Malcolm X: Justice by any means",
+   "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-13T13:33:45+00:00",
+   "summary": "From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.",
+   "body": "From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797168811.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
    "title": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
    "link": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-13T13:24:00+00:00",
-   "summary": "The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under his papacy.",
-   "body": "The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under his papacy.",
+   "summary": "The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.",
+   "body": "The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -272,6 +477,36 @@
    "lang": "en"
   },
   {
+   "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3VGS05yQ2dXZVkxQUpibU52Rm16cVBYWkhkbzNyRjRIUWdORklaeUpaQm5HTUNoUzhvU2pWanI4VWY4TUJHbTZKcnF2M0FxLUpNY0UwN2I2S19YTkxuNWotUk9mNVc1M3BZMTYwS2hyMVJWSTVqZzlWMktFbHBEblc2Q0x2M2JFMzhIRkZxV0gzeTVfTGE5SUE3RHRuV3dpSzZMRDl2OA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T13:04:11+00:00",
+   "summary": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown AP News See more headlines & perspectives on Google News",
+   "body": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown AP News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T13:02:00+00:00",
+   "summary": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response The Guardian Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC ABC News - Breaking News, Latest News and Videos CDC director: US eliminated measles once. We ",
+   "body": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response The Guardian Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC ABC News - Breaking News, Latest News and Videos CDC director: US eliminated measles once. We can do it again | Exclusive USA Today Alaska health department raises measles alarm, saying the state is uniquely vulnerable Alaska's News Source Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution The Conversation",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
    "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
    "source": "The Guardian",
@@ -287,12 +522,25 @@
    "lang": "en"
   },
   {
+   "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ubXg5LTZhX2hjTmZqNE1WdGg0Q3FFOV95ejY3UldMZWY4a1NqWFJLYUxDRERpNzB5a3czZ3lCQWhrbWJyakVDdGkwdndxcWFfb0RXb2Y2QlhvbjNlUHU0RFQ1dXNLUnRTUzBFOG5sWlBqdEUz?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T12:55:50+00:00",
+   "summary": "Pope Leo names his first batch of cardinals, including Archbishop of New York CNN Pope Leo XIV Will Make New York’s Archbishop a Cardinal The New York Times Pope Leo XIV to create 7 new Cardinals in February Vatican News Pope Leo XIV makes New York’s archbishop a cardinal in firs",
+   "body": "Pope Leo names his first batch of cardinals, including Archbishop of New York CNN Pope Leo XIV Will Make New York’s Archbishop a Cardinal The New York Times Pope Leo XIV to create 7 new Cardinals in February Vatican News Pope Leo XIV makes New York’s archbishop a cardinal in first major appointments NBC News Pope Leo promotes Archbishop Hicks of New York to College of Cardinals ABC7 New York",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
    "link": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
    "source": "The Guardian",
    "published": "2026-12-13T12:47:24+00:00",
-   "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers over a decade ago are to be f",
-   "body": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
+   "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forens",
+   "body": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -328,19 +576,6 @@
    "lang": "en"
   },
   {
-   "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-   "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-   "source": "NYT World",
-   "published": "2026-12-13T12:36:45+00:00",
-   "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
-   "body": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Serbia mourns as factory explosions death toll rises to 13",
    "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
    "source": "Al Jazeera",
@@ -367,28 +602,12 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T12:25:21+00:00",
-   "summary": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
-   "body": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
    "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-13T12:25:07+00:00",
-   "summary": "Scenes of destruction mark kilometres around the blast site, as shaken communities wonder when they can return home.",
-   "body": "Scenes of destruction mark kilometres around the blast site, as shaken communities wonder when they can return home.",
+   "summary": "Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.",
+   "body": "Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -399,7 +618,7 @@
    "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
    "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
    "source": "NYT World",
-   "published": "2026-12-13T12:24:10+00:00",
+   "published": "2026-12-13T12:24:11+00:00",
    "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
    "body": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
    "category": "Ukraine / Russia",
@@ -409,21 +628,6 @@
     "Russia"
    ],
    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-   "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-   "source": "NYT World",
-   "published": "2026-12-13T12:20:51+00:00",
-   "summary": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
-   "body": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -477,7 +681,7 @@
    "source": "The Guardian",
    "published": "2026-12-13T12:04:31+00:00",
    "summary": "Party’s social media attack ad targeted Richard Holden for not voting against ‘Brexit betrayal bill’ Reform’s London mayoral candidate has apologised on behalf of the party for criticising the Conservative MP Richard Holden for not voting on the eve of his mother’s funeral. Laila",
-   "body": "Party’s social media attack ad targeted Richard Holden for not voting against ‘Brexit betrayal bill’ Reform’s London mayoral candidate has apologised on behalf of the party for criticising the Conservative MP Richard Holden for not voting on the eve of his mother’s funeral. Laila Cunningham acknowledged the party had attacked the Conservative MP Holden, after he was unable to attend a vote on draft legislation related to Andy Burnham’s new deal with the European Union last Monday evening due to his bereavement. Continue reading...",
+   "body": "Party’s social media attack ad targeted Richard Holden for not voting against ‘Brexit betrayal bill’ Reform’s London mayoral candidate has apologised on behalf of the party for criticising the Conservative MP Richard Holden for not voting on the eve of his mother’s funeral. Laila Cunningham acknowledged the party had attacked Holden after he was unable to attend a vote on draft legislation related to Andy Burnham’s new deal with the EU last Monday evening due to his bereavement. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -514,6 +718,19 @@
    "lang": "en"
   },
   {
+   "title": "‘The first major clip election’: Democrats race to build out digital operations for 2028",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZm1Ka3UydEk2Q3dPX2VkcHNRUUsycFdQOUVkUlRqSFMwNTZfVE51WHFyRkRTN3NNVXFSbmYxNjEzcFlWX21mamJvV2s4OW5pazJkN052aXpkYUFKU2JsTnJja1RoZlNEZ0hBdl9INHRKeXFRTnlTZHhGcHNwRnpuTF9RT2JDRkIyc0ZzZ0t5ckRUbnQz?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T12:00:00+00:00",
+   "summary": "‘The first major clip election’: Democrats race to build out digital operations for 2028 Politico",
+   "body": "‘The first major clip election’: Democrats race to build out digital operations for 2028 Politico",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "France's hard left hails Greens' backing of Melenchon for president",
    "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -526,6 +743,21 @@
     "France"
    ],
    "image": "https://static.dw.com/image/80085418_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Protest against Israel's new government leads to arrests",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjA2TndULU5LbklJMjBHdjcwNTZYQlZ0UnU4WllteU5WRlJFdTlCQ1hiLTVZQVlyNVRsanpIbWRaZVMwV05aQm9RNnFFN24zU2wwVFVXR3VWZW13SDhHWnNDd3V6aFBpTGRlLV9kc0MycGFTemcwcnBLNi1ab2M4eFQzQndOTnJUTV93?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T11:52:27+00:00",
+   "summary": "Protest against Israel's new government leads to arrests NPR See more headlines & perspectives on Google News",
+   "body": "Protest against Israel's new government leads to arrests NPR See more headlines & perspectives on Google News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -574,18 +806,31 @@
    "lang": "en"
   },
   {
-   "title": "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
-   "source": "The Guardian",
-   "published": "2026-12-13T11:14:36+00:00",
-   "summary": "Proposals come after data shows north-west and north-east England have double UK rate of supported asylum seekers Wealthier areas will house a larger share of asylum seekers, homeless families and children in care under plans to tackle what Andy Burnham has called “HMO Britain”. ",
-   "body": "Proposals come after data shows north-west and north-east England have double UK rate of supported asylum seekers Wealthier areas will house a larger share of asylum seekers, homeless families and children in care under plans to tackle what Andy Burnham has called “HMO Britain”. At present these groups are disproportionately dispersed to some of the poorest parts of the country, largely in the north of England and Midlands. Continue reading...",
-   "category": "Europe / NATO",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here - WIRED",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmVXOUwwZHJBdmRmZmtDTURVMldMQW9OS00ycVkzS2s2MldYYjRlNHBiNDNoU3owYXNNc0d2NThmT3RxbGJHQWc1RmtHQ2NMSjFTZjlJdks4alZRMnloTmkyNUtzUnhaYWM0WE9MMElXR2lqOGZKbnQ3TnQwWExfQ2RxXzg2VENTYmtkTklYZFFMNXZrMTlUQTktZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T11:30:00+00:00",
+   "summary": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here WIRED I Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop Lifehacker Developer's guide to Nano Banana 3 Google Cloud Create comics with Gemini Notebook. blog.google Google un",
+   "body": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here WIRED I Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop Lifehacker Developer's guide to Nano Banana 3 Google Cloud Create comics with Gemini Notebook. blog.google Google unveils Nano Banana 3 image model supporting transparency and layers Ars Technica",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHdMLWE2N2tzYlZ5UndYM296RUxnNGRkTTdDSnlzT1hZc083ZFJuS25zOXloczlZbWphNFpIbDU3QS1ITXFpNnZrcFU0TkpNeXZZTmo4dy1LYlNIeEFYWWNoX21KRzFXUWdKTmtoOEVWVVNCTzhGc29abVQ5RlVrQTh3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T11:07:29+00:00",
+   "summary": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida The Guardian Trump prepares to play G20 host as multiple shadows loom over the summit CNN To influence diplomacy in the Trump era, nothing beats a trip to Florida The Washington Post Trump invited world lea",
+   "body": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida The Guardian Trump prepares to play G20 host as multiple shadows loom over the summit CNN To influence diplomacy in the Trump era, nothing beats a trip to Florida The Washington Post Trump invited world leaders to his Doral resort. Many said no. Politico Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’ AP News",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "United Kingdom"
+    "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/695a6431fe2e7b78ffe681e171e15126f6ac3fee/274_0_4120_3296/master/4120.jpg?width=140&quality=85&auto=format&fit=max&s=8e308bfdced733577165d932537caad6",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -690,22 +935,6 @@
    "lang": "en"
   },
   {
-   "title": "Eisenkot orders Israeli military to continue Gaza assassinations without consulting leadership - Ahram Online",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ3QWI2eEQxTjFyaUlqa2NRS3lCS3NzRWhQWjU5bHpwbmNMM29VZWlSbmw5cGZ2WlN2S21Jcm9BbnJrWThIa1UtaFdibEgwTTFpeWR3dWhleDNLVWJjTG9iWlVMX0Y3SEhsb2RLMTRudXZZMTdlbUpSb3pCelluVkVGVVQ1VjRicUp1ZHRkZHU0aGVwclRmTzdPTDA5c0tjZHF2SGZYMlVzZlRrZUtHbEVwVW1CRnFPOE4wenpicTVMSTZNRkh5RjU3M0tET2Ew?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-13T10:37:43+00:00",
-   "summary": "Eisenkot orders Israeli military to continue Gaza assassinations without consulting leadership Ahram Online",
-   "body": "Eisenkot orders Israeli military to continue Gaza assassinations without consulting leadership Ahram Online",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
    "link": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
    "source": "Al Jazeera",
@@ -800,6 +1029,32 @@
    "lang": "en"
   },
   {
+   "title": "We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXVWWDJJY3hPbWF6Rzg1YjAxU0dnTklXVEFIVlRBNG5SelBvT2xJeTQyRE9iSFlxTnI5c2hCYVM2Tk5ncHZ1VEgtRXBDT1kxallPWXd0ckdERmVtQmdvazRMUFJSTzdZZi1OdlE5NE94TGFxaVpRWWQtV1AyYjFqN00xVmt3Z01YMWdrdkxFSV9yRncxUk16c2hITQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T10:00:53+00:00",
+   "summary": "We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo? The New York Times Ebola outbreak in Congo tops 13,000 confirmed cases AP News DR Congo Ebola cases top 13,000 as insecurity plagues affected areas Al Jazeera Ebola deaths hit highest weekly toll in months CIDRAP D",
+   "body": "We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo? The New York Times Ebola outbreak in Congo tops 13,000 confirmed cases AP News DR Congo Ebola cases top 13,000 as insecurity plagues affected areas Al Jazeera Ebola deaths hit highest weekly toll in months CIDRAP Democratic Republic of the Congo: Briefing and Consultations : What's In Blue Security Council Report",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTFiajZSWUItc1dxb0MzNE5JMzY2S3NYemh6eW1adGdxOTlQaWZtSHBXUDU3c1ZiOUxMREFTT29DdlMwTnlQOUJPX0pnT013NnpNSnJWWVl1YlptT19JQ3FnUUpvVHhnQW1Pemt2Vm5TTUlaYjNIQk1sVXhNejJIRFYxcS0xdkNKMi1Ha3pyYTBQQ1RDTmc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T10:00:27+00:00",
+   "summary": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home The New York Times Guggenheim Abu Dhabi opens, casting a light on global pop art NPR Inside the new Guggenheim Abu Dhabi, Frank Gehry’s long-awaited final museum CNN Finally Open After 20 Years, the Gugge",
+   "body": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home The New York Times Guggenheim Abu Dhabi opens, casting a light on global pop art NPR Inside the new Guggenheim Abu Dhabi, Frank Gehry’s long-awaited final museum CNN Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’ ARTnews.com What the biggest and newest Guggenheim reveals The Economist",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
    "link": "https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast",
    "source": "The Guardian",
@@ -810,6 +1065,37 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/4b4328c2852804b98f2bad3987ddc4a4f38a717e/0_391_739_591/master/739.jpg?width=140&quality=85&auto=format&fit=max&s=0845a52d7130669231ae9c2aadee13ab",
+   "lang": "en"
+  },
+  {
+   "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1VLNmpQcEZCU1hqSllSaElXSVQ2eGx4dl91TDdyT1RxZm91aFJNcFV6N1VxQ3RON0cwZloxQkEwOGtHWl9MVUtKcTFFYTdIdUt6Z1EyV0lLVm1sdUV2MEllYnZkRTdmT0wxbUxjV3hzN18yOUJTRGZZeXZXR2VZYl9hakhsNXh1Q1VfWGxJemk5aFdwcXFLajAxYzZiclRUamFMTWdMRy1ka1JoOUE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T09:52:00+00:00",
+   "summary": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India AP News Escaped killer tiger, India’s latest internet sensation, captured after days on the run CNN \"Man-eater\" tiger captured in India after 8-day search CBS News Rescuers capture elusive escape",
+   "body": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India AP News Escaped killer tiger, India’s latest internet sensation, captured after days on the run CNN \"Man-eater\" tiger captured in India after 8-day search CBS News Rescuers capture elusive escaped tiger after a frustrating 8-day search in southern India NBC News Rescuers capture an elusive Arignar Anna Zoological Park tiger after a frustrating 8-day search in Chennai, India ABC7 New York",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "India"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Houthis blame Saudi forces for deadly prison strike - www.irishsun.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjFaV1RZa2dncTctZ3BMRDhTdTU0Sl9mWkpqaGk0TGlwcHVoN1A1WGlMNUJFYWZLRWRSb2xveXh5aGVUckRHemVfbF80ZjRhV3IxaFdQVHlwdE9BZkp4OEJmSXN4N0cwMDIyR29RZjRqRU5xNkJxenZRNGVUUlo0Y1MzajJLM2hQbjlmbGFKV3NDM3ZvSmc?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-13T09:41:00+00:00",
+   "summary": "Houthis blame Saudi forces for deadly prison strike www.irishsun.com",
+   "body": "Houthis blame Saudi forces for deadly prison strike www.irishsun.com",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -840,19 +1126,6 @@
     "Australia"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e52a356-1797149347.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Photos: Drought and war leave Darfur struggling for survival",
-   "link": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T09:22:37+00:00",
-   "summary": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-   "body": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644333655-1797147613.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -888,22 +1161,6 @@
    "lang": "en"
   },
   {
-   "title": "Russian Overnight Attacks Hit Odesa, Poltava and Western Ukraine, Injuring at Least Two - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmNiMldnQzVuai00M3JJVUtidTM1aHBSTURBYm9LZGZNT0xMeDAzMDVRU0ZoQkJyN05oaHlMbS13RnotdERIR0VjWFV5N3pvdDZRZlFfVXZnM2M0Vk9sMERRUUptVXBuV1Z6c2Q2TjV4Z0FHVHk5UGF4SDVFMUhnNlJKMmpGdFRnZ203X2NjT2ZZQWNvSkFqbFFydHdrdXR2S3pvWnVLNGF2cVNtMmFJajFWQmxwakxsdWlobk1GYlZxR19lUWtETkJLc2s?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T09:13:42+00:00",
-   "summary": "Russian Overnight Attacks Hit Odesa, Poltava and Western Ukraine, Injuring at Least Two UNITED24 Media",
-   "body": "Russian Overnight Attacks Hit Odesa, Poltava and Western Ukraine, Injuring at Least Two UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Trump confident Putin will 'stop' escalating Ukraine war - Euronews",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlvSUhqRmVzWXItN2tGYXdCRXFaa0FQWnljczZwalk2QXNtWFRvc3hmOHluelZyUTNxdmRCX1NTenltMERRUEozNzFjTDRTcEdSNjAwQ0FvWmVYUk1QSE5xTGNJTTdTYzhiSlNPZUp3ZGRWb3Z5X0k3bFFsUjkxV0VrcnZleGx3ZUZPVTNqS3pIRXU0?oc=5",
    "source": "Google News · Ukraine",
@@ -931,6 +1188,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/80209169_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDVidTYzNzRoZ1JhUERxa05ya3EzdzRTdHRuS0h3bFlpNERvM0x5OGdfWmttYTgtSFhSeEJWRXhWc2liWlhqSGJvSk5iYUxOS3d6andyVnFsLUtjcjRlZF9Kdy1TZ1c0a3ljN1Zic21Ec2x4NFJwYkc3NHRaWkV6dm52OGRHemFPNVhncEtQUFIxNERDdG1F0gGcAUFVX3lxTE1UcmVRaWk5RlFDTmc0MGlJakwtTVdyUUNWWlJxOFh3TFdRUlVlSThPaEpZMVRWUG1NTTFCeThwck5NTkYtVExlUFZfX0NFenhudzloejNLWWJySnduSlZ3Z242RlVldjA4OFl5SVk1WVk5SWZoN2t4MkpSdnNDeEVHa28wM0l4dG5JRFhzZDA2dFhsdy1GNUFzcS0yWQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T08:43:57+00:00",
+   "summary": "US’s Vance tells CEOs that ‘era of globalism is over’ Al Jazeera JD Vance warns CEOs that growing economic inequality will lead to US socialism The Guardian Vance to Tell Business Leaders That ‘Era of Globalism Is Over’ Yahoo Finance Vance tells Fortune 100 CEOs that Trump 'won t",
+   "body": "US’s Vance tells CEOs that ‘era of globalism is over’ Al Jazeera JD Vance warns CEOs that growing economic inequality will lead to US socialism The Guardian Vance to Tell Business Leaders That ‘Era of Globalism Is Over’ Yahoo Finance Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration CNBC Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit NBC News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -967,8 +1239,8 @@
    "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-13T08:27:00+00:00",
-   "summary": "Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.",
-   "body": "Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.",
+   "summary": "Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.",
+   "body": "Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.",
    "category": "Europe / NATO",
    "is_war": false,
    "countries": [
@@ -978,27 +1250,12 @@
    "lang": "en"
   },
   {
-   "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-   "link": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T08:24:53+00:00",
-   "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-   "body": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346817997174-1797142108.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-   "link": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T08:07:36+00:00",
-   "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
-   "body": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVXQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-13T08:15:45+00:00",
+   "summary": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion Al Jazeera",
+   "body": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion Al Jazeera",
    "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
@@ -1006,23 +1263,40 @@
     "Russia",
     "United States"
    ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=800%2C600",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "2026: The year in pictures",
-   "link": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T08:05:08+00:00",
-   "summary": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-   "body": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-   "category": "Global",
+   "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVZJeWo2eDNuZ0xVcUpXWGtqcUxwMElQc0NQeElNZTV5WGl5SktrYVZxaGlYRW1tYTlIU0tjbTFQM0ozVDFYZ3JPWFVOaGMyLUFORWFydVRSc0VhWElMVmNiTmpoSVJBTDAzSE9ncEhWSDBsM2NFRkdYbWlxdkhVMHlVUVRBZGh0OEFBMl9YTDY2T1k4dzA0bENYOGE3aWdNWUMwWkRJVi1MUQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T08:08:54+00:00",
+   "summary": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy Bloomberg.com Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit The Guardian Putin or not, Ukraine overshadows G20 Politico Zelensky takes aim at Trump for welcoming Russia to G20 whil",
+   "body": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy Bloomberg.com Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit The Guardian Putin or not, Ukraine overshadows G20 Politico Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine The Kyiv Independent Trump says Putin will join G20 via Zoom The Hill",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Palestine",
-    "Yemen"
+    "Ukraine",
+    "Russia",
+    "United States"
    ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101806Z_803328523_RC20VIARIBVS_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796716235.jpg?resize=800%2C600",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T07:51:00+00:00",
+   "summary": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties NBC News Canada, India clinch trade deal with farm tariff concessions, investment pledges Reuters Trade deal with Canada: How will India benefit from free trade agreement? Explained The Times of India Cana",
+   "body": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties NBC News Canada, India clinch trade deal with farm tariff concessions, investment pledges Reuters Trade deal with Canada: How will India benefit from free trade agreement? Explained The Times of India Canada and India will cut or eliminate most bilateral tariffs, Carney says BBC Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset WSJ",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1074,8 +1348,8 @@
    "link": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-13T07:24:00+00:00",
-   "summary": "Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, says economist Stefan Kolev.",
-   "body": "Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, says economist Stefan Kolev.",
+   "summary": "Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.",
+   "body": "Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.",
    "category": "Europe / NATO",
    "is_war": false,
    "countries": [
@@ -1098,23 +1372,6 @@
     "Iran"
    ],
    "image": "https://static.dw.com/image/80063802_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUNhcHdENHVMdnBsa3pscnF2d3MxSl9icXk1QWdzNHhPcW16YjFTN1dZbXJqQU9KWUVsc2JHaVdtdHlTNlhPSzRZeHN4M3FmVnRaN3h5akJ3M25BNzJMTzNqRG9NRlU1bGJ6UDJYekZMNm5QOVJFVm85NnNFbmwxZ1RKTVpvWXAycE1LeUd5ZU9YVjVBakRfa2M4aUJUVy1EYXJ3UmhNRjE2S2NSakMtR01PMkhwTEU?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T07:15:00+00:00",
-   "summary": "Zelensky addresses relationship with Trump amid tensions over war with Russia The Washington Post",
-   "body": "Zelensky addresses relationship with Trump amid tensions over war with Russia The Washington Post",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1174,21 +1431,6 @@
    "lang": "en"
   },
   {
-   "title": "Escaped tiger captured in India after eight-day search",
-   "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T06:59:45+00:00",
-   "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
-   "body": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-10T125841Z_175951560_RC205PA3TIKX_RTRMADP_3_INDIA-TIGER-1797142411.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Ukrainian steel town in dire straits as Russia's war grinds on - DW.com",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ19ZNUpENVd6bzFNTVdENUljR21tX1FVU1FlOXJjbzJkZXA5M05GeW03SnZkZE9Vd3c2M0F4ZHpEUHh6WHFyOEFmVzZQemtSUE9fbVVqUk15UWw5NjNHcUZsWUxocDctX2pwZ1RsWTU5NHdFXy0wVlJxX0NYTHFVN0tmdlhON3pYcHoxXzV2RERsX3ZNMXdKMXB30gGaAUFVX3lxTFBKaWxVSVM3WmRSR0NFUm1jZVRtbEVsRHFDa2E4R3ByOU5ZM0hiZjg0ZHpkWk1MV1FPSzVSYkdUTW5tZjJHX001YnhjRFhZTE1SbmZQVlgxS0FESXFSd1NXZWg4ZmUzLVpuOFpfWjhlQWlTaUk4dmJfRW5wVU0wdDlxS3I3QzljTm5WRjhKdV9kRW11V19vOHk4OXc?oc=5",
    "source": "Google News · Ukraine",
@@ -1205,12 +1447,25 @@
    "lang": "en"
   },
   {
+   "title": "'Poatan is back': Josh Hokit, other pros react to Alex Pereira's terrifying KO of Sergei Pavlovich at UFC 335 - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTEZITVNoOElONlRSRzBzZmIxdDF3TzZVTzFNQnFHQ0cwR1Q0R0RaMFFnbC1DaXI5ZHpoN0hTbkxMQlV2WDFnNXJKNGU4OERNWkV6R0VNUnZUM3BlWXExYlBRQ3pMM1duWDRub1JhTUxhQzVQamNYZy1xZGhTYzN0aDV4MjRXdHFXeDJMeXJLTXZIc2JqTmJhaHYwQkU2enZHRzE3S2tGVEU1ZHAzSlA4a0tPWVh3dWRvUUxvZC1lb21rSUhFNm1sZTJORWJ1ZkpjbzZSSTl6amxIY0VaZUQ0OG1GanZxUlEydjg2Zg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T06:49:00+00:00",
+   "summary": "'Poatan is back': Josh Hokit, other pros react to Alex Pereira's terrifying KO of Sergei Pavlovich at UFC 335 Yahoo Sports Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt ESPN Josh Hokit reacts to Alex Pereira’s UFC 335 knockout win, calls for BMF ti",
+   "body": "'Poatan is back': Josh Hokit, other pros react to Alex Pereira's terrifying KO of Sergei Pavlovich at UFC 335 Yahoo Sports Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt ESPN Josh Hokit reacts to Alex Pereira’s UFC 335 knockout win, calls for BMF title fight MMA Fighting Alex Pereira Beats Sergei Pavlovich, Judges' Scorecards, Prize Money, Stats & UFC 335 Highlights Bleacher Report Opinion: Alex Pereira should fight Josh Hokit after UFC 335, win or lose Sherdog",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
    "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-13T06:48:00+00:00",
-   "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?",
-   "body": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?",
+   "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?",
+   "body": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
@@ -1280,34 +1535,16 @@
    "lang": "en"
   },
   {
-   "title": "US Senator displays bomb casing decorated for Christmas",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T06:34:03+00:00",
-   "summary": "US Senator James Lankford is facing backlash over displaying a 500-pound bomb casing decorated for Christmas.",
-   "body": "US Senator James Lankford is facing backlash over displaying a 500-pound bomb casing decorated for Christmas.",
-   "category": "Europe / NATO",
+   "title": "Horoscope for Sunday, December 13, 2026 - Chicago Sun-Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmxJRDlHdjVwOTVRVDM3b0h3RVhabEJuUXhvb2I3aGl1MDRYWE0tdExJY3RZUS1zQmJoQVZDRlRLYWJFYzloX1lwcXd4aVFPS0FlRzg4ZUx2RGZOWnlwM0FaUlNkSG15eE5yTTEzMm5jS3N4NEdKWEVVaFdYSzI5aXFKUjFTVXBnb0hjM3ZtWHVHZGM1eFE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T06:01:00+00:00",
+   "summary": "Horoscope for Sunday, December 13, 2026 Chicago Sun-Times Daily Horoscope for December 13, 2026 Chicago Tribune Horoscopes Today, December 13, 2026 USA Today Today’s horoscope: Pisces - The time is ripe to try something new (Dec. 13, 2026) OregonLive.com Royal Stars Horoscope for",
+   "body": "Horoscope for Sunday, December 13, 2026 Chicago Sun-Times Daily Horoscope for December 13, 2026 Chicago Tribune Horoscopes Today, December 13, 2026 USA Today Today’s horoscope: Pisces - The time is ripe to try something new (Dec. 13, 2026) OregonLive.com Royal Stars Horoscope for Sun., Dec. 13, 2026 Dallas News",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States",
-    "NATO"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797143636.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "What the Houthis really want",
-   "link": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T06:28:21+00:00",
-   "summary": "The ideology of the group reveals its endgame in the Yemen war.",
-   "body": "The ideology of the group reveals its endgame in the Yemen war.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Yemen"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T092923Z_1315699524_RC276PA0JEKZ_RTRMADP_3_IRAN-CRISIS-YEMEN-SAUDI-PROTEST-1797117295.jpg?resize=800%2C600",
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1327,6 +1564,19 @@
    "lang": "en"
   },
   {
+   "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDd0R0VaMnJyZllFUEpHR3ZCSXppVC1uQU9veUFqREh0SWRGWVkzNUllLVVpNXJQUVl1ZVYzNk9JN0l1VjY0U2Z3b21uNTdZQ0tRaTJmNnZNWGNWdGJxYS1xQ2xkSjVZX1FMeHljS0NRUGtLYzVwQWJrTlNYdEhPb0pwU0Myalk1Tnl6aXpwemd6RklNNGhpX09DT2w2UXBlWkg5Z2xXY3FxSGY0VHFqNHBTcXFvMnNKQ21HMkdtSQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T05:35:03+00:00",
+   "summary": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event Fox News Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Car",
+   "body": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event Fox News Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card Bleacher Report Main Card Results | UFC 335: Oliveira vs Lopes UFC.com Charles Oliveira, two others transported to hospital after violent UFC 335 Yahoo Sports",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
    "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
    "source": "The Guardian",
@@ -1339,6 +1589,21 @@
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=d9dfd57543d4578bd71fe733979f6c99",
+   "lang": "en"
+  },
+  {
+   "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’ - Variety",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0pSdUpPWnNCekNwMzVTekFiQXFDZTk0THpSeWM1Tk9KeEFEOU0ySjlKZEZyNnFaV2ktejZSSzlkdlBLNllGdG5nU2x6bV9DeXBIRzEyVWc1QmdtSFV6NThqYUN6ajQ1M3Q4ZjRodEZwRUpnVGx0TmxQV0UwWm9ESlJkNkJVZDRKcDM0TGIwRkZqWllqQlVsY2lfb2NkMmM?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T05:27:00+00:00",
+   "summary": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’ Variety 'SNL' recap: Robert De Niro hosts, Slayyyter performs The Boston Globe Robert De Niro & Slayyyter on 'SNL': Here's Where to Watch 'Saturday Night Live' Online for Free Billboard Robert De Niro Emb",
+   "body": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’ Variety 'SNL' recap: Robert De Niro hosts, Slayyyter performs The Boston Globe Robert De Niro & Slayyyter on 'SNL': Here's Where to Watch 'Saturday Night Live' Online for Free Billboard Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue The Hollywood Reporter Robert De Niro Goes Method In 'Taxi Driver'-Coded 'SNL' Monologue Deadline",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1491,6 +1756,19 @@
    "lang": "en"
   },
   {
+   "title": "Ohio State’s Jeremiah Smith wins 2026 Heisman Trophy - The Athletic",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpQX2duLVp4SERSYWlRVGUtaHRXdTlmVUsxT1lsUmswZFRFbzFXTTZ6QV9tVF9IZTl3blYtUGRIZnFYblBocU9HdTM5TXBqV2ZvdnRndXlRcTVJR0h1SEF4WDA1MzlmQngtOTBzN1VyTjROMDVDeVFuRHRxUXEzNHcwN0Z2UERqMkowY1dfLTBEbEE0b3dYWVJvc2lZYVRTQXN2eVczTUo?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T03:31:29+00:00",
+   "summary": "Ohio State’s Jeremiah Smith wins 2026 Heisman Trophy - The Athletic The New York Times Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé ESPN Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy NFL.com Where to watch Heisman Trophy ceremony",
+   "body": "Ohio State’s Jeremiah Smith wins 2026 Heisman Trophy - The Athletic The New York Times Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé ESPN Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy NFL.com Where to watch Heisman Trophy ceremony 2026: TV channel, odds, stream, start time, list of finalists CBS Sports Ohio State's Jeremiah Smith wins 2026 Heisman Trophy over Devon Dampier, Darian Mensah and Gio Lopez Yahoo Sports",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
    "source": "Google News · Ukraine",
@@ -1518,6 +1796,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/80210970_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMEE4eE9hbWhNY2EweDIzVUtsYklHWXlKR2hBZ1Zrd2REMFZxa1Q3OUlObG1lbklNR0l3X1RSVThEZTFSLUlSMWJsZTVkOXNsQ01FTVdvZmVORVRmcjJNZVU4bWEteGN1dlV2My0yOVE1SldrVElXRF9fTWVVVHduUndQSWhORDBZUFR0Q3F2WWJ2aTNKdlhjZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T03:00:06+00:00",
+   "summary": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting The New York Times He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dea",
+   "body": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting The New York Times He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt FOX6 News Milwaukee AP: Sources identify 19-year-old Milwaukee mosque shooter who may have planned attack for months WISN How X amplified Milwaukee mosque shooter’s video, manifesto Al Jazeera",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1582,34 +1873,6 @@
    "lang": "en"
   },
   {
-   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-   "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-   "source": "The Guardian",
-   "published": "2026-12-13T01:18:17+00:00",
-   "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurre",
-   "body": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
-   "lang": "en"
-  },
-  {
-   "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
-   "link": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-   "source": "The Guardian",
-   "published": "2026-12-13T01:07:39+00:00",
-   "summary": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning t",
-   "body": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning that widening economic inequality would create socialism in the US, as part of his latest swerve towards populist messaging. “Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we’re going to get socialism,” Vance urged a group of Fortune 100 leaders gathered for the Business Roundtable (BRT) in Doral, Florida, before the G20 summit . “I think that is really the path before us.” Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/f3d038243ef1229d2824cce722f903303a4721f9/328_0_3250_2600/master/3250.jpg?width=140&quality=85&auto=format&fit=max&s=cf0980f9a16dde925908a48e34667730",
-   "lang": "en"
-  },
-  {
    "title": "စကား",
    "link": "https://burma.irrawaddy.com/article/2026/12/13/418380.html",
    "source": "Irrawaddy Burmese",
@@ -1621,282 +1884,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Words-by-Nandar-Thein-Zan-Design-900x476.jpg",
    "lang": "my"
-  },
-  {
-   "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-   "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T00:33:20+00:00",
-   "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-   "body": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T00:27:57+00:00",
-   "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-   "body": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Baby boy delivered by C-section after mother killed in Israeli air strike - ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXQ0NVZPb0QyemZMRVloMzZHeG41aktpNTFsZUZOenRPS2x5b3VwNXlvR080ZU85ajg5MmRROGRQdTJyd28tMVFQWGc0T3hjTXJWbmpWRWtkdDUtMUxwOUFkanFnSkxDdldPMXdJdlBVVGhuaGZYaG8wOG9kMHVZZWJXX0IwODI0VVljLVZIbDNTOUN3MW9IRU1YS0FadDVfbEZJLVdFN3VVYTBuOThhZ2NUaw?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-13T00:18:44+00:00",
-   "summary": "Baby boy delivered by C-section after mother killed in Israeli air strike ABC News & Headlines – Australian Broadcasting Corporation",
-   "body": "Baby boy delivered by C-section after mother killed in Israeli air strike ABC News & Headlines – Australian Broadcasting Corporation",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Australia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russian Offensive Campaign Assessment, December 12, 2026 - Institute for the Study of War",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFNfSFh1QllHRnIxUVloaTZmUTRoTUNkc1NUQmJxN29HSDNkUG5QVFRDM0NNZHUwbjRRTHRCTEF3c0RnOS1ESEpFQ05IQWdobXRIQ3FJbEo1R0ljeEh2dkdWWkNUN2pYSXNUbzJvcUpmVDJwc0JLalNjc01zWHJQeEdESUZIUHpfOGt5ZS1TbzJNcU8xWHBZZ20tRkFwU0RVMW5WdTVIZ1pncWxN?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T00:14:51+00:00",
-   "summary": "Russian Offensive Campaign Assessment, December 12, 2026 Institute for the Study of War",
-   "body": "Russian Offensive Campaign Assessment, December 12, 2026 Institute for the Study of War",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T00:13:23+00:00",
-   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-   "body": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-   "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T00:02:27+00:00",
-   "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-   "body": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
-   "link": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-12T23:35:00+00:00",
-   "summary": "\"National Jacky Liang Day\" rallies are underway in the US in the wake of a brutal attack in New York City.",
-   "body": "\"National Jacky Liang Day\" rallies are underway in the US in the wake of a brutal attack in New York City.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static.dw.com/image/80210574_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Canada and India Reach Sweeping Trade Deal",
-   "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-   "source": "NYT World",
-   "published": "2026-12-12T23:22:38+00:00",
-   "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-   "body": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "500 applications and no luck: A top student's battle to find a job in China",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-12T22:59:55+00:00",
-   "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-   "body": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-   "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-   "source": "NYT World",
-   "published": "2026-12-12T22:40:27+00:00",
-   "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-   "body": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-betancourt-lpfq/00int-betancourt-lpfq-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-   "source": "NYT World",
-   "published": "2026-12-12T22:37:02+00:00",
-   "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
-   "body": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "India, Canada end trade talks to cut tariffs, Carney says",
-   "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-12T22:24:00+00:00",
-   "summary": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more.",
-   "body": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static.dw.com/image/80210667_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnk4ZHRwbldwRWhmbGNUWThXV01pOWczaDBGY0lybEpxWnFoNkxLV1BxSmFBT1cwcjVTTFp3b3p5RWhpZHNPWW9fRnBacnVLWFlIanVkRVR4clFsNTVjYlBfVTR1enJsRXhoZ3VDVUFBNVRFT3R5bW5xMDlsdC1xU3pkcnhTMEZOUk9LX1prTWl2U3dHcUUxaXlzU1VYZmZ3aGJsUGMzQWRZS0oteGh3NVpXTnlyVUHSAbcBQVVfeXFMUEp5OGR0cG5XcEVoZmxjVFk4V1dNaTlnM2gwRmNJcmxKcVpxaDZMS1dQcUphQU9XMHI1U0xad296eUVoaWRzT1lvX0ZwWnJ1S1hZSGp1ZEVUeHJRbDU1Y2JQX1U0dXpybEV4aGd1Q1VBQTVURU90eW1ucTA5bHQtcVN6ZHJ4UzBGTlJPS19aa01pdlN3R3FFMWl5c1NVWGZmd2hibFBjM0FkWUtKLXhodzVaV055clVB?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-12T22:19:19+00:00",
-   "summary": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison The Times of Israel",
-   "body": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison The Times of Israel",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVhiZmtaY2FQMjF2SWRrR2hXU3VsSXoxV2JNT1AyeVNJMC1NdXpQZ0NDREF4OXEtTWFuakhqcGg4c1VLTk5LQ1p6QWpkR09kV1dia3dKYzl5bUZnTGRJbkpuWk5KaXRnZ29SSWRaLVVVdzVZTVNLSGI3Rm40LXJfN25HSERwVmVvb3ltYnF3ZHlGaEFheTlXMWlpUUxCb1RBNW5N0gGoAUFVX3lxTE1RM0hJUTBLUWxuQUtCczVPUnZtcXB0TlAtOEp1d1Jfa0FPTmc2SGtKMEhFbXVrazgtdExrRzNtaHRzd05aMmgwSWdtbndyenBqdjUxWE55UGZveEsyQ0NqUkk3TkFzQXN5VU4zMnczMVlFNGhyZWZEazhjRnZPOWEtdERxWjgyOHl4dDNIdFk0Rm1LLWRKcV9qMGp0NXpuZEVTNWZzemo3ZQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-12T21:43:57+00:00",
-   "summary": "Trump urges Zelenskyy to make deal to end Ukraine war Al Jazeera",
-   "body": "Trump urges Zelenskyy to make deal to end Ukraine war Al Jazeera",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "A soldier moves his chin in Britain and controls a drone in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlV2TGJKWWY5SHVmelpzcVVGUTM2RE8yT0ZiY0gwSTFMT0pjam41OHNNb3UwbzdPRW02MFFLRlhNU25GTUdXRTlIRzlaWGx6dVY3MGxEbE1ULUJERWQ0cmZYN19wZmsxc3BtbkVFaUoxZzdzYi1BZS1CUXBEVDh2R3djTTdVZmtqeVhmTW9JdmktX09y?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-12T21:00:00+00:00",
-   "summary": "A soldier moves his chin in Britain and controls a drone in Ukraine The Times",
-   "body": "A soldier moves his chin in Britain and controls a drone in Ukraine The Times",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-   "link": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-12T20:46:00+00:00",
-   "summary": "Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?",
-   "body": "Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://static.dw.com/image/80205685_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-12T20:45:50+00:00",
-   "summary": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks France 24",
-   "body": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks France 24",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-12T20:18:37+00:00",
-   "summary": "Trump says war in Ukraine needs to end, confident Putin will stop escalations CBS News",
-   "body": "Trump says war in Ukraine needs to end, confident Putin will stop escalations CBS News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "ကမ္မမြို့မှာ ဗုံးကြဲလို့ လေးဦး သေဆုံး၊ ၂၀ ထက်မနည်း ဒဏ်ရာရ",
@@ -2160,19 +2147,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Nude-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "ကန့်ဘလူနယ်မှ ပျူစောထီးရွာကို စီးနင်းပြီး လက်နက်ခဲယမ်းများရ",
-   "link": "https://myanmar-now.org/mm/news/83013/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-11T09:36:57+00:00",
-   "summary": "သင်္ကန်းဝတ် ဦးဝါသဝ ဦးဆောင်သည့် ပျူစောထီးများအားကောင်းရာနယ်မြေတွင် စခန်းချထားသော ကျေးရွာတစ်ရွာကို တော်လှန်ရေးတပ်များက ဝင်ရောက်စီးနင်းပြီး စခန်းကိုမီးရှို့ဖျက်ဆီးခဲ့သည်။",
-   "body": "သင်္ကန်းဝတ် ဦးဝါသဝ ဦးဆောင်သည့် ပျူစောထီးများအားကောင်းရာနယ်မြေတွင် စခန်းချထားသော ကျေးရွာတစ်ရွာကို တော်လှန်ရေးတပ်များက ဝင်ရောက်စီးနင်းပြီး စခန်းကိုမီးရှို့ဖျက်ဆီးခဲ့သည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/Kanbalu-1-1024x768.jpg",
    "lang": "my"
   }
  ]
