@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T04:38:51.010901+00:00",
- "updated_yangon": "2026-12-14 11:08",
+ "updated": "2026-12-14T05:38:52.684878+00:00",
+ "updated_yangon": "2026-12-14 12:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,18 +9,18 @@
   "Google News · Middle East",
   "Google News · Ukraine",
   "Irrawaddy Burmese",
-  "Myanmar Now Burmese",
+  "Myanmar Now",
   "NYT World",
   "RFA Burmese"
  ],
  "countries": [
   [
    "United States",
-   34
+   33
   ],
   [
    "Ukraine",
-   27
+   26
   ],
   [
    "Russia",
@@ -28,11 +28,15 @@
   ],
   [
    "Israel",
-   14
+   13
   ],
   [
    "China",
-   8
+   6
+  ],
+  [
+   "Myanmar",
+   6
   ],
   [
    "Iran",
@@ -43,14 +47,6 @@
    5
   ],
   [
-   "Myanmar",
-   5
-  ],
-  [
-   "Australia",
-   4
-  ],
-  [
    "United Kingdom",
    4
   ],
@@ -59,12 +55,16 @@
    4
   ],
   [
-   "France",
+   "Yemen",
    2
   ],
   [
-   "Yemen",
-   1
+   "Australia",
+   2
+  ],
+  [
+   "France",
+   2
   ],
   [
    "Saudi Arabia",
@@ -82,14 +82,40 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 30,
+ "war_count": 32,
  "languages": {
-  "my": 22,
-  "en": 118
+  "my": 20,
+  "en": 120
  },
  "items": [
   {
-   "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve half the goods from HSA",
+   "title": "SingPost to upgrade street posting boxes to accept shoebox-sized parcels",
+   "link": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+   "source": "CNA World",
+   "published": "2026-12-14T12:56:22+08:00",
+   "summary": "About 300 of SingPost's more than 700 street posting boxes will be fitted with wider slots in the first phase of the rollout.",
+   "body": "About 300 of SingPost's more than 700 street posting boxes will be fitted with wider slots in the first phase of the rollout.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--OE2g7aG2--/c_crop,h_675,w_1200,x_0,y_127/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/14/whatsapp_image_2026-12-14_at_11.33.27_am.jpeg?itok=twwWRdMJ",
+   "lang": "en"
+  },
+  {
+   "title": "Duty-unpaid cigarettes hidden in 'fresh carrot' boxes seized in Tuas; 7 men arrested",
+   "link": "https://www.channelnewsasia.com/singapore/duty-unpaid-cigarettes-customs-fresh-carrots-6714156",
+   "source": "CNA World",
+   "published": "2026-12-14T12:41:00+08:00",
+   "summary": "The total duty and Goods and Services Tax evaded on the cigarettes amounted to more than S$490,000.",
+   "body": "The total duty and Goods and Services Tax evaded on the cigarettes amounted to more than S$490,000.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--88kZy6ee--/c_crop,h_1080,w_1920,x_0,y_0/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/14/customs_cigarattes_fresh_carrots.jpg?itok=Rx8cdj_8",
+   "lang": "en"
+  },
+  {
+   "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
    "link": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
    "source": "CNA World",
    "published": "2026-12-14T12:27:00+08:00",
@@ -208,6 +234,114 @@
    "lang": "en"
   },
   {
+   "title": "A Chance for a U.S.-Israel Reset",
+   "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+   "source": "NYT World",
+   "published": "2026-12-14T05:37:57+00:00",
+   "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
+   "body": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-theworld-israel-netanyahu-01-bvfh-promo/14int-theworld-israel-netanyahu-01-bvfh-promo-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T05:27:00+00:00",
+   "summary": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures AP News China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather BBC Map: 5.4-Magnitude Earthquake Shakes China The New York Times Strong earthquake in China ",
+   "body": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures AP News China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather BBC Map: 5.4-Magnitude Earthquake Shakes China The New York Times Strong earthquake in China leaves at least 37 dead, 88 injured: State media ABC News - Breaking News, Latest News and Videos Earthquake in northwest China kills 39, trapping dozens Reuters",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "1,500 migrants sent back by Malaysia arrive in Myanmar",
+   "link": "https://myanmar-now.org/en/news/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar/",
+   "source": "Myanmar Now",
+   "published": "2026-12-14T05:05:02+00:00",
+   "summary": "The ‘voluntary’ returnees were granted brief meetings with their family members upon arrival on Saturday, before being whisked away to processing centres",
+   "body": "The ‘voluntary’ returnees were granted brief meetings with their family members upon arrival on Saturday, before being whisked away to processing centres",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/AFP__20261212__E2B29U7__v1__HighRes__MyanmarMalaysiaMigrationConflict.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T05:03:00+00:00",
+   "summary": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks bounce, eyes on central banks and Nvidia Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asian Stock Markets Rise Post-Fed as AI Gains WSJ Dollar wrecking",
+   "body": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks bounce, eyes on central banks and Nvidia Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asian Stock Markets Rise Post-Fed as AI Gains WSJ Dollar wrecking ball is back, and Asia’s squarely in its path Asia Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia’s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters - Radio Free Europe/Radio Liberty",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWViUno5WXpYSi1pQjJ4VDFHVWYtUXgzbnF3S25BZTl0YXJiajNtOVdVM05hT2JBZlExUkZXLVRHUFhmZ1RNbnN5S0FyWEl6ZnA3QTNkNzgtSlZrZlBJZHpma2xRWXRQOTNhbnJySlpHU0YwbWtXd1M1Z0phN28xdFZ2ZXM4MmhpTmkw0gGOAUFVX3lxTE9nSERNcHljUmxfczB2UjRBTTV2MTlaZGNxRFNaME5lUGtXN1BVYWJ4SWtvbGZ2Vm9kY053Z1VwSXJTWEFpYUtkR2tPcC1Sc1lhNnQtdzNFdjctZnc3NXVKNG5wYnVyMEozemhuRFppQVZGMmFtOFMwUWowZ3lTRHp5UFRIdWVRNzZFTHBBUlE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T05:00:54+00:00",
+   "summary": "Russia’s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters Radio Free Europe/Radio Liberty",
+   "body": "Russia’s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters Radio Free Europe/Radio Liberty",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWgtVlZsemFfSmZsTDJDQjNXamcwQlVLQ3Z2WHV1OE5icWNVRi14ZzlmQU1hdFNTbjVaajlfTTJMYW01SFJxY2pPZGNGNElydml0Uk5mcXZmYVZGeE4wYy1Qb2YwYUU2d0xTWUFSam1WZVNmY1o1bmQ4Y3dfbXpjenJUcHFZbHN0b0VCdHJBWG50bW5oLVE1MkRhcVlReElDWHNZOVNtVktQczBNczdvbHRSX2tNYVlybkVv?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T04:50:09+00:00",
+   "summary": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders The Independent",
+   "body": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T04:19:00+00:00",
+   "summary": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence The Guardian",
+   "body": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence The Guardian",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
    "source": "Google News · Ukraine",
@@ -224,60 +358,15 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWgtVlZsemFfSmZsTDJDQjNXamcwQlVLQ3Z2WHV1OE5icWNVRi14ZzlmQU1hdFNTbjVaajlfTTJMYW01SFJxY2pPZGNGNElydml0Uk5mcXZmYVZGeE4wYy1Qb2YwYUU2d0xTWUFSam1WZVNmY1o1bmQ4Y3dfbXpjenJUcHFZbHN0b0VCdHJBWG50bW5oLVE1MkRhcVlReElDWHNZOVNtVktQczBNczdvbHRSX2tNYVlybkVv?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T04:13:00+00:00",
-   "summary": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders The Independent",
-   "body": "Ukraine-Russia war latest: Burnham vows to confront Putin as Zelensky issues warning to G20 leaders The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T04:04:00+00:00",
-   "summary": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks bounce, eyes on central banks and Nvidia Reuters Asian shares mostly gain after Wall Street halts a global sell-off WRAL Asian Stock Markets Rise Post-Fed as AI Gains WSJ Dollar wrecking ba",
-   "body": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks bounce, eyes on central banks and Nvidia Reuters Asian shares mostly gain after Wall Street halts a global sell-off WRAL Asian Stock Markets Rise Post-Fed as AI Gains WSJ Dollar wrecking ball is back, and Asia’s squarely in its path Asia Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1OGtHdHY5R1BGYU9Rbm8wR1dtUFBzMzNlTUFrd3VEa1ZySjd5NTNiTFNuZWhKaEFvbjRwR01DdHAzRTNSXzRsX0tWLTdpb2RIcFFVbVFhQkNnOGdMRTE0WXZJSEt2djVqUjB0THJZem5hOExhdVdRZQ?oc=5",
    "source": "Google News",
    "published": "2026-12-14T04:01:46+00:00",
-   "summary": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN ‘Might Have Just Got Him Fired’ — Ex-Browns QB Speculates on Impact of Shedeur Sanders’ Performance",
-   "body": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN ‘Might Have Just Got Him Fired’ — Ex-Browns QB Speculates on Impact of Shedeur Sanders’ Performance in Win vs. Kevin Stefanski’s Falcons Yahoo Sports Browns 27, Falcons 13 | Final Score, Stats & Game Recap Cleveland Browns Atlanta Falcons position grades: Few bright spots in loss to Browns The Atlanta Journal-Constitution",
+   "summary": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN Browns’ Todd Monken breaks down pros of Shedeur Sanders’ checkdown-heavy approach vs. Falcons Yahoo",
+   "body": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN Browns’ Todd Monken breaks down pros of Shedeur Sanders’ checkdown-heavy approach vs. Falcons Yahoo Sports Browns 27, Falcons 13 | Final Score, Stats & Game Recap Cleveland Browns Shedeur Sanders is reshaping the Browns' offense -- and their long-term outlook NFL.com",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict - Le Monde.fr",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT0M0b1BzMS04cFM2Mlk3R3RsUU5hYkoxTXBJNTFWajVaQVc0c2tJOTBWbVJtZHhkbXozVmRfM0JNRWVteE1RaUt5bWxmcGZ3UmNEU1RvbFVVQV9iVm9yTkRXcGttamVqT3NaU2xlRFY3OWZBNXhMSVBUSlJpbmRLdmFLZUdYVjU0REpzQ0RIV1I0U2ZXOUFaWl9hdW5adU9DT3NBMklKSkMtcFdINnloZ3NfY25Jb1d2YmhTVkFISkNZa0pNV0g0ZmhSZ3RqNTkyTkNxYnhDdWp6YU9aMVFGRTluTTZRTjRpbmtTQlAyclFPamlfVFE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T04:00:09+00:00",
-   "summary": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict Le Monde.fr",
-   "body": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict Le Monde.fr",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -366,8 +455,8 @@
    "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-14T03:02:15+00:00",
-   "summary": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
-   "body": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
+   "summary": "The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.",
+   "body": "The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -381,8 +470,8 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Vnh4MGtyVmlORlJ5MjRBZmctTG1SWHNaN2NqNTRCMEFKQU5IVV9SQkVCdldGSWp3RWxlVVNGS3plOWo5ZEgzZUpzcnVCV1Y1bDN0SFo2LVJkc21uSnJMS1ViUHR1S1licXU0dGJqcnZMMHFHbmc?oc=5",
    "source": "Google News",
    "published": "2026-12-14T03:00:08+00:00",
-   "summary": "Bay Area to have unusually clear skies for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to the ",
-   "body": "Bay Area to have unusually clear skies for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids NASA (.gov) Watch the Geminid meteor shower peak online with these free livestreams Space",
+   "summary": "Bay Area to have unusually clear skies for biggest meteor shower of the year SFGATE Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids NASA (.gov) Watch the Geminid meteor shower peak online with these free",
+   "body": "Bay Area to have unusually clear skies for biggest meteor shower of the year SFGATE Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids NASA (.gov) Watch the Geminid meteor shower peak online with these free livestreams Space Tonight, Earth Will Collide With The Same Space Debris As Every Year Forbes",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -392,16 +481,16 @@
    "lang": "en"
   },
   {
-   "title": "14 dead in earthquake in north-west China - state media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
+   "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
    "source": "Google News",
-   "published": "2026-12-14T02:39:43+00:00",
-   "summary": "14 dead in earthquake in north-west China - state media BBC Map: 5.4-Magnitude Earthquake Shakes China The New York Times Earthquake in northwest China kills 14, state media reports Reuters Strong earthquake in northwest China kills at least 16 10TV Strong earthquake in China kil",
-   "body": "14 dead in earthquake in north-west China - state media BBC Map: 5.4-Magnitude Earthquake Shakes China The New York Times Earthquake in northwest China kills 14, state media reports Reuters Strong earthquake in northwest China kills at least 16 10TV Strong earthquake in China kills at least 37 NBC News",
-   "category": "Asia-Pacific",
+   "published": "2026-12-14T02:35:01+00:00",
+   "summary": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio teenager dies in first measles-associated death in Buckeye state in decades Dayton Daily",
+   "body": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio teenager dies in first measles-associated death in Buckeye state in decades Dayton Daily News Ohio reports first measles-related death in decades NBC4 WCMH-TV Teen dies in Ohio’s first measles death in decades FOX 8 News",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "China"
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -424,26 +513,11 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHBWTUluUEZjM0Z5T25OWjZ1ak41bjBIc0pCb3NGT2FTdUhXTzhRNTB4VFNHNWZwSnNOTEdReVdLMmZXek1aSTZFX1FkcjFmVWxKRzExdUFhcUd6cUZ1a0lpWFNZa0UyYl9Od29wbThtRTlqMkJFeVYzLVBmc0hrYlVwNGFCUHcyVXJiSDdiNUlQbVF1RWR3Vjlsbw?oc=5",
    "source": "Google News",
    "published": "2026-12-14T02:30:00+00:00",
-   "summary": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Jake R",
-   "body": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary Deadline A year after Rob Reiner, wife Michele were killed, grief and questions remain USA Today Rob & Michele Reiner's Son Jake Says Nick Didn't Fight With Dad at Conan O'Brien Party TMZ",
+   "summary": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Rob an",
+   "body": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Rob and Michele Reiner's son Jake speaks out 1 year after their deaths NBC Los Angeles Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary Deadline A year after Rob Reiner, wife Michele were killed, grief and questions remain USA Today",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T02:26:15+00:00",
-   "summary": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio reports first measles-related death in decades NBC4 WCMH-TV Ohio teenager dies in first ",
-   "body": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio reports first measles-related death in decades NBC4 WCMH-TV Ohio teenager dies in first measles-associated death in Buckeye state in decades Dayton Daily News Teen dies in Ohio’s first measles death in decades FOX 8 News",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -451,23 +525,10 @@
    "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjdab25EeEFUVWdvMWs2ekFKZ3hBRV8xUVl1bEUwTDRnSkdkbjZBYWtjRGZJNzJicGRYOF9LOXJJeFAwZTRYQlpTcnFNMF9yblRaUXlZN0djSVlxamRXRFdPU2JSMTdmQXN0Mzk4RmlCajVQNnB6LTYxbm90MDBQREVKWm9PbmZYZG1OQjhzd2tZRlBTNTdMbFpNNA?oc=5",
    "source": "Google News",
-   "published": "2026-12-14T02:18:29+00:00",
-   "summary": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Philadelphia to host 2028 Democratic Nat",
-   "body": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Philadelphia to host 2028 Democratic National Convention NBC10 Philadelphia Denver loses 2028 DNC bid but eyes 2032 convention Axios",
+   "published": "2026-12-14T02:28:08+00:00",
+   "summary": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Democrats pass over Boston, pick Philade",
+   "body": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Democrats pass over Boston, pick Philadelphia for 2028 national convention The Boston Globe Denver loses 2028 DNC bid but eyes 2032 convention Axios",
    "category": "USA / Americas",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Taylor Swift posts adorable rare childhood photo of herself for 37th birthday - Page Six",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejhpdFBJbEVlYzJXNkVnWW5CSEZFSnB0SG9kb3RJUTJ4NjBPS2FuM1RRdTNHcDdrWWZ6Ym9ubVVxTWZEakZUUUJOUi14aTVrS0U0M1hvU3p4ZVhqQTNTY1U4dlFyc2tlYXNZRnczY1VHN1pHRVY2SVVuLU5yZmp4Y2h1b2xZYTdXNTk4RExqX3BtWm9LZEp2VHJDdWJfQUNJd2M2S2lGY3dkOHlRSjB0TGQxcGFKcHZjMkZlakxtdzQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T02:18:00+00:00",
-   "summary": "Taylor Swift posts adorable rare childhood photo of herself for 37th birthday Page Six Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame WKYC Taylor Swift has a very special reason to celebrate as she shares heartfelt message on 37th",
-   "body": "Taylor Swift posts adorable rare childhood photo of herself for 37th birthday Page Six Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame WKYC Taylor Swift has a very special reason to celebrate as she shares heartfelt message on 37th birthday Yahoo Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday InStyle Even Bengals fans send Taylor Swift birthday wishes; Swifties share hospital video Kansas City Star",
-   "category": "Global",
    "is_war": false,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -524,8 +585,8 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWFBQSlVXMThYSHh3aFgxSmhlb0ZKakhuX1VhcTcwck5oVDc1WkUzTkZlMDd4UUJwdzdnRk1vcEVsVjJfYXNzYk1ydGViSUdvVUdLUUg4U28wQzY1TllxLVVNWW5nTWh4SVN0VDJrWTdCOU1pQmtmYUtrSHBEQ1NWSDU4bTNFajlCelRucFdVMDVBX1l4dkVoZ0F5RG1LZ1RvQm5rWDRZb3lsamh4ZEtiN3JWYU9zQ0Vfc0s0U1pPaXhGNnB5ZmdtXzhDaGo?oc=5",
    "source": "Google News",
    "published": "2026-12-14T02:00:00+00:00",
-   "summary": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot The Washington Post He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN ‘Hate Don’t Win’: Milwaukee Muslims Call for Shif",
-   "body": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot The Washington Post He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN ‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric The New York Times LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt FOX6 News Milwaukee 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say AP News",
+   "summary": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot The Washington Post He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN Mother of victim killed in targeted attack at mos",
+   "body": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot The Washington Post He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN Mother of victim killed in targeted attack at mosque speaks at rally Milwaukee Journal Sentinel LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt FOX6 News Milwaukee The Latest Citizen to Take On an Active Shooter Was Armed. Most Aren’t. The New York Times",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -535,25 +596,12 @@
    "lang": "en"
   },
   {
-   "title": "Ohio State players, coaches react on social media to Jeremiah Smith winning the Heisman Trophy - 247Sports",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZVBWb0JrLXFOeFRSd2Z0WVp5OVdIdmxZMnN4OGotalFVczdTdXQ0Y3BpWjA0SlVHdTZjMDdUSUF4QTJONHY5WlQweHBjeEVsUWt3MHhoTk1UUVNXSDQ5Mk1rSTlqaElQTUw3RTk1RGZKWE5DQkxmcWVmTWpTWm9xTGN0NVlubXU4c05CXzJnZndRMk1hMHkyUE1MbGFra1I1UldmRkFqLVV4Z3RTbXJSR0E0TFlkVzlCU3pTdm9leVBWOXFPb2w3bEFFRjUtVFNBdkxJa281ZUxRNV80WUw4X04yTGh2VUh6dUV0RDdUcUtkWXZmX0JoMVlVdXJhYzg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T01:51:57+00:00",
-   "summary": "Ohio State players, coaches react on social media to Jeremiah Smith winning the Heisman Trophy 247Sports Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé ESPN NFL GM Compares Heisman Winner Jeremiah Smith to 7-Time Pro Bowler Yahoo Sports Ohio State's Jeremiah Smith bec",
-   "body": "Ohio State players, coaches react on social media to Jeremiah Smith winning the Heisman Trophy 247Sports Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé ESPN NFL GM Compares Heisman Winner Jeremiah Smith to 7-Time Pro Bowler Yahoo Sports Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy NFL.com Jeremiah Smith wins the 2026 Heisman Trophy NBC Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor - AP News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5",
    "source": "Google News",
    "published": "2026-12-14T01:45:00+00:00",
-   "summary": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor AP News Nithya Raman sworn in as 44th mayor of Los Angeles ABC7 Los Angeles Nithya Raman to shake up City Hall as she tackles homelessness, housing and the Olympics Los Angeles Times Raman tells Angelenos to expect '",
-   "body": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor AP News Nithya Raman sworn in as 44th mayor of Los Angeles ABC7 Los Angeles Nithya Raman to shake up City Hall as she tackles homelessness, housing and the Olympics Los Angeles Times Raman tells Angelenos to expect 'real results' as she is sworn in as L.A.'s 44th mayor Yahoo Incoming Los Angeles mayor appoints all-women leadership team The Guardian",
+   "summary": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor AP News Nithya Raman sworn in as 44th mayor of Los Angeles ABC7 Los Angeles Nithya Raman to shake up City Hall as she tackles homelessness, housing and the Olympics Los Angeles Times Read: LA Mayor Nithya Raman's ina",
+   "body": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor AP News Nithya Raman sworn in as 44th mayor of Los Angeles ABC7 Los Angeles Nithya Raman to shake up City Hall as she tackles homelessness, housing and the Olympics Los Angeles Times Read: LA Mayor Nithya Raman's inaugural address LAist Incoming Los Angeles mayor appoints all-women leadership team The Guardian",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [],
@@ -578,8 +626,8 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
    "source": "Google News",
    "published": "2026-12-14T01:31:18+00:00",
-   "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week The Washington Post A Chance for a U.S.-Israel Reset The New York Times Protest against Israel's new government leads to arrest",
-   "body": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week The Washington Post A Chance for a U.S.-Israel Reset The New York Times Protest against Israel's new government leads to arrests NPR Eisenkot expected to meet with Trump at Mar-a-Lago CNN",
+   "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters Trump to host new Israeli PM Gadi Eisenkot in Florida next week BBC A Chance for a U.S.-Israel Reset The New York Times Protest against Israel's new government leads to arrests NPR New Israeli leader Ga",
+   "body": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters Trump to host new Israeli PM Gadi Eisenkot in Florida next week BBC A Chance for a U.S.-Israel Reset The New York Times Protest against Israel's new government leads to arrests NPR New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week The Washington Post",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -594,8 +642,8 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWFjamphQmoxeU8tUkxYU2ZjVjYydm8zOEVHZXVTOFpQTHp5eUgyUXFaMW9IQmtzeC1CbTREMENtbF9RYzJHMkRlcU43SUFaWTNYNmxOWFNWcExhX3JtaXBDYkRQQUFvaDJHNTRRSHl5SHlhT0RMTlRXaGFwU2dCcURWU01EUmNpRlhjRmtQNlZlbTA?oc=5",
    "source": "Google News",
    "published": "2026-12-14T01:31:00+00:00",
-   "summary": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times Strong to severe storms possible overnight: Here’s the latest timeline. WKMG Tampa weather: Severe storms possib",
-   "body": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times Strong to severe storms possible overnight: Here’s the latest timeline. WKMG Tampa weather: Severe storms possible as cold front moves in FOX 13 Tampa Bay Storm Threat Escalates Monday Night: Tornadoes, Damaging Winds Possible in SWFL WINK News - Southwest Florida",
+   "summary": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times Weather Alert Days issued for tonight & Monday as severe weather threat looms WKMG Heavy rain and severe storms ",
+   "body": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times Weather Alert Days issued for tonight & Monday as severe weather threat looms WKMG Heavy rain and severe storms possible late Sunday through Monday Bay News 9 Tampa weather: Severe storms possible as cold front moves in FOX 13 Tampa Bay",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -616,12 +664,44 @@
    "lang": "en"
   },
   {
+   "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T01:27:21+00:00",
+   "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz CNBC Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen Al Jazeera Tan",
+   "body": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz CNBC Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen Al Jazeera Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says Bloomberg.com Three Tankers Hit Sea Mines in Strait of Hormuz Tasnim",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran",
+    "Yemen"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T01:18:41+00:00",
+   "summary": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters See more headlines & perspectives on Google News",
+   "body": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters See more headlines & perspectives on Google News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MQnl0a2c2NUJNMkRfZVFNX0tKb2JiQnNaYmRkRTN3Y09Jekp1UjJ3eUwxQ1BIWWlBRTRyeEl3QkFRa0RVZmtWX0tPZzBHT05sNnpYYWkxdThnTHI3bjFlMlRwaWJPQ3VROHhOZXBoam1PTXd2?oc=5",
    "source": "Google News",
    "published": "2026-12-14T01:15:05+00:00",
-   "summary": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors Found ‘Uncondi",
-   "body": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors Found ‘Unconditional Love’ in 24-Year Marriage with Wife Faith Before His Death at 87 (Exclusive) People.com Lee Majors Tribute: Lindsay Wagner Remembers Six Million Dollar Man Deadline",
+   "summary": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87 The Hollywood Reporter Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Found ‘Unconditional Love",
+   "body": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87 The Hollywood Reporter Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Found ‘Unconditional Love’ in 24-Year Marriage with Wife Faith Before His Death at 87 (Exclusive) People.com Lee Majors Tribute: Lindsay Wagner Remembers Six Million Dollar Man Deadline",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -680,8 +760,8 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMlBoVzItdzlEZzdqSWctN0x0MnJxMlNUcVB2YVJ3MmUyanFlaHkteGptU0tBYVJYWDJ4cWRGTS04QjYxRnBTT2ZNbHZyQkw5SUFlVllTU2k3QjB5b2o2Wk4ySFN3bVBMTXZqNUMyS21YY1BCWFNnQWxXNUdVaHFYOWtQQTVTdVBmOXM1UWpFeGcyOGN2T3E2V2I2M28zbmZsR2Jya2VXVXFrUlZneFQzSm9ZblBxZy1EOTFwRjRIN1hqY1h5SG4tM2VyaXpKQkZyT3dhOC1GU1fSAd4BQVVfeXFMUEpzNlpWQWd5cUFOQWNlMGxTbkhuc2w1YzlsMGpHM0hmS0dGOWdxVTEwNHREWVhwSGttU3JXdHc1el83NG1TTW9hNm9tSEpyek82TEdOZF95RGZUN1ZYcjF3YUxLNmlWQ0lDT05PNnlxQVB3dHhqRWNTczNPLVdqT3dQcDZoUVJHWVBPOW50dDU1YVJueWRlMzN5Q0VwWDVOblF0MXVNM0RBZ0o1aGhVdVZKM1lIWnkwV3FRSjVreWZDS2U2NWNfZDFfbUpadXdiRFBxVjRDN0dGWFFBZEJn?oc=5",
    "source": "Google News",
    "published": "2026-12-14T00:48:05+00:00",
-   "summary": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR Man killed, suspect flees after Coll",
-   "body": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR Man killed, suspect flees after College Mall shooting in Bloomington WISH-TV Bloomington Police: 19-year-old dead after active shooter reported in Bloomington mall WLKY Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown AP News",
+   "summary": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old dead after shooting at College Mall near Indiana University Fox 59 19-year-old man killed after being shot inside Foot Locker",
+   "body": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old dead after shooting at College Mall near Indiana University Fox 59 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR No ongoing threat after shooting kills 1 at College Mall in Bloomington, IU police say WISH-TV Bloomington Police: 19-year-old dead after active shooter reported in Bloomington mall WLKY",
    "category": "South Asia",
    "is_war": false,
    "countries": [
@@ -737,6 +817,21 @@
    "lang": "en"
   },
   {
+   "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T00:28:21+00:00",
+   "summary": "Russian Offensive Campaign Assessment, December 13, 2026 Institute for the Study of War",
+   "body": "Russian Offensive Campaign Assessment, December 13, 2026 Institute for the Study of War",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
    "source": "Google News",
@@ -768,7 +863,7 @@
    "source": "Google News",
    "published": "2026-12-14T00:14:25+00:00",
    "summary": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Journey drummer dies suddenly just weeks after leaving band KTLA Travis Barker, Sammy Hagar, Jason Bon",
-   "body": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Journey drummer dies suddenly just weeks after leaving band KTLA Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death Billboard Journey Pays Tribute to Deen Castronovo After His Death at Age 62 People.com",
+   "body": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Journey drummer dies suddenly just weeks after leaving band KTLA Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death Billboard Journey’s Neal Schon, Jonathan Cain mourn Deen Castronovo: ‘He was my brother’ San Francisco Chronicle",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -782,6 +877,35 @@
    "published": "2026-12-14T00:12:00+00:00",
    "summary": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans Fortune",
    "body": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans Fortune",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Josh Allen goes for first win — and first points — at Lambeau Field - NBC Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazcwd29IOHpCTWxZbFI1WDh4Nm16TC1aYVhOc2d1ODZtVHpQN1hiOTJMMUFmZFk5TWZKWW1nMDAxUDIyZ2QwUjVVUDY2QW1jZjdzSmk1UWhrUzVFOXZQQm5VdU9yVzdKd1AwSkg1NG1NdmhEbFBVaU0zZHNXTndMQTEtbV96eWhTN1Q4Y0ZfNktld2xuZldROVBhLVpZQWZPd1FvZktCT1NOSjlrTk9lUUxSZHhzQTdSVXpHV3ZET0YwOWc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T00:09:45+00:00",
+   "summary": "Josh Allen goes for first win — and first points — at Lambeau Field NBC Sports Josh Allen's highlights from 5-TD game vs. Packers | Week 14 Buffalo Bills Packers lead Bills 30-27 after three quarters Green Bay Packers – packers.com Bills-Packers betting preview: Tips, analysis an",
+   "body": "Josh Allen goes for first win — and first points — at Lambeau Field NBC Sports Josh Allen's highlights from 5-TD game vs. Packers | Week 14 Buffalo Bills Packers lead Bills 30-27 after three quarters Green Bay Packers – packers.com Bills-Packers betting preview: Tips, analysis and our top prop plays ESPN Bills 40, Packers 37: Allen leads Buffalo to amazing 27-point comeback Democrat and Chronicle",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T00:06:28+00:00",
+   "summary": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn Reuters",
+   "body": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn Reuters",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
@@ -904,6 +1028,19 @@
    "lang": "en"
   },
   {
+   "title": "Oklahoma police chief and all officers resign after elderly woman was pepper-sprayed and repeatedly shocked with Taser during arrest",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdExwN211NTFQVW9BMllNbzFLTUIzb0Y5UEMxMUJ5TkItSjdua1ktMmpkbFlldW1Fc1BPT2dzbTcxSWNPRC1SSDlEaWo2TllBZmpXNGp3SlhqcC1RVTVwRUR1WkpCUHAwWlNqUTFmd0xtMzBpQkkwcVlkWUVJT21pbTlUbVlRc053dXdnWW9ad0RNTHdKN1d4YnlqWVZhOTlfaDBYTl9GM3RVai05cHl3SE1DQzFnMlBnRHc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T23:56:16+00:00",
+   "summary": "Oklahoma police chief and all officers resign after elderly woman was pepper-sprayed and repeatedly shocked with Taser during arrest NBC News Entire Howe Police Department resigns amid backlash over controversial traffic stop 5newsonline.com FBI, Tribal authorities contacted afte",
+   "body": "Oklahoma police chief and all officers resign after elderly woman was pepper-sprayed and repeatedly shocked with Taser during arrest NBC News Entire Howe Police Department resigns amid backlash over controversial traffic stop 5newsonline.com FBI, Tribal authorities contacted after Howe traffic stop incident; town law enforcement officers resign KNWA FOX24 An entire Oklahoma police department resigns after officer accused of excessive force KOKH Entire Oklahoma police department resigns after officer filmed tasing driver NewsNation",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "7 year old boy recounts 73 days in ICE detention",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
    "source": "Al Jazeera",
@@ -933,6 +1070,52 @@
    "lang": "en"
   },
   {
+   "title": "Russia pitches joint fund for Ukraine rebuild with US",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVBqd0J4QzJldl9GU1dwRnlnTEtSQ2lERnFpNTRYd3dEU0U3b1hPTzBOOVczcVg0OEw1bExfeWpVazZCLWZtZkozaGFwZHRGUmptS21zN2RMNHlWYlIxc0stNmxnZHdKTkdkRzcxMkI5OEk5bjU2dWNLc2xIVW1ySTJTZWRmREFFOFZ6RmRTbw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-13T23:29:00+00:00",
+   "summary": "Russia pitches joint fund for Ukraine rebuild with US Politico",
+   "body": "Russia pitches joint fund for Ukraine rebuild with US Politico",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHNnY1FHZmNCMkRHbkRqdkg1SHh6b0RneHJtSWdCdVNDb2xqc3VPR3dHVnlDX0FwRkJFSEtCODlpM2k3WVp1YWRRaVlidXpTdm1pcW4xWG1LTGpjS2hhNTZ5ZVFvVFZUVlJTRy1HQkFhOHVqb2thSENnS2hsYzliano4TnYtb2lCeDB2dXYzVGx5MDlGeWpTLTRLbW90aUtmaDVreHFJRUpONU9tTGc?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-13T23:27:58+00:00",
+   "summary": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine The Kyiv Independent",
+   "body": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim - Stereogum",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWdoRXZxYmxsRkdicHAyVHMtaUJGWU5ib3B1R2FiSmZOcEM1U3VoZ2x6T3FqUmV5LW80OUp5REExVHZCQ0tpLVRBbW5wbHhraU10WjZOeVc1dXNNdUdhZmNnNk1heHZlTW5OMTdvOWp6dkgxWHJaMHpDMnBha29nTDBlV2hVdlhWaGJma19QOVEzMTBhNllhak94WEtMakhyTHJfd1lBZXIyRkYyUjJjVg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T22:46:00+00:00",
+   "summary": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim Stereogum Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang The New York Times Azealia Banks show postponed after remarks on slain chef Jacky Liang ABC7 New York Azealia Banks NYC Co",
+   "body": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim Stereogum Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang The New York Times Azealia Banks show postponed after remarks on slain chef Jacky Liang ABC7 New York Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang IMDb Azealia Banks Concert 'Postponed' After Racist Comments About Man Killed in Subway Attack Rolling Stone",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
    "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
    "source": "NYT World",
@@ -943,6 +1126,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "5 cheap habits to ward off blood sugar spikes",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xZUJrZGFyVEo4ZkpuS25oSkE0d1R6X01zWjF1SVpZNHBwdjg0UUZCNzNwc0ZvVXpLUXNldHR4eGRRLXlKYlBLTmNKdkVwR1hiZm9tMHc5UW9xZ1Q3RFc2eXlCTVdydmdJdmpvblR6SkJVckc2VkdSbi1HMW1SQdIBgwFBVV95cUxNREZRbkJTLS12NDlWcnRkVEY2WFJTT3ctUld1d0pFOUdBYThjVFdjYTVnVGxqMi1WQUpMd3dNX3VuSlZwOWRlbjB6MzhRbXdZMHZXVG1TM1MwRmdzdEg4aXF5ZmpCNkNLY1VJOXd3NHA4Q3g2aUtMb3dLQXE3bjhtcmVGZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T22:23:12+00:00",
+   "summary": "5 cheap habits to ward off blood sugar spikes Fox News See more headlines & perspectives on Google News",
+   "body": "5 cheap habits to ward off blood sugar spikes Fox News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1016,6 +1212,19 @@
    "lang": "en"
   },
   {
+   "title": "2026 NFL season, Week 14: What We Learned from Sunday's games - NFL.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3J3cmQ4QzFaQVhFWmhNYzBtdmNWemRYQTlLTUhhcjZsb0ZtVDdpX0t6NnZRUk9yZ3AxOEwxOGpvQWx5YktTSWFWUzlsTjdDWUJZSXlxS0ZmdmhPTWZmR0NtRmdmWEEtSHFNUktDVjNsNE9Xd0g4VmxrTzNOakRVaVpjVmRaT01zZHNHLQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T21:44:29+00:00",
+   "summary": "2026 NFL season, Week 14: What We Learned from Sunday's games NFL.com NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL experts’ Week 14 takeaways: Can anyone beat the 49ers? Are the Bills still AFC’s best? - The Athletic The New York Times NFL W",
+   "body": "2026 NFL season, Week 14: What We Learned from Sunday's games NFL.com NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL experts’ Week 14 takeaways: Can anyone beat the 49ers? Are the Bills still AFC’s best? - The Athletic The New York Times NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win CBS Sports NFL Week 14 Live Updates and Highlights for Sunday Dec. 13 Bleacher Report",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "UK PM Burnham Set To Confront Putin About Ukraine War At G20 Summit - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUJCNTN1bFRkVDliZENOb1hQYW1BTEN5cDhRTU5zRUtnVTdFakxnb3EyV1hLcS1yM2YwazFpaE0zMUI3S05RSWZMaHFQdlZqQzFVZVg0WmVScDlNSzIwNVhLQTZaWmlVRmJyYU1HRElxajM0U3FtbWdxQ3Uwa2tpZ21CYzlTeVRHSjg4?oc=5",
    "source": "Google News · Ukraine",
@@ -1059,21 +1268,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--SeMfg4tY--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-08-28t221622z_2_lynxmpel7r13c_rtroptp_3_cyber-results.jpg?itok=KUE2dpSb",
-   "lang": "en"
-  },
-  {
-   "title": "Ex-Serbian president sees no quick end to Ukraine war",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5paU1hTkhlUUJXcTFCQ2d5LXNkNEVxaDF5ZFFTbF9MLTBWdWN6c3hfOENqXzNJQV95QjNQeGFuR3o3UEtKWDV5Q3c4NzY5akVNMDZFaTdB?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T21:09:38+00:00",
-   "summary": "Ex-Serbian president sees no quick end to Ukraine war Fox News",
-   "body": "Ex-Serbian president sees no quick end to Ukraine war Fox News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1133,22 +1327,6 @@
     "France"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1efd3b0139-1797193019.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "A Chance for a U.S.-Israel Reset",
-   "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-   "source": "NYT World",
-   "published": "2026-12-13T20:33:32+00:00",
-   "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
-   "body": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-theworld-israel-netanyahu-01-bvfh-promo/14int-theworld-israel-netanyahu-01-bvfh-promo-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -1228,23 +1406,6 @@
    "lang": "en"
   },
   {
-   "title": "Burnham says he will try to confront Putin over video call at G20 - POLITICO.eu",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-13T20:01:00+00:00",
-   "summary": "Burnham says he will try to confront Putin over video call at G20 POLITICO.eu Burnham will call out Putin if he joins G20 via video BBC Burnham hopes to confront Putin over Ukraine at G20 summit The Guardian Burnham Will Confront Putin at G20 and Risk Trump Showdown Bloomberg.com",
-   "body": "Burnham says he will try to confront Putin over video call at G20 POLITICO.eu Burnham will call out Putin if he joins G20 via video BBC Burnham hopes to confront Putin over Ukraine at G20 summit The Guardian Burnham Will Confront Putin at G20 and Risk Trump Showdown Bloomberg.com Andy Burnham faces a key test as the UK takes up the G20 presidency The Independent",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Are altered allegiances affecting the Ukraine war?",
    "link": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1281,13 +1442,26 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEc0ZTFjdVpMZGVKbVQxRG9RbmFXaGhqaXJ3VVNiUjRkQTd5b0F5a0MwSEhPSzhHNEtnazcySTQzRURSaEc2cFc5enBNUG1ValBuS3ROMWVQTlpwV2xRWFQzM2J3dzVqcUltR2xORlV3RkZmZVRpZzFjNGhkWE9aaE8zS3l0NEJpem5FZFVhcUY4ek9EYUxlRmpMQS14eTM2UWhCRUlDYVNCZmxC0gGyAUFVX3lxTFAydDFMbTJnOVdua3A4WnNBTVpvUWRLT3JjZXZoWmlzZXo3Snc3SVEwVmVHc3VzYkdkT2RaYlRzbWJiVW5pY1dYYzlGMUlvSnFGWlQ2ZDAwU0MtZjltYWVVbVhIVy1DQ0FNa09nUmlfNmtxaTZVMmplQXF1SlV2aFMyWGRLSUlDUlVSQVZMN3dVUUZDUGxKRlJiamg0Wl9fMFY3ZUpaMVZILTlSRC05T01DU1E?oc=5",
    "source": "Google News",
    "published": "2026-12-13T19:42:11+00:00",
-   "summary": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade? Al Jazeera Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times Serbia Tightens Security at Arms Plants After Deadly Explosions WSJ What to know as Serbia investigates deadly blasts that destroyed ",
-   "body": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade? Al Jazeera Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times Serbia Tightens Security at Arms Plants After Deadly Explosions WSJ What to know as Serbia investigates deadly blasts that destroyed an explosives factory CNN The World in Brief: death toll rises in Serbian explosion; Ukraine confirms holiday truce The Economist",
+   "summary": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade? Al Jazeera Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times Serbia Tightens Security at Arms Plants After Deadly Explosions WSJ The World in Brief: death toll rises in Serbian explosion; Ukrain",
+   "body": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade? Al Jazeera Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times Serbia Tightens Security at Arms Plants After Deadly Explosions WSJ The World in Brief: death toll rises in Serbian explosion; Ukraine confirms holiday truce The Economist Serbia increases security at military facilities following deadly blasts, acting president says AP News",
    "category": "Global",
    "is_war": false,
    "countries": [
     "Ukraine"
    ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXZQVmVpdElqdTl1X2RzeWl0RV8xcGNkY3JWUkJFZkV0dDZic0FCR1Q3czVQRGZVSWw0SURYMnNSVHVNeXZ1LXEyM2pDWE5PNFVYQjl5aWlNNDdWNlY2b2drT3RkeVg5M1VhSzl3ZDFWYml1NmpIRlh0UlNPYnpjbzZ2SDExVHEtZW9iU0YzNEFfUzM5QVM4c0xpdWtxd2xYUkpIa3llLU1Fcy1XTlVTVWVsdUI3YVAtMUhkQnl4dXpBMzhMX3dCX1pHTWFxQW03?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T18:54:23+00:00",
+   "summary": "Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss Yahoo Sports Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO Yahoo Sports UFC TONIGHT: Fight",
+   "body": "Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss Yahoo Sports Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO Yahoo Sports UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes UFC.com Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title at UFC 335 AP News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1354,17 +1528,16 @@
    "lang": "en"
   },
   {
-   "title": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGZEbFhldUJTWWRTejhpaVdMaVRxekVxeHBLR21Pc1EtTHB1Ry1JQ3czb2FHdnRZMWM3SkEteXY5bVozY3FCeEJoZmdDZVRxTWZGdjZXTWh3RTVLeGVxTW12dEhOZ25PLV8zTWtDejhmOWk2dXpCa2gyS0FWdlB0ZG41dURueUtOSk9udkJEcVEyQUJSeUxGcWZoMk1pSGPSAaQBQVVfeXFMTUxHMktWYkctSmlINnRaaTJHaDhnNGFrVnlTTXh6NjVXckVOdEd4Z2xTeWIyTlJFdVhWMzI4VHF3eWVlcG9xRmdfT1lxRFd6SzJlSlZkUWZ2dko5UTlvYTVZek96UXhiRlZIUEZzREx2Vld3SDBJTThKdVU4X1RJbjU4TS1FTXZ6STNiNmFCRlRjZWN2ZUt0WEduRFF4aDd2MEdobm0?oc=5",
-   "source": "Google News",
-   "published": "2026-12-13T17:30:47+00:00",
-   "summary": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral Fox News ‘This could happen to any one of us’: Thousands gather in Boston to mourn Chinese chef fatally beaten on NYC subway The Boston Globe Judge excuses 13-year-old suspect from court in Jacky Lia",
-   "body": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral Fox News ‘This could happen to any one of us’: Thousands gather in Boston to mourn Chinese chef fatally beaten on NYC subway The Boston Globe Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention FOX 5 New York Attorneys for teen girl charged in Jacky Liang’s fatal beating ask for her release New York Daily News Vermonters rally for Jacky Liang in Burlington WCAX",
-   "category": "USA / Americas",
-   "is_war": false,
+   "title": "Italian opposition leader accuses Zelenskyy of dragging Italy into war and calls for end to military aid - Українська правда",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtWml1d3dmZERiaVFCZkIybFc5M1doSlBiczFBLS15MHJUUm13dTNWcG10YW5Ra3hJX08zQjRfaEIxMHllbUNJeWVlVF9hZC01MVBZVDF3ejRUS2dIelVrZ2c1ekXSAXBBVV95cUxPNTQ0UldWTlB1TUJ6REpRay1ialNJYzl2QnNaNVRuYW1Ba25aa3c1Wm8xSG9EeGgtSndIaXRodWZIZ09fWGhCRlRtSWp3OGFsUjNOZjZJYVhSalB1X3pYNkRBLTE5aVM2MlBGQVV3NUxj?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-13T17:21:00+00:00",
+   "summary": "Italian opposition leader accuses Zelenskyy of dragging Italy into war and calls for end to military aid Українська правда",
+   "body": "Italian opposition leader accuses Zelenskyy of dragging Italy into war and calls for end to military aid Українська правда",
+   "category": "Global",
+   "is_war": true,
    "countries": [
-    "United States",
-    "China"
+    "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1417,8 +1590,8 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzlzamt1QV9mcGd6WEN4XzlKTWhIOVM4NkxMTFV6b2hIMmhvNjctaUpRblVPOTRiNUJhY3ZWU29WWGMxcFhIQS01bGY3SlNheHQxZGdDdS1DYWtQUVBVOEFCOF9jWWl2RFVPYzAwWkk3MHp1R1NhYnJpSXRVRWlTZXZoMWtnMDhpRW5sOUJYaDV0TkN5RURIU3pYSzhuYVFkcTh30gG3AUFVX3lxTE1KaHRnVXc0aXhJSUVNZWtITDFVbnp5dWRDQm5sLXdjU2JvUWE4MFZieER3eXhmTUt1X2c3bWlxTnVuVEd6b2t0WjdWZXg4YjN0RnZoVlRyQldTUjFaaU5SMmlXNFB1RjJvWlN2dFJJM1lqZjBUSUQ2WUlLaUlfSjBHOGpyYkRiemJBSUVOdGRUeHV0dVo0VmlWekNTcHpuaExwZm5maFpfNGlOWV9HYmVQWDh4dzd5UQ?oc=5",
    "source": "Google News",
    "published": "2026-12-13T17:00:00+00:00",
-   "summary": "Credit card bills might go up for millions: ‘Unwelcome news’ Cleveland.com Business The Economist FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. The Motl",
-   "body": "Credit card bills might go up for millions: ‘Unwelcome news’ Cleveland.com Business The Economist FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. The Motley Fool Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. MarketWatch",
+   "summary": "Credit card bills might go up for millions: ‘Unwelcome news’ Cleveland.com Fed rate hike will hit those with credit card debt hardest ABC11 News Business The Economist FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis The Fed Raised Rates in De",
+   "body": "Credit card bills might go up for millions: ‘Unwelcome news’ Cleveland.com Fed rate hike will hit those with credit card debt hardest ABC11 News Business The Economist FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. The Motley Fool",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1488,8 +1661,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzlwX3ppdDRxMVVfOTVTd2NDQUdEWldIVEFoMGtxOG1MRnJqSVdCXzROLUYyTXBuWTBnMGZXaXNFaUEyWWJfMkdtbDN1UUltMGpiX1ZWcEgyZWRqM2tNTXdzenhMcUFDZWMycG5lUnhqVWVBRkdLSVZTRFQ1UWFxMnhhdGlNZnc5WUY2VFc0UnhVLWtFREpweEs2N2NtX0Ri?oc=5",
    "source": "Google News",
    "published": "2026-12-13T15:00:00+00:00",
-   "summary": "Boox’s Picco takes the tiny e-reader crown The Verge This Kindle replacement changed how I read for the better Pocket-lint I ditched my Kindle for this rival eReader 4 years ago—here's 3 reasons I'm not going back How-To Geek The tiny Boox Picco is the cutest e-reader I've ever u",
-   "body": "Boox’s Picco takes the tiny e-reader crown The Verge This Kindle replacement changed how I read for the better Pocket-lint I ditched my Kindle for this rival eReader 4 years ago—here's 3 reasons I'm not going back How-To Geek The tiny Boox Picco is the cutest e-reader I've ever used — but there's a catch Yahoo Tech",
+   "summary": "Boox’s Picco takes the tiny e-reader crown The Verge This Kindle replacement changed how I read for the better Pocket-lint The tiny Boox Picco is the cutest e-reader I've ever used — but there's a catch Yahoo Tech",
+   "body": "Boox’s Picco takes the tiny e-reader crown The Verge This Kindle replacement changed how I read for the better Pocket-lint The tiny Boox Picco is the cutest e-reader I've ever used — but there's a catch Yahoo Tech",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1512,6 +1685,22 @@
    "lang": "en"
   },
   {
+   "title": "Zelenskyy Pushes Back on US “Ingratitude” Claim: “We Pay the Highest Price” - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM0FlVllZZTEzQ3R4YlQtWUJrUGlRWllyb0VwMEJfVDB5SlVMRHhIT3dWX0RvbDJmSzhELTJWY25xSGlNalR0VFdZclFDQWtELU02UWR4VElPeWVEeWZIMjlRSDZFbHJTcVI3aENra2ZvYlhpVTcxOHR3RTBYS0ZmaktQMzZDUkg4dmpjN3ZqcnFQV2EydFRxbnhaTkJpSmFja2RPdlpiZzV2RklwTEE5SGstNktaaWRLM3lBMUxyZHZZU0ZDS0tJUGdqU3pER0k4bDFkbi1YMA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-13T14:50:21+00:00",
+   "summary": "Zelenskyy Pushes Back on US “Ingratitude” Claim: “We Pay the Highest Price” UNITED24 Media",
+   "body": "Zelenskyy Pushes Back on US “Ingratitude” Claim: “We Pay the Highest Price” UNITED24 Media",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Missile War Monitor: Ukraine hits the plant that makes Iskander circuit boards 700 km inside Russia - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS19KZlFLN2d5WndoZmR6eXhQXzFvWUs0c3Z1ajVkYWlHZlA2YnZ3SkR2c2VqeENMY2d1eVBmYmQzaElLLXFMaWRyWmVWdVRIQVhTSGIwckYyT2RIaWdUM2NwOTVtX2FHZU4taEVVREJPUkRraHdqLXJrY3Q3M29BblBldzVsbTd4czV3a0U5RjU5bGs?oc=5",
    "source": "Google News · Ukraine",
@@ -1528,19 +1717,6 @@
    "lang": "en"
   },
   {
-   "title": "UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card - Bleacher Report",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHgtVkxobEpldkdUNzJPS1BaRHBSWlVrS1FybnVYa2szZ1kxSTVSM0NwUFRCeGlxLUNZOGdtN3pGZVEtSlg1UGUtSlhXUFpHb1dvYVdFT2hCZW1vcUdjdmI4Z3ducW0weDBoQm4zT2hoVzF6WGFZQnlYSk1mTU52SENjVVNjWFVwVm11a3BGYWQtRmluR3dkRXlmWkhLZ2ZrSmhYSnk2VXFPVkhvYzVJV2xGNWQ1SHQ5dUxOb3ZMWGk5ejcyQnRseGVn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-13T14:35:13+00:00",
-   "summary": "UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card Bleacher Report Main Card Results | UFC 335: Oliveira vs Lopes UFC.com Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO Yahoo Sports Diego Lopes wins BMF title wi",
-   "body": "UFC 335 Prize Money Payouts Revealed for Alex Pereira, Diego Lopes & All Fighters from Fight Card Bleacher Report Main Card Results | UFC 335: Oliveira vs Lopes UFC.com Video: Every UFC 335 finish, including Lopes' 58-second BMF title KO Yahoo Sports Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title at UFC 335 AP News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south - The Kyiv Independent",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2ZGZU9ScU9PMmpJa3hzU1AyV2ozeWtZNXRiZXZpZnhjcDNBX19sYUtRX3RtZ1JXQ0p2SUVlZDkwRkVmdHRVTEZ6MDF3djRkNHNXb3U5ZDd5MWtTNXdzLURMVXh5R212eTdsM0VyNTdraVp4WW5TMlpzOWgyTnhpeTd0bkZYUEZtbWU2akdXSzlvVERGdERXRk9KT0hwTzM0cDVj?oc=5",
    "source": "Google News · Ukraine",
@@ -1553,6 +1729,19 @@
     "Ukraine",
     "Russia"
    ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Why I’m returning the hottest cameras of the year - The Verge",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzN1OTJJMVJxTm9oSnlibGFqbzV6SXpsVHRIeUtoY1hEaXhwN0lBbnJhUlV1M1Q4TlVyRDJVdmREa1ZGckNobE5odE9WWVk2RE5qQm1maHl4b1JxMVBZbFRYYmFWeVBBNnVOcnFsUUZaLURMRWlFMXBGVmZIMGJDR1FIbU5xc0FLRTBYZzB6TVBWaFZnVkxJ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-13T14:00:00+00:00",
+   "summary": "Why I’m returning the hottest cameras of the year The Verge",
+   "body": "Why I’m returning the hottest cameras of the year The Verge",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1660,52 +1849,6 @@
    "lang": "en"
   },
   {
-   "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
-   "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-   "source": "NYT World",
-   "published": "2026-12-13T10:01:00+00:00",
-   "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
-   "body": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/13SCI-G20-DETAINED-SCHOLARS-01/13SCI-G20-DETAINED-SCHOLARS-01-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Moon Joy: What Captivated the Artemis II Astronauts",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJraXhyY19oM3FEM1VZSEhfQzQ4cmNseUVGZkM5cm12R1gzWjQtQjdfbzNFMTJzRDdORC1URnlQd2FJUzkyMXV5SzZTaGZGQWpuWThSdVdGcVZfVlF5RU80VEF6cGJpc1J1VE0tcFlJOUJVSXg2MmpydTF0dmN1czlMZDlMdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-13T10:00:04+00:00",
-   "summary": "Moon Joy: What Captivated the Artemis II Astronauts The New York Times Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’ Time Magazine NASA geologist Kelsey Young took Artemis II crew’s call from the Moon — Nature UA.NEWS Here’s What We Might ",
-   "body": "Moon Joy: What Captivated the Artemis II Astronauts The New York Times Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’ Time Magazine NASA geologist Kelsey Young took Artemis II crew’s call from the Moon — Nature UA.NEWS Here’s What We Might Uncover by Traveling Farther Into Space The New York Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump confident Putin will 'stop' escalating Ukraine war - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlvSUhqRmVzWXItN2tGYXdCRXFaa0FQWnljczZwalk2QXNtWFRvc3hmOHluelZyUTNxdmRCX1NTenltMERRUEozNzFjTDRTcEdSNjAwQ0FvWmVYUk1QSE5xTGNJTTdTYzhiSlNPZUp3ZGRWb3Z5X0k3bFFsUjkxV0VrcnZleGx3ZUZPVTNqS3pIRXU0?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T09:04:24+00:00",
-   "summary": "Trump confident Putin will 'stop' escalating Ukraine war Euronews.com",
-   "body": "Trump confident Putin will 'stop' escalating Ukraine war Euronews.com",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "၂၀၂၇ က ကမ္ဘာ့ အပူဆုံးနှစ် ဖြစ်လာဖို့ သေချာနေတယ်လို့ UK ဆို",
    "link": "https://burma.irrawaddy.com/news/2026/12/13/418388.html",
    "source": "Irrawaddy Burmese",
@@ -1719,53 +1862,6 @@
    "lang": "my"
   },
   {
-   "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVXQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T08:15:45+00:00",
-   "summary": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion Al Jazeera",
-   "body": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion Al Jazeera",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-   "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-   "source": "NYT World",
-   "published": "2026-12-13T07:06:34+00:00",
-   "summary": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-   "body": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Oz-Bondi-teen-02-zvwl/12int-Oz-Bondi-teen-02-zvwl-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-   "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-   "source": "NYT World",
-   "published": "2026-12-13T07:05:42+00:00",
-   "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-   "body": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-oz-anniversary-gzqk/13int-oz-anniversary-gzqk-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "ဗိုလ်ချုပ်ကြီးစောဂျော်နီ ထားရစ်သည့် ကရင့်ပေါင်းစည်းရေး သမိုင်းဝင် ပြယုဂ်",
    "link": "https://burma.irrawaddy.com/article/2026/12/13/418383.html",
    "source": "Irrawaddy Burmese",
@@ -1777,83 +1873,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/gknu13def-900x476.png",
    "lang": "my"
-  },
-  {
-   "title": "Ukrainian steel town in dire straits as Russia's war grinds on - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ19ZNUpENVd6bzFNTVdENUljR21tX1FVU1FlOXJjbzJkZXA5M05GeW03SnZkZE9Vd3c2M0F4ZHpEUHh6WHFyOEFmVzZQemtSUE9fbVVqUk15UWw5NjNHcUZsWUxocDctX2pwZ1RsWTU5NHdFXy0wVlJxX0NYTHFVN0tmdlhON3pYcHoxXzV2RERsX3ZNMXdKMXB30gGaAUFVX3lxTFBKaWxVSVM3WmRSR0NFUm1jZVRtbEVsRHFDa2E4R3ByOU5ZM0hiZjg0ZHpkWk1MV1FPSzVSYkdUTW5tZjJHX001YnhjRFhZTE1SbmZQVlgxS0FESXFSd1NXZWg4ZmUzLVpuOFpfWjhlQWlTaUk4dmJfRW5wVU0wdDlxS3I3QzljTm5WRjhKdV9kRW11V19vOHk4OXc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T06:53:24+00:00",
-   "summary": "Ukrainian steel town in dire straits as Russia's war grinds on DW.com",
-   "body": "Ukrainian steel town in dire straits as Russia's war grinds on DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russia’s war casualty toll in Ukraine up by 1,552 over past day - Ukrinform",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUtfeWxzVnRBMDJWT0F0a2ktZ0tlZE1LcE01N2FtbXQ1S05oTmhudE5TRm9iZExuYTV0MGlNN3drdUxGTFo3RnpKc1I5eHFhWDRRYTBBZmdMLUFUV09wRW5BOVI5dkI1bWh5Z2JRZ1drR29mWHdkcU5tWDgycmhBUkE2bDVmSVVCYjZmT0VENzh3Z2lfdTNCSHZ4NGthaHhJeUdRS1lBMGlUb3BFOHFoUtIBtgFBVV95cUxNbHFsNU9QMkNQN0R0X0VOY19UTmZMMG9xUVdONTdVRERQd0ljcnRENXQwMmp6cWhXbHlqWU5CY25SRU1MU1pQOXhSaGQ1cnN4b1ZlREVPaml0UGVZUjlYSTNwZC1QeHp6RTlGV05tTmRUM09GSlUxbWF6cGx1YWxrMHQ5eXN2eUhMcnNlNUJ4ZHh3RFRKbzdHRmZwcW1aQ2Z3amJZNnNzOTcyU0MyOUM1RXRCbm1hUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T06:42:00+00:00",
-   "summary": "Russia’s war casualty toll in Ukraine up by 1,552 over past day Ukrinform",
-   "body": "Russia’s war casualty toll in Ukraine up by 1,552 over past day Ukrinform",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Israel's new deputy foreign minister tells Iranians ties with Israel can improve - The Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTlxellHNnJKQUJXcTdEWWNobXRCbDJySWRTbnBxRkNqVkRuNzVNWnRkbURnb3BwZXlmT1pCWXV1V2VFOUJqWk5rMjhjNlFzU0dTWGt2NjRwTUR0a3hxWHFIWFFTSUM5Wng1cW1La0xwTC0yUk5IX2RaX0NhaVBQVUlEYklNaVNETGc3T2lFOVJ3LWhRb3V5a2xMb29WSVpjYW1CSXdveGpyYUcwOEtKSWNZSTY5R09Rd2VZ?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-13T05:23:59+00:00",
-   "summary": "Israel's new deputy foreign minister tells Iranians ties with Israel can improve The Business Standard",
-   "body": "Israel's new deputy foreign minister tells Iranians ties with Israel can improve The Business Standard",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "What to order this Christmas: Festive takeaways, roast meats and desserts in Singapore",
-   "link": "https://www.channelnewsasia.com/luxury/experiences/christmas-takeaways-singapore-2026-6647711",
-   "source": "CNA World",
-   "published": "2026-12-13T05:12:12+08:00",
-   "summary": "Hosting Christmas at home? We’ve got the lowdown on festive spreads that require little more of you than setting the table.",
-   "body": "Hosting Christmas at home? We’ve got the lowdown on festive spreads that require little more of you than setting the table.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--a67oBwb6--/c_crop,h_714,w_1269,x_1,y_188/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/09/h1-xmas-takeaways_credit_level_33.jpg?itok=lPF2lGkx",
-   "lang": "en"
-  },
-  {
-   "title": "Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTVKUm4xbWV1QVRHU2dEOTJBMlFhYXZmRTVLWnhjZ1ByRVNkMWlBRUdqUERJT00wenJoTmlXTFdwM0FZdkVyRV95NFU2cjJrTEx4eV9iM0l0ZzdnZlV1b2ZsVzQ1dTh6cmJaQ3hoODNfNWhDeTExQmdMT0VVeDhQZzhvcXRQM003a092MUV3RUZMdmoxUm5faU41WnpBOEJ1VF9NMHAxN0hZNjNCTVNxTg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T04:43:21+00:00",
-   "summary": "Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov The Kyiv Independent",
-   "body": "Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "စကား",
@@ -2102,32 +2121,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Nude-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "ကန့်ဘလူနယ်မှ ပျူစောထီးရွာကို စီးနင်းပြီး လက်နက်ခဲယမ်းများရ",
-   "link": "https://myanmar-now.org/mm/news/83013/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-11T09:36:57+00:00",
-   "summary": "သင်္ကန်းဝတ် ဦးဝါသဝ ဦးဆောင်သည့် ပျူစောထီးများအားကောင်းရာနယ်မြေတွင် စခန်းချထားသော ကျေးရွာတစ်ရွာကို တော်လှန်ရေးတပ်များက ဝင်ရောက်စီးနင်းပြီး စခန်းကိုမီးရှို့ဖျက်ဆီးခဲ့သည်။",
-   "body": "သင်္ကန်းဝတ် ဦးဝါသဝ ဦးဆောင်သည့် ပျူစောထီးများအားကောင်းရာနယ်မြေတွင် စခန်းချထားသော ကျေးရွာတစ်ရွာကို တော်လှန်ရေးတပ်များက ဝင်ရောက်စီးနင်းပြီး စခန်းကိုမီးရှို့ဖျက်ဆီးခဲ့သည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/Kanbalu-1-1024x768.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "မင်းအောင်လှိုင် သမ္မတဖြစ်ပြီး ၈လအတွင်း ပြည်ပကုမ္ပဏီ ၄၄ ခု ပြန်ထွက်",
-   "link": "https://burma.irrawaddy.com/news/2026/12/11/418336.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-11T07:22:24+00:00",
-   "summary": "၈လအတွင်း နိုင်ငံခြားကုမ္ပဏီများ လူမွဲစာရင်းခံကာ ဖျက်သိမ်းရှင်းလင်းခြင်း၊ လုပ်ငန်းရပ်ဆိုင်းခြင်း၊ ဆိုင်ခွဲပိတ် သိမ်းခြင်း ဆက်တိုက်ရှိခဲ့ရာ နိုဝင်ဘာတလတည်းပင် ကုမ္ပဏီ ၁၆ ခု စားသောက်ဆိုင်လုပ်ငန်း ၂ ခုအပါအဝင် လုပ်ငန်း ၁၈ ခု စာရင်း ရှင်း ဖျက်သိမ်းကြမည်ဖြစ်သလို ဒီဇင်ဘာ ၃ ရက်ထုတ် သတင်းစာ",
-   "body": "စစ်ခေါင်းဆောင်မှ သမ္မတရာထူး လွှဲပြောင်းယူခဲ့သည့် ၂၀၂၆ ခုနှစ် ဧပြီလစ၍ ဒီဇင်ဘာလအထိ ၈လ အတွင်း နိုင်ငံမှ ပြန်လည်ထွက်ခွာသည့် ပြည်ပကုမ္ပဏီနှင့် လုပ်ငန်းစု ၄၄ ခု ရှိကြောင်း ဧရာဝတီက စိစစ်တွေ့ရရှိသည်။\n\nထို ၈လအတွင်း နိုင်ငံခြားကုမ္ပဏီများ လူမွဲစာရင်းခံကာ ဖျက်သိမ်းရှင်းလင်းခြင်း၊ လုပ်ငန်းရပ်ဆိုင်းခြင်း၊ ဆိုင်ခွဲပိတ်သိမ်းခြင်း ဆက်တိုက်ရှိခဲ့ရာ နိုဝင်ဘာတလတည်းပင် ကုမ္ပဏီ ၁၆ ခု စားသောက်ဆိုင်လုပ်ငန်း ၂ ခုအပါအဝင် လုပ်ငန်း ၁၈ ခု စာရင်း ရှင်း ဖျက်သိမ်းကြမည်ဖြစ်သလို ဒီဇင်ဘာ ၃ ရက်ထုတ် သတင်းစာပါ နိုင်ငံတကာကုန်စည်ပို့ဆောင်ရေး လုပ်ငန်း Partner Cargo Services Limited နှင့် ပို့ကုန် သွင်းကုန် ကုမ္ပဏီတခုဖြစ်သော HS International Company Limited ကုမ္ပဏီ နှစ်ခုသည် အစုရှယ်ယာရှင်များ၏ ဆန္ဒအရ စာရင်းရှင်းလင်းဖျက်သိမ်းမည်ဟု ဆိုသည်။\n\nနိုင်ငံတကာ ကုန်စည်ပို့ဆောင်ရေးနှင့် ဝန်ဆောင်မှု ကုမ္ပဏီ Partner Cargo Services Limited သည် ၂၀၁၄ ခုနှစ်မှ စ၍ မြန်မာနိုင်ငံတွင် ကိုယ်စားလှယ်အဖြစ် နိုင်ငံတကာ သင်္ဘောလိုင်းများနှင့် ချိတ်ဆက်ကာ ဝန်ဆောင်မှုများ ဆောင်ရွက်နေ ခြင်းဖြစ်သည်။\n\nအလားတူ တရုတ်နိုင်ငံအခြေစိုက် Semir Group လက်အောက်ရှိ ကလေးအသုံးအဆောင်ပစ္စည်းများရောင်းချနေသည့် Balabala Myanmar ကုမ္ပဏီကို ဖျက်သိမ်းရန် ဆုံးဖြတ်ထားကြောင်း ဒီဇင်ဘာ ၃ရက်ထုတ် ကြေးမုံသတင်းစာ၌ ဖော်ပြ ထားပြီး ၂၀၂၅ ခုနှစ်၊ မတ်လတွင် ကုမ္ပဏီမှတ်ပုံတင်ခဲ့ပြီး အောက်တိုဘာတွင် ရန်ကုန်ရှိ The Central Boulevard တွင် ဆိုင်ဖွင့်ပွဲပြုလုပ်ခဲ့ကာ နှစ်နှစ်နီးပါးအကြာတွင် ဖျက်သိမ်းရန် စီစဉ်လာခြင်းဖြစ်သည်။\n\nဒီဇင်ဘာ ၅ ရက်သတင်းစာကြော်ငြာအရ ကိုရီးယားနိုင်ငံသား ဦးဆောင်သော အစားအသောက်ဖြန့်ဖြူးရေးလုပ်ငန်း GOOD FOOD P&D COMPANY LIMITED သည်လည်း မြန်မာနိုင်ငံတွင် တည်ထောင်ပြီး ၉ နှစ်အကြာ ရှယ်ယာရှင်များ ဆန္ဒအရဆိုကာ လုပ်ငန်းများ ရုပ်သိမ်းရန် စာရင်းရှင်းလင်းမှုများ လုပ်ဆောင်မည်ဟု ဆိုသည်။\n\nလက်ရှိ စာရင်းရှင်းဖျက်သိမ်းရန် ထုတ်ပြန်ခဲ့သည့် ကုမ္ပဏီများ၌ နိုင်ငံခြားရင်းနှီးမြှုပ်နှံမှုနှင့် ဆက်စပ်လုပ်ငန်းများ အပြင် ပြည်တွင်းကုမ္ပဏီများလည်း ပါဝင်ရာ အဓိကအားဖြင့် ဆောက်လုပ်ရေး၊ အတိုင်ပင်ခံဝန်ဆောင်မှု၊ မော်တော်ယာဉ်၊ ဆေးဝါး၊ နည်းပညာ၊ စားသောက်ဆိုင်၊ အထည်ချုပ်နှင့် ဖိနပ်ထုတ်လုပ်ရေးကဏ္ဍများမှ လုပ်ငန်းများဖြစ်သည်။\n\nနိုဝင်ဘာ တလအတွင်း ထွက်ခွာရန် ထုတ်ပြန်ခဲ့သည့် ကုမ္ပဏီ ၁၆ ခုတွင် ဂျပန်၊ တရုတ်၊ တောင်ကိုရီးယား၊ စင်ကာပူ၊ မလေးရှားနှင့် အခြားနိုင်ငံများနှင့် ဆက်စပ်သည့် လုပ်ငန်းများ ပါဝင်သလို လူသိများသည့် လုပ်ငန်းများအနက် ISUZU Truck Service Factory (Myanmar)၊ Korea United Pharm၊ Pezzo Pizza နှင့် The Manhattan Fish Market တို့လည်း ပါဝင်သည်။\n\nဖျက်သိမ်းမည့်ကုမ္ပဏီများမှာ MOE HTET NAY၊ UME၊ Surbana International Consultants (Myanmar)၊ ISUZU Truck Service Factory (Myanmar)၊ PwC Consulting Myanmar၊ SOE & HTWE၊ Royale Home Construction၊ Pioneer Century Myanmar၊ SIAE Microelettronica Myanmar၊ ALPS Pharmaceutical Ind. Myanmar၊ Samsung C&T Corporation (Yangon Office)၊ Rong Heng Myanmar Trading၊ Techcity Asia Technology၊ Korea United Pharm၊ Spring Moon Garment နှင့် YONG MAY FOOTWEAR PRODUCT ဖြစ်ပြီး ပြည်ပကုမ္ပဏီများသာမက ပြည်တွင်းကုမ္ပဏီများနှင့် ဖက်စပ်လုပ်ကိုင်နေသည့် ကုမ္ပဏီများလည်းပါဝင်သည်။\n\nစားသောက်ဆိုင်ကဏ္ဍတွင်လည်း စင်ကာပူအခြေစိုက် Pezzo Pizza က မြန်မာနိုင်ငံရှိ ဆိုင်ခွဲအားလုံးကို နိုဝင်ဘာ ၂၇ ရက်မှ စ၍ ပိတ်သိမ်းခဲ့ပြီး မလေးရှားအခြေစိုက် The Manhattan Fish Market ကလည်း ရန်ကုန်မြို့ရှိ နောက်ဆုံးဆိုင်ခွဲကို နိုဝင်ဘာ ၂၆ ရက်တွင် ပိတ်သိမ်းခဲ့သည်။\n\nစင်ကာပူအခြေစိုက် Pezzo Pizza က မြန်မာနိုင်ငံရှိ ဆိုင်ခွဲအားလုံးကို နိုဝင်ဘာ ၂၇ ရက်မှစ၍ ပိတ်သိမ်းခဲ့သည် လက်ရှိတွင် နိုင်ငံခြားမှစားသောက်ဆိုင်လုပ်ငန်းခွဲအချို့ ပိတ်သိမ်းသွားသကဲ့သို့ ကျန်ရှိသည့် စားသောက်ဆိုင် လုပ်ငန်းများမှာလည်း ဆက်လက်လည်ပတ်နိုင်ရန် အခက်အခဲများကြားမှ ကြိုးစားနေရကြောင်း ပြည်တွင်းစားသောက်ဆိုင် လုပ်ငန်းရှင်တဦးက ဧရာဝတီသို့ ပြောသည်။\n\n“တချို့ကုန်ကြမ်းတွေ မရတာရှိတယ်။ လျှပ်စစ်မီးကလည်း သတ်မှတ်ချိန်အတိုင်း ပေးပေမယ့် တခါတလေ ပျက်တာရှိတော့ ကိုယ်ပိုင်မီးစက်နဲ့ အင်ဗာတာတွေ သုံးရတဲ့အတွက် ကုန်ကျစရိတ် ပိုများလာတယ်။ အားလုံးက အဆင်ပြေအောင် လုပ်နေရတာဆိုတော့ လုပ်ငန်းထွက်သွားတဲ့သူရှိသလို ဆိုင်အသစ်ဖွင့်တဲ့သူတွေလည်း ရှိပါတယ်” ဟု ၎င်းက ပြောသည်။\n\nစားသောက်ဆိုင်လုပ်ငန်းများအပါအဝင် ပြည်တွင်းစီးပွားရေးလုပ်ငန်းများသည် လျှပ်စစ်မီးမတည်ငြိမ်မှုနှင့် ကုန်ကြမ်းပစ္စည်း ရရှိရန် အခက်အခဲများကြောင့် အရန်လျှပ်စစ်စနစ်များ အသုံးပြုရသည့် ကုန်ကျစရိတ် မြင့်ခြင်းနှင့် ကုန်ပစ္စည်း အစားထိုး အသုံးပြုရခြင်းတို့ကို ရင်ဆိုင်နေရသည်။\n\nအလားတူ လူသုံးကုန်အမှတ်တံဆိပ်များဖြစ်သည့် Sunsilk၊ Lifebuoy၊ Knorr နှင့် Signal တို့ကို ထုတ်လုပ်သည့် ဗြိတိန် အခြေစိုက် ယူနီလီးဗားသည်လည်း မြန်မာနိုင်ငံရှိ ဖက်စပ်လုပ်ငန်းတွင် ပါဝင်ထားသည့် ၎င်း၏ရှယ်ယာအားလုံးကို ဒေသခံ မိတ်ဖက် EAC ၏ လက်အောက်ခံကုမ္ပဏီထံ ရောင်းချရန် စီစဉ်ထားပြီး ယင်းအရောင်းအဝယ်ကို ၂၀၂၇ ခုနှစ်တွင် အပြီးသတ်ရန် မျှော်မှန်းထားကြောင်း ထုတ်ပြန်ထားသည်။\n\nမြန်မာနိုင်ငံမှ ကုမ္ပဏီများ ထွက်ခွာခြင်း လုပ်ငန်းရပ်ဆိုင်းခြင်း အကြောင်းရင်းက အာဏာသိမ်းပြီးနောက်ပိုင်း နိုင်ငံရေး၊ စီးပွားရေးတည်ငြိမ်မှုမရှိခြင်း၊ နိုင်ငံခြားငွေလဲလှယ်နှုန်း ကန့်သတ်ချက်များ၊ သွင်းကုန်လိုင်စင်၊ ကုန်ကြမ်းတင်သွင်းမှု အခက်အခဲများနှင့် အမြတ်ငွေများကို မိခင်ကုမ္ပဏီသို့ ငွေပြန်လွှဲရာတွင် ကန့်သတ်ချက်များကြောင့်ဖြစ်ကြောင်း ပြည်တွင်း စီးပွားရေးလုပ်ငန်းရှင်များက ဧရာဝတီသို့ ပြောသည်။\n\nအထည်ချုပ်ကဏ္ဍတွင်လည်း လုပ်ငန်းပိတ်သိမ်းမှုများ ဆက်လက်ဖြစ်ပေါ်နေသလို ၂၀၂၆ ခုနှစ်အတွင်း မြန်မာနိုင်ငံ ရင်းနှီးမြှုပ်နှံမှုကော်မရှင်ထံ စက်ရုံပိတ်သိမ်းခွင့် လျှောက်ထားသည့် အထည်ချုပ်စက်ရုံ အနည်းဆုံး ၁၇ ရုံရှိခဲ့ကြောင်း မြန်မာ့မဟာဗျူဟာနှင့် မူဝါဒလေ့လာရေးအင်စတီကျု (ISP-Myanmar) က နိုဝင်ဘာ ၆ ရက်တွင် ထုတ်ပြန်ထားသည်။\n\nအထည်ချုပ်လုပ်ငန်းများ ပိတ်သိမ်းရသည်မှာ နိုင်ငံခြားအမှာလျော့နည်းလာခြင်း၊ ကုန်ကြမ်း တင်သွင်းမှုနှင့် လိုင်စင်ဆိုင်ရာ အခက်အခဲများ၊ နိုင်ငံခြားငွေလဲလှယ်မှု ထိန်းချုပ်မှုများနှင့် အမြတ်အစွန်းနည်းပါးလာခြင်းတို့ကြောင့် ဖြစ်ကြောင်း လုပ်ငန်းရှင်တို့က ဆိုသည်။\n\nပြည်တွင်းအထည်ချုပ်လုပ်ငန်းရှင်တဦးက “အဓိကက ငွေလဲနှုန်းမကိုက်တာနဲ့ သွင်းကုန်လိုင်စင် ကန့်သတ်ထားတာတွေကြောင့်ပါ။ နိုင်ငံခြားငွေကလည်း သူတို့ သတ်မှတ်ဈေးနဲ့ ၁၅ ရာခိုင်နှုန်းဖြတ်သလို ကျန် ၈၅ ရာခိုင်နှုန်းကလည်း အွန်လိုင်း ထရိတ်ဒင်း သတ်မှတ်ဈေးပဲရတယ်။ အပြင်ဈေးနဲ့ ကွာတယ် မကိုက်ဘူး။ နောက်တခုက မြန်မာမှာဈေးကွက်ရှိပြီးသား ကုမ္ပဏီတွေတောင် ပုံမှန်ရောင်းနေကျ ကုန်တွေ တင်သွင်းခွင့်မရတော့ ရောင်းဖို့ပစ္စည်းမရှိတဲ့ အခြေအနေဖြစ်နေတယ်။ ကုန်ကြမ်းမရတော့ ထုတ်ဖို့ခက် အရှုံးအမြတ်ထက် လုပ်ငန်းလည်ပတ်ဖို့ ကုန်ပစ္စည်းမရှိတော့လို့ ရပ်လိုက်ကြရတာပါ” ဟု ပြောသည်။\n\nထိုသို့ ပြည်ပရင်းနှီးမြှုပ်နှံမှုစက်ရုံများနှင့် လုပ်ငန်းများ ပိတ်သိမ်းခြင်းက ယခုမဟုတ်ပါ၊ ၂၀၂၁ အာဏာသိမ်းပြီး နောက်ပိုင်း နိုင်ငံရေးနှင့် စီးပွားရေးမူဝါဒ မတည်ငြိမ်မှု၊ လက်နက်ကိုင်ပဋိပက္ခ နိုင်ငံခြားငွေကြေးထိန်းချုပ်မှုနှင့် လုပ်ငန်းလည်ပတ်မှုဆိုင်ရာ အခက်အခဲများကြောင့် ဆက်တိုက်ဖြစ်ပေါ်လာခဲ့ရာ ရေနံ၊ သဘာဝဓာတ်ငွေ့၊ စွမ်းအင်နှင့် သတ္တုတူးဖော်ရေး လုပ်ငန်းများ၊ ဆက်သွယ်ရေး၊ နည်းပညာနှင့် ဘဏ္ဍာရေးလုပ်ငန်းများ၊ အထည်ချုပ်လုပ်ငန်း၊ စားသောက်ကုန်၊ လက်လီရောင်းဝယ်ရေးနှင့် အခြားလုပ်ငန်းများပါဝင်သည်။\n\nISUZU Truck Service Factory (Myanmar) ဖျက်သိမ်းမည်ဟု နိုဝင်ဘာ ၁၃ ရက်ထုတ်သတင်းစာတွင် ကြေညာထားသည် ရေနံ၊ သဘာဝဓာတ်ငွေ့၊ စွမ်းအင်နှင့် သတ္တုတူးဖော်ရေးလုပ်ငန်းများ၌ Chevron၊ TotalEnergies နှင့် Petronas ကဲ့သို့ နာမည်ကျော်ကုမ္ပဏီများ၊ ဆက်သွယ်ရေး၊ နည်းပညာနှင့် ဘဏ္ဍာရေးလုပ်ငန်းတွင် Telenor၊ Ooredoo Myanmar ကုမ္ပဏီများ၊ အထည်ချုပ်လုပ်ငန်းတွင် H&M၊ Primark၊ Zaraနှင့် Marks & Spencer (M&S) ကဲ့သို့ ကမ္ဘာကျော် အမှတ်တံဆိပ်များ၊ ဗြိတိန်အခြေစိုက် ကမ္ဘာ့ထိပ်တန်း စာရင်းစစ်နှင့် စီးပွားရေးအကြံပေးလုပ်ငန်းကွန်ရက် PwC (PricewaterhouseCoopers) တို့ ထွက်ခွာခဲ့ပြီးဖြစ်သည်။\n\nမင်းအောင်လှိုင်သည် သမ္မတရာထူးရယူပြီး ပထမဆုံးမိန့်ခွန်း၌ နိုင်ငံ့စီးပွား ပြန်လည်ဦးမော့လာစေရန်၊ ဈေးကွက်စီးပွားရေးကို အားပေးရန်နှင့် ပြည်တွင်းပြည်ပ ရင်းနှီးမြှုပ်နှံမှုများ တိုးမြှင့်လာစေရန် ဆောင်ရွက်မည်ဟု ပြောထားသလို အိမ်နီးချင်းနိုင်ငံများသို့သွားသည့် ခရီးစဉ်များတွင် သားဖြစ်သူ အောင်ပြည့်စုံ၏ ရတနာပုံဆိုက်ဘာစီးတီးစီမံကိန်းကို ထည့်သွင်းပြောဆိုကာ နိုင်ငံတကာ ရင်းနှီးမြှုပ်နှံမှုများကို ဖိတ်ခေါ်ခဲ့သည်။\n\nထိုသို့ လုပ်ဆောင်ခဲ့သော်လည်း သမ္မတသက်တမ်း ရှစ်လအတွင်း ရှိရင်းစွဲ ပြည်ပကုမ္ပဏီအများအပြား ထွက်ခွာနေကြပြီး ကောက်ယူထားသောစာရင်းများတွင် မပါဝင် အများပြည်သူသို့ ကြေညာခြင်းမရှိဘဲ ရပ်ဆိုင်းသွားသည့် ပြည်တွင်းပြည်ပ စက်ရုံ၊ အလုပ်ရုံများလည်း ရှိသဖြင့် အမှန်တကယ် ပိတ်သိမ်းမှုအရေအတွက်မှာ ပိုများနိုင်သည်။\n\nယခုအခါ နိုင်ငံတကာတရားရုံး (ICJ)၏ မြန်မာနိုင်ငံက ရိုဟင်ဂျာတို့ အပေါ် လူမျိုးတုံးသတ်ဖြတ်မှု ကျူးလွန်ကြောင်း အပြီးသတ် စီရင်ချက်က နိုင်ငံခြားရင်းနှီးမြှုပ်နှံသူများ၏ ယုံကြည်မှုအပေါ် သက်ရောက်နိုင်သည့် အချက်တချက်ဖြစ်ပြီး နိုင်ငံခြား ကုမ္ပဏီများအနေဖြင့် မြန်မာနိုင်ငံတွင် ရင်းနှီးမြှုပ်နှံမှု အသစ်များ ပြုလုပ်ရာ၌ ဥပဒေရေးရာ၊ နိုင်ငံရေးနှင့် ဂုဏ်သိက္ခာဆိုင်ရာ အန္တရာယ်များကို ပိုမိုထည့်သွင်းစဉ်းစားလာနိုင်သည့် အခြေအနေရှိနေကြောင်း စီးပွားရေးလေ့လာသူများက ထောက်ပြသည်။\n\nကမ္ဘာ့ဘဏ်၏ မြန်မာ့စီးပွားရေးအစီရင်ခံစာတွင် ၂၀၂၅-၂၀၂၆ ဘဏ္ဍာနှစ်အတွင်း မြန်မာ့စီးပွားရေးသည် ၂ ရာခိုင်နှုန်း ကျုံ့သွားခဲ့ကြောင်း ခန့်မှန်းထားပြီး ၂၀၂၆-၂၀၂၇ ဘဏ္ဍာနှစ်အတွက် စီးပွားရေးတိုးတက်မှုနှုန်းကိုလည်း ၂ ရာခိုင်နှုန်းသာ ရှိနိုင်သည်ဟု ယခုနှစ် ဇွန်လ ထုတ်ပြန်ချက်တွင် ခန့်မှန်းထားသည်။\n\nထို့ပြင် ၂၀၂၆ ခုနှစ် ဧပြီလအတွင်း နှစ်အလိုက် ငွေကြေးဖောင်းပွမှုနှုန်းမှာ ၂၄ ဒသမ ၆ ရာခိုင်နှုန်းအထိ ရှိခဲ့ပြီး မြန်မာနိုင်ငံရှိ ပုဂ္ဂလိကစီးပွားရေးလုပ်ငန်းများသည် ကုန်ကျစရိတ်မြင့်တက်မှု၊ စီမံခန့်ခွဲရေးဆိုင်ရာ ဝန်ထုပ်ဝန်ပိုးများနှင့် မတည်ငြိမ်သည့် မူဝါဒအကောင်အထည်ဖော်မှုများကြောင့် မသေချာမရေရာသည့် လုပ်ငန်းပတ်ဝန်းကျင်တွင် လည်ပတ်နေရကာ လုပ်ငန်း အများစု မှာ တိုးချဲ့လုပ်ကိုင်ရေးထက် ရှင်သန်ရပ်တည်နိုင်ရေးကိုသာ ဦးစားပေးနေရသည်ဟု ကမ္ဘာ့ဘဏ်က ဆိုထားသည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/FDIleaving11Dec26feat-900x476.jpg",
    "lang": "my"
   }
  ]
