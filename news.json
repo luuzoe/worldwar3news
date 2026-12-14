@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T07:38:58.055942+00:00",
- "updated_yangon": "2026-12-14 14:08",
+ "updated": "2026-12-14T08:38:58.671084+00:00",
+ "updated_yangon": "2026-12-14 15:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,12 +9,12 @@
   "CNA World",
   "DW",
   "Google News",
-  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
+  "Myanmar Now Burmese",
   "NYT World",
   "RFA Burmese",
   "The Guardian"
@@ -22,46 +22,50 @@
  "countries": [
   [
    "United States",
-   37
-  ],
-  [
-   "Russia",
-   20
+   32
   ],
   [
    "Ukraine",
-   18
+   17
+  ],
+  [
+   "Russia",
+   15
   ],
   [
    "China",
-   14
+   13
   ],
   [
    "Israel",
-   8
+   10
+  ],
+  [
+   "Iran",
+   9
   ],
   [
    "Myanmar",
    7
   ],
   [
-   "Australia",
+   "India",
    7
   ],
   [
-   "India",
-   6
-  ],
-  [
-   "Iran",
-   6
-  ],
-  [
-   "United Kingdom",
+   "Australia",
    5
   ],
   [
    "European Union",
+   4
+  ],
+  [
+   "United Kingdom",
+   4
+  ],
+  [
+   "Germany",
    3
   ],
   [
@@ -69,15 +73,11 @@
    3
   ],
   [
-   "Germany",
-   2
-  ],
-  [
    "Palestine",
    2
   ],
   [
-   "Taiwan",
+   "Pakistan",
    2
   ],
   [
@@ -85,7 +85,7 @@
    1
   ],
   [
-   "Pakistan",
+   "Lebanon",
    1
   ],
   [
@@ -108,10 +108,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 24,
+ "war_count": 21,
  "languages": {
-  "my": 21,
-  "en": 119
+  "my": 22,
+  "en": 118
  },
  "items": [
   {
@@ -278,7 +278,7 @@
    "title": "တရုတ်ငလျင် သေဆုံးသူ ၆၁ ဦးအထိမြင့်တက်လာ",
    "link": "https://www.bbc.co.uk/burmese/live/cqn704d1jv2pt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-14T07:38:49+00:00",
+   "published": "2026-12-14T08:39:18+00:00",
    "summary": "တရုတ်ငလျင် သေဆုံးသူ ၆၁ ဦးအထိမြင့်တက်လာတဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၁၄ ရက် နောက်ဆုံးရ မြန်မာနဲ့ ကမ္ဘာ့သတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။",
    "body": "တရုတ်ငလျင် သေဆုံးသူ ၆၁ ဦးအထိမြင့်တက်လာတဲ့သတင်းအပါအ၀င် ဒီဇင်ဘာ ၁၄ ရက် နောက်ဆုံးရ မြန်မာနဲ့ ကမ္ဘာ့သတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေတာဖြစ်ပါတယ်။",
    "category": "Asia-Pacific",
@@ -291,10 +291,36 @@
    "lang": "my"
   },
   {
-   "title": "Bondi anniversary latest updates: hundreds gather at Bondi beach ahead of statewide minute’s silence to mark one year since terror attack",
+   "title": "Death Toll Rises to 13 in Serbia Explosions",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+   "source": "NYT World",
+   "published": "2026-12-14T08:35:50+00:00",
+   "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+   "body": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+   "source": "NYT World",
+   "published": "2026-12-14T08:35:40+00:00",
+   "summary": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+   "body": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
    "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
    "source": "The Guardian",
-   "published": "2026-12-14T07:33:41+00:00",
+   "published": "2026-12-14T08:32:52+00:00",
    "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dre",
    "body": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
    "category": "Global",
@@ -303,6 +329,201 @@
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/f66c3570d63d3bf22a753febe20984c9ae8a9180/412_0_4099_3280/master/4099.jpg?width=140&quality=85&auto=format&fit=max&s=25580e102c52b6b8eaea04f0661b2d11",
+   "lang": "en"
+  },
+  {
+   "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
+   "source": "The Guardian",
+   "published": "2026-12-14T08:32:41+00:00",
+   "summary": "Home secretary is asked to intervene after Duke of Sussex is told he and family do not qualify for police protection A cross-party group of MPs have written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex after he and his ",
+   "body": "Home secretary is asked to intervene after Duke of Sussex is told he and family do not qualify for police protection A cross-party group of MPs have written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex after he and his family were refused police protection following his return to the UK. The letter has been organised by Mike Tapp, a Labour MP and former Home Office minister under Mahmood, and signed by Nigel Farage, the Reform UK leader. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/f4a07b87c1e0763d24304b5e0ba77846dd732eac/114_0_2040_1632/master/2040.jpg?width=140&quality=85&auto=format&fit=max&s=e670d808751b9a83de79b80f5ef848c5",
+   "lang": "en"
+  },
+  {
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T08:13:56+00:00",
+   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "body": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-14T08:07:21+00:00",
+   "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commiss",
+   "body": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. The union administrator, Michael Crosby, gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "European Union"
+   ],
+   "image": "https://i.guim.co.uk/img/media/7150682cc2b2bb26079a9e27e3f45019b1ca7aa7/536_0_2482_1986/master/2482.jpg?width=140&quality=85&auto=format&fit=max&s=baa48cbdedda78edbaad516f62c1a3f7",
+   "lang": "en"
+  },
+  {
+   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "source": "The Guardian",
+   "published": "2026-12-14T08:05:06+00:00",
+   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known str",
+   "body": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind against the UK by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+   "lang": "en"
+  },
+  {
+   "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T07:58:46+00:00",
+   "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+   "body": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797234946.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+   "source": "The Guardian",
+   "published": "2026-12-14T07:54:06+00:00",
+   "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Dow",
+   "body": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
+   "lang": "en"
+  },
+  {
+   "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+   "link": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T07:45:38+00:00",
+   "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+   "body": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "India"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-04-16T161639Z_1148701397_RC2DOT9HUSPX_RTRMADP_3_INDIA-PROTESTS-1797228750.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWgtVlZsemFfSmZsTDJDQjNXamcwQlVLQ3Z2WHV1OE5icWNVRi14ZzlmQU1hdFNTbjVaajlfTTJMYW01SFJxY2pPZGNGNElydml0Uk5mcXZmYVZGeE4wYy1Qb2YwYUU2d0xTWUFSam1WZVNmY1o1bmQ4Y3dfbXpjenJUcHFZbHN0b0VCdHJBWG50bW5oLVE1MkRhcVlReElDWHNZOVNtVktQczBNczdvbHRSX2tNYVlybkVv?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T07:44:44+00:00",
+   "summary": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning The Independent",
+   "body": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+   "source": "The Guardian",
+   "published": "2026-12-14T07:41:12+00:00",
+   "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemi",
+   "body": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted. The UK government’s announcement that Russia – through a group named FSB Centre 16 – was almost certainly behind a cyber-attack on a British energy target in June is the first time Moscow has been officially blamed for a cyber-attack of that kind. But it is just the latest twist in an ongoing hybrid conflict involving what strategists call “sub-threshold” acts. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc",
+   "lang": "en"
+  },
+  {
+   "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMWo3MWxVRlJhelZnaTF3UzhOeV9XLUtaa2NKRmhGVjJyaXFRamZnOENlcHVJU0Q3dTQxMEVUWWd0RlNmZ0lDREw1REtoUndZUFNfYTFsZ2libFRCT0syTFVVQ0dhazE3eDBzbldYRUVtTUNEZDIycWtXOXJKNEk5MFdXUkFlWUx0QzVuaXJPdHJabkpQZnpWM28tRzBuZ3kwZ1pRQVpNLUVXeHpfZ0t3QXdKdzdBV2NjSkhLV2x1ckdZRTNPZTNvVl9GbTk1clhQYWZpdU0xQ2hpdHhUU29YbTZUbmJTdTN0aXJSYkxnNF85c194QU5VLUl6eUNKUQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-14T07:40:07+00:00",
+   "summary": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news Bozeman Daily Chronicle",
+   "body": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news Bozeman Daily Chronicle",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Mussolini, Lazio & the legacy of fascism",
+   "link": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T07:33:45+00:00",
+   "summary": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
+   "body": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Game_Theory_S02_EP06_Thumbnail_16x9_V01_00-1797233176.png?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Germany news: Merz calls on Xi to help end Ukraine conflict - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0cteVROQkwwdUg1UmhaeVRESTVOUHhIR0ZmWEFOSWVDQkFsMENEYnRtNmdiQlJWM1Z5Y1ZBanNub2dSX2E1clRnUHBfVEJ5YTdFdm83OXN0bTRKS3BUT2hZdVZZZUhZSEFqTDRDRmwtaUhnbnFKTl9CbDg3cFpyOGRzaWZ4YVRuc0xOUUs5OWg4R2FwWUN5ZVp3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T07:33:40+00:00",
+   "summary": "Germany news: Merz calls on Xi to help end Ukraine conflict DW.com",
+   "body": "Germany news: Merz calls on Xi to help end Ukraine conflict DW.com",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Germany"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Is the Trump administration abandoning Lebanon?",
+   "link": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T07:32:34+00:00",
+   "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+   "body": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Lebanon"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/07/reuters_6a47e843-1783097411.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -351,34 +572,15 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine War, Day 1,754: Zelensky to G20 — Stand Up to Putin - EA WorldView",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTVoZjZuLTEzeVZGbnY2czVhamllUmloV1JDcE1uUzFkSFlYbnFNNUNXUGRnQ2dGX2Z2d0FYaFpDUnFid0dQVFdjSWljUWtPV2xNX1QxUzFlQ041ejM2R0xIVGlhLWo1RnRrTFdFZ2xCVlRfaTQtZFVuRzBoR0lUMVpjQVQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T07:17:13+00:00",
-   "summary": "Ukraine War, Day 1,754: Zelensky to G20 — Stand Up to Putin EA WorldView",
-   "body": "Ukraine War, Day 1,754: Zelensky to G20 — Stand Up to Putin EA WorldView",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWgtVlZsemFfSmZsTDJDQjNXamcwQlVLQ3Z2WHV1OE5icWNVRi14ZzlmQU1hdFNTbjVaajlfTTJMYW01SFJxY2pPZGNGNElydml0Uk5mcXZmYVZGeE4wYy1Qb2YwYUU2d0xTWUFSam1WZVNmY1o1bmQ4Y3dfbXpjenJUcHFZbHN0b0VCdHJBWG50bW5oLVE1MkRhcVlReElDWHNZOVNtVktQczBNczdvbHRSX2tNYVlybkVv?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T07:13:57+00:00",
-   "summary": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning The Independent",
-   "body": "Ukraine-Russia war latest: Burnham vows to confront Putin at G20 while Zelensky issues warning The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
+   "title": "Inside Lee Majors’ turbulent Hollywood love triangle with Farrah Fawcett and Ryan O’Neal",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTdNV2F6Y25HaTJyMklGbVRneDY1aUhfZGtMUkJEUEZZczhRQ0xLS05JeF9QYnNVVzRLLWV4RV9rNVZJU2lnbVhpdEc2dXNLYjRVYmRlN2I2RkJYc1Ewd0FDSG5CVkhETU1CSEhHZTVSTjUxVE9xQ1hxRVhHdXpqTWx3NzJicjd5RlhNOVJULTdlOVFUTER6ZEpxeHNTOFQwcjNTcDBpZVZ6ZjV5RXJn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T07:08:00+00:00",
+   "summary": "Inside Lee Majors’ turbulent Hollywood love triangle with Farrah Fawcett and Ryan O’Neal The Independent Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Fou",
+   "body": "Inside Lee Majors’ turbulent Hollywood love triangle with Farrah Fawcett and Ryan O’Neal The Independent Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Found ‘Unconditional Love’ in 24-Year Marriage with Wife Faith Before His Death at 87 (Exclusive) People.com Lee Majors Tribute: Lindsay Wagner Remembers Six Million Dollar Man Deadline",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -398,22 +600,6 @@
    "lang": "en"
   },
   {
-   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-   "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-   "source": "The Guardian",
-   "published": "2026-12-14T07:00:28+00:00",
-   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known str",
-   "body": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind against the UK by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
-   "lang": "en"
-  },
-  {
    "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
    "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
    "source": "The Guardian",
@@ -427,45 +613,17 @@
    "lang": "en"
   },
   {
-   "title": "Russian killer drones now haunt the streets of Ukraine's second-largest city - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1Nwb2EwQW5wajRZd0FiU21LQ3lIemNIYjZqQnV3NXhmV2FXZUxUaVg1MzJkSEtTSnBSOGs5bllqLTRhdXo3eHpuYkFnQmc2c1B5ZDl6blMwVDcxSVRUMzBXeXBEc0s3UzF6aFBsRVJ0OEp1NkZrX0tJbEdoUnBHZ2ZfUVBvNEp6aFZSV3hJMXZiQncyQXR6dHFFTThTMW5OQnhIUno2SQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T07:00:28+00:00",
-   "summary": "Russian killer drones now haunt the streets of Ukraine's second-largest city The Kyiv Independent",
-   "body": "Russian killer drones now haunt the streets of Ukraine's second-largest city The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T07:00:00+00:00",
-   "summary": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks rally into rate decisions, Nvidia test Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asian Equities Rise as Tech Stocks Rebound WSJ Nikkei jumps 2% on T",
-   "body": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks rally into rate decisions, Nvidia test Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asian Equities Rise as Tech Stocks Rebound WSJ Nikkei jumps 2% on Tankan and chip rebound as oil shrugs off rival Hormuz mine claims investingLive",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
    "source": "Google News",
    "published": "2026-12-14T06:51:00+00:00",
    "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi AP News Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff Bloomberg.com Villagers fo",
-   "body": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi AP News Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff Bloomberg.com Villagers forced to exhume dead for Trump golf course The Times Vietnam US Trump Tower The Herald Journal",
+   "body": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi AP News Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff Bloomberg.com Villagers forced to exhume dead for Trump golf course The Times Has Trump gained leverage in India trade talks after Vietnam's zero tariffs offer? India Today",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "India"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -486,6 +644,19 @@
    "lang": "en"
   },
   {
+   "title": "နွေဦးတော်လှန်ရေး ပခုံးပြောင်းတာဝန်ထမ်းရန် ခက်ခဲလာကြသည့် နှောင်း Z မျိုးဆက်",
+   "link": "https://myanmar-now.org/mm/news/83024/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-14T06:49:06+00:00",
+   "summary": "အာဏာသိမ်းသည့် ၂၀၂၁ ခုနှစ်တွင် အသက် ၁၃ နှစ်၊ ၁၄ နှစ်သာ ရှိခဲ့သော လူငယ်များထဲတွင် မခံချင်စိတ်ဖြင့် နွေဦးတော်လှန်ရေးတွင် ပါဝင်လိုသူ အများအပြားရှိခဲ့သည်။ အသက်ငယ်ရွယ်မှုကြောင့် အခွင့်မရခဲ့သော ၎င်းတို့သည် ၂၀၂၆ ခုနှစ်တွင် ၁၈ နှစ်၊ ၁၉ နှစ်အရွယ် ရောက်လာကြသည့်အခါတွင် မူလ အားခဲထားသလို တော်လ",
+   "body": "အာဏာသိမ်းသည့် ၂၀၂၁ ခုနှစ်တွင် အသက် ၁၃ နှစ်၊ ၁၄ နှစ်သာ ရှိခဲ့သော လူငယ်များထဲတွင် မခံချင်စိတ်ဖြင့် နွေဦးတော်လှန်ရေးတွင် ပါဝင်လိုသူ အများအပြားရှိခဲ့သည်။ အသက်ငယ်ရွယ်မှုကြောင့် အခွင့်မရခဲ့သော ၎င်းတို့သည် ၂၀၂၆ ခုနှစ်တွင် ၁၈ နှစ်၊ ၁၉ နှစ်အရွယ် ရောက်လာကြသည့်အခါတွင် မူလ အားခဲထားသလို တော်လှန်ရေးထဲ ပါဝင်လာနိုင်မှု မရှိတော့ပေ။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/AFP__20210622__9CU2DX__v1__HighRes__MyanmarPoliticsMilitary-1024x683.jpeg",
+   "lang": "my"
+  },
+  {
    "title": "Search underway for dozens trapped by India mine blast",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
    "source": "Al Jazeera",
@@ -498,6 +669,34 @@
     "India"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797230893.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T06:38:01+00:00",
+   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "body": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible - WESH",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWF5WVJLNHlmVkVnNGlPQTZPcHBYclhwNnNtQlozYVU4Z2ZjZ2dIOWZkRGZsNXFfNGMzalRvV3BvNWdUN0hqNFp2Q0szSTl1ZVNMS0F4b1RROXpNek04aUd6V3JUbG5kYlQ4RW8xNlNhQ1ktOGw2eUdOaDRnbmdFNFFNcWo1YWdJVWhNbU9mcUFhZm51?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T06:38:00+00:00",
+   "summary": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible WESH LIVE UPDATES: Heavy storms and flooding threat increases for Central Florida WFTV Weather Alert Days issued for tonight & Monday as severe weather threat looms WKMG Florida Faces H",
+   "body": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible WESH LIVE UPDATES: Heavy storms and flooding threat increases for Central Florida WFTV Weather Alert Days issued for tonight & Monday as severe weather threat looms WKMG Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia AP News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -534,22 +733,6 @@
    "lang": "en"
   },
   {
-   "title": "Taiwan Says US Military Exchanges Form 'Cornerstone' of Regional Peace - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWVkbV9DLUQ1VkxCeVJpUmNfSkc4LUJ6V3NjQ3FueDBwRWRBY085R2podHJKaTVoeGhjb0lNUkRmdFY1QTZlOUNJMzQ0alpiSnZjS2J5NDlJeXVCaDNVQWFtTHJVTzRmZ3VaeVBpU3JTUzNXb2U5dnpZSWc3MWc0RWFRdFVGQmxjNlRqLVQwTWN4Mm8xQ3haTTJNem1pWjlabGhaQVBUTXYzeU1jQThtcnVhUm9UNmhzcGpsUGhDbw?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-14T06:26:00+00:00",
-   "summary": "Taiwan Says US Military Exchanges Form 'Cornerstone' of Regional Peace U.S. News & World Report",
-   "body": "Taiwan Says US Military Exchanges Form 'Cornerstone' of Regional Peace U.S. News & World Report",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Earthquake Kills Dozens in Northwest China",
    "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
    "source": "NYT World",
@@ -565,31 +748,19 @@
    "lang": "en"
   },
   {
-   "title": "Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia",
-   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-   "source": "The Guardian",
-   "published": "2026-12-14T06:19:29+00:00",
-   "summary": "Thousands report issues accessing Meta social media platforms, according to outage tracker site Downdetector Thousands of users in the US and Australia have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector. Australian users",
-   "body": "Thousands report issues accessing Meta social media platforms, according to outage tracker site Downdetector Thousands of users in the US and Australia have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector. Australian users across social media giant Meta’s suite of services began reporting problems soon before 3pm AEDT, as the country grapples with a recent wave of cyber-attacks. Continue reading...",
-   "category": "Asia-Pacific",
-   "is_war": false,
+   "title": "Mearsheimer: Israel Dragged America into War with Iran - www.taghribnews.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUno4NnVCWG9Rb3BXbjg0ejh4YUxpckNMNUhOdzdPeVVfTXI1S01sa3ZiVktjbnhMTzMydldRVGo3ejlwZUVqOVE0TFE0cC1aWkNVUVYxU1gzZDdESHFDT1JfaWU2TXZVN3ZFVEU1aElyTV9iWDFqWTJFcHI4QlZYNEJQX1Q5VG5DLVpnZnNqVVZBeWl5RVN3Ry1HUW8?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-14T06:14:24+00:00",
+   "summary": "Mearsheimer: Israel Dragged America into War with Iran www.taghribnews.com",
+   "body": "Mearsheimer: Israel Dragged America into War with Iran www.taghribnews.com",
+   "category": "Middle East",
+   "is_war": true,
    "countries": [
     "United States",
-    "Australia"
+    "Israel",
+    "Iran"
    ],
-   "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
-   "lang": "en"
-  },
-  {
-   "title": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1OGtHdHY5R1BGYU9Rbm8wR1dtUFBzMzNlTUFrd3VEa1ZySjd5NTNiTFNuZWhKaEFvbjRwR01DdHAzRTNSXzRsX0tWLTdpb2RIcFFVbVFhQkNnOGdMRTE0WXZJSEt2djVqUjB0THJZem5hOExhdVdRZQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T06:13:22+00:00",
-   "summary": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN Browns 27, Falcons 13 | Final Score, Stats & Game Recap Cleveland Browns Shedeur Sanders is reshapi",
-   "body": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker CBS Sports Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team ESPN Browns 27, Falcons 13 | Final Score, Stats & Game Recap Cleveland Browns Shedeur Sanders is reshaping the Browns' offense -- and their long-term outlook NFL.com Shedeur Sanders calls it “exciting” to beat his father’s former team NBC Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -623,21 +794,6 @@
    "lang": "en"
   },
   {
-   "title": "Economic inequality will lead to socialism, Vance tells business leaders - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZU13eHJtRm9iUTk5TjVXbFF2TjQtSUZUd3RSYXlFSVU0V2VrZ0dBYVZmWk15VmhZVG1ET3V2VHhXQWx6T3oxYzVmZnVsVEwyeVVxUFB3QzV0MUpFVGtRTzdpem4wZWdZZmVlVTNzMmNUcGZobXR2NWxCaWtWWGZCZ1lfNjlXVmJHZFVFbWNBSkJxdldsM2xxOENjSjQ3WllOU044MnJOdlk?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T06:02:14+00:00",
-   "summary": "Economic inequality will lead to socialism, Vance tells business leaders The Washington Post Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration AP News JD Vance warns CEOs that growing economic inequality will lead to US socialism The Guardian 'Era of globa",
-   "body": "Economic inequality will lead to socialism, Vance tells business leaders The Washington Post Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration AP News JD Vance warns CEOs that growing economic inequality will lead to US socialism The Guardian 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism Time Magazine",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Deadly earthquake jolts northwest China",
    "link": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -650,6 +806,19 @@
     "China"
    ],
    "image": "https://static.dw.com/image/80214943_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnJJWWhQazdyd0ltc0ZFUmx1UVRiRy1vX1QzZUZYOU1xN3QzZDFvRVZYOER5OGoyODNXbVJ4STZ4RE93VmFRTmNyWXdBNEhTYmpfOUlnaEdMUGh0MTEza1FSMnlYckozR2RzR1I4MkZWS2VmaXYwWncyaFA0Zjl5UTFOVDNsUGhGZVZjYkV3aVNidw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T06:00:28+00:00",
+   "summary": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says CNN",
+   "body": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says CNN",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -694,17 +863,18 @@
    "lang": "en"
   },
   {
-   "title": "Britain will not be ready for war in 1,000 days amid Russian threat",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUtHYWNEd1lrNkpWa3NBZDF6X0JWZzRFZkZuUXdwbWNqTmcxWXRJM1BiTWtuS3VKaDBEdmpfUTRGMmQ5LXJmazFITHREVTF1UWJHNHAzZ3NpTW9qTVowNUo2T0VDNWs1ZTlvTmxSUFJqVXNCN2FMRWpiQUhsaDVRZ2I5a1hsMjN4Z0hqc3BkdnE2Nlk?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T06:00:00+00:00",
-   "summary": "Britain will not be ready for war in 1,000 days amid Russian threat The Independent",
-   "body": "Britain will not be ready for war in 1,000 days amid Russian threat The Independent",
-   "category": "Ukraine / Russia",
+   "title": "Pakistan, seven countries condemn Israeli air strike in Gaza - Aaj English TV",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sRmxVM293VXdvajBrZlVTc1E3RjZ3TGdpeU9XSkU5QVUyR1gydFJLa2tiV2hFdm9xSnpmRFpqdGlURFVpbThUck5hY1BnZ9IBU0FVX3lxTFBkOGwwRUExU0o0VWZsUTBTWk5vRGUzTTZVbE4xWVJFUWJRSzMyS1M1aDlReS1yOWktaFdKeDNVU0YxemdDd2lXNlhPOWE1UFJvMmow?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-14T05:41:20+00:00",
+   "summary": "Pakistan, seven countries condemn Israeli air strike in Gaza Aaj English TV",
+   "body": "Pakistan, seven countries condemn Israeli air strike in Gaza Aaj English TV",
+   "category": "Middle East",
    "is_war": true,
    "countries": [
-    "Russia",
-    "United Kingdom"
+    "Israel",
+    "Palestine",
+    "Pakistan"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -743,8 +913,8 @@
    "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-14T05:35:32+00:00",
-   "summary": "Kuwait's foreign ministry condemns \"repeated, criminal Iranian attacks\" on the country.",
-   "body": "Kuwait's foreign ministry condemns \"repeated, criminal Iranian attacks\" on the country.",
+   "summary": "Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country.",
+   "body": "Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country.",
    "category": "Middle East",
    "is_war": false,
    "countries": [
@@ -758,8 +928,8 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
    "source": "Google News",
    "published": "2026-12-14T05:34:19+00:00",
-   "summary": "Earthquake in northwest China kills at least 61, damages thousands of houses Reuters 39 dead in earthquake in north-west China - state media BBC Earthquake Kills at Least 61 in NW China as Snow Hampers Rescue Sixth Tone China earthquake kills at least 61 as rescuers race to find ",
-   "body": "Earthquake in northwest China kills at least 61, damages thousands of houses Reuters 39 dead in earthquake in north-west China - state media BBC Earthquake Kills at Least 61 in NW China as Snow Hampers Rescue Sixth Tone China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures The Guardian Map: 5.4-Magnitude Earthquake Shakes China The New York Times",
+   "summary": "Earthquake in northwest China kills at least 61, damages thousands of houses Reuters China: 61 dead in earthquake in Gansu, state media report BBC China: Buildings shake violently as deadly earthquake strikes Gansu Province Yahoo China earthquake kills at least 61 as rescuers rac",
+   "body": "Earthquake in northwest China kills at least 61, damages thousands of houses Reuters China: 61 dead in earthquake in Gansu, state media report BBC China: Buildings shake violently as deadly earthquake strikes Gansu Province Yahoo China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures The Guardian Map: 5.4-Magnitude Earthquake Shakes China The New York Times",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -829,6 +999,19 @@
    "lang": "en"
   },
   {
+   "title": "Somalia's national airline takes off again after 35 years on the ground",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T05:18:43+00:00",
+   "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+   "body": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5cc/live/7b4faba0-f771-11f1-808f-110ab1dd92db.jpg",
+   "lang": "en"
+  },
+  {
    "title": "Trump to host new Israeli PM in Florida next week",
    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -860,18 +1043,47 @@
    "lang": "en"
   },
   {
-   "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-   "source": "The Guardian",
-   "published": "2026-12-14T05:10:05+00:00",
-   "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intellige",
-   "body": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...",
-   "category": "Global",
+   "title": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHY0SEZ6Szlqd0ZrZTh1TkNJTkZ3R2lpMldTQTBLSTBiOHpEaElhbHRja1gwd3NZd0UxRTRCbGtSeVFHb2JwYk14T1ZEcFVUSVFJMlI4clBvSnY1YWhXc2FDeHFKT3UzeFJEZWphSkkyYnBaX2tuakw3YTRwSXRRaVljS3ZIU2szMzBfeFpnNHlLUVpFYjdkdUlScFY?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T05:16:22+00:00",
+   "summary": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack The Kyiv Independent",
+   "body": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack The Kyiv Independent",
+   "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
-    "Australia"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=c251eb41ed4400e499b2432317f5a407",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base - Arabian Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-14T05:11:19+00:00",
+   "summary": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base Arabian Business",
+   "body": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base Arabian Business",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWZXZEJpSGVsZnhzWGRwdWRLWk96UHpsdV9sU0s5MGtoQXRPNTVsR2FIWDdvamp2cmlKaTU0d3FiTHd5TFVfVzhCWG1Wdm94VURXN0t6VnlTb2dVbTF2Q3hrTWF1VHZBb2ZPTlhiT2kzVk04Zmt4bjlqdUZBTVBFeVJqLUhudDZyLVhXZm91dGxBUFU3eEd5Q2FlQkdmQ0RoNVQyWFVPQnhGRW13?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T05:07:00+00:00",
+   "summary": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win CBS Sports 2026 NFL season, Week 14: What We Learned from Sunday's games NFL.com NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL Week 14 live",
+   "body": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win CBS Sports 2026 NFL season, Week 14: What We Learned from Sunday's games NFL.com NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games ESPN NFL Week 14 live updates and results: Latest injury news, highlights and analysis from today’s games - The Athletic The New York Times NFL Week 14 Live Updates and Highlights for Sunday Dec. 13 Bleacher Report",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -887,6 +1099,19 @@
     "Myanmar"
    ],
    "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/AFP__20261212__E2B29U7__v1__HighRes__MyanmarMalaysiaMigrationConflict.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T05:03:00+00:00",
+   "summary": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks rally into rate decisions, Nvidia test Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asia stocks rise as chipmakers rebound; AI concerns remain Yahoo Fi",
+   "body": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap Bloomberg.com Asia stocks rally into rate decisions, Nvidia test Reuters Asian shares mostly gain after Wall Street halts a global sell-off AP News Asia stocks rise as chipmakers rebound; AI concerns remain Yahoo Finance Asian Equities Rise as Tech Stocks Rebound WSJ",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1016,12 +1241,28 @@
    "lang": "en"
   },
   {
+   "title": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT0M0b1BzMS04cFM2Mlk3R3RsUU5hYkoxTXBJNTFWajVaQVc0c2tJOTBWbVJtZHhkbXozVmRfM0JNRWVteE1RaUt5bWxmcGZ3UmNEU1RvbFVVQV9iVm9yTkRXcGttamVqT3NaU2xlRFY3OWZBNXhMSVBUSlJpbmRLdmFLZUdYVjU0REpzQ0RIV1I0U2ZXOUFaWl9hdW5adU9DT3NBMklKSkMtcFdINnloZ3NfY25Jb1d2YmhTVkFISkNZa0pNV0g0ZmhSZ3RqNTkyTkNxYnhDdWp6YU9aMVFGRTluTTZRTjRpbmtTQlAyclFPamlfVFE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-14T04:00:09+00:00",
+   "summary": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict Le Monde.fr",
+   "body": "Witkoff and Kushner, Trump's highly questionable envoys, sent to solve the Ukraine conflict Le Monde.fr",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
    "source": "Google News",
    "published": "2026-12-14T04:00:00+00:00",
-   "summary": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader The Washington Post Netanyahu says 'We've only just begun' after protest ends in violence Reuters A Chance for a U.S.-Israel Reset The New York Times New Israeli leader Gadi Eisenkot set to meet Trum",
-   "body": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader The Washington Post Netanyahu says 'We've only just begun' after protest ends in violence Reuters A Chance for a U.S.-Israel Reset The New York Times New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week The Washington Post Protest against Israel's new government leads to arrests NPR",
+   "summary": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader The Washington Post Netanyahu says 'We've only just begun' after protest ends in violence Reuters A Chance for a U.S.-Israel Reset The New York Times Israeli prime minister Eisenkot expected to meet ",
+   "body": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader The Washington Post Netanyahu says 'We've only just begun' after protest ends in violence Reuters A Chance for a U.S.-Israel Reset The New York Times Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week CNN Trump will host new Israeli PM Eisenkot for talks in Florida, officials say AP News",
    "category": "Middle East",
    "is_war": false,
    "countries": [
@@ -1096,6 +1337,21 @@
    "lang": "en"
   },
   {
+   "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T03:31:00+00:00",
+   "summary": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Northeast Ohio teen dies of measles complications for first time in decades 10tv.com Ohio rep",
+   "body": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Northeast Ohio teen dies of measles complications for first time in decades 10tv.com Ohio reports first measles-related death in decades NBC4 WCMH-TV Teen dies in Ohio’s first measles death in decades FOX 8 News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Exclusive: Google is giving Pixel's Now Playing a major upgrade, and we've got an early look - Android Authority",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4cUpIQU8wekVWSWlQLXZLX3FoeEdBUDBlWWxQbW5EUlpaZ1phYmVHTVVlaHJ2SGdKM0lBaEhtN1JfRE1PNUNraTFYOGFqVWloby1RbnU1azN5WFRRUTRwdndISFhRT1JTdE8tNVg5MEI1Y0JGRXEwRDdTZU0wY00?oc=5",
    "source": "Google News",
@@ -1127,6 +1383,21 @@
    "lang": "en"
   },
   {
+   "title": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMnNUczZQWVJib1JmZjRZMzRmRE1XdUotcW9qb2ZsaEJnd2txSUUwa0JfNTUxbV8wLWlEbHM1d2xmekZDdWtaYWFrdjZUaF9hTnJUcG9ZV3NhUjNFYnZOXzlUR0hEWTBOZ3hGOGVoM0U0c2FvaUZmdG02M2pYbmt1TDVfVGhUenczbnZETU9Mc2FsZF92MW9rWlFTNjFmNUZlbXdPQVRfLTJsbHZXbi1xaUtkSXNkTUZGaTloa05obzF6NjQyRy1Jbg?oc=5",
+   "source": "Google News",
+   "published": "2026-12-14T03:10:06+00:00",
+   "summary": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets Reuters Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact CNBC Vietnam Air to Lease 19 Boeing Airplanes for $3.3 Billion Bloomberg.com Boeing and Sun PhuQuoc Airways Announce Order for",
+   "body": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets Reuters Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact CNBC Vietnam Air to Lease 19 Boeing Airplanes for $3.3 Billion Bloomberg.com Boeing and Sun PhuQuoc Airways Announce Order for up to 20 777X Jets Boeing Newsroom What Does Boeing (BA) Winning Up To 20 777 9 Jets In Vietnam Signal? Yahoo Finance",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
    "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
    "source": "NYT World",
@@ -1140,22 +1411,6 @@
     "China"
    ],
    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Taiwan's frozen $14bn US arms deal hangs over Trump-Xi talks in Miami - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelhnQWdfLU1zRzBzUUk1YkFMSlFaMHRrMFhwNHV5cmVIbFJYTWZVY21FUHlfcy1jbUcwUENVSEw0UnBMN0RRVnFQa2h4cE9lcG5qWlFmYy10Um10N1pTOXBVUFViSU5wTklkMkxtWEZ1Vi1uZURKUnFWMk91V0d4ZEpxNkMwdnpWOHpHN1FVWnI?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-14T03:06:00+00:00",
-   "summary": "Taiwan's frozen $14bn US arms deal hangs over Trump-Xi talks in Miami Yahoo",
-   "body": "Taiwan's frozen $14bn US arms deal hangs over Trump-Xi talks in Miami Yahoo",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1178,8 +1433,8 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Vnh4MGtyVmlORlJ5MjRBZmctTG1SWHNaN2NqNTRCMEFKQU5IVV9SQkVCdldGSWp3RWxlVVNGS3plOWo5ZEgzZUpzcnVCV1Y1bDN0SFo2LVJkc21uSnJMS1ViUHR1S1licXU0dGJqcnZMMHFHbmc?oc=5",
    "source": "Google News",
    "published": "2026-12-14T03:00:08+00:00",
-   "summary": "Rare pristine skies over Bay Area tonight for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it Space Viewi",
-   "body": "Rare pristine skies over Bay Area tonight for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it Space Viewing the 2026 Geminid Meteor Shower American Meteor Society Tonight, Earth Will Collide With The Same Space Debris As Every Year Forbes",
+   "summary": "Rare pristine skies over Bay Area tonight for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to t",
+   "body": "Rare pristine skies over Bay Area tonight for biggest meteor shower of the year SFGATE One of the biggest meteor showers of the year peaks Sunday. Here's how to see it NPR Viewing the 2026 Geminid Meteor Shower American Meteor Society Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids NASA (.gov) Tonight, Earth Will Collide With The Same Space Debris As Every Year Forbes",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -1202,53 +1457,12 @@
    "lang": "en"
   },
   {
-   "title": "Jordan Love's QB sneak TD caps' off Packers 89-yard drive - NFL.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHZJSjh6UzM0TUdrRXZzODBWMWVscHRsNzhPYzRPRng5VTl5aTVmLUVNX016TGtwcUNLTmNvRlRxdG1jUzRHajJ2Y3BSSnVWVm9yYVRZanZmNWhmcVdvYklydm03TlZFU3VCcjdOYkc3WnNfSm8tcmxVSWtrNDhqUW5WcEtLQ1ItY1BJ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T02:42:45+00:00",
-   "summary": "Jordan Love's QB sneak TD caps' off Packers 89-yard drive NFL.com Packers vs. Bills | How to watch, stream & listen | Week 14 Green Bay Packers – packers.com Christian Watson: 'Everything's at stake in these next four games' Green Bay Packers – packers.com Bills-Packers betting p",
-   "body": "Jordan Love's QB sneak TD caps' off Packers 89-yard drive NFL.com Packers vs. Bills | How to watch, stream & listen | Week 14 Green Bay Packers – packers.com Christian Watson: 'Everything's at stake in these next four games' Green Bay Packers – packers.com Bills-Packers betting preview: Tips, analysis and our top prop plays ESPN Josh Allen goes for first win — and first points — at Lambeau Field NBC Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T02:35:01+00:00",
-   "summary": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Northeast Ohio teen dies of measles complications for first time in decades 10tv.com Unvaccin",
-   "body": "Ohio teenager dies of measles, marking first state virus death in decades WLWT Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Northeast Ohio teen dies of measles complications for first time in decades 10tv.com Unvaccinated teen dies in Ohio’s first measles-related death in decades WKEF Ohio reports first measles-related death in decades NBC4 WCMH-TV",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Today’s Wordle #2004 Hints, Clues And Answer For Monday, December 14 - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXl1WENkTFk4QkwtRzNjLUdZREhOaHd0Z2ZZNnVsTTN5ZFBqdFg5YVlTUG1mMXdmTEJvSmJIbWVsWlN3aU1ra3FkOTVlQUhwWU42NnJwV0k2bm1QTFducTRMUE5xd3J6SWpMRWsyRElOLWJNalJKN010blpiNDl0OVBVWVlUR19iOHM2b1BaZEJOSDlDYXZmVVNn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T02:31:30+00:00",
-   "summary": "Today’s Wordle #2004 Hints, Clues And Answer For Monday, December 14 Forbes Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 13, #2003 CNET I’ve played Wordle every day for 4 years — to celebrate puzzle #2,000, here are my all-time top 5 tips Tom's Guide Wordle Hints an",
-   "body": "Today’s Wordle #2004 Hints, Clues And Answer For Monday, December 14 Forbes Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 13, #2003 CNET I’ve played Wordle every day for 4 years — to celebrate puzzle #2,000, here are my all-time top 5 tips Tom's Guide Wordle Hints and Answer Today (December 12, 2026, #2002) The Union Star NYT Wordle Today #2004: Hint and Answer for Monday, December 14 Parade Magazine",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party - Variety",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHBWTUluUEZjM0Z5T25OWjZ1ak41bjBIc0pCb3NGT2FTdUhXTzhRNTB4VFNHNWZwSnNOTEdReVdLMmZXek1aSTZFX1FkcjFmVWxKRzExdUFhcUd6cUZ1a0lpWFNZa0UyYl9Od29wbThtRTlqMkJFeVYzLVBmc0hrYlVwNGFCUHcyVXJiSDdiNUlQbVF1RWR3Vjlsbw?oc=5",
    "source": "Google News",
    "published": "2026-12-14T02:30:00+00:00",
-   "summary": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary Deadline Jake Reiner denies brother fought with par",
-   "body": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary Deadline Jake Reiner denies brother fought with parents at Conan O’Brien’s party before double murder: ‘They knew better Entertainment Weekly A year after Rob Reiner, wife Michele were killed, grief and questions remain USA Today Rob & Michele Reiner's Son Jake Says Nick Didn't Fight With Dad at Conan O'Brien Party TMZ",
+   "summary": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Jake R",
+   "body": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party Variety A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison NBC News Jake Reiner Denies That Rob and Michelle Reiner Argued With His Brother at Conan O'Brien's Party Rolling Stone Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary Deadline A year after Rob Reiner, wife Michele were killed, grief and questions remain USA Today",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1260,8 +1474,8 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjdab25EeEFUVWdvMWs2ekFKZ3hBRV8xUVl1bEUwTDRnSkdkbjZBYWtjRGZJNzJicGRYOF9LOXJJeFAwZTRYQlpTcnFNMF9yblRaUXlZN0djSVlxamRXRFdPU2JSMTdmQXN0Mzk4RmlCajVQNnB6LTYxbm90MDBQREVKWm9PbmZYZG1OQjhzd2tZRlBTNTdMbFpNNA?oc=5",
    "source": "Google News",
    "published": "2026-12-14T02:28:08+00:00",
-   "summary": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Philadelphia to host 2028 Democratic Nat",
-   "body": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News DNC chooses Philadelphia for 2028 convention CNN Philadelphia to host 2028 Democratic National Convention NBC10 Philadelphia Democrats pass over Boston, pick Philadelphia for 2028 national convention The Boston Globe",
+   "summary": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News Philadelphia to host 2028 Democratic National Convention NBC10 Philadelphia Democrats pas",
+   "body": "Democrats Choose Philadelphia to Host 2028 National Convention The New York Times Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight Fox News Philadelphia to host 2028 Democratic National Convention NBC10 Philadelphia Democrats pass over Boston, pick Philadelphia for 2028 national convention The Boston Globe Denver named sole finalist for 2032 Democratic National Convention The Colorado Sun",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [],
@@ -1273,8 +1487,8 @@
    "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-14T02:15:28+00:00",
-   "summary": "Official in India's West Bengal state says 48 workers are feared trapped underground after the blast.",
-   "body": "Official in India's West Bengal state says 48 workers are feared trapped underground after the blast.",
+   "summary": "Officials in India's West Bengal state say 48 workers are feared trapped underground.",
+   "body": "Officials in India's West Bengal state say 48 workers are feared trapped underground.",
    "category": "South Asia",
    "is_war": false,
    "countries": [
@@ -1347,7 +1561,7 @@
    "lang": "en"
   },
   {
-   "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
    "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-14T01:45:17+00:00",
@@ -1359,6 +1573,22 @@
     "Australia"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israel PM Eisenkot rejects plan to attack Iran - Dawn",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xd1Q1NzJvX2FEQ0UwTVI0SGViWEQzR2NWS2pYUzRjcG5ISTM5WWFMQmZVXzdBLUViUjVxV0xrc0ZpRkJnWW9aTg?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-14T01:43:47+00:00",
+   "summary": "Israel PM Eisenkot rejects plan to attack Iran Dawn",
+   "body": "Israel PM Eisenkot rejects plan to attack Iran Dawn",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1375,12 +1605,12 @@
    "lang": "en"
   },
   {
-   "title": "South Florida under impact weather as storms bring damaging winds, possible tornado - WPBF",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWFjamphQmoxeU8tUkxYU2ZjVjYydm8zOEVHZXVTOFpQTHp5eUgyUXFaMW9IQmtzeC1CbTREMENtbF9RYzJHMkRlcU43SUFaWTNYNmxOWFNWcExhX3JtaXBDYkRQQUFvaDJHNTRRSHl5SHlhT0RMTlRXaGFwU2dCcURWU01EUmNpRlhjRmtQNlZlbTA?oc=5",
+   "title": "Nithya Raman to Los Angeles: ‘Raise your expectations’",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmdMUHRFeWg0RHhRMXlHbFQ2eGdaa2lVUllmMUhKQ0Z2UFN1dzhCSi15b3dQd0JiRlNSOWRMeVZ3NUhwSDZCdWZodjZyQVRwR19fVEJVWWt5bjBUdExYTjZZUXhDbTNrQnV3enBDQzhaNDZIeVFVSWZENFVwZGk5aGZVN1prS2tneVowUXM4VXZfUk9RbklWaXUzb080NW1wOERn?oc=5",
    "source": "Google News",
-   "published": "2026-12-14T01:31:00+00:00",
-   "summary": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times LIVE UPDATES: Heavy storms and flooding threat increases for Central Florida WFTV Storm Threat Escalates Monday ",
-   "body": "South Florida under impact weather as storms bring damaging winds, possible tornado WPBF Florida Faces High Flooding Risk as Powerful Storm Moves In The New York Times LIVE UPDATES: Heavy storms and flooding threat increases for Central Florida WFTV Storm Threat Escalates Monday Night: Tornadoes, Damaging Winds Possible in SWFL WINK News - Southwest Florida Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia Dallas News",
+   "published": "2026-12-14T01:38:00+00:00",
+   "summary": "Nithya Raman to Los Angeles: ‘Raise your expectations’ Politico Raman tells Angelenos to expect ‘real results’ as she is sworn in as L.A.’s 44th mayor Los Angeles Times Read: LA Mayor Nithya Raman's inaugural address LAist Incoming Los Angeles mayor appoints all-women leadership ",
+   "body": "Nithya Raman to Los Angeles: ‘Raise your expectations’ Politico Raman tells Angelenos to expect ‘real results’ as she is sworn in as L.A.’s 44th mayor Los Angeles Times Read: LA Mayor Nithya Raman's inaugural address LAist Incoming Los Angeles mayor appoints all-women leadership team The Guardian Nithya Raman sworn in as 44th mayor of Los Angeles ABC7 Los Angeles",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1447,35 +1677,6 @@
    "lang": "en"
   },
   {
-   "title": "Burnham will call out Putin if he joins G20 via video",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-14T01:18:38+00:00",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "body": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MQnl0a2c2NUJNMkRfZVFNX0tKb2JiQnNaYmRkRTN3Y09Jekp1UjJ3eUwxQ1BIWWlBRTRyeEl3QkFRa0RVZmtWX0tPZzBHT05sNnpYYWkxdThnTHI3bjFlMlRwaWJPQ3VROHhOZXBoam1PTXd2?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T01:15:05+00:00",
-   "summary": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Found ‘Uncondi",
-   "body": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87 The New York Times Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ has died The Boston Globe Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87 NBC News Lee Majors Found ‘Unconditional Love’ in 24-Year Marriage with Wife Faith Before His Death at 87 (Exclusive) People.com Lee Majors Tribute: Lindsay Wagner Remembers Six Million Dollar Man Deadline",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1510,7 +1711,7 @@
    "source": "Google News",
    "published": "2026-12-14T01:02:38+00:00",
    "summary": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday InStyle Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame WKYC As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (",
-   "body": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday InStyle Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame WKYC As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months Billboard Taylor Swift Brings Spring Vibes to Her 37th Birthday Dinner in New York City (Photos) Yahoo Taylor Swift posts adorable rare childhood photo of herself for 37th birthday Page Six",
+   "body": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday InStyle Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame WKYC As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months Billboard Taylor Swift rings in 37th birthday in baby-blue dress with famed pals Daily Mail Taylor Swift posts adorable rare childhood photo of herself for 37th birthday Page Six",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1535,21 +1736,6 @@
    "lang": "en"
   },
   {
-   "title": "What an Indo-Pacific submarine race means for China’s maritime security - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUTRsbG9uZlgySDlnMkFlX0tBSHlOa1F6bHVTU0dqVm5GV0E0QlpBcko5UUtXVWIyR25Fc1FiS1VGQldVTkxQM3JpdFRxQkpKVHBwUHctQU1pdFIwZklpNjNubFA0Z3lrRlhMRWhPWUVBUHpXTzRzTlNydVZ4NHVaQlk3SGNaTUJyZlk3d0JaTUM0NnpQOVUyc0FXRG5NdnM5Y2ZmbERyWlF0dEFRMXBJQXBVVmg1clRBTXhTUC1JWnY4RkVQZTlKZWNYaGtpcnNnTUHSAdIBQVVfeXFMTkNELW83QWZuMTBFMWtlRHRKdjRzY2tqLWV0Rzl1Ry1WVl9RSVg2cFdoTE13M1pwVEpmcEs1dHFCakloeHl6WVExYUhCSzcyLUMwTHFITWdYLVhaRm9uSEc0SjhDMHJNWk5qdmQxd25jU1cxa3R5YWtXZnN4NWVBelI2OWdaUnJ0Q3FxcUVfSHVCMjBuM3YxbEtSSTA3VnpBdG42ekk4eFM3RVp3RWhhNFp5MXN3dHV1ZUVMMmJSQ1lJZ051OTRWRTl0b0hvc0syUFlR?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-14T01:00:21+00:00",
-   "summary": "What an Indo-Pacific submarine race means for China’s maritime security South China Morning Post",
-   "body": "What an Indo-Pacific submarine race means for China’s maritime security South China Morning Post",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
    "link": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1567,8 +1753,8 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMlBoVzItdzlEZzdqSWctN0x0MnJxMlNUcVB2YVJ3MmUyanFlaHkteGptU0tBYVJYWDJ4cWRGTS04QjYxRnBTT2ZNbHZyQkw5SUFlVllTU2k3QjB5b2o2Wk4ySFN3bVBMTXZqNUMyS21YY1BCWFNnQWxXNUdVaHFYOWtQQTVTdVBmOXM1UWpFeGcyOGN2T3E2V2I2M28zbmZsR2Jya2VXVXFrUlZneFQzSm9ZblBxZy1EOTFwRjRIN1hqY1h5SG4tM2VyaXpKQkZyT3dhOC1GU1fSAd4BQVVfeXFMUEpzNlpWQWd5cUFOQWNlMGxTbkhuc2w1YzlsMGpHM0hmS0dGOWdxVTEwNHREWVhwSGttU3JXdHc1el83NG1TTW9hNm9tSEpyek82TEdOZF95RGZUN1ZYcjF3YUxLNmlWQ0lDT05PNnlxQVB3dHhqRWNTczNPLVdqT3dQcDZoUVJHWVBPOW50dDU1YVJueWRlMzN5Q0VwWDVOblF0MXVNM0RBZ0o1aGhVdVZKM1lIWnkwV3FRSjVreWZDS2U2NWNfZDFfbUpadXdiRFBxVjRDN0dGWFFBZEJn?oc=5",
    "source": "Google News",
    "published": "2026-12-14T00:48:05+00:00",
-   "summary": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago Man killed, suspect flees after College Mall shooting in Bloomington WISH-TV 19-year-old man killed after being shot inside Foot Locker s",
-   "body": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago Man killed, suspect flees after College Mall shooting in Bloomington WISH-TV 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR 19-year-old dead after shooting at College Mall near Indiana University Fox 59 Bloomington Police: 19-year-old dead after reported active shooter WLKY",
+   "summary": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR 19-year-old dead after shooting at C",
+   "body": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large ABC7 Chicago 19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington WTHR 19-year-old dead after shooting at College Mall near Indiana University Fox 59 Bloomington Police: 19-year-old dead after reported active shooter WLKY One person killed in shooting at Indiana mall, with suspect still at large The Guardian",
    "category": "South Asia",
    "is_war": false,
    "countries": [
@@ -1671,8 +1857,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmRWdWRaTUVLVmZxM0twbF91Y3MwUjhHM3l6XzVuQUp5eGowNDZZc0tXbU9GNlltQUZJMDA2akVkTU1yYkphY2doNm12dHNNTmNudVBub2pxNTFRSzFaMFFqcHE0NFJRRmYzRWlmQjNWZ28zNjBhU21kSHFXR0RLZkYzX1BuMTk1bE5aTHF6aDBoNzZsRlNDcXpDeGFWSV84?oc=5",
    "source": "Google News",
    "published": "2026-12-14T00:14:25+00:00",
-   "summary": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Journey drummer dies suddenly just weeks after leaving band KTLA Travis Barker, Sammy Hagar, Jason Bon",
-   "body": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Journey drummer dies suddenly just weeks after leaving band KTLA Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death Billboard Deen Castronovo, longtime Journey drummer, dies in Scottsdale azcentral.com and The Arizona Republic",
+   "summary": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Dea",
+   "body": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 The Hollywood Reporter Journey drummer Deen Castronovo dies after medical emergency at Scottsdale Stadium KTAR News 92.3 FM Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death Billboard Journey drummer dies suddenly just weeks after leaving band KTLA Deen Castronovo, longtime Journey drummer, dies in Scottsdale azcentral.com and The Arizona Republic",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1691,205 +1877,6 @@
    "countries": [
     "Ukraine",
     "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-   "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-14T00:05:57+00:00",
-   "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-   "body": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
-   "link": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-14T00:05:46+00:00",
-   "summary": "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
-   "body": "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337571343434-1796702918_8ffc15-1796871337.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUo3aTFmV3gzdzZ6NEh0MlpuZDhVNk5fXzJqMnY4V2FQTk1UbzVyc21zTzBKMnJ0OHBjcWdqUW1QbUtRQ1hHbnowTC1vQW5nZEpxMUpvSXpsdTFGWEljQUVpVHdaOUhUQUtvUWtobGtTQndlWEpnVlR2ZDVFYjMyR3JEU3A3QVdxN1BJbkZoYzVGWjZLVV80dHYtbndPQVRRTzhOYmNpa2hDakpfeWlxVTM5ZmcyR1E3Vk1SaVl4MS12QQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T00:01:49+00:00",
-   "summary": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe Sky News",
-   "body": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe Sky News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "source": "NYT World",
-   "published": "2026-12-14T00:01:05+00:00",
-   "summary": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
-   "body": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United Kingdom"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "‘We need justice’: Mother mourns daughter killed by off-duty federal officer in San Francisco",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlVfNWVYMlRhamdsdXQtZ09YNzJ6ZjVob1g1bWtCTkdGU3E2X2xvT3dxU2JCcWI4WjJhbk91TkFGLWltWWZ3SXQ0LUk5YmNGWXMweFFHV3lEdnp1M0g2Wlh6b2NkSFVTN3dWcUdzZUhGTnRYd01ybjdwd0xmQ0lxWTZYdWVWOFREWUs2a0NCcnN2bjgw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-14T00:01:00+00:00",
-   "summary": "‘We need justice’: Mother mourns daughter killed by off-duty federal officer in San Francisco Los Angeles Times S.F. woman killed by CBP officer was Lowell High educator, mother of two Mission Local Hundreds mourn San Francisco educator fatally shot by off-duty border officer NBC",
-   "body": "‘We need justice’: Mother mourns daughter killed by off-duty federal officer in San Francisco Los Angeles Times S.F. woman killed by CBP officer was Lowell High educator, mother of two Mission Local Hundreds mourn San Francisco educator fatally shot by off-duty border officer NBC Bay Area Woman killed by off-duty US border patrol officer was a paraeducator and mother The Guardian Mother of two fatally shot by off-duty customs officer in San Francisco road rage incident Yahoo",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Putin to intensify Ukraine war in 2027, declassified intelligence report reveals",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXBoYUN5TGFoaWxTTTFhOEJlTGN5N0dPUjJQLVRfeXpxSEtaZUhvUTFvN2xBbkt4YXhXdnNadnA3WkotcHBhTmtxUHJHOTlHcWdYSjVHY2FCcEpnWjhZaU11QmR5OWNsMHhOSHpNUFRfMFZwaVQxZVdoZ1dFdXVybXdpUjB0TFdPQlRHOG9DSG5CTmpqME9NdmFkdTZELWdPWVo4OGdncTdVVFFvaENoOVBfRVZOVFhVcEhsQVJjMGg2UVU?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-14T00:01:00+00:00",
-   "summary": "Putin to intensify Ukraine war in 2027, declassified intelligence report reveals The Independent",
-   "body": "Putin to intensify Ukraine war in 2027, declassified intelligence report reveals The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-14T00:00:00+00:00",
-   "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-   "body": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
-   "link": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-   "source": "The Guardian",
-   "published": "2026-12-13T23:55:24+00:00",
-   "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential ",
-   "body": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formally accept the nomination, will take place on 7-10 August at Xfinity Mobile Arena. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/d777b0de7b69ce5d0e0d3d21dab09cc9370b2ad6/0_0_4945_3956/master/4945.jpg?width=140&quality=85&auto=format&fit=max&s=c33c041effc75eedbe4693643e06d552",
-   "lang": "en"
-  },
-  {
-   "title": "7 year old boy recounts 73 days in ICE detention",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-13T23:50:10+00:00",
-   "summary": "A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days.",
-   "body": "A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797205768.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Should India's bank customers be worried about their money?",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-13T23:34:11+00:00",
-   "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-   "body": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Somali Airlines back in the sky after 35-year break",
-   "link": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-13T23:29:00+00:00",
-   "summary": "Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.",
-   "body": "Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80214131_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHNnY1FHZmNCMkRHbkRqdkg1SHh6b0RneHJtSWdCdVNDb2xqc3VPR3dHVnlDX0FwRkJFSEtCODlpM2k3WVp1YWRRaVlidXpTdm1pcW4xWG1LTGpjS2hhNTZ5ZVFvVFZUVlJTRy1HQkFhOHVqb2thSENnS2hsYzliano4TnYtb2lCeDB2dXYzVGx5MDlGeWpTLTRLbW90aUtmaDVreHFJRUpONU9tTGc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-13T23:27:58+00:00",
-   "summary": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine The Kyiv Independent",
-   "body": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "In a battle between Mahomes and Burrow, the Bengals’ new defense saved the day",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjFCY3U4TkhCYkdXeHZRN1ZYZlNtd0c3SGVkSU40YWk4UzNHTG9qbWF4WEI2eS1nMHZySmpUMEl0X0NXblhpWThiTUQwbkVPZWo5bmRneVBTUjBHbnlOd0tQeHloQmpHYWZJZjFabS1wMG9wTS1EWlYySjllazc0Y09RUjlPUklmQ24xTmk1c2U2TVVaZVBqMUhRaw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-13T23:24:49+00:00",
-   "summary": "In a battle between Mahomes and Burrow, the Bengals’ new defense saved the day NBC News Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders ESPN Week 14 NFL Takeaways: Bengals’ Identity Coming Into Focus Sports Illustrated The Chiefs’ kryptonite struc",
-   "body": "In a battle between Mahomes and Burrow, the Bengals’ new defense saved the day NBC News Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders ESPN Week 14 NFL Takeaways: Bengals’ Identity Coming Into Focus Sports Illustrated The Chiefs’ kryptonite struck again. Their Super Bowl chances hinge on fixing it The New York Times Bengals Defeat Chiefs 30-20 | POSTGAME RECAP, NOTES & QUOTES Cincinnati Bengals",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
