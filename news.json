@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T18:38:58.565637+00:00",
- "updated_yangon": "2026-12-17 01:08",
+ "updated": "2026-12-16T19:39:02.289289+00:00",
+ "updated_yangon": "2026-12-17 02:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -12,7 +12,6 @@
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
-  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now Burmese",
   "NYT World",
@@ -22,34 +21,38 @@
  "countries": [
   [
    "United States",
-   41
+   43
   ],
   [
    "Ukraine",
-   22
-  ],
-  [
-   "Russia",
-   16
+   19
   ],
   [
    "Israel",
-   15
+   16
   ],
   [
-   "Myanmar",
+   "Russia",
    13
   ],
   [
-   "China",
-   9
-  ],
-  [
-   "Syria",
-   8
+   "Myanmar",
+   12
   ],
   [
    "Palestine",
+   8
+  ],
+  [
+   "China",
+   8
+  ],
+  [
+   "Syria",
+   7
+  ],
+  [
+   "United Kingdom",
    6
   ],
   [
@@ -57,8 +60,8 @@
    6
   ],
   [
-   "United Kingdom",
-   4
+   "Germany",
+   3
   ],
   [
    "India",
@@ -66,19 +69,11 @@
   ],
   [
    "Iran",
-   3
-  ],
-  [
-   "Germany",
    2
   ],
   [
-   "Australia",
-   2
-  ],
-  [
-   "Yemen",
-   2
+   "NATO",
+   1
   ],
   [
    "European Union",
@@ -89,15 +84,11 @@
    1
   ],
   [
-   "Turkey",
+   "Australia",
    1
   ],
   [
-   "Saudi Arabia",
-   1
-  ],
-  [
-   "NATO",
+   "Yemen",
    1
   ]
  ],
@@ -112,10 +103,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 29,
+ "war_count": 25,
  "languages": {
-  "my": 23,
-  "en": 117
+  "my": 22,
+  "en": 118
  },
  "items": [
   {
@@ -134,6 +125,126 @@
    "lang": "en"
   },
   {
+   "title": "ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာက အဆင့် ၁ ဖြစ်လာ",
+   "link": "https://www.bbc.co.uk/burmese/live/cr20vw8x9eypt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-16T19:39:17+00:00",
+   "summary": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
+   "body": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Palestine",
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3593/live/0225d480-f8ec-11f1-be88-f75d4ac67e35.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+   "link": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-16T19:34:00+00:00",
+   "summary": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.",
+   "body": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static.dw.com/image/65597494_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+   "link": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "source": "NYT World",
+   "published": "2026-12-16T19:27:35+00:00",
+   "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+   "body": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-nz-mine-fmkp/16int-nz-mine-fmkp-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T19:26:16+00:00",
+   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "body": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+   "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:24:46+00:00",
+   "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email a",
+   "body": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers in a cybersecurity incident. CDS Superstores told its customers that an unauthorised third party had accessed its systems and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4",
+   "lang": "en"
+  },
+  {
+   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T19:24:43+00:00",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "body": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:24:07+00:00",
+   "summary": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary member of staff. Conor McGinn, 42, was convicted on Wednesday of one count of sexual assault, which he co",
+   "body": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary member of staff. Conor McGinn, 42, was convicted on Wednesday of one count of sexual assault, which he committed while he was the MP for St Helens North, Merseyside. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f",
+   "lang": "en"
+  },
+  {
+   "title": "Israel approves new settlement expansion in occupied West Bank",
+   "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:23:40+00:00",
+   "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three “outposts”, the wildc",
+   "body": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government and promised more construction in occupied Palestine. Continue reading...",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://i.guim.co.uk/img/media/55d911f9e8f2de2d60cd7a84dcc83535d444aea3/731_181_6439_5152/master/6439.jpg?width=140&quality=85&auto=format&fit=max&s=9b5328ded7b535b1025f3d36555db619",
+   "lang": "en"
+  },
+  {
    "title": "Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study",
    "link": "https://www.channelnewsasia.com/singapore/personalised-breast-cancer-screening-fewer-mammograms-6720276",
    "source": "CNA World",
@@ -149,20 +260,226 @@
    "lang": "en"
   },
   {
-   "title": "ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာက အဆင့် ၁ ဖြစ်လာ",
-   "link": "https://www.bbc.co.uk/burmese/live/cr20vw8x9eypt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-16T18:39:18+00:00",
-   "summary": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
-   "body": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
+   "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:15:24+00:00",
+   "summary": "Gunman who killed one person in Milwaukee mosque hailed as ‘hero’, ‘patriot’ and ‘saint’ after assault, study says Elon Musk should be called before Congress to explain anti-Muslim incitement on X, a study has concluded, after the platform was flooded with anti-Muslim posts celeb",
+   "body": "Gunman who killed one person in Milwaukee mosque hailed as ‘hero’, ‘patriot’ and ‘saint’ after assault, study says Elon Musk should be called before Congress to explain anti-Muslim incitement on X, a study has concluded, after the platform was flooded with anti-Muslim posts celebrating last week’s deadly attack on an Islamic center in Milwaukee . The gunman who killed one person and wounded another in the shooting at the city’s Islamic Da’wa Center, was hailed as a “ hero,” “patriot”, “saint” or “martyr” in a wave of anti-Muslim hate speech posted in the hours and days after the assault, according to the Center for the Study of Organized Hate (CSOH). Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/dba9c674f5677ef582124b2af9a9f842152446a4/319_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=06f4af8cab77286c0f3aec72eda0466f",
+   "lang": "en"
+  },
+  {
+   "title": "Will Ukraine War End if Zelensky Resigns? - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9udFJWdTZiZjNfTGdhcmppV3lHNHd4Y1p4bG1xUTV6MlRsMUpSSVNPRHl0QU9POGF5aHgwZl8tLXBKRHg3SE9yQjduRU05YVVkUGZlUnkzWmZFMUFjWU84VnpaS1pNS0hXVkVCZkZPMmhVRkdLYm9zWUV0cm4yTXc?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T19:13:00+00:00",
+   "summary": "Will Ukraine War End if Zelensky Resigns? Newsweek",
+   "body": "Will Ukraine War End if Zelensky Resigns? Newsweek",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+   "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:11:48+00:00",
+   "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistaka",
+   "body": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution. Continue reading...",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "Palestine",
-    "Myanmar"
+    "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3593/live/0225d480-f8ec-11f1-be88-f75d4ac67e35.jpg",
-   "lang": "my"
+   "image": "https://i.guim.co.uk/img/media/cb94d8ccfa69b9aef6573f2e8da0888a243f3669/70_0_1396_1117/master/1396.jpg?width=140&quality=85&auto=format&fit=max&s=503247bb0900968d669bc963df510e46",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Macron hits out out Trump over ‘incorrect’ claim that Zelensky won’t negotiate",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWtDejh6RDlUQ2pDelhrMWZEbTBiVWFTRjVOWGh6NnNrSU5wNV9WS1ZMcW9mTHh0Q19nUVZYZjRQS2xkYl9ZZVItb2ZQd3R1eWI3T2ZWSlktMTdHdllDYjZVWkpJdTRkamFIREg2MEpkTFJWXzJ6WWxpcWZ2QWREYktXWmJ6NFBweHR3NGRHQl9RYWtyMnNscDFjQTlvclhibzZ2aVlzal9nOVp5RW41RUhlUFpvYkxQX2c?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T19:09:33+00:00",
+   "summary": "Ukraine-Russia war latest: Macron hits out out Trump over ‘incorrect’ claim that Zelensky won’t negotiate The Independent",
+   "body": "Ukraine-Russia war latest: Macron hits out out Trump over ‘incorrect’ claim that Zelensky won’t negotiate The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T19:08:45+00:00",
+   "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters States sue AI companies to block ‘out-of-control’ models CNN States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks NPR US states sue OpenAI, Anthropic and Goog",
+   "body": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters States sue AI companies to block ‘out-of-control’ models CNN States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks NPR US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI BBC States sue OpenAI, other AI firms alleging they launched dangerous technology The Washington Post",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:05:49+00:00",
+   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trum",
+   "body": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb",
+   "lang": "en"
+  },
+  {
+   "title": "Senate Democrats push for ban on electric shock gloves bought by ICE",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/senate-democrats-electric-shock-gloves-ban-ice",
+   "source": "The Guardian",
+   "published": "2026-12-16T19:04:56+00:00",
+   "summary": "Gloves appear ordinary until officer presses a button, and electrodes produce painful shocks of up to 380 volts Two Senate Democrats are pushing for a ban on federal law enforcement officers using electric shock gloves that US Immigration and Customs Enforcement (ICE) have purcha",
+   "body": "Gloves appear ordinary until officer presses a button, and electrodes produce painful shocks of up to 380 volts Two Senate Democrats are pushing for a ban on federal law enforcement officers using electric shock gloves that US Immigration and Customs Enforcement (ICE) have purchased in the thousands. The Gloves Off Act , introduced Wednesday by the Democratic senators Cory Booker of New Jersey and Alex Padilla of California, would bar federal agencies from using the gloves, which carry the brand name Glove (Generated low output voltage emitter), and similar wearable electric shock weapons. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "NATO"
+   ],
+   "image": "https://i.guim.co.uk/img/media/81d83e850d0fec58222340176336f176d2f7a284/39_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=3d8044b4247ff0000e4f21cbf3cbe8fd",
+   "lang": "en"
+  },
+  {
+   "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+   "source": "NYT World",
+   "published": "2026-12-16T19:04:18+00:00",
+   "summary": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+   "body": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T19:00:15+00:00",
+   "summary": "Google to let schools turn off AI search results in $1B FTC settlement NBC News Providing schools and parents controls for AI products blog.google Google says it will let schools using its search tool opt out of AI following a $1B settlement Tech Xplore Google Agrees to Pay $1 Bi",
+   "body": "Google to let schools turn off AI search results in $1B FTC settlement NBC News Providing schools and parents controls for AI products blog.google Google says it will let schools using its search tool opt out of AI following a $1B settlement Tech Xplore Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times Google will pay $1B FTC settlement, let kids opt out of AI in schools Ars Technica",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "source": "The Guardian",
+   "published": "2026-12-16T18:58:28+00:00",
+   "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, inves",
+   "body": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=bade19e95373b0caa6d8cb7d310d3f89",
+   "lang": "en"
+  },
+  {
+   "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+   "link": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+   "source": "NYT World",
+   "published": "2026-12-16T18:56:45+00:00",
+   "summary": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
+   "body": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T18:53:17+00:00",
+   "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+   "body": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797447189.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+   "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T18:46:44+00:00",
+   "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+   "body": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22d078bdd39-1797443704.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
+   "source": "The Guardian",
+   "published": "2026-12-16T18:46:24+00:00",
+   "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into the UK on a sailing yacht has been jailed for three years and four months. Eno Gajda is thought to have ",
+   "body": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into the UK on a sailing yacht has been jailed for three years and four months. Eno Gajda is thought to have intended to land the migrants in a small fishing harbour in either Dorset or Cornwall after sailing across the Channel from northern France. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://i.guim.co.uk/img/media/057140091dbd1b72b11b9a9dc64fd2c3ff4500e0/96_0_569_455/master/569.jpg?width=140&quality=85&auto=format&fit=max&s=26dca9fc7b13d14b11d92580ca45e966",
+   "lang": "en"
+  },
+  {
+   "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+   "link": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+   "source": "The Guardian",
+   "published": "2026-12-16T18:42:04+00:00",
+   "summary": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to fo",
+   "body": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history. Lisa Nandy, the culture secretary, confirmed the “national media licence” would cost every household £150 a year from 2028, instead of the £180 licence fee that 23m households pay now. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/80e2cef6975ce3b0606da421494e08b3191e14d0/0_0_5761_4608/master/5761.jpg?width=140&quality=85&auto=format&fit=max&s=08c825a7e3229e584377d08702f4fd82",
+   "lang": "en"
   },
   {
    "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
@@ -178,6 +495,19 @@
    "lang": "en"
   },
   {
+   "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T18:33:00+00:00",
+   "summary": "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News Over $200m worth of stolen Nvidia chips found in two trucks in California The Guardian $200 million worth of Nvidia chips found in stolen tractor-trailers in California CNBC Stolen Nvidia chips ",
+   "body": "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News Over $200m worth of stolen Nvidia chips found in two trucks in California The Guardian $200 million worth of Nvidia chips found in stolen tractor-trailers in California CNBC Stolen Nvidia chips worth $200 million recovered from trailers in California NBC News 2 Arrested After $200 Million in Stolen Nvidia Chips Recovered from Tractor-Trailers in California People.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "DPM Gan congratulates new Indonesian Vice-President Andi Amran Sulaiman",
    "link": "https://www.channelnewsasia.com/singapore/dpm-gan-congratulates-new-indonesian-vice-president-andi-amran-sulaiman-6720201",
    "source": "CNA World",
@@ -188,6 +518,83 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--6I7ec7y---/c_crop,h_1123,w_1998,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/11/indonesia_vice_president_re-election-2.jpg?itok=FJftM_13",
+   "lang": "en"
+  },
+  {
+   "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch - The Boston Globe",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiOXR5U1dkWWN4dGZIbFRTUV90eFdkOF9DOVdIYmo1ZmlWUjBWenRNV1hETXVLRXFrdVFnd3diNng5ZnRPZ2JDYmRaMzBJQXRZVnpONnZYNzR1cjNkbWFzSEk0ME1tZ3ZCeG1BUWxuOWRTZw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T18:32:08+00:00",
+   "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch The Boston Globe",
+   "body": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch The Boston Globe",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T18:31:27+00:00",
+   "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+   "body": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d05136-1797443665.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Emotional homecoming for Ukrainian prisoners of war in major Russia swap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zakp0aDlaM21ZZm1xYlFWem9SU0lOcDVyMGhqWkNadzE5bmVKbHVYNkRsNUkySnNuOHh4bjN4VFRnYjVuVjNRcEo0TDB0OW5qd2tnR29YQm42aXZtc2ROZEpRb2wzMTg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T18:30:45+00:00",
+   "summary": "Emotional homecoming for Ukrainian prisoners of war in major Russia swap Reuters",
+   "body": "Emotional homecoming for Ukrainian prisoners of war in major Russia swap Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T18:30:20+00:00",
+   "summary": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+   "body": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d26d04-1797444205.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns - Deadline",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T18:30:00+00:00",
+   "summary": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns Deadline ‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record Forbes ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe i",
+   "body": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns Deadline ‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record Forbes ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him IndieWire Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records CNN Robert Downey Jr. commands the multiverse in crowded, messy ‘Avengers: Doomsday’ San Francisco Chronicle",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -207,67 +614,50 @@
    "lang": "en"
   },
   {
-   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-16T18:27:15+00:00",
-   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trum",
-   "body": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+   "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T18:26:21+00:00",
+   "summary": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap BBC ‘I started wailing’: Ukrainian mother reunites with son after historic POW swap NBC News Russia and Ukraine conduct",
+   "body": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap BBC ‘I started wailing’: Ukrainian mother reunites with son after historic POW swap NBC News Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch Pittsburgh Post-Gazette Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T18:22:32+00:00",
+   "summary": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+   "body": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797445434.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T18:10:29+00:00",
+   "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+   "body": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/f95b4125b38f37401b70b31114f16295a5c61049/0_174_3552_2840/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c0246909f238b8095638901bf59dc029",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T18:26:21+00:00",
-   "summary": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap BBC Ukrainian soldiers return from captivity in prisoner swap with Russia, in photos AP News Trump envoys oversee war’s",
-   "body": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap BBC Ukrainian soldiers return from captivity in prisoner swap with Russia, in photos AP News Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Russia and Ukraine Swap Record Number of POWs The New York Times",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch - Courthouse News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTJwcnVFUW5zRUxhYjhIZTlCWlRQV1lNcEJicVhrREliOGpuNUg0LUtLYWZ0c213N1RtMk1hak9XSVBxcEtkZy1JX296cEYxcUY0NHE5NzBrZkNsa0RYMUNFcGN6NkRSaFhKekNZeXFqeXZyRUpIMVFBdU9UM3VEdFVEY2pMUGlNaVVKWUVLbXh6QU9faGFxdktxcERnS1JkQ0ZteDI2MDZSRDBjeHktVXk5NUtDUm5JTF9OQm52RHJhUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T18:16:12+00:00",
-   "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch Courthouse News",
-   "body": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch Courthouse News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-   "source": "The Guardian",
-   "published": "2026-12-16T18:13:28+00:00",
-   "summary": "Conor McGinn, who was MP for St Helens North, was accused of groping a woman at a London club in 2022 A former Labour MP has been found guilty of non-consensually kissing and groping a parliament member of staff. Conor McGinn, 42, was accused of grabbing the woman’s breasts, bott",
-   "body": "Conor McGinn, who was MP for St Helens North, was accused of groping a woman at a London club in 2022 A former Labour MP has been found guilty of non-consensually kissing and groping a parliament member of staff. Conor McGinn, 42, was accused of grabbing the woman’s breasts, bottom and crotch area above her clothes at the Arts Theatre Club in Soho, London, in 2022. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
    "lang": "en"
   },
   {
@@ -287,22 +677,6 @@
    "lang": "en"
   },
   {
-   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T18:08:21+00:00",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "body": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Syria"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Yacht captain fined for entering Southern Islands live-firing area twice to fish",
    "link": "https://www.channelnewsasia.com/singapore/yacht-captain-fishing-restricted-military-live-firing-6720116",
    "source": "CNA World",
@@ -313,6 +687,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--BLuDIrfL--/c_crop,h_1125,w_2000,x_0,y_72/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/dsc_8497.jpg?itok=Pdv560pm",
+   "lang": "en"
+  },
+  {
+   "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXRVN3Q5TDBtYWRHX3Z1RXM0OGpTRXVzRnVwOWg5X01ncmtKZUw2S0FoZVp0dWxxZmJrWV9aZFJ5cVFUem1EdGdrSkt4ZUthWktncEt6cVJYRG1qWFhycjBIbGFyTG9fZFZrd2dZcHBIcnZLVFVVU1JrY1hYdmdwWUJHRWpfc3RCQjhuU1h4VnZ5Y00?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T18:02:00+00:00",
+   "summary": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll The Guardian Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll The New York Times US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case BBC Court agrees to decide wh",
+   "body": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll The Guardian Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll The New York Times US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case BBC Court agrees to decide whether federal government may take President Trump’s place in and dispose of E. Jean Carroll suit SCOTUSblog Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll CNN",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -329,24 +718,22 @@
    "lang": "en"
   },
   {
-   "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw?oc=5",
+   "title": "The UK plans to charge every household to fund the BBC - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnZFWlNwcWxzY0VrOXBST2YyUDEzSW1MQV9QdXpMQjBHd000WV9OVXRTRjlNNGRHODg4bjVPb1hRRFZib1RPRTQtbXpCckZZbjI4NmRyZTFCb2xWYTdYQkowLXFVRU5SX3g1aUJGbjl0TjBsVTdrcjNpZllfNzh6TG03RlJRd1hCR2FfOEVCLU44QXNFMXc?oc=5",
    "source": "Google News",
-   "published": "2026-12-16T17:57:14+00:00",
-   "summary": "Israeli fire hits UN post in Syria, UN sources say two killed Al Jazeera Israeli artillery fire kills two UN peacekeepers in Syria CNN At least 2 dead after Israel says it accidentally struck U.N. facility in Syria The Washington Post Four UN peacekeepers killed by 'accidental' I",
-   "body": "Israeli fire hits UN post in Syria, UN sources say two killed Al Jazeera Israeli artillery fire kills two UN peacekeepers in Syria CNN At least 2 dead after Israel says it accidentally struck U.N. facility in Syria The Washington Post Four UN peacekeepers killed by 'accidental' IDF fire in southern Syria Haaretz Initial IDF probe of Syria strike finds shell deviated almost a mile from target, reason unclear The Times of Israel",
-   "category": "Middle East",
+   "published": "2026-12-16T18:00:00+00:00",
+   "summary": "The UK plans to charge every household to fund the BBC AP News Britain to replace BBC licence with £150 household levy from 2028 Reuters BBC scrambles to work out if it will be better off under new funding plans The Guardian The BBC doesn’t need reform, it needs a revolution The ",
+   "body": "The UK plans to charge every household to fund the BBC AP News Britain to replace BBC licence with £150 household levy from 2028 Reuters BBC scrambles to work out if it will be better off under new funding plans The Guardian The BBC doesn’t need reform, it needs a revolution The Telegraph UK Announces New Household Fee for BBC as Viewers Head Elsewhere The New York Times",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "United States",
-    "Israel",
-    "Syria"
+    "United Kingdom"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
+   "title": "Two arrests as Serious Fraud Office investigates courier firm Evri",
    "link": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
    "source": "The Guardian",
    "published": "2026-12-16T17:57:08+00:00",
@@ -358,19 +745,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/859857527ed9c8616215d314831c4d3ac9b7e1a4/401_0_4269_3415/master/4269.jpg?width=140&quality=85&auto=format&fit=max&s=a3b07b5e22b83c452de94870173695de",
-   "lang": "en"
-  },
-  {
-   "title": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2s5WVJzZkFQMGdXTW03RVZFLW1vXy1hWXI4eEFUejBCUUZXMVF4M2ZJTlpkUnl4cFc2aDZnUmpJSHlfblpJZC1ObHVkZ3FJMzdhRDJYV1VWYzBlaVJwRWM0bkMyMFg1akJNM3dBc0lMdlJqNUJSOGx6N0FzVzJNMmZ1Q0NlSERrTUdOUWZhOFRWMDNnY0VhWlFfLUwzZE1VYTV0M1hyYmlhQ1k?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T17:54:00+00:00",
-   "summary": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia The Guardian",
-   "body": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia The Guardian",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -404,19 +778,6 @@
    "lang": "en"
   },
   {
-   "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-   "source": "The Guardian",
-   "published": "2026-12-16T17:51:17+00:00",
-   "summary": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’ A self-styled “lone wolf” terrorist who plotted to behead a soldier in Windsor and wrote about his wish to behead members of the royal family has been jailed for",
-   "body": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’ A self-styled “lone wolf” terrorist who plotted to behead a soldier in Windsor and wrote about his wish to behead members of the royal family has been jailed for 20 years. Ilyas Akhtar, 22, who lived with his mother and younger brother in Slough, Berkshire, was described by Mrs Justice Cheema-Grubb as “no keyboard warrior”. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/6d0eedd31491df96e21643350d6951f1db103b38/0_183_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=a64e2e5880bc233d60985721662f2ad8",
-   "lang": "en"
-  },
-  {
    "title": "Florida couple charged after pet raccoon kills baby at nursery",
    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -434,11 +795,13 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnRPS1EyZjd5VW1hZjhkcndJdU41aUlWMzhiSUdlVHd6NXA1cHNyOUhYTmdaYTVlZlBYS0FGRGpxekNxUlhXVWNTN1h1V2tZNjZfUlRyMnkwSmhsb1E0cVhlQWdOcTE4emFNcVhCYlRfRXFTVGtNVGZkMG1hZmRVS3NDZ0laU1M4NHIxclQ0bmFQWTZvWm1MYk1qZkpNOHVjdF80S1ZCM2tJN0VtMUFGcWJnVkZ4amt6d013blJfZEhVV0l0QnJNUHU4RjJscEZpbWV1VGhmVXlXVUdJTHc?oc=5",
    "source": "Google News",
    "published": "2026-12-16T17:45:54+00:00",
-   "summary": "Todd Bowles: Bucky Irving has been excused today, we will continue to provide support NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Bucky Irving’s future unclear after social media posts indicate possible shocking retirement CNN",
-   "body": "Todd Bowles: Bucky Irving has been excused today, we will continue to provide support NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Bucky Irving’s future unclear after social media posts indicate possible shocking retirement CNN Bucs excuse Bucky for ‘personal reasons’ NBC Sports Tampa Bay Buccaneers running back Bucky Irving says on social media he's 'closing a chapter' AP News",
+   "summary": "Todd Bowles: Bucky Irving has been excused today, we will continue to provide support NBC Sports Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts ESPN Todd Bowles: Bucky Irving Status is \"Fluid,\" Has Team's Support Tampa Bay Buccaneers Bucky Irving’",
+   "body": "Todd Bowles: Bucky Irving has been excused today, we will continue to provide support NBC Sports Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts ESPN Todd Bowles: Bucky Irving Status is \"Fluid,\" Has Team's Support Tampa Bay Buccaneers Bucky Irving’s future unclear after social media posts indicate possible shocking retirement CNN Buccaneers not ruling out Bucky Irving for Week 15 despite RB’s posts hinting at retirement The New York Times",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "United States"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -486,23 +849,6 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war live: Macron refutes Trump’s ‘incorrect’ claim that Kyiv won’t negotiate",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWtDejh6RDlUQ2pDelhrMWZEbTBiVWFTRjVOWGh6NnNrSU5wNV9WS1ZMcW9mTHh0Q19nUVZYZjRQS2xkYl9ZZVItb2ZQd3R1eWI3T2ZWSlktMTdHdllDYjZVWkpJdTRkamFIREg2MEpkTFJWXzJ6WWxpcWZ2QWREYktXWmJ6NFBweHR3NGRHQl9RYWtyMnNscDFjQTlvclhibzZ2aVlzal9nOVp5RW41RUhlUFpvYkxQX2c?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T17:39:31+00:00",
-   "summary": "Ukraine war live: Macron refutes Trump’s ‘incorrect’ claim that Kyiv won’t negotiate The Independent",
-   "body": "Ukraine war live: Macron refutes Trump’s ‘incorrect’ claim that Kyiv won’t negotiate The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States",
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "France: Le Pen's RN rejects calls to skip Holocaust survivor memorial",
    "link": "https://www.dw.com/en/france-le-pen-s-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -518,104 +864,31 @@
    "lang": "en"
   },
   {
-   "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
-   "source": "NYT World",
-   "published": "2026-12-16T17:37:46+00:00",
-   "summary": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-   "body": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-   "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-   "source": "The Guardian",
-   "published": "2026-12-16T17:37:19+00:00",
-   "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email a",
-   "body": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers in a cybersecurity incident. CDS Superstores told its customers that an unauthorised third party had accessed its systems and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4",
-   "lang": "en"
-  },
-  {
-   "title": "US envoys Kushner, Witkoff oversee biggest Russia-Ukraine prisoner swap of war - AP News",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFJmUnR5UVprMmtHUFpzTHBOY2RWZlkxU3hWb3ZxSEJBS2tJYnVxN2V3cl9YdS1uQUZOQjExTzZfOGZxbXlCcVBJWVN5TUZLMjJLUUJJSWQzdnBldEdzTW9jNUhsMTVwazVmYUQxZFdXcDVwSlNqOGZ1N1gwQm54YWFSVXdXRnBfM0Nna0VrVmg2VTJnNVVya0xjN1pnbmdlWnBibXAwN2NlVlBNZWxJMTFMUlRfQzNGSXc0cjhkYm9oTGVZaEpfNVRBZ3V5bWpq?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T17:33:00+00:00",
-   "summary": "US envoys Kushner, Witkoff oversee biggest Russia-Ukraine prisoner swap of war AP News",
-   "body": "US envoys Kushner, Witkoff oversee biggest Russia-Ukraine prisoner swap of war AP News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T17:32:38+00:00",
-   "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology The Washington Post States sue AI companies to block ‘out-of-control’ models CNN NH, RI, other states target OpenAI, Meta and others in AI safety lawsuit WCVB Anthropic, OpenAI, Meta, SpaceX, Alphabet s",
-   "body": "States sue OpenAI, other AI firms alleging they launched dangerous technology The Washington Post States sue AI companies to block ‘out-of-control’ models CNN NH, RI, other states target OpenAI, Meta and others in AI safety lawsuit WCVB Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns CNBC US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI BBC",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal",
-   "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-   "source": "The Guardian",
-   "published": "2026-12-16T17:32:12+00:00",
-   "summary": "Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place Andy Burnham’s government is to bring in new laws to shine more light on lobbying in the wake of the Peter Mandelson scandal. The government promised on Wednesday to i",
-   "body": "Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place Andy Burnham’s government is to bring in new laws to shine more light on lobbying in the wake of the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c",
-   "lang": "en"
-  },
-  {
-   "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2hleHlrYmVBcUJqUUpZV1JqS18teEw3WjJONWZNUFZtZzZDcEgtSDBoU3ozQ0R5Y01NYldpLVZaeEJJbld4NFpzd1NoTFU5amlzTi1VN1ZNeF92SVc0X1FsRVBCU29vWDR6SVFjMEd1bHpiS2hmZGhpZ196Tk94cjE2SEpaTHM5amI1OVBlMA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T17:32:11+00:00",
-   "summary": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll The New York Times Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump Boston.com Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll",
-   "body": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll The New York Times Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump Boston.com Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll CNN US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case BBC Supreme Court to hear Trump’s bid to toss $83M judgment in E. Jean Carroll case The Washington Post",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
    "source": "The Guardian",
    "published": "2026-12-16T17:28:12+00:00",
-   "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of ",
-   "body": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011. Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39. Continue reading...",
+   "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Ho",
+   "body": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011. Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39. Continue reading...",
    "category": "USA / Americas",
    "is_war": true,
    "countries": [
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/13351fe28360c1ef02f42a84f504e89678139b2f/266_0_3334_2668/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=535bfd3085e92a43d5a02603526580ca",
+   "lang": "en"
+  },
+  {
+   "title": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXdMSVgzd0Fyb3RSVFJPSE1zRS1xd2ZYMXdueUpCVm9xY3FGUVNOU2x0ejNjZXRMWGRFd0dWa2kxMTFERFRqWTJzY2MtNGwzb1ZYcEp3UGtJb2hyZHdFV1FXOFBrbkdtWlZuZGlCQ2tZdXctSHJJR0E4eVRTNjBHcHhyOEhKT2VGbDJSMDdROW4xZ3dydGc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T17:27:11+00:00",
+   "summary": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North CBS Sports Playoff-clinching scenarios for Week 15 of 2026 NFL season NFL.com NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15 The New York T",
+   "body": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North CBS Sports Playoff-clinching scenarios for Week 15 of 2026 NFL season NFL.com NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15 The New York Times NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions ESPN Bills can clinch the AFC one seed on Christmas Day Buffalo Rumblings",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -645,25 +918,12 @@
    "lang": "en"
   },
   {
-   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T17:24:04+00:00",
-   "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement Reuters Providing schools and parents controls for AI products blog.google Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times Google to let schools tu",
-   "body": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement Reuters Providing schools and parents controls for AI products blog.google Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times Google to let schools turn off AI search results in $1B FTC settlement NBC News Google to Let Schools Opt Out of AI in Search Under FTC Deal Bloomberg.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGNJcG5XTlY4Vjg4SFdEOTQycjhwek5GRkRWQUVUZzZOckhlbTZsdFZ1WXpuQW9CVUx6SXRGYWprakhYRk1KaUJDc3NUcnJDMllnZnpJQTdyUy1XRFRYN3lDaWJCSjlhUUdBUVk1T1VaazhXNmpwYjJmaHo4M09hSUtn?oc=5",
    "source": "Google News",
    "published": "2026-12-16T17:24:03+00:00",
-   "summary": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals CBS News DOJ debanking probe finds top US banks denied services based on Americans' political, religious views Fox Business U.S. Attorney's Office Releases Debanking Report Fi",
-   "body": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals CBS News DOJ debanking probe finds top US banks denied services based on Americans' political, religious views Fox Business U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views Department of Justice (.gov) US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live The Guardian Pirro decries alleged conservative ‘debanking’ — but says banks broke no federal law Politico",
+   "summary": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals CBS News Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken CNBC DOJ Report Says Organizations Lost Bank Services Over Political, Religio",
+   "body": "Top federal prosecutor in D.C. accuses big banks of \"debanking\" Trump-aligned businesses and individuals CBS News Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken CNBC DOJ Report Says Organizations Lost Bank Services Over Political, Religious Affiliations Forbes US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live The Guardian DOJ debanking probe finds top US banks denied services based on Americans' political, religious views Fox Business",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -704,31 +964,16 @@
    "lang": "en"
   },
   {
-   "title": "Chipotle to ditch Teflon grills and cookware after social media backlash",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
-   "source": "The Guardian",
-   "published": "2026-12-16T17:17:05+00:00",
-   "summary": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns Chipotle has announced it will ditch its Teflon grills and cookware as it faces social media outrage over the company’s use of toxic chemicals to prepare meat for",
-   "body": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns Chipotle has announced it will ditch its Teflon grills and cookware as it faces social media outrage over the company’s use of toxic chemicals to prepare meat for its Mexican fare. On Sunday, a video of an employee using Chipotle’s non-stick Teflon clamshell grills posted to X went viral , quickly accruing 14.6m views and fueling a debate over the use of Pfas “forever chemicals” in the company’s 2,000 restaurants. Continue reading...",
+   "title": "Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere - The Hollywood Reporter",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUV5bWpWNEcxV1RWeDA0RjVqdzFLYi1mMlpoT3lUSF9mOVQwMlgzMm01Q2Z6WlRTcHR4RUV6a2R5MDB4dVFYZThqcG5Eejg3azdWMDVZTEVnQzVoamRjdVRNNVJ6LXd3U0dIWjN4cWtQTTNCQXRNWjlZSTRjVzNoOW5LTzM3bFBTeU1vbHZVaGhYanhZWVlReFZJOFFQR0hpWWNSNVd5RS1qZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T17:16:37+00:00",
+   "summary": "Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere The Hollywood Reporter ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere Variety 'Harry Potter' Series Premiere: Trans Rights Protest By Red Carpet Deadline J.K. Rowling's Harry Potter Abse",
+   "body": "Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere The Hollywood Reporter ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere Variety 'Harry Potter' Series Premiere: Trans Rights Protest By Red Carpet Deadline J.K. Rowling's Harry Potter Absence Exposes a Risk for Businesses Selling Licensed Products Inc.com Who Owns Harry Potter? The New Yorker",
    "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/fdf43444db353daaa1e3ea9ba2dea2bff31e7727/965_297_2957_2365/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=38b88a725111715022dc250ee89c0886",
-   "lang": "en"
-  },
-  {
-   "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiOXR5U1dkWWN4dGZIbFRTUV90eFdkOF9DOVdIYmo1ZmlWUjBWenRNV1hETXVLRXFrdVFnd3diNng5ZnRPZ2JDYmRaMzBJQXRZVnpONnZYNzR1cjNkbWFzSEk0ME1tZ3ZCeG1BUWxuOWRTZw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T17:15:34+00:00",
-   "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch The Boston Globe",
-   "body": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch The Boston Globe",
-   "category": "Ukraine / Russia",
-   "is_war": true,
+   "is_war": false,
    "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
+    "United Kingdom"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -744,6 +989,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s---16jteAe--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/christmas_deco_1.png?itok=LIIIKdca",
+   "lang": "en"
+  },
+  {
+   "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTlwbHZSM084ZlhDSnRNZzVranNmeFhyMmlpaVNBMWRHMEpCcVM4YWRLQzJwcnZIdHVZYzJ5TUx6Q2N1X1ZBbzlTeGpjdFB0MHVrdDdvZUwwdG9SUDMyLVJCem1pQWJwcHU5VUZsc2QwZ0N5ejZldTBELURLV3IzSHdZS2RscmExLWFiaGpCM3RiNkhMRnFOZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T17:13:28+00:00",
+   "summary": "Supreme Court Will Review Bans on High-Capacity Gun Magazines The New York Times Supreme Court to decide constitutionality of large-capacity magazine bans SCOTUSblog Supreme Court will hear challenge to ban on high-capacity firearm magazines The Washington Post Supreme Court will",
+   "body": "Supreme Court Will Review Bans on High-Capacity Gun Magazines The New York Times Supreme Court to decide constitutionality of large-capacity magazine bans SCOTUSblog Supreme Court will hear challenge to ban on high-capacity firearm magazines The Washington Post Supreme Court will decide if states may bar extra ammunition for AR-15 rifles Yahoo Supreme Court to weigh New Jersey gun magazine restrictions NBC News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -793,6 +1053,19 @@
    "lang": "en"
   },
   {
+   "title": "Gaming's coolest handheld officially gets rare price cut - Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzZjBfdjhBY2lHaWNRQkRYMHkyUzJXZG92Y2s3Q0Uwd2pJNE9JTTFQNFJsN0NzcDJWazJ3SFhjT1NtUzZ3bEFwaTZJT0JlZC1rWHdqdUg5M193eUVZUGoyRi1zWUxHaXlSTDVMSnVQSklvbktT?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T16:55:38+00:00",
+   "summary": "Gaming's coolest handheld officially gets rare price cut Polygon.com One Video Game Console Actually Got A Price Cut In 2026 Kotaku My Favorite Weird Game Handheld Got a Price Drop. What’s Next for the Playdate? CNET Playdate is getting a $30 price cut The Verge As Prices Rise Ev",
+   "body": "Gaming's coolest handheld officially gets rare price cut Polygon.com One Video Game Console Actually Got A Price Cut In 2026 Kotaku My Favorite Weird Game Handheld Got a Price Drop. What’s Next for the Playdate? CNET Playdate is getting a $30 price cut The Verge As Prices Rise Everywhere Else, Panic's Crank-Based Handheld, Playdate, Is Getting A Price Cut Time Extension",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -805,6 +1078,21 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T16:54:31+00:00",
+   "summary": "Justice Department Hit In Massive AI-Powered Cyberattack Wave Forbes ‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies Cybersecurity Dive Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsof",
+   "body": "Justice Department Hit In Massive AI-Powered Cyberattack Wave Forbes ‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies Cybersecurity Dive Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance Microsoft EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows Reuters One of the most critical Windows vulnerabilities ever keeps getting hammered Ars Technica",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -855,14 +1143,14 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
    "source": "Google News",
    "published": "2026-12-16T16:42:00+00:00",
-   "summary": "China says Trump pledged chips, slammed Taiwan during Xi dinner Politico China's Xi Jinping says Donald Trump told him the US could export more computing chips to China Yahoo! Finance Canada Trump gives Xi the VIP treatment at G20, but little substance followed their meetings AP ",
-   "body": "China says Trump pledged chips, slammed Taiwan during Xi dinner Politico China's Xi Jinping says Donald Trump told him the US could export more computing chips to China Yahoo! Finance Canada Trump gives Xi the VIP treatment at G20, but little substance followed their meetings AP News Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says CNN Live updates: Trump discusses chip exports with Xi; Supreme Court to take up $83M E. Jean Carroll verdict NBC News",
+   "summary": "China says Trump pledged chips, slammed Taiwan during Xi dinner Politico China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Yahoo Finance China's Xi Jinping says Trump told him the U.S. could export more computing chips to China PBS G20 summit opens with leaders split on",
+   "body": "China says Trump pledged chips, slammed Taiwan during Xi dinner Politico China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Yahoo Finance China's Xi Jinping says Trump told him the U.S. could export more computing chips to China PBS G20 summit opens with leaders split on AI governance, trade and Ukraine AP News Live updates: Trump discusses chip exports with Xi; Supreme Court to take up $83M E. Jean Carroll verdict NBC News",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
+    "Ukraine",
     "Russia",
-    "United States",
-    "China"
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -872,8 +1160,8 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRMZldBcUtlVTZIOHVPMVlJZk56czRTa2pSeVRqRGVnU1VmX2xsOXZfcVRfV09wQU84aDRiV2dnNXdMZVp1V2hRdTNMS0dtRGRyM0Rsd1ZBU3FuNGhaWDgtckNMcVl1UUhvSUtzNEpoWnQ0RUQ5eHJMeVl2ZWM4R0dHSjhSMWVsRjNqcmgwenJ4cVc5ZUlKampB?oc=5",
    "source": "Google News",
    "published": "2026-12-16T16:42:00+00:00",
-   "summary": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard AP News Disagreem",
-   "body": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard AP News Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post How Europe Frustrated Trump and Putin Paul Krugman | Substack",
+   "summary": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia Crude Oil Prices Today | OilPrice.com Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back ",
+   "body": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia Crude Oil Prices Today | OilPrice.com Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard AP News Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -889,27 +1177,12 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRic2lKYld5YXBjT2JBaHdfR3BjQUUwaHlwbHp6WkpDQmN4VzBEQ1RnTVRZaE9ISjNzNGQ1NFB6VGYzb09sU2o2UTN4TkdkN21kRXF1Tm5hQkJzWlZRSDFMS0UwQ0o3N3dGcDFEV28xcUk2MFBKdlNIVWFqVVpzakVjcmtId2tPM3Jac3R6RWxzZ1kySWxkV3R4dGpIRGx2b3N0TE9reWU0QVRsSkNobEtQdDdEZHlOVnJBbGxvWQ?oc=5",
    "source": "Google News",
    "published": "2026-12-16T16:38:00+00:00",
-   "summary": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays ESPN Texas Tech’s star quarterback will play vs. Miami even if CFP rules team must forfeit, board chair says NBC News Texas Tech Board chair Cody Campbell calls NCAA president a 'coward' after QB Thomas",
-   "body": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays ESPN Texas Tech’s star quarterback will play vs. Miami even if CFP rules team must forfeit, board chair says NBC News Texas Tech Board chair Cody Campbell calls NCAA president a 'coward' after QB Thomas Castellanos is ruled ineligible Yahoo Sports Texas Tech's Castellanos, Louisville's Trimble among those to lose eligibility with court ruling ABC News - Breaking News, Latest News and Videos Texas Tech billionaire booster says QB Thomas Castellanos is ‘going to play either way’ The New York Times",
+   "summary": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays ESPN Texas Tech Escalates War With NCAA Over Thomas Castellanos’ Eligibility Yahoo Sports Texas Tech scrambling after starting quarterback ruled ineligible days before College Football Playoff CNN Texas",
+   "body": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays ESPN Texas Tech Escalates War With NCAA Over Thomas Castellanos’ Eligibility Yahoo Sports Texas Tech scrambling after starting quarterback ruled ineligible days before College Football Playoff CNN Texas Tech's Castellanos, Louisville's Trimble among those to lose eligibility with court ruling ABC News - Breaking News, Latest News and Videos Cody Campbell Threatens Repercussions Over Potential Texas Tech CFP Forfeit Sports Illustrated",
    "category": "Global",
    "is_war": false,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Bread products recalled in 12 US states over aluminum contamination fears",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
-   "source": "The Guardian",
-   "published": "2026-12-16T16:37:58+00:00",
-   "summary": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own Flowers Foods, one of the biggest producers of packaged baked goods in the US, has issued a voluntary recall of several bread products across 12 states sold unde",
-   "body": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own Flowers Foods, one of the biggest producers of packaged baked goods in the US, has issued a voluntary recall of several bread products across 12 states sold under eight popular brands, including Dave’s Killer Bread and Nature’s Own, over concerns that the loaves may contain aluminum fragments. The recall was announced on Monday after a routine quality inspection uncovered pieces of aluminum in some bread products. The company said no associated illnesses or incidents had been reported as of Monday and that the recall was initiated “out of an abundance of caution”. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/484ad541f558352d677d1653fc14b1f09380844e/383_605_3217_2573/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=368d283de160a7d164b7f28364db01c9",
    "lang": "en"
   },
   {
@@ -942,12 +1215,27 @@
    "lang": "en"
   },
   {
+   "title": "Nationwide warrant out for immigration agent in Alex Pretti death",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjJGa0xFaDdqYWxyUjhpSmUyOVlTTjRnR2w0X2llM3NManFYWUdZUWpHVDBERjAwVlIwS3dMVEhmTFhOTWVrMUVlaWtCWWRUbjFBbDhjR1hnYlhmWVV3Yl9mWjJZbUROeHZfWGg3bzVyNmUxWXMyQlplaEJaUHBCTkxZWWVObEZkN0Y3UGd6LW80TTF6cEJ2V2VoR3I4cFZTdG5QWjVSWTlRNjluVWxhS1hIanA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T16:26:00+00:00",
+   "summary": "Nationwide warrant out for immigration agent in Alex Pretti death USA Today Charges in Pretti Killing Signal Democrats’ New Fight on Immigration The New York Times US immigration agent charged over death of Alex Pretti still being sought BBC An immigration officer is charged with",
+   "body": "Nationwide warrant out for immigration agent in Alex Pretti death USA Today Charges in Pretti Killing Signal Democrats’ New Fight on Immigration The New York Times US immigration agent charged over death of Alex Pretti still being sought BBC An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis AP News Alex Pretti killing: 4 key details revealed in the Jesus Ochoa charges Bring Me The News",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-16T16:20:50+00:00",
-   "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-   "body": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+   "summary": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
+   "body": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
    "category": "Middle East",
    "is_war": true,
    "countries": [
@@ -1050,21 +1338,6 @@
    "lang": "en"
   },
   {
-   "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
-   "source": "The Guardian",
-   "published": "2026-12-16T16:03:46+00:00",
-   "summary": "Court says it will take up justice department petition that president enjoyed immunity for 2019 comments The United States supreme court agreed on Wednesday to review an $83m verdict against Donald Trump after a jury concluded he defamed the writer E Jean Carroll . The court anno",
-   "body": "Court says it will take up justice department petition that president enjoyed immunity for 2019 comments The United States supreme court agreed on Wednesday to review an $83m verdict against Donald Trump after a jury concluded he defamed the writer E Jean Carroll . The court announced that it would take up the petition filed by the Department of Justice in support of Trump. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/66b24bf5cc5b01c64d8327ce75677589f8517b47/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=29037c366f19941f101b69f8a4cd428d",
-   "lang": "en"
-  },
-  {
    "title": "When the Nazis Stole Our Photo Trove",
    "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
    "source": "NYT World",
@@ -1095,12 +1368,12 @@
    "lang": "en"
   },
   {
-   "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube - The Verge",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzdrTVFfR0VRRjZvV3V1WXgyT3N5RHItdzhhRjBDdUhhY3lPLTBEUUV6SWIzLWtZcXEtNzdDVEVZd3BvdmtyTlZQNzRtUU1tTlJHVHZlTlBPMU53TjAyNnRoZUNVbVpoV00zUl9OMDhOSWpYcVg0RlpfT1RrNVZuOExFbERYejZ4aUFDN1dRTm9xOTcxOS1rYUs5N2pFTUlwaktVbVNTdHY?oc=5",
+   "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
    "source": "Google News",
    "published": "2026-12-16T16:00:00+00:00",
-   "summary": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube The Verge 8BitDo and Hartmut Esslinger Unveil the Riviera Keyboard and Mouse Set Inspired by 1950s Buicks Hypebeast 8BitDo's Riviera Keyboard Looks Like an Awesome 1950s Car Gizmodo 8BitDo Launches Retro 6",
-   "body": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube The Verge 8BitDo and Hartmut Esslinger Unveil the Riviera Keyboard and Mouse Set Inspired by 1950s Buicks Hypebeast 8BitDo's Riviera Keyboard Looks Like an Awesome 1950s Car Gizmodo 8BitDo Launches Retro 68HE: 8BitDo's First Hall Effect Gaming Keyboard TechPowerUp 8BitDo releases new high-end wired keyboard with 8 kHz polling and magnetic switches Notebookcheck",
+   "summary": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours VentureBeat Advancing frontier cyber defense with Gemini Titanium blog.google Google launches its most powerful cyber AI model as rival labs weigh hacking risks ",
+   "body": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours VentureBeat Advancing frontier cyber defense with Gemini Titanium blog.google Google launches its most powerful cyber AI model as rival labs weigh hacking risks CNBC Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model wiz.io Google Built a Powerful New Hacking Defense Called Titanium. There's a Reason Most Companies Can't Use It Inc.com",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1112,8 +1385,8 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU5XY3pfczZla05oUWFKaVFiU3RlYTBoRmFscFdBQnJua0h0NTV1ZkRETzY3eVNqQWh1UHo0aXVwdlBKanVoUW1ZVE9MaVMwaTBoQVV2M3NtZFhFRDUzVzZrVVhtV1MxTk55TmRVMWhtc0c1OUpDSnRVX0ttVEhidXFaUTRiTEFFUWJZVjlYMVdNM2Z0bmtQeUhFSGRyb0pvTDBvUzhoWVJGLXB6Y3VmSmFMU1A?oc=5",
    "source": "Google News",
    "published": "2026-12-16T16:00:00+00:00",
-   "summary": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama Variety How David Corenswet Channeled the Inspiring John Tuggle in ‘Mr. Irrelevant’ Sports Illustrated David Corenswet on How ‘Mr. Irrelevant’ Changed His View of Life and Death ELLE Final Trailer for Foo",
-   "body": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama Variety How David Corenswet Channeled the Inspiring John Tuggle in ‘Mr. Irrelevant’ Sports Illustrated David Corenswet on How ‘Mr. Irrelevant’ Changed His View of Life and Death ELLE Final Trailer for Football Movie 'Mr. Irrelevant' Feat. David Corenswet FirstShowing.net Michael Shannon, Jonathan Levine on the heart of ‘Mr. Irrelevant’ Christian Post",
+   "summary": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama Variety How David Corenswet Channeled the Inspiring John Tuggle in ‘Mr. Irrelevant’ Sports Illustrated David Corenswet on How ‘Mr. Irrelevant’ Changed His View of Life and Death ELLE Michael Shannon, Jona",
+   "body": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama Variety How David Corenswet Channeled the Inspiring John Tuggle in ‘Mr. Irrelevant’ Sports Illustrated David Corenswet on How ‘Mr. Irrelevant’ Changed His View of Life and Death ELLE Michael Shannon, Jonathan Levine on the heart of ‘Mr. Irrelevant’ Christian Post David Corenswet Felt Better as ‘Mr. Irrelevant’ Than He Did as Superman Men's Health",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1136,28 +1409,12 @@
    "lang": "en"
   },
   {
-   "title": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss - Democracy Now!",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YZ2M1VUNNOTBvYUtSMGhBdW5nc0lNZS0zeFNNUHppZWNzdlRRUkFCUU5TX0VHVUgzd1g1X1BVclE5LVRLTXdNLVMtN2FRVnBuZ0NrOXJVOWJxejVGUk54ZmhIY1RlVm9LZjFoRHgyYUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T15:51:36+00:00",
-   "summary": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss Democracy Now!",
-   "body": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss Democracy Now!",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "'I'm going to kill you!' Video shows chaotic moments before CBP officer shoots Olivia Kim Quinn",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2VtRzRsemIzT0hmY3RiMXE3YUZJQ0xUbUw1aDFyTGFtUFY4cTMxaUFFVFJ6b25JSEEzbWNfU1dlOVZSMnoyRGt4Vjg1eHhjTFdlSEJGQV9GLVpwbXlfMDJfTENmbXVKbkIwV1o4Q2piMG05SklDMnk0Y1kwQWNlcWQzcmFyNGU3RFpRVkptaEl6cURiSzJiMkZ1SU9fLWlKem1INWtYLUkweVlmRlY2a2E2eHNPZ1lFUXNid01jVFZDU093TUlYeTQ4N24ycUMyZ2xVVjJTcGdpYzBVUC1aWmN3?oc=5",
    "source": "Google News",
    "published": "2026-12-16T15:50:00+00:00",
-   "summary": "'I'm going to kill you!' Video shows chaotic moments before CBP officer shoots Olivia Kim Quinn Los Angeles Times ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage The New York Times S.F. woman killed by CBP officer was Lowell High educator, mother of two Missio",
-   "body": "'I'm going to kill you!' Video shows chaotic moments before CBP officer shoots Olivia Kim Quinn Los Angeles Times ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage The New York Times S.F. woman killed by CBP officer was Lowell High educator, mother of two Mission Local Hundreds rally as video released in SF paraeducator's fatal road-rage shooting NBC Bay Area Olivia Quinn’s family responds to newly released videos KTVU",
+   "summary": "'I'm going to kill you!' Video shows chaotic moments before CBP officer shoots Olivia Kim Quinn Los Angeles Times ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage The New York Times Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ famil",
+   "body": "'I'm going to kill you!' Video shows chaotic moments before CBP officer shoots Olivia Kim Quinn Los Angeles Times ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage The New York Times Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says NBC News S.F. woman killed by CBP officer was Lowell High educator, mother of two Mission Local Olivia Kim Quinn: Family, advocates demand justice for San Francisco educator shot, killed by CBP officer ABC7 Bay Area",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1193,17 +1450,15 @@
    "lang": "en"
   },
   {
-   "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTlwbHZSM084ZlhDSnRNZzVranNmeFhyMmlpaVNBMWRHMEpCcVM4YWRLQzJwcnZIdHVZYzJ5TUx6Q2N1X1ZBbzlTeGpjdFB0MHVrdDdvZUwwdG9SUDMyLVJCem1pQWJwcHU5VUZsc2QwZ0N5ejZldTBELURLV3IzSHdZS2RscmExLWFiaGpCM3RiNkhMRnFOZw?oc=5",
+   "title": "Photoshop and Lightroom will let you disable generative AI - The Verge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5",
    "source": "Google News",
-   "published": "2026-12-16T15:44:17+00:00",
-   "summary": "Supreme Court Will Review Bans on High-Capacity Gun Magazines The New York Times Supreme Court to decide constitutionality of large-capacity magazines SCOTUSblog Supreme Court will hear challenge to ban on high-capacity firearm magazines The Washington Post Supreme Court to hear ",
-   "body": "Supreme Court Will Review Bans on High-Capacity Gun Magazines The New York Times Supreme Court to decide constitutionality of large-capacity magazines SCOTUSblog Supreme Court will hear challenge to ban on high-capacity firearm magazines The Washington Post Supreme Court to hear high-magazine guns ban case Yahoo Supreme Court to weigh New Jersey gun magazine restrictions NBC News",
+   "published": "2026-12-16T15:45:27+00:00",
+   "summary": "Photoshop and Lightroom will let you disable generative AI The Verge Adobe will let Photoshop and Lightroom users turn off generative AI TechCrunch Expanding choice, control and transparency over Generative AI across Creative Cloud Adobe Photoshop and Lightroom now have an off bu",
+   "body": "Photoshop and Lightroom will let you disable generative AI The Verge Adobe will let Photoshop and Lightroom users turn off generative AI TechCrunch Expanding choice, control and transparency over Generative AI across Creative Cloud Adobe Photoshop and Lightroom now have an off button for GenAI. Here’s how to use it Digital Camera World Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop PetaPixel",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1357,6 +1612,21 @@
    "lang": "en"
   },
   {
+   "title": "EXPLAINER: The challenges awaiting Gadi Eisenkot, Israel's new leader - inkl",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR09lOEYzSFBfUlkzQzVOR0VSTkxIUTZTZ2dWRWJUdFVDT044WWlobGRnb1J0ZGVoNUZoeFhEN1hwM0xkdkpoZ2x1dk9kc2piQUduU3BWTlRnRlFsR2dBWkh2NWdzTUo2WHM1TDhpcDlpMlB5dkg5TzV3LWM2RnRqZnRTTi1PcV9lVlNWZWRSNGQydFdwRWcw?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-16T14:54:00+00:00",
+   "summary": "EXPLAINER: The challenges awaiting Gadi Eisenkot, Israel's new leader inkl",
+   "body": "EXPLAINER: The challenges awaiting Gadi Eisenkot, Israel's new leader inkl",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1403,22 +1673,6 @@
    "lang": "en"
   },
   {
-   "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T14:45:00+00:00",
-   "summary": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China The New York Times G20 meeting wraps up with no agreement on AI WBUR The one real, significant shift from Trump’s G20 summit CNN As fellow leaders warn of AI dangers, Trump shrugs The Washington Post World lead",
-   "body": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China The New York Times G20 meeting wraps up with no agreement on AI WBUR The one real, significant shift from Trump’s G20 summit CNN As fellow leaders warn of AI dangers, Trump shrugs The Washington Post World leaders warn of AI-driven catastrophe within months, possibly weeks POLITICO.eu",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
    "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
    "source": "NYT World",
@@ -1438,8 +1692,8 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3Fic1NEZUN4OEpLOXNWc2ZhZVpSSUJ1TnNPLWV3MHM3cERlX3RQd1hiUWs2RlNjZVd4VGkzM09FUEgxRE9aQ1pKSEdfZDM5U0t0aTY3ZzZoWlBBak9vNXpNY2hIcmZXcHdNUldXbkFsTnZfWFhmc2oyOWhqc01zY0RlUGlURkJhQ0JBcXo1WTRja2wyblJ6a2JLZVdURTI0QjlRSm1ZS1p4Zw?oc=5",
    "source": "Google News",
    "published": "2026-12-16T14:43:16+00:00",
-   "summary": "Everyone's pivoting to military space—except this deep space startup Ars Technica A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 Space SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft Bloomberg.com SpaceX veteran launc",
-   "body": "Everyone's pivoting to military space—except this deep space startup Ars Technica A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 Space SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft Bloomberg.com SpaceX veteran launches deep-space startup with $10M in funding (SPCX) Seeking Alpha Mars-1: Closing the Data Gap – Private Space Company Plan of Action Inside Outer Space.",
+   "summary": "Everyone's pivoting to military space—except this deep space startup Ars Technica SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft Bloomberg.com A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 Space SpaceX veteran launc",
+   "body": "Everyone's pivoting to military space—except this deep space startup Ars Technica SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft Bloomberg.com A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 Space SpaceX veteran launches deep-space startup with $10M in funding (SPCX) Seeking Alpha Mars-1: Closing the Data Gap – Private Space Company Plan of Action Inside Outer Space.",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1458,21 +1712,6 @@
    "countries": [
     "Ukraine",
     "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "HBO telling Harry Potter fans to skip its London premiere - A.V. Club",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VWDE5dFlLSFpKd0xud3dZRzMzWHQ1OWtQckx6SEo0bFdZV3BtUDVfRHhXNWRTZVJkbnp6OEF6eU9aSnI4M2szZ2VDQmZjUmNVcHRNck5KODZMRmo1cm14OHpBSjh6QzUwb1dZM190MlViaDdU?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T14:34:56+00:00",
-   "summary": "HBO telling Harry Potter fans to skip its London premiere A.V. Club Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere The Hollywood Reporter ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere Variety 'Harry Potter' Series Premiere: Trans Ri",
-   "body": "HBO telling Harry Potter fans to skip its London premiere A.V. Club Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere The Hollywood Reporter ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere Variety 'Harry Potter' Series Premiere: Trans Rights Protest By Red Carpet Deadline JK Rowling and the curse of the deranged Potterheads Millennial narcissists want to burn their witch UnHerd",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1521,36 +1760,6 @@
    "lang": "en"
   },
   {
-   "title": "Fans Are Wrong About Critics Hating MCU Movies Like ‘Avengers: Doomsday’ - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEFMR2YwbG9TVmZFUHRaQkRqaGFhZUd2aUtWckpJeVpUVDBtZmV3ZGFFWm1aamhLNVU5ZklxOUtFN05MbnZOd2FOVWltclkxWnJZcGpyM0NVRmIzTlZJeXlpa1Y4MVQtb19pakt1Qm14NlFfWV9SNFJZMUN6RVp5bUFUcWVSc1RoZFZ4SUVkODJzTTBRMWJTZl81QkplaUJUNEY4WGlkbUtjelBKWjZTanNjUC1LV1FUWHhrcA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T14:32:49+00:00",
-   "summary": "Fans Are Wrong About Critics Hating MCU Movies Like ‘Avengers: Doomsday’ Forbes ‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record Forbes 'Avengers: Doomsday' Review: LOL. LMAO Even Rendy Reviews ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Mar",
-   "body": "Fans Are Wrong About Critics Hating MCU Movies Like ‘Avengers: Doomsday’ Forbes ‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record Forbes 'Avengers: Doomsday' Review: LOL. LMAO Even Rendy Reviews ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him IndieWire Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records CNN",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine war latest: France announces testing of alternative to US Patriot system - as Moscow and Kyiv exchange prisoners",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU1djTVY1cjRYdU9XbGpTZWNTVFZoaTRCVmg3SlhQOVFXZTB6VE1wMl9xMFFFSjBzd1FpekZuOWxUTGpxTlhvU0hiOGRVRGhzNDJndV8ybUl5cTFpQ3M0dHY1RVh2OV9vUUZVSTd3X1loRjVyczFleU42RXBEaFdjUm0wOW5scTF5YWlYSEJpSHdNaGhGSVZGSTZRdTBZTEJTNkMzc0p6eEVPeEhyZ2Jxem1CUDR5ZGQ0ODJHckk1VWZJYS1BU0tqNFpaWVh0OEQwaDFHOGExcGlhV0l6SVMw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T14:31:00+00:00",
-   "summary": "Ukraine war latest: France announces testing of alternative to US Patriot system - as Moscow and Kyiv exchange prisoners Sky News",
-   "body": "Ukraine war latest: France announces testing of alternative to US Patriot system - as Moscow and Kyiv exchange prisoners Sky News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Iran: How war and poverty are militarizing classrooms",
    "link": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1566,19 +1775,6 @@
    "lang": "en"
   },
   {
-   "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo - The Verge",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDlydGdZNGdTcndoWTJ3RHotMnFPcVBCSEVLb3ljWkhlbTB1RUFEeUhNM2dvblBhODQ1aFQ4N3dVRERNNmx3TVQ1WkFRTFBUVUNQRTM3bkY4T09ESktVajRSTk1xODlObkxCQWd5YzZBRjdQY3ZlZmRlWVJMc2Q0NA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T14:30:39+00:00",
-   "summary": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo The Verge Motorola teases iPhone Duo-style foldable to debut at CES 2027 Mashable Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion Android Authority Motorola Razr 27 has its nam",
-   "body": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo The Verge Motorola teases iPhone Duo-style foldable to debut at CES 2027 Mashable Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion Android Authority Motorola Razr 27 has its name confirmed by a new certification - GSMArena.com news GSMArena.com Motorola's iPhone Duo-rivaling Razr Flex 27 sounds a bit too pricey for its Snapdragon 8 Gen 5 SoC PhoneArena",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "'The great barbarians' — What Chinese netizens think about Russia's war on Ukraine - The Kyiv Independent",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXAwZlNSV1paQm5qNk1FU1lRTmFDbF9DMFNRRHNvNHJrOU1aenVDYmhEQjJGUTBvWEhQWlJmcF9mc2JPRWo2dGJkUXpWNkphN3BWREN4UEJUNU9lZFQ2bXJUSlF3TWM2ZTg3REV0M3dvcTRJTFZBeW9odGhUNmVTTTlrcy12cUFMcUhTLVBjWHZ1Z3UxdUdGTDk2YkpCMXZlWENUMVgwNzNtQQ?oc=5",
    "source": "Google News · Ukraine",
@@ -1591,6 +1787,22 @@
     "Ukraine",
     "Russia",
     "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T14:27:58+00:00",
+   "summary": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released Sky News",
+   "body": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released Sky News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1672,142 +1884,6 @@
    "lang": "en"
   },
   {
-   "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
-   "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T14:16:44+00:00",
-   "summary": "Turkish president says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
-   "body": "Turkish president says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "Turkey"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "CNA Explains: Which shopping bag is better for the environment?",
-   "link": "https://www.channelnewsasia.com/singapore/cna-explains-reusable-shopping-bags-environment-sustainable-6717966",
-   "source": "CNA World",
-   "published": "2026-12-16T14:14:56+08:00",
-   "summary": "Several factors determine how sustainable a shopping bag is – including the resources needed to make it, how often it is reused and how it is disposed of.",
-   "body": "Several factors determine how sustainable a shopping bag is – including the resources needed to make it, how often it is reused and how it is disposed of.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--7ZAL4Set--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/istock-2219499875.jpg?itok=GV987p3u",
-   "lang": "en"
-  },
-  {
-   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-   "source": "NYT World",
-   "published": "2026-12-16T14:13:20+00:00",
-   "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-   "body": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news - The Tribune-Democrat",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOFEtTmtpQVVoYkNWVGlmRk4wa0ROZ29pTFZHMm92Qzc5aEFVbklnUmxKVDlPVWdCYTdlSWpIUUgxYWhfMkQzQklmSHQwTTk0YkRqNm8yWU00bEM5YU1mLTBkLTVUdmJ3TmRmblNDNnY4RHYwUi1TTlYtbG9oVktGUmc1STlQYng3NTYwQ2l1dE9ZV3ZTa3hIQzI5MVpzckVXVUJDMWdfUko1ZlhBRFZHRURKUkR5VEtYQzdxU2dBZGNhS2VpdGlYdFNYbTRmaDI2QmNvWWNVWmQ4eUV4TjFRNk5CWlV0RmNrdmN0aXA5MnREQ0Y5Q3R0NThRelZMQQ?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-16T14:06:00+00:00",
-   "summary": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news The Tribune-Democrat",
-   "body": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news The Tribune-Democrat",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-   "source": "NYT World",
-   "published": "2026-12-16T14:04:56+00:00",
-   "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "body": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T14:04:07+00:00",
-   "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-   "body": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-   "source": "The Guardian",
-   "published": "2026-12-16T14:00:41+00:00",
-   "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after ",
-   "body": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people living in its vicinity. Members of the Cadia Community Sustainability Network (CCSN) have been concerned about potential air, land and water pollution emanating from the Cadia goldmine near Orange in the state’s central west. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=08cf7926f3986ae750111348426970cf",
-   "lang": "en"
-  },
-  {
-   "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-   "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-   "source": "The Guardian",
-   "published": "2026-12-16T14:00:40+00:00",
-   "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones",
-   "body": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/06cade57e20a1f1009ebd734d5e605a4bfb26d7a/634_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=663d6c9044de0868c11ba552a8c3b9e7",
-   "lang": "en"
-  },
-  {
-   "title": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHdlSjRfdGFBYU8zcVkzdHYzZUUtbmtGc1dYVTFHcldHa2hQSUptbkNRaEoxUjI2ekcyOXpWSm1SSV9RZXJ6a0VURWhnR2xwdWY4b203bFhFcmlNOXgtU1h6WGpBdlF6My1HZWREOVRCSV80Vl9ZUkFha2NJUHMzUmxpNzkyRVctN2RsY2ZQNjZiYzRtMlpxNG9tYldZeVdpQ0NjTzhWNjRWRmJDTEJkOHdR?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T13:35:52+00:00",
-   "summary": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war The Kyiv Independent",
-   "body": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "ICJ အမိန့်ကို ရွေးချယ်ပြီးလိုက်နာပိုင်ခွင့်မရှိဘူး",
    "link": "https://burma.irrawaddy.com/video/2026/12/16/418480.html",
    "source": "Irrawaddy Burmese",
@@ -1821,79 +1897,6 @@
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Zarli-ayeICJ2-900x506.jpg",
    "lang": "my"
-  },
-  {
-   "title": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOF9teWJEcmpXc1JYcUNDVnhDUXhqUzVyQk9tYVhyY2lLQlhVTFpuLWlXTHNOeVdsYndsRUFsRzV6MzEzNEtLYnNXa1dJZEw0ZWNwSVlON0VzSHlOZVlNMHZ1UjJJTVVkY1dyOXZSRC1wZnZxZ3JGM2o1Nnh3WTVyUkVobXgzTUU3WF9PSWt3c0tqa1hBZlE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T13:31:07+00:00",
-   "summary": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Yahoo",
-   "body": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Yahoo",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T13:27:46+00:00",
-   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "body": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-   "link": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-   "source": "The Guardian",
-   "published": "2026-12-16T13:25:17+00:00",
-   "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipalit",
-   "body": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "NATO"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ed32bc82626f8ffc4eca61f84daac8834e15bcdb/48_0_4308_3448/master/4308.jpg?width=140&quality=85&auto=format&fit=max&s=36c7e4810386985b9fd4f330fca4de5b",
-   "lang": "en"
-  },
-  {
-   "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
-   "link": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
-   "source": "CNA World",
-   "published": "2026-12-16T13:25:00+08:00",
-   "summary": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
-   "body": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--_-Gp1Ymf--/c_crop,h_631,w_1123,x_1,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/image_7.png?itok=1rRmBAbe",
-   "lang": "en"
-  },
-  {
-   "title": "Yashar says Gadi Eisenkot backed joint Israeli American action against Iran - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMWZ4MEhpNXZsR0ZMTl9qTlpLZVJHWEo5endsWlRYMHQ1dFFEOG5xb1EzR3Fob1FjYXdGRHl1NVE3RVNDa0EwMU01NTVTdVBCUDIwcmF3ZTB6RjQ5UmVlYjdBalVaZkdHdjZxVkhfelBDbnFEMFZ5bnVwTQ?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-16T13:18:25+00:00",
-   "summary": "Yashar says Gadi Eisenkot backed joint Israeli American action against Iran The Jerusalem Post",
-   "body": "Yashar says Gadi Eisenkot backed joint Israeli American action against Iran The Jerusalem Post",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "ပြည်သူတွေပေါ် ဗုံးကြဲနေတဲ့ လေတပ်ကို ရဲဝင်းဦး ချီးကျူး",
@@ -2169,21 +2172,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/wetlet15Dec26feat-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "စစ်ဘေးကြောင့် ပိုပြီးစိုးရိမ်လာရတဲ့ မြန်မာ့ကြက်သွန်",
-   "link": "https://burma.irrawaddy.com/video/2026/12/15/418432.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-15T07:54:30+00:00",
-   "summary": "မြန်မာနိုင်ငံရဲ့ အရည်အသွေးကောင်း ကြက်သွန်တွေ ထွက်ရှိရာ မန္တလေး၊ မကွေးနဲ့ စစ်ကိုင်းတိုင်းတွေမှာ ရှိတဲ့ကြက်သွန်ခင်းတွေဟာ အရင်က မှို၊ ပိုးမွှား၊ ရာသီဥတုဒဏ်နဲ့ ဈေးနှုန်းတွေအတွက်ပဲ စိုးရိမ်ခဲ့ရပေမဲ့ အခုအခါမှာတော့ စစ်ဘေးဒဏ်ကိုပါ စိုးရိမ်လာနေကြရပါတယ်။",
-   "body": "မြန်မာနိုင်ငံရဲ့ အရည်အသွေးကောင်း ကြက်သွန်တွေ ထွက်ရှိရာ မန္တလေး၊ မကွေးနဲ့ စစ်ကိုင်းတိုင်းတွေမှာ ရှိတဲ့ကြက်သွန်ခင်းတွေဟာ အရင်က မှို၊ ပိုးမွှား၊ ရာသီဥတုဒဏ်နဲ့ ဈေးနှုန်းတွေအတွက်ပဲ စိုးရိမ်ခဲ့ရပေမဲ့ အခုအခါမှာတော့ စစ်ဘေးဒဏ်ကိုပါ စိုးရိမ်လာနေကြရပါတယ်။\n\nနယ်မြေတည်ငြိမ်ရေး အခြေအနေကို ကြည့်ပြီး စိုက်ပျိုးနေရတာကြောင့် ကြက်သွန်အထွက်နှုန်းအပေါ် သက်ရောက်မှု ရှိလာတယ်လို့ တောင်သူတွေက ပြောပါတယ်။\n\nမြန်မာ့ကြက်သွန်ဟာ အရသာနဲ့ အရည်အသွေးကောင်းမွန်တဲ့အတွက် ပြည်တွင်းအပြင်ပြည်ပဈေးကွက်မှာပါ လူကြိုက်များကြပါတယ်။ ဒါပေမယ့်နယ်စပ်ကုန်သွယ်ရေးလမ်းကြောင်း အခက်အခဲတွေကြောင့်ပြည်ပတင်ပို့မှုတွေလျော့နည်းလာတာနဲ့အမျှ တောင်သူတွေကလည်း ရောင်းချစရာဈေးကွက်မရှိပါက အရှုံးပေါ်မှာစိုးတဲ့အတွက် ကြက်သွန်စိုက်ပျိုးမှုကို လျှော့ချလာကြတယ်လို့ တောင်သူတွေက ပြောပါတယ်။\n\nဒီလိုနဲ့ဝယ်လိုအားနဲ့ရောင်းလိုအား မမျှမတဖြစ်လာတဲ့အခါ ကြက်သွန်ဈေးက ထိုးတက်သွားတာဖြစ်တယ်လို့ ဆိုပါတယ်။ တဖက်မှာလည်း ကြက်သွန်ဈေးခေါင်ခိုက်နေချိန်မှာ စစ်ဘေးဒဏ်ကြောင့် တောင်သူတွေစစ်ဘေးရှောင်ရတဲ့ဖြစ်စဉ်မျိုး ခပ်စိတ်စိတ်ဖြစ်လာပါက ကြက်သွန်အထွက်နှုန်းလျော့ကျနိုင်ပြီး ကြက်သွန်ဈေးနှုန်းဟာ အိမ်ထောင်စုတိုင်းရဲ့ မီးဖိုချောင်ကိုရိုက်ခတ်လာမှာဖြစ်ပါတယ်။\n\nဧရာဝတီရဲ့ YouTube membership ကို Support လုပ်ချင်တဲ့ပရိတ်သတ်တွေအနေနဲ့ ဒီ https://www.youtube.com/@irrawaddynews1993 Link လေးမှ join button ကို နှိပ်ပြီးတော့ ပါဝင်နိုင်ပါပြီ။\n\nစာဖတ်သူများ၏ ပံ့ပိုးမှုက ပြည်သူများ လိုအပ်နေသည့် အကောင်းဆုံး နှင့် အရည်အသွေးမီ သတင်းများကို ဖော်ပြစေနိုင်မည်။\n\nSupport The Irrawaddy: https://www.irrawaddy.com/donation",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Onion၁-900x506.jpg",
    "lang": "my"
   }
  ]
