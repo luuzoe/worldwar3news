@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T23:38:55.330513+00:00",
- "updated_yangon": "2026-12-16 06:08",
+ "updated": "2026-12-16T00:39:14.500124+00:00",
+ "updated_yangon": "2026-12-16 07:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -12,6 +12,7 @@
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now Burmese",
   "NYT World",
@@ -25,7 +26,7 @@
   ],
   [
    "Ukraine",
-   34
+   36
   ],
   [
    "Russia",
@@ -36,39 +37,63 @@
    10
   ],
   [
-   "China",
-   8
+   "Iran",
+   7
   ],
   [
    "Israel",
-   6
+   7
+  ],
+  [
+   "China",
+   7
   ],
   [
    "Germany",
    5
   ],
   [
-   "Palestine",
-   4
-  ],
-  [
-   "Iran",
-   4
-  ],
-  [
-   "Taiwan",
-   2
-  ],
-  [
    "United Kingdom",
-   2
+   3
+  ],
+  [
+   "Palestine",
+   3
   ],
   [
    "Egypt",
    2
   ],
   [
+   "European Union",
+   2
+  ],
+  [
+   "South Korea",
+   2
+  ],
+  [
+   "India",
+   2
+  ],
+  [
+   "NATO",
+   2
+  ],
+  [
+   "Pakistan",
+   1
+  ],
+  [
+   "Taiwan",
+   1
+  ],
+  [
    "Turkey",
+   1
+  ],
+  [
+   "Japan",
    1
   ],
   [
@@ -76,23 +101,15 @@
    1
   ],
   [
-   "India",
-   1
-  ],
-  [
-   "South Korea",
-   1
-  ],
-  [
-   "NATO",
-   1
-  ],
-  [
-   "European Union",
-   1
-  ],
-  [
    "Syria",
+   1
+  ],
+  [
+   "Yemen",
+   1
+  ],
+  [
+   "Saudi Arabia",
    1
   ]
  ],
@@ -106,7 +123,7 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 34,
+ "war_count": 42,
  "languages": {
   "my": 22,
   "en": 118
@@ -152,7 +169,7 @@
    "lang": "en"
   },
   {
-   "title": "Commentary: Look beyond prices when assessing StarHub-M1’s proposed merger",
+   "title": "Commentary: There’s more at stake than prices in the proposed StarHub-M1 deal",
    "link": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291",
    "source": "CNA World",
    "published": "2026-12-16T06:00:00+08:00",
@@ -168,7 +185,7 @@
    "title": "နေပြည်တော်က လက်နက်ကိုင်တပ်တွေနဲ့ဆွေးနွေးဖို့ ငြိမ်းချမ်းရေးအစီအစဉ်သစ် ရေးဆွဲနေ",
    "link": "https://www.bbc.co.uk/burmese/live/crx20z0zy59yt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-15T23:39:09+00:00",
+   "published": "2026-12-16T00:39:30+00:00",
    "summary": "နေပြည်တော်က လက်နက်ကိုင်တပ်တွေနဲ့ ဆွေးနွေးဖို့ ငြိမ်းချမ်းရေးအစီအစဥ်သစ်ရေးဆွဲနေတယ်ဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၅ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "body": "နေပြည်တော်က လက်နက်ကိုင်တပ်တွေနဲ့ ဆွေးနွေးဖို့ ငြိမ်းချမ်းရေးအစီအစဥ်သစ်ရေးဆွဲနေတယ်ဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၅ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "category": "Global",
@@ -180,10 +197,347 @@
    "lang": "my"
   },
   {
+   "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "source": "NYT World",
+   "published": "2026-12-16T00:30:26+00:00",
+   "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
+   "body": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zb2pHTzM4aGJCLVFFaVN0c1c0a0VXZ0pZLWlsVHNPemFUOWpIRFIxTnVjNWNOTmF6b19ISUFwQ0c1YkhEUnhrcUpjQ0w0RExETklXR1U5VUpneFg1ZzRCdHd4QVYzSjJWc1pPaEFYb2VrclV1TzZ3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T00:28:00+00:00",
+   "summary": "Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times US immigration agent Jesus Ochoa charged with murder in Alex Pretti's killing in Minneapolis BBC ‘What Took So Long?’: Minnesotans React to Charges in Pretti Shooting The New ",
+   "body": "Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times US immigration agent Jesus Ochoa charged with murder in Alex Pretti's killing in Minneapolis BBC ‘What Took So Long?’: Minnesotans React to Charges in Pretti Shooting The New York Times Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis PBS Border Patrol agent charged with murder in killing of Alex Pretti; parents release statement 5 EYEWITNESS NEWS",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war live: Trump ends G20 by claiming ‘only Putin wants peace deal’",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkEtQlpNd0hwclBRRk9Dd1ZvX2sxR1A2S2d2LTBqRU9XTmpjQ3Rpa0QwNGxCODh1OGpZVFd1NTBLR0dVRldkdkhNbzVqSjFaaXJzekw3d0ExSFoxZmp5ZWhxbE1yVGNfMHFyOTdOWmcwT1laNzZDOThtY2hSV1lRTlNpNXhIb2NnNE1vN0pqQ2lJZE1RYnB4aElNZDQ0SEpoM2RaTzR0MWpBN3l0MjRXRnRydkNUNnph?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T00:26:41+00:00",
+   "summary": "Ukraine war live: Trump ends G20 by claiming ‘only Putin wants peace deal’ The Independent",
+   "body": "Ukraine war live: Trump ends G20 by claiming ‘only Putin wants peace deal’ The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T00:25:42+00:00",
+   "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "body": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f83/live/ca107440-f889-11f1-9640-53a78e398cb4.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T00:23:55+00:00",
+   "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+   "body": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump releases 3,000-word G20 statement... with no mention of Ukraine or Iran",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNkZyWFJPVFUzQkZ5cFFPcG4zcTBiWTg5YzJCdFpJUlctY1Z6OWJ4UjdMTGs4VWJOeF9aOGREeFBPY1d5MHlPVzdEd0JlRWUxTnh3OEFrV1pTbFR5VWVFTDBqZVFoQmg1dFd2LW5rcV9YR3lNaXdtRUQ3SFkxYlVMd29aYWY2aEFUUzU4TU9UZ0RBYW00LUhGT2cyanNia3ZyNF9oOVFTa1JYQXVMRFJYRGxuX3FxQQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T00:18:00+00:00",
+   "summary": "Trump releases 3,000-word G20 statement... with no mention of Ukraine or Iran The Independent",
+   "body": "Trump releases 3,000-word G20 statement... with no mention of Ukraine or Iran The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+   "link": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+   "source": "The Guardian",
+   "published": "2026-12-16T00:15:35+00:00",
+   "summary": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway ",
+   "body": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading...",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/3ef81ea408107d0bf6d6e44bee8d59c78ca9238f/383_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=0553b02bbf422d5f66ad49f2644edbaa",
+   "lang": "en"
+  },
+  {
+   "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T00:11:51+00:00",
+   "summary": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates CNBC Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets Yahoo Finance Stocks fall again on Wall Street as Big Tech remains uns",
+   "body": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates CNBC Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets Yahoo Finance Stocks fall again on Wall Street as Big Tech remains unsteady AP News Oracle jumps but US stocks close down as energy shares weigh Reuters Stock Market Today: Dow Erases 2026 Gains — Live Updates WSJ",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "How is Sudan’s war testing regional alliances?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T00:11:02+00:00",
+   "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+   "body": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+   "category": "Africa",
+   "is_war": true,
+   "countries": [
+    "Egypt"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Apartment evictions spark violent clashes in Berlin",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T00:02:33+00:00",
+   "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+   "body": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797379328.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-16T00:01:41+00:00",
+   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blam",
+   "body": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea",
+   "lang": "en"
+  },
+  {
+   "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+   "link": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+   "source": "NYT World",
+   "published": "2026-12-16T00:01:27+00:00",
+   "summary": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+   "body": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-iran-deportation-1-blhq/15int-iran-deportation-1-blhq-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+   "body": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T23:58:39+00:00",
+   "summary": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News",
+   "body": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T23:58:07+00:00",
+   "summary": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters",
+   "body": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "G20's 'Doral Declaration' Sidesteps Ukraine War - Newser",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTg0ZHg0ejJlWGVHeGI1RmhYbjNzS1B1NTdBaDkyNy12T1pGcU1ydWxoWnkxQjVxUTNQclM1MGhsd3N4WjVKcDZ0aVV2cGVRalppVVoyYkNlMXFWRDVlNGtUaU0tTkVvWmdtM1FTX0JuWjlVRHVHa2F2ZW4tTTh2LUNQdGVBbDlmTEFjQlh3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T23:57:00+00:00",
+   "summary": "G20's 'Doral Declaration' Sidesteps Ukraine War Newser",
+   "body": "G20's 'Doral Declaration' Sidesteps Ukraine War Newser",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "The World Enters an Era of \"Endless Wars\"… Average Duration of Wars Ending in the 2020s Reaches 27 Years - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RU3VwRTdsSnJxcGtXOXZoanBrakVWYzYySHVkVlZQYlpJTlBHc2w0bFVCUzQ4b0RVbzBZRUZUSnBzczBYckgteWRKcVdYYUVTWGptaUJ4SlRLOFZ1Q3lmUW9yNDVPQWNjRTJkME1n?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-15T23:55:27+00:00",
+   "summary": "The World Enters an Era of \"Endless Wars\"… Average Duration of Wars Ending in the 2020s Reaches 27 Years news.sbs.co.kr",
+   "body": "The World Enters an Era of \"Endless Wars\"… Average Duration of Wars Ending in the 2020s Reaches 27 Years news.sbs.co.kr",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1BUc1o5TEJMaXBDZFdENVhLdlFRRXVCdnB3TWNXdXVsZHZyYlZpT19uazREdVY2NHpMT21IYmV0dUNFZzBoYmtRT2VSdmViU1c2bnYzdTBfZGtXTEZWTVYtQml3dDJtZVlQSjBUSko1XzFlZElPcFlNQXlYdmZma3dFcTIxdkFWUl9N?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T23:50:00+00:00",
+   "summary": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor Politico House Speaker Johnson says he has no regrets as he prepares to pass the gavel Anchorage Daily News Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress The New York Times Johnson s",
+   "body": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor Politico House Speaker Johnson says he has no regrets as he prepares to pass the gavel Anchorage Daily News Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress The New York Times Johnson says goodbye as House speaker amid hints he may not complete next term The Washington Post WATCH: Speaker Mike Johnson gives farewell speech on the House floor PBS",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1BWcks1RWRDSmtpTktFTzdJeFZnX2l0RWlkcWRqaUZLQVNidTNabmg4S1g3dTZjWGdhTkNKQ0o1ZkFfanVSM2EwT2J4LUlIUHRxM0RWUlUxNXhHS1pBbzFfbDd4ODFZMXFMV2F5RW9FM0tpWWZZNi1HeGRTS09GUEZDcGxUR2h6RzFKUy1tQTk?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T23:49:54+00:00",
+   "summary": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit Yahoo",
+   "body": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+   "link": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-15T23:41:00+00:00",
+   "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+   "body": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://static.dw.com/image/80234709_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Protesters target British company with links to Israeli arms firm",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-15T23:38:09+00:00",
+   "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+   "body": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "United Kingdom"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797377825.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Trump publishes G20 declaration with no mention of Moscow’s invasion or Iran - Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51REdwT05JYi1wN2s5OXVMZi1UemdUU3VDaThyV2dwOU9zRUpRVl91R3hJZG1SRkxkZmZkaU52NFZqNzFsSF9HS1NvaS1mWmp4TzUydkhaNnI3VFZ4aEd2cHB2UGZHZjVvUnpKX1ZLRFQ2UkJZbVU2dHVEa0Q?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T23:35:12+00:00",
+   "summary": "Ukraine-Russia war latest: Trump publishes G20 declaration with no mention of Moscow’s invasion or Iran Yahoo News UK",
+   "body": "Ukraine-Russia war latest: Trump publishes G20 declaration with no mention of Moscow’s invasion or Iran Yahoo News UK",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-15T23:36:45+00:00",
+   "published": "2026-12-15T23:32:51+00:00",
    "summary": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t The Washington Post",
    "body": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t The Washington Post",
    "category": "Ukraine / Russia",
@@ -197,35 +551,18 @@
    "lang": "en"
   },
   {
-   "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "source": "NYT World",
-   "published": "2026-12-15T23:28:29+00:00",
-   "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
-   "body": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
-   "category": "USA / Americas",
+   "title": "EU seeks ban on AI use to discipline, fire employees",
+   "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-15T23:29:56+00:00",
+   "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+   "body": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "United States"
+    "European Union"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo5p-lgwp/15g20-live-promo5p-lgwp-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine war live: Trump releases G20 declaration with no mention of Russia’s invasion",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkEtQlpNd0hwclBRRk9Dd1ZvX2sxR1A2S2d2LTBqRU9XTmpjQ3Rpa0QwNGxCODh1OGpZVFd1NTBLR0dVRldkdkhNbzVqSjFaaXJzekw3d0ExSFoxZmp5ZWhxbE1yVGNfMHFyOTdOWmcwT1laNzZDOThtY2hSV1lRTlNpNXhIb2NnNE1vN0pqQ2lJZE1RYnB4aElNZDQ0SEpoM2RaTzR0MWpBN3l0MjRXRnRydkNUNnph?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T23:25:18+00:00",
-   "summary": "Ukraine war live: Trump releases G20 declaration with no mention of Russia’s invasion The Independent",
-   "body": "Ukraine war live: Trump releases G20 declaration with no mention of Russia’s invasion The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -260,21 +597,6 @@
    "lang": "en"
   },
   {
-   "title": "Border Patrol agent charged with murder in Minneapolis shooting of Alex Pretti - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T23:23:42+00:00",
-   "summary": "Border Patrol agent charged with murder in Minneapolis shooting of Alex Pretti The Washington Post Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis PBS Minnesota prosecutors charge federal agent in Alex Pretti's killing Axios Murder charges ",
-   "body": "Border Patrol agent charged with murder in Minneapolis shooting of Alex Pretti The Washington Post Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis PBS Minnesota prosecutors charge federal agent in Alex Pretti's killing Axios Murder charges filed against agent who allegedly shot Alex Pretti ABC7 New York Minnesota prosecutors charge border patrol agent with murder in Alex Pretti killing Politico",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
    "source": "Al Jazeera",
@@ -288,21 +610,6 @@
     "Palestine"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797376876.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T23:20:12+00:00",
-   "summary": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates CNBC The Dow just wiped out its 2026 gains CNN Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets Yahoo Finance Oracle jumps b",
-   "body": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates CNBC The Dow just wiped out its 2026 gains CNN Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets Yahoo Finance Oracle jumps but US stocks close down as energy shares weigh Reuters Stock Market Today: Dow Erases 2026 Gains — Live Updates WSJ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -336,29 +643,28 @@
    "lang": "en"
   },
   {
-   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-15T23:11:12+00:00",
-   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blam",
-   "body": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+   "title": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV18zcVUtSElvRjI5NHdyc25mNi10U1ZFSG5oRGREd3E1WjFNN0NDblh2MXBfc2NQSXVOd1JyYWxxbTZIWUtoZ25TdVNhSE9uOEtDTTBKUFJWaTNQSzMweVlHeTV0UUs2MG90NkNwUGJnd05Kd3RNemVyYWk2Y3NjY9IBhgFBVV95cUxObXQ4ejRxaEZDY1pndHlhSzFpVjNnTUdzRWxQbm5Kc2VEWnFRZ3JmanlCdGtZRVhEbmNxbW1KVHFyOHhLMExlNlUxVGtZbTlqTERIU3FELVY2VnVpd3o5N1ZYR3NXc1UxOVdKZHozMHBHZEFQMktyMnNURlJiekFMNm1TbVFVUQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T23:13:11+00:00",
+   "summary": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. Forex Factory",
+   "body": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. Forex Factory",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
     "Ukraine",
-    "Russia",
     "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Andy Burnham prepares to cut licence fee cost in plan to secure BBC’s future",
+   "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
    "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
    "source": "The Guardian",
    "published": "2026-12-15T23:09:12+00:00",
-   "summary": "PM expected to back reducing £180-a-year fee after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households, as part of a BBC funding settlement set to require further cuts at the broadcaster. The prime",
-   "body": "PM expected to back reducing £180-a-year fee after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households, as part of a BBC funding settlement set to require further cuts at the broadcaster. The prime minister has said he wants to use proposals to secure the BBC’s long-term funding to show he is running a “cost of living” government. Continue reading...",
+   "summary": "PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households as part of a BBC funding settlement set to require further cuts at the broadcaster. The",
+   "body": "PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households as part of a BBC funding settlement set to require further cuts at the broadcaster. The prime minister has said he wants to use proposals to secure the BBC’s long-term funding to show he is running a “cost of living” government. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -382,6 +688,23 @@
    "lang": "en"
   },
   {
+   "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T23:04:00+00:00",
+   "summary": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times ‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ f",
+   "body": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times ‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ for US Bloomberg Trump says US can support AI guardrails if China does, ahead of meeting Xi on G20 final day BBC G20 leaders chart different course from Trump on key issues Reuters",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
    "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
    "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
    "source": "The Guardian",
@@ -397,6 +720,19 @@
    "lang": "en"
   },
   {
+   "title": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxNGJvY25FUzI1QVNDTVhLWFFsaEp3VExjVnhvR1EycW15NlQyRENoVHpUbWNBNmNKUFg2bzRUS0dEd01QWXlTZmt0WDJIWk1wLU5yUmQwVjEzdWVVUkRINjdEc0dRbUxCOWJzVnJ5RFRJRks5d0JCRw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T23:00:00+00:00",
+   "summary": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆ BBC ‘Avengers: Doomsday’ Review: The Gang’s All Here The New York Times Avengers: Doomsday's Rotten Tomatoes Score Is a Franchise First Comic Book Resources ‘Avengers: Dooms",
+   "body": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆ BBC ‘Avengers: Doomsday’ Review: The Gang’s All Here The New York Times Avengers: Doomsday's Rotten Tomatoes Score Is a Franchise First Comic Book Resources ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him IndieWire ‘Avengers: Doomsday’ Isn’t a Movie. It’s Supersized MCU Fan Service Rolling Stone",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
    "source": "Google News · China Taiwan",
@@ -408,21 +744,6 @@
    "countries": [
     "China",
     "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T22:44:11+00:00",
-   "summary": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters Brazil, Canada, Mexico to Form Group to Counter Trump Influence Yahoo Finance Canada Looks to Mexico, Brazil as It Forms Alliance to Counter Trump Bloomberg World in Brief: G20 summit concludes; a middle-powers p",
-   "body": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters Brazil, Canada, Mexico to Form Group to Counter Trump Influence Yahoo Finance Canada Looks to Mexico, Brazil as It Forms Alliance to Counter Trump Bloomberg World in Brief: G20 summit concludes; a middle-powers partnership forms The Economist Carney joins Brazil and Mexico to take on Trump's trade aggression CBC",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -460,21 +781,6 @@
    "lang": "en"
   },
   {
-   "title": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T22:25:36+00:00",
-   "summary": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters",
-   "body": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
    "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
    "source": "Al Jazeera",
@@ -491,17 +797,17 @@
    "lang": "en"
   },
   {
-   "title": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV18zcVUtSElvRjI5NHdyc25mNi10U1ZFSG5oRGREd3E1WjFNN0NDblh2MXBfc2NQSXVOd1JyYWxxbTZIWUtoZ25TdVNhSE9uOEtDTTBKUFJWaTNQSzMweVlHeTV0UUs2MG90NkNwUGJnd05Kd3RNemVyYWk2Y3NjY9IBhgFBVV95cUxObXQ4ejRxaEZDY1pndHlhSzFpVjNnTUdzRWxQbm5Kc2VEWnFRZ3JmanlCdGtZRVhEbmNxbW1KVHFyOHhLMExlNlUxVGtZbTlqTERIU3FELVY2VnVpd3o5N1ZYR3NXc1UxOVdKZHozMHBHZEFQMktyMnNURlJiekFMNm1TbVFVUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T22:23:06+00:00",
-   "summary": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. Forex Factory",
-   "body": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. Forex Factory",
-   "category": "Ukraine / Russia",
-   "is_war": true,
+   "title": "House GOP revolt tanks bid to advance defense policy bill - Axios",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkc2OTlGWDFOYXY3a01OMzVOMU9LSnFreC16YkFMM0p0YW1HTW42QkdYaHIxbzFiUmZWdkxyUkdDenQwUHFheVp3aDZ4MVMyTDAyUnZRNWFGUjYtZk03Y2E0SGNEdzJJb1Niay1qaWhBbWh4QmUzeE5ocGZIYjdLRDNoTkY?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T22:22:49+00:00",
+   "summary": "House GOP revolt tanks bid to advance defense policy bill Axios Pentagon policy bill goes down in flames Politico Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits The Guardian Congress looks unlikely to pass annual defense bill this year, leaving",
+   "body": "House GOP revolt tanks bid to advance defense policy bill Axios Pentagon policy bill goes down in flames Politico Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits The Guardian Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo Yahoo Finance House Rules tees up full vote on NDAA, FISA renewal CyberScoop",
+   "category": "Global",
+   "is_war": false,
    "countries": [
-    "Ukraine",
-    "United States"
+    "United States",
+    "Iran"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -593,51 +899,6 @@
    "lang": "en"
   },
   {
-   "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
-   "source": "The Guardian",
-   "published": "2026-12-15T21:58:49+00:00",
-   "summary": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns following last month’s bruta",
-   "body": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns following last month’s brutal killing of Jacky Jie Cai Liang , a Brooklyn chef who was attacked on the subway while returning home. On Tuesday, the New York governor made the announcement alongside officials from the Metropolitan Transportation Authority at Manhattan’s Broadway-Lafayette Street station, saying: “I’m announcing $350m for these gates in the MTA plan. This will bring these modern gates to yet another 50 stations. That means by just a couple of short years, and we’re speeding it up, 200 stations will have these modern gates serving more than 80% of our riders.” Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/c4337bbba3a10bdc16c7ed64db43c7f79e1091c6/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=60b7d18a0c5b2b9062501e600fb81a9d",
-   "lang": "en"
-  },
-  {
-   "title": "Russia and Ukraine say they’ve exchanged 500 prisoners from each side in the first stage of a swap - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsaTVPSXJ0ZThqem9mWHhZa1BSVjAyem1zRnpNNW9JMmVRU0NNYk9jVlZhMlZhbUJtTXJKTjRLR1Y4d3R4WWE4azM2a0NTaHpJZTh1WjB3X1Fqb0EwaW05T0FGelJvdkk0UU55a29Vd0VsZw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T21:58:05+00:00",
-   "summary": "Russia and Ukraine say they’ve exchanged 500 prisoners from each side in the first stage of a swap The Boston Globe",
-   "body": "Russia and Ukraine say they’ve exchanged 500 prisoners from each side in the first stage of a swap The Boston Globe",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "World leaders chart own course, expose rifts with Trump at G20",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T21:52:27+00:00",
-   "summary": "World leaders chart own course, expose rifts with Trump at G20 Reuters Leaders get increasingly blunt to Trump’s face at G20 CNN G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance AP News See the Heads of State and Tech Titans Who At",
-   "body": "World leaders chart own course, expose rifts with Trump at G20 Reuters Leaders get increasingly blunt to Trump’s face at G20 CNN G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance AP News See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Trump talks up this G-20 while pondering the end of his term The Washington Post",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Russia and Ukraine Swap Record Number of POWs",
    "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
    "source": "NYT World",
@@ -652,21 +913,6 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc3NZbUtRV0ZrR183NWJvNVhqclVObDU2c1pLNW1KY3VDeXh0UERXUzlUd3BsUktPcUtLMWRUcmprS2tuUGtFWFhUS09JQlNlVlhPV0ZFdGNGRm4xeUk1cTd1UUZFNTJOY2hFTE5DbTNVRllwYVI0ODBUdlQ4cC15dHczVHYxMUVwUWVZVlF0VXpxTHUwSWRuZWI4R3Q5MEx4THlOTg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T21:49:00+00:00",
-   "summary": "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami CBS Sports Court ruling puts status of Texas Tech QB Castellanos in question ESPN Texas Tech Potentially Losing Their Star Quarterback Before the Playoffs is Alarming for College Football Sports Il",
-   "body": "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami CBS Sports Court ruling puts status of Texas Tech QB Castellanos in question ESPN Texas Tech Potentially Losing Their Star Quarterback Before the Playoffs is Alarming for College Football Sports Illustrated Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay the price CBS Sports Don’t cry for Texas Tech and Thomas Castellanos — that’s the risk of judge roulette The New York Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -706,11 +952,15 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWtRT2JuUzFUYlZvWDh6U2VYUmstbFVYTTBlS0FDb2w1THZ5MWtEdGNma29lMUZNSVNNVjEwcWNTeW1Fb2ROT2NSeWRxVXhQSGZHT1VrYWpmZkRTTE55NDJwMmo2VVJ5NS1uYVpvYkxHcUxHUkVFRHRLYzQ5VUJ2R2kwb3ItSUdiN2RBeEFab1NVRXNrZF8tU3BMUQ?oc=5",
    "source": "Google News",
    "published": "2026-12-15T21:45:14+00:00",
-   "summary": "Gemini’s computer use is now free on Mac The Verge Google Adds Free New Features to Gemini Desktop App for Windows and MacOS CNET Hand off more to-dos with new connected apps in Gemini. blog.google Google makes Gemini’s computer use on Mac free, but not in Europe The Next Web Gem",
-   "body": "Gemini’s computer use is now free on Mac The Verge Google Adds Free New Features to Gemini Desktop App for Windows and MacOS CNET Hand off more to-dos with new connected apps in Gemini. blog.google Google makes Gemini’s computer use on Mac free, but not in Europe The Next Web Gemini for Mac plugs into Mail and Messages—but needs your OK to send, 9to5Google reports Digg",
+   "summary": "Gemini’s computer use is now free on Mac The Verge Google Adds Free New Features to Gemini Desktop App for Windows and MacOS CNET Gemini for Mac adds Apple Messages and Mail as computer use goes free MLQ.ai Gemini Computer Use Goes Free in US, India, Japan, South Korea AI Weekly ",
+   "body": "Gemini’s computer use is now free on Mac The Verge Google Adds Free New Features to Gemini Desktop App for Windows and MacOS CNET Gemini for Mac adds Apple Messages and Mail as computer use goes free MLQ.ai Gemini Computer Use Goes Free in US, India, Japan, South Korea AI Weekly Gemini for Mac plugs into Mail and Messages—but needs your OK to send, 9to5Google reports Digg",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "South Korea",
+    "India",
+    "Japan"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -750,8 +1000,8 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUR0VE1iYzVnWHFrQ1NST1B1X0lkSmhsYXZKeldKLVJ4eUN2TW96ZEtEekRsZkZqcXVvRmx0TUF1dl83NnctOVpCVHpQYjdiX243Q3lEU3F2MHZrNmxPVDlWQnpZSkVLTmZlQ19HRGpsT2ZNU3psT3VfYndaUVMzb0ZIVWxLZW9MRWYwcTFSbHYzRHBVcmV4d1pZYzNfX2dNSVQ2SW45NlVjM0ZYb0JWbC1NZm5kaG5RemxTeGZwM2xTV2szM3BRcmdRbExoSWl4MGtvYWdkMGhlSG5sc2NsTG95UQ?oc=5",
    "source": "Google News",
    "published": "2026-12-15T21:38:50+00:00",
-   "summary": "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15 NBC Sports NFL postseason probabilities: How Week 15 can impact AFC, NFC playoff pictures NFL.com NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions ESPN NFL p",
-   "body": "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15 NBC Sports NFL postseason probabilities: How Week 15 can impact AFC, NFC playoff pictures NFL.com NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions ESPN NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race CBS Sports NFL Playoff Bracket Picture 2026-27 and AFC, NFC Standings After Week 14 SNF Bleacher Report",
+   "summary": "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15 NBC Sports Playoff-clinching scenarios for Week 15 of 2026 NFL season NFL.com NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions ESPN NFL playoff picture, stan",
+   "body": "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15 NBC Sports Playoff-clinching scenarios for Week 15 of 2026 NFL season NFL.com NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions ESPN NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race CBS Sports NFL Playoff Bracket Picture 2026-27 and AFC, NFC Standings After Week 14 SNF Bleacher Report",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -772,6 +1022,19 @@
     "Iran"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21a7f6763f9-1797367798.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHViSXJJOUdYVGJ3bVpsVFo4VFc3c2JrTUlNd3gtOWY5aWRWb01kOUVRdG16elItM2dZd0hucUxyYW5yZ1E5OGJMWGRYQXNNb2RMbnRUTG80TEUyZERhT1pBcFlBRkJpM1lwTDZkNXpFM1JJckVvNmVILTVxX2JCVnZMRHNzMWMzR2NyRVVKN2QyVHFu?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T21:32:56+00:00",
+   "summary": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal The New York Times Tuesday in bar exam scandal news: social media crashouts, more criminal charges and a federal lawsuit Arkansas Times Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension ",
+   "body": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal The New York Times Tuesday in bar exam scandal news: social media crashouts, more criminal charges and a federal lawsuit Arkansas Times Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension Arkansas Business Lawsuit challenges Arkansas Supreme Court’s suspension of attorneys in bar exam scandal Arkansas Advocate Prosecutors officially file case against Nancie Givens in Arkansas bar exam scandal KATV",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -905,8 +1168,8 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
    "source": "Google News",
    "published": "2026-12-15T21:11:30+00:00",
-   "summary": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak Yahoo Finance We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On. Barron's Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconduc",
-   "body": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak Yahoo Finance We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On. Barron's Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off Yahoo Finance Nvidia shares erase all gains since Jensen Huang returned as CEO CNBC Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) Seeking Alpha",
+   "summary": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak Yahoo Finance Nvidia shares fall below $120 mark to lowest close since May 2025 CNBC Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm Bloomberg Nvidia’s stock has officially shed 50% ",
+   "body": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak Yahoo Finance Nvidia shares fall below $120 mark to lowest close since May 2025 CNBC Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm Bloomberg Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ MarketWatch We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On. Barron's",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -914,17 +1177,15 @@
    "lang": "en"
   },
   {
-   "title": "Rick Scott isn’t giving up his crusade to ‘lock the clock’",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWY3dmJZc3R2Q1NTbFJ5RXI4QzJrU3lsY2lxQS1aV01nQUFxQnMyTnlxLXRXOGtGOVJkNnVHbDFsRmIwcDBlMUd5bFY3WmY4dFRnNDdTY1lyaTFfRzF6VTRQNzlLSzVHcDdGbkpjcDZTemVfSFQ3TlVUeWd4cXo2SlVPTHBXVXpSWTV0X2Y4ejNlTW1mUVo5WmhWblU?oc=5",
+   "title": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWVwYnc1UjdNdzczNGRnU0tFdWE2QzZEdWNSZ0x0WnpLaUszWV9Ua0dVamNxOXNHZTFuWjRoQncwRGpLcXU2OUpnUU91Q21fRmhwSUMtREFxMHpsdXVwWHNHNFdFQlE4emdrTVJPdVlpZTBvaVk2Zm5RRENNR3VPUlNUOUUtQ3g1a01HNzBJakVJWWFXYWJ1X0ZJWHUzVldIcjFOWVhGVEJ2WE5CZmVYSVZhc2RzZXQ2OTN5cnhpSk03VW8?oc=5",
    "source": "Google News",
-   "published": "2026-12-15T21:05:40+00:00",
-   "summary": "Rick Scott isn’t giving up his crusade to ‘lock the clock’ Politico Republican tanks Trump-backed permanent daylight saving time bill USA Today Rick Scott pushes for vote on Sunshine Protection Act before close of Congress Florida Politics Donald Trump Called Out by Critics After",
-   "body": "Rick Scott isn’t giving up his crusade to ‘lock the clock’ Politico Republican tanks Trump-backed permanent daylight saving time bill USA Today Rick Scott pushes for vote on Sunshine Protection Act before close of Congress Florida Politics Donald Trump Called Out by Critics After Supporting Bill to Make Daylight Saving Time Permanent Yahoo Lifestyle Canada 'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill Red Lake Nation News",
+   "published": "2026-12-15T21:04:00+00:00",
+   "summary": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI USA Today Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons Page Six Brooke Shields' husband Chris Henchy arrested on DWI charge in the Hamptons Fox News Brooke Shields’ Husb",
+   "body": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI USA Today Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons Page Six Brooke Shields' husband Chris Henchy arrested on DWI charge in the Hamptons Fox News Brooke Shields’ Husband Chris Henchy Arrested on Suspicion of DWI in the Hamptons People.com Brooke Shields’ Husband Chris Henchy Arrested on DWI Charge in the Hamptons Yahoo",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1007,18 +1268,49 @@
    "lang": "en"
   },
   {
-   "title": "To Keep Taiwan at Peace, the US Must Offer China More Than Deterrence - The National Interest",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVpaWE5qWExFa3d3MWN0TTRhZHpFZ3NYeldZU1hzX2lIMU4tcUNTejd2a2FMVm5sdGUwWkktRy1tdnlMaWduYUFwaVVXanQtODFNaTFJLTFGUloyakxrVU42QmFxRjhUNkg5WHRMVlY0aS1DSkRUU21rV2wtdDZONTRxT1RYQUlRbnZFeWdUekJpU19wWlc2Tg?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-15T20:53:24+00:00",
-   "summary": "To Keep Taiwan at Peace, the US Must Offer China More Than Deterrence The National Interest",
-   "body": "To Keep Taiwan at Peace, the US Must Offer China More Than Deterrence The National Interest",
+   "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZkSDdCNVR2Ujg5YURRY05XVlAyb3BxT0VuMF9ZdjlpYVlXX25BTEFxMVJNeXQxUnIyMTZnbG1CRDdDNl9YNUdlMU54WWI1aTdtRVBvTG9kMW9WREdyVnE4bEE2OEQtRWNnV3VLMlFBNDFjdVRURmN0RjVQTVdGU2FhQzBDQzEyc0dlbzd2R0FLNFRsd2hXY1lKQUJrRFVMVmJqWGIzLUtyZ1N0MTdScWp5VWxLRTlUQkpjaA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T20:47:54+00:00",
+   "summary": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program NBC News Opinion | Why Are Republicans Standing By This Wildly Unpopular School Policy? The New York Times Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan The Washington Post Trump",
+   "body": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program NBC News Opinion | Why Are Republicans Standing By This Wildly Unpopular School Policy? The New York Times Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan The Washington Post Trump’s new tax break could reshape how America pays for education Vox Shapiro opts Pennsylvania in to Trump-backed federal scholarship program The Hill",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russians attack Kyiv with ballistic missiles: several people killed and injured - Українська правда",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRzNMdEhobzd2UG9UUjJORkI0eWtjeFk1U0w0bFdoV1lCeDRzOGxLUlpoeFFTOW9iZXJGdjNSSEJHUG5BLVNwZmNvTkhhZ1B5akFHRmE2WEpGUFhhdUNqb3BuOTXSAXBBVV95cUxNRXpQdkZnak9aV1VvLU1WaWNDWXlWQWw4dkg3NmEyZUNTZWVQTTVQdlJoNk9MeFk1WV9udnlucVotN3ZVaHo5b1p5Q1pzakIzVmhrejdSQWF6Qm03cnM5bWJyY0dfQzk5UE9YMFpPWncy?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T20:46:00+00:00",
+   "summary": "Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russia Ends Two-Day Lull in Kyiv Air Raid Alerts During G20 With Ballistic Strike, Kil",
+   "body": "Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russia Ends Two-Day Lull in Kyiv Air Raid Alerts During G20 With Ballistic Strike, Killing Seven UNITED24 Media Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on The Guardian Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Lutnick blames Biden as US senators scrutinize his China chip record",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T20:42:48+00:00",
+   "summary": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials ",
+   "body": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China PBS",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
     "United States",
     "China",
-    "Taiwan"
+    "NATO"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1027,7 +1319,7 @@
    "title": "Zelensky says he is prepared to step down once Russia stops the war - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDNTaFg4ajRHM3BsbktVQjE4OHRLSW5UTjg1UnJCTG96dzU0aGdGbmNSclYzdXJYT0Q4MzdTSzNOeG1YSnZDMWtTcjdBNUtlQWxWUjRpcG1PNFdDUGxvQWVScFRyZklQM0RYTUlUOWZMZkhMbTRmZFJKaTB4WEcxNmVyWnFNR3BQSUE?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-15T20:47:56+00:00",
+   "published": "2026-12-15T20:42:41+00:00",
    "summary": "Zelensky says he is prepared to step down once Russia stops the war The Jerusalem Post",
    "body": "Zelensky says he is prepared to step down once Russia stops the war The Jerusalem Post",
    "category": "Ukraine / Russia",
@@ -1040,57 +1332,12 @@
    "lang": "en"
   },
   {
-   "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZkSDdCNVR2Ujg5YURRY05XVlAyb3BxT0VuMF9ZdjlpYVlXX25BTEFxMVJNeXQxUnIyMTZnbG1CRDdDNl9YNUdlMU54WWI1aTdtRVBvTG9kMW9WREdyVnE4bEE2OEQtRWNnV3VLMlFBNDFjdVRURmN0RjVQTVdGU2FhQzBDQzEyc0dlbzd2R0FLNFRsd2hXY1lKQUJrRFVMVmJqWGIzLUtyZ1N0MTdScWp5VWxLRTlUQkpjaA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T20:47:54+00:00",
-   "summary": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program NBC News Opinion | Why Are Republicans Standing By This Wildly Unpopular School Policy? The New York Times Give less to IRS and more to local schools South Dakota News Watch Gov. Shapiro is opting in",
-   "body": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program NBC News Opinion | Why Are Republicans Standing By This Wildly Unpopular School Policy? The New York Times Give less to IRS and more to local schools South Dakota News Watch Gov. Shapiro is opting in to a controversial federal school-choice program backed by President Trump Inquirer.com Josh Shapiro Opts Into U.S. Tax Credit That Will Benefit Jewish Schools Haaretz",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Lutnick blames Biden as US senators scrutinize his China chip record",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T20:42:48+00:00",
-   "summary": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News Ty Cobb predicts Lut",
-   "body": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Trump says he's willing to waive executive privilege for Howard Lutnick testimony CBS News",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China",
-    "NATO"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "San Franciscans demand answers after educator shot dead by off-duty CBP officer",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0M4S3pIWEJDNWd1bGNfa1p2aE5hYWc5QWRDeU1hN056ZHlTT1JjRWU3QUVkTjA0TEpfMUZrUEhMWUtTbGdLU1pwcDE3LXhiVG5Na1k0VHJrWWstSnk5UzJGRENpQXdyRkdrVl9jLXNKY3N6X0JaQ1NyelhZbDBoZGlneXZpakg4UWk4cTVmelZQVEtT?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T20:39:00+00:00",
-   "summary": "San Franciscans demand answers after educator shot dead by off-duty CBP officer The Guardian Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos What we know about Olivia Quinn’s fatal sho",
-   "body": "San Franciscans demand answers after educator shot dead by off-duty CBP officer The Guardian Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos What we know about Olivia Quinn’s fatal shooting in San Francisco KTVU Video: SFPD releases dashcam showing final minutes of Olivia Kim Quinn’s life Mission Local San Francisco teacher threatened to kill federal officer in fatal road rage confrontation NBC News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Scientists Discover the First New Land Mammal in the US in 88 Years - Gizmodo",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTlDcFNiLU5KVTdVaENIbUxWWXJYQ1BqeS0wWTNHQzNBOUpqc3VsOUQyLU1EZU1MYXZYZHdiMFpYbmh5MEhIOUtnaFcxZzdPd1VnWUZrN2twZ1pJalIweEZKRGVpQXdwaVNiRnFydkp2T0JweHI5bGRzSmQ3a3pRcS1HU2tYSkc1WVJVTmlDZGdLNXRXMko4Z1RvRkVweUE?oc=5",
    "source": "Google News",
    "published": "2026-12-15T20:35:48+00:00",
-   "summary": "Scientists Discover the First New Land Mammal in the US in 88 Years Gizmodo CU scientists discover first new land mammal from the US in eight decades University of Colorado Boulder New Species of Shrew Discovered in Colorado The New York Times Colorado scientists identify first n",
-   "body": "Scientists Discover the First New Land Mammal in the US in 88 Years Gizmodo CU scientists discover first new land mammal from the US in eight decades University of Colorado Boulder New Species of Shrew Discovered in Colorado The New York Times Colorado scientists identify first new U.S. land mammal in 88 years Axios First New Land Mammal Since 1938 Found in Colorado Newser",
+   "summary": "Scientists Discover the First New Land Mammal in the US in 88 Years Gizmodo CU scientists discover first new land mammal from the US in eight decades University of Colorado Boulder Another Shrew Just Dropped The New York Times New land mammal discovered in Colorado's San Juan Mou",
+   "body": "Scientists Discover the First New Land Mammal in the US in 88 Years Gizmodo CU scientists discover first new land mammal from the US in eight decades University of Colorado Boulder Another Shrew Just Dropped The New York Times New land mammal discovered in Colorado's San Juan Mountains by CU Boulder scientists 9News Colorado scientists identify first new U.S. land mammal in 88 years Axios",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1146,19 +1393,6 @@
    "lang": "en"
   },
   {
-   "title": "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions - The Hollywood Reporter",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUERKUkhudEZtWnhXbUtSTVotQ3A0d1RHRmlMOVpSY0UwakRlT0FMLUxGRnFzVE1wYVZtVXNaR3UtNXViRUtCbm1Rb0lmNjBWbGpmN2R4Y3U3X3lTN1E4bWJGRldmd3hpUE9GYkpIOFBkUFNNRnJudFdKY2xYUkdGX0VVS08wN24tREstTndjcw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T20:14:36+00:00",
-   "summary": "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions The Hollywood Reporter ‘The Odyssey,’ Taylor Swift Have a Good Day With Oscar Shortlists The New York Times 99TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ANNOUNCED Academy Press Office Oscar Shortlists 2027",
-   "body": "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions The Hollywood Reporter ‘The Odyssey,’ Taylor Swift Have a Good Day With Oscar Shortlists The New York Times 99TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ANNOUNCED Academy Press Office Oscar Shortlists 2027 -- All The Movies In 12 Categories Deadline Oscar shortlists feature ‘Digger,’ ‘Dune: Part Three,’ Taylor Swift and a lot of ‘The Odyssey’ AP News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
    "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1173,22 +1407,6 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWnNHVElMU092ZjBZWkNacERBeWFzU2N5NzRja2E2b2prd2dyeFptVEdfRFI5eXRyVFRYZ2ZEaG9uNnFZemw1cHVpLWFEbDlfc01GanpCZWxoUnRTM0w4QUx1MlkwbUtfYXYxVllIaHZtLXBEQ3dxRWI0dw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T20:03:00+00:00",
-   "summary": "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits The Guardian Pentagon policy bill goes down in flames Politico House GOP revolt tanks bid to advance defense policy bill Axios House Rules tees up full vote on NDAA, FISA renewal CyberScoop House f",
-   "body": "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits The Guardian Pentagon policy bill goes down in flames Politico House GOP revolt tanks bid to advance defense policy bill Axios House Rules tees up full vote on NDAA, FISA renewal CyberScoop House fails to advance $1.15 trillion defense policy bill The Hill",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1277,11 +1495,13 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOME5NanA5ZXlURkMwNzJLb05tYjl0S3dYQnc2ZE9SblJhU1M5aUtlVi1EOVIxSlp3QnVIOXhYdFNmM19wWjd6WFNYVkpHTkZ6cVNvUWF6eFA3WWFHRFcyLXFFY3Zab1R2d1R2SmtZbXJFZXpTS3RVQ2ZiNTZyYldsaWh5MUxjU09lRk9mMmNFMW5laE8tMklybG1sM3VFdDRvYnRVZXhSOFd2ZWxuNHd2Z1NqUkZpdw?oc=5",
    "source": "Google News",
    "published": "2026-12-15T19:50:18+00:00",
-   "summary": "OpenAI goes big on voice-controlled AI with Skydive app Yahoo Finance OpenAI Skydive further upends digital attention economy Axios OpenAI rolls out AI that lets users control a computer by talking to it CNBC OpenAI Makes Pivotal Bet on Voice Interface WSJ OpenAI hasn't shown its",
-   "body": "OpenAI goes big on voice-controlled AI with Skydive app Yahoo Finance OpenAI Skydive further upends digital attention economy Axios OpenAI rolls out AI that lets users control a computer by talking to it CNBC OpenAI Makes Pivotal Bet on Voice Interface WSJ OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing Business Insider",
+   "summary": "OpenAI goes big on voice-controlled AI with Skydive app Yahoo Finance My first day with Skydive — and the future of computing Axios OpenAI Skydive further upends digital attention economy Yahoo Finance OpenAI’s Skydive offers high-speed voice-controlled computer use TechCrunch Op",
+   "body": "OpenAI goes big on voice-controlled AI with Skydive app Yahoo Finance My first day with Skydive — and the future of computing Axios OpenAI Skydive further upends digital attention economy Yahoo Finance OpenAI’s Skydive offers high-speed voice-controlled computer use TechCrunch OpenAI claims ChatGPT will use your computer faster than you can with Skydive The Verge",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "Russia"
+   ],
    "image": "",
    "lang": "en"
   },
@@ -1305,26 +1525,11 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXdlcUVWN3lxTXRKTWtvQVQwNENPcXRBQUkwcUpDYVV1cmRFXzdoZlo2UjNwSlhYTFczbExlSmNISEtGanJ4a0E2OXNiWlZuRWFIbmQ0VEhoVjRKSEJjdXNXbUJScVpIXzV1MGtERkR2cjhjZ0NoVF81NzRlNGJmcDUxcVVKVEhBLXVXdmtSZzlVbWhYblI0bA?oc=5",
    "source": "Google News",
    "published": "2026-12-15T19:43:00+00:00",
-   "summary": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO Fortune Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will The New York Times Warren Buffett Leaves 400-Acre Farm, Boat and More to His",
-   "body": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO Fortune Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will The New York Times Warren Buffett Leaves 400-Acre Farm, Boat and More to His 3 Kids, Who Are Also Getting $20M Each People.com In Buffett’s Will, Friends, Family—and a CNBC Anchor WSJ Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift CNN",
+   "summary": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO Fortune Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift CNN Warren Buffett Leaves 400-Acre Farm, Boat and More to His 3 Kids, Who Are Also G",
+   "body": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO Fortune Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift CNN Warren Buffett Leaves 400-Acre Farm, Boat and More to His 3 Kids, Who Are Also Getting $20M Each People.com Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will The New York Times In Buffett’s Will, Friends, Family—and a CNBC Anchor WSJ",
    "category": "Global",
    "is_war": true,
    "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump to sit for deposition in BBC case next month - Axios",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTd6N0l6d0RVMlpjSi1KZ2FDQk9vNnVaVkNlck1WN2RKcVMyQWZCdzBWblFZcXhyRG5xck1GOElpM0ZUU3ppcHpEZXZtN1FhRzFOVzJoWEhDMzI2UnBYbkltdlp2ZklIYjVwSndWcVFWQTEzRDVybk16UzhEZGo2WUNUYkhjakk?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T19:42:45+00:00",
-   "summary": "Trump to sit for deposition in BBC case next month Axios Trump agrees to answer questions under oath in BBC defamation lawsuit BBC Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian T",
-   "body": "Trump to sit for deposition in BBC case next month Axios Trump agrees to answer questions under oath in BBC defamation lawsuit BBC Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian Trump set for deposition in his libel suit against BBC Politico",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1334,7 +1539,7 @@
    "source": "Google News",
    "published": "2026-12-15T19:41:00+00:00",
    "summary": "Johnny Depp Docuseries Set At Netflix Deadline Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’ The Guardian Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’ Variety Johnny Depp to Discuss Life and Career in Netflix Docuseries:",
-   "body": "Johnny Depp Docuseries Set At Netflix Deadline Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’ The Guardian Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’ Variety Johnny Depp to Discuss Life and Career in Netflix Docuseries: ‘Nothing Was Off Limits’ Rolling Stone Johnny Depp opens his archives for Netflix’s four-part treatment Digg",
+   "body": "Johnny Depp Docuseries Set At Netflix Deadline Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’ The Guardian Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’ Variety Johnny Depp to Discuss Life and Career in Netflix Docuseries: ‘Nothing Was Off Limits’ Rolling Stone Johnny Depp to Sit for 4-Part Netflix Doc Series (Exclusive) The Hollywood Reporter",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1352,21 +1557,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--lfnx4YBd--/c_crop,h_1125,w_2000,x_0,y_317/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/amaze_card_instarem_notice.jpeg?itok=9V4kTIzC",
-   "lang": "en"
-  },
-  {
-   "title": "FBI investigating tasing incident involving 70-year-old Native American",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNckcxbEExTHpKSnIzd25GV09lQVM2LTJ4QmxTWjZXY2kxOGY3YUJRazhWWWp5aVFEVVpBbWEwbW1iWC0zTGxVdkdBbHl6MXJQSGcxZHhvdkJoaEZXWU9NdVdtVmtNaG12eUtMV0JVaVZDYUo4cDRVMW5YR190TmZDUWhsRDNFT1BxUHhzOE1pblp0Z3Q0RWdLQUxSb1dKRzA3djE3Ym9CaDJSUWFNeTVfYVRQbTVNZHBiR2c?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T19:34:11+00:00",
-   "summary": "FBI investigating tasing incident involving 70-year-old Native American NBC News See more headlines & perspectives on Google News",
-   "body": "FBI investigating tasing incident involving 70-year-old Native American NBC News See more headlines & perspectives on Google News",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1399,6 +1589,21 @@
    "lang": "en"
   },
   {
+   "title": "From ashes of federal hemp ban, GOP senator proposes compromise for states",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmtpNW1NM1hyODRkb1d1V2p0NERQRjljMFNmbWVQbHladUI4bHN1cUJ1ZkdmSUtfMFBNckFTVVgxTldUNG8wbnVmcm16WUdFRXhCTGJSTzNNaGMwVFVDRTZBMzlCcTRIUlBaZDNPVHFQMkpfQjdOSkxkSzhjTm5teEZuU0l2ZkdnTkptbHA1SmpLbnlXS3FlYWVOckZod0dlWGpjSER1X2xfRFdW?oc=5",
+   "source": "Google News",
+   "published": "2026-12-15T19:30:00+00:00",
+   "summary": "From ashes of federal hemp ban, GOP senator proposes compromise for states USA Today ‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses CNN Willie Nelson, 93, sparks reaction with bold new message: 'I've been fighting' Yahoo Denton THC drink maker gets seco",
+   "body": "From ashes of federal hemp ban, GOP senator proposes compromise for states USA Today ‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses CNN Willie Nelson, 93, sparks reaction with bold new message: 'I've been fighting' Yahoo Denton THC drink maker gets second chance after Texas declines to enforce federal hemp ban WFAA Georgia agriculture department says it will not enforce federal hemp ban The Atlanta Journal-Constitution",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
    "link": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
    "source": "The Guardian",
@@ -1418,6 +1623,23 @@
    "published": "2026-12-15T19:15:31+00:00",
    "summary": "Putin envoy praises Trump’s ‘more realistic’ approach to ending Ukraine war Yahoo",
    "body": "Putin envoy praises Trump’s ‘more realistic’ approach to ending Ukraine war Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Putin envoy praises Trump’s ‘more realistic’ approach to ending Ukraine war",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RcFo2X2xObUw1c082dTFwUExBUHV4d2FMTkZaTHc4VzVBUzdqQTk1WVNCQ1BZTXE4bks5ZlRLUklJM1Y3elRqQzFNUUJYQlB3MHpZb1dn?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-15T19:15:31+00:00",
+   "summary": "Putin envoy praises Trump’s ‘more realistic’ approach to ending Ukraine war Fox News",
+   "body": "Putin envoy praises Trump’s ‘more realistic’ approach to ending Ukraine war Fox News",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
@@ -1606,19 +1828,6 @@
    "lang": "en"
   },
   {
-   "title": "Inside the Stadium-Sized ‘Avengers: Doomsday’ Premiere, Packed with as Many Brands as Superheroes - IndieWire",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTnNzMWotaVNQOGpLdEEzdjY2OXdRQjc4eFZVNmhyZEE0OFd5ajk5bnNQMDNsUk9JMTU1MzVRbzhiYjRDSTFfZWt2V0J6WmFNUXo1T3c1X283Q3dBWUZTaFk4d1luVzVTVTBObnNvLWlnZzhsczBrdjAydU10eFZ1NTdPTjBqaHhJTGRZSUYyQXB1YUxMa1YyRG82MUVZRVRNY2dHeFBMSFlBUQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:35:50+00:00",
-   "summary": "Inside the Stadium-Sized ‘Avengers: Doomsday’ Premiere, Packed with as Many Brands as Superheroes IndieWire Movie Review: A plea for the Avengers to stop assembling after the overstuffed ‘Doomsday’ AP News ‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the ",
-   "body": "Inside the Stadium-Sized ‘Avengers: Doomsday’ Premiere, Packed with as Many Brands as Superheroes IndieWire Movie Review: A plea for the Avengers to stop assembling after the overstuffed ‘Doomsday’ AP News ‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe The Hollywood Reporter ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him IndieWire Avengers: Doomsday Is an Epic Bummer: Review Consequence of Sound",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Ukraine war latest: 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2tJMlp3REFVWi1PeHcxQmV5VWJiR2VjdzM1R1pReHpac2JvRUV0U0pkNXVEaXVsNlgyQlJGTjdTZWp2Z05Fb3U0bkEtajhsUlByTlNYbUFWWHM2MFBJTzR2aE5zWHI4MzE2UzBwZF8yTlpoN2pzbHhwSk52WU5ObU5IY0NJLWlQY0xGQldVelhuRnc?oc=5",
    "source": "Google News · Ukraine",
@@ -1630,23 +1839,6 @@
    "countries": [
     "Ukraine",
     "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDNpNzk1WlZCS1V4WjVLS1M3LXZTaXpsSTNBMThWUW13QUNqaXNrVWZCRnRLQUlmMUk0NjZkLXA5YmhMUndjMkZpWlFpM0JvM2FndFdfcHNOSVl1Smx5S3dFejR0cUNwejR2LURELTZSLWh0QUZmMmtzYXM0aVZqR0ZuMA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:30:00+00:00",
-   "summary": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine CBS News Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine CNN Top Trump Advisers Split on Russia’s Intentions for Ukraine The New York Times Witkoff, Kushner w",
-   "body": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine CBS News Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine CNN Top Trump Advisers Split on Russia’s Intentions for Ukraine The New York Times Witkoff, Kushner won’t say if they agree with Putin’s G20 spin The Hill Witkoff, Kushner demur when asked whether Russia illegally invaded Ukraine The Washington Post",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1695,35 +1887,6 @@
    "lang": "en"
   },
   {
-   "title": "Top media reactions to Bills' comeback win at Lambeau against Packers - Buffalo Bills",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3ozbzE3VlpmNlNCNnZIaUVCRWdMQzJZLWtxc3ZTckFZT0pOci1oSWVvcHlzNTVSWTdncXlxQXJOZ1daZlNpWkVnSk5UMm1neTNFOVlIVW9QcHhOZlB2MGpKeDBia2J1WndNVVZmV09MeGduYTRxWW9mVEJRcnhUbGpYS3JocWJXTGJjQmY4LU9PZDZuaDRvUFBGcU5RdnExR091dA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:24:10+00:00",
-   "summary": "Top media reactions to Bills' comeback win at Lambeau against Packers Buffalo Bills The Gallant & The Gutless: Josh Allen, Matt LaFleur and a tale of two (very) different teams Go Long | Tyler Dunne Inbox: It’s a team game Green Bay Packers – packers.com Enough is enough: It's ti",
-   "body": "Top media reactions to Bills' comeback win at Lambeau against Packers Buffalo Bills The Gallant & The Gutless: Josh Allen, Matt LaFleur and a tale of two (very) different teams Go Long | Tyler Dunne Inbox: It’s a team game Green Bay Packers – packers.com Enough is enough: It's time for the Packers to move in a different direction 247Sports Matt LaFleur regrets 59-yard field goal try that swung momentum from Packers ESPN",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "UN Says Russia's 'Militarization' Of Ukrainian Children Constitutes War Crime - Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXl0ZnJGcktzcGFhcHdRM1htQUdrRkc4bWFENVVhTFdVeXgtUmFlOVVsWEc0ajFQb3lWSTRBQW5Qb0otUmdJWm5yX2dJbWVLU3l6Sm1sWk9oLVRVZk1ZeGJPWFpnUjVIQnBuWk5kd2hXa3pMUGpnMWlCaGl1MnBwYVc0Qnpxd2lqN012VkZ3aFRqY0xPeDJzWEJWWULSAZ8BQVVfeXFMTlBpRUxwUDgzU3FmTzdySmM1R3BBWUFDYVdhaEJRdFJwS1I4RG1VdVViR1lNcjVmS1JwVjNJTkxUV0JodGczMVlDUDNCX0EzcVd2UEs1a1RxdE9NNXJYSXRqVVJ6SVZaZF80eDFZWTJHUlpTSE5qUGNzb05WX1RBaDNQYVcxYm80RWx2Si1tYXE0OUNnT3FUYmFOMC16ODhJ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T18:23:22+00:00",
-   "summary": "UN Says Russia's 'Militarization' Of Ukrainian Children Constitutes War Crime Radio Free Europe/Radio Liberty",
-   "body": "UN Says Russia's 'Militarization' Of Ukrainian Children Constitutes War Crime Radio Free Europe/Radio Liberty",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1736,6 +1899,22 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Saudi Airstrikes on Homes in Yemen's Taiz Province Kill Three Children, Injure Others: Health Ministry - Antiwar.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVEVYcXNlT1c1Y2huOHo2YmtrNk94dzlWMkk5TWdGMlFJRk5OaGM2UlZyODZDZ3hLVHlQUnYyM3ZzbHVOSjYxT1VqZnBKY2lUY2d5ZmdPNXdfaXkwVnFGYmM2X3Y5SllOcEZiOTRHeE5yNzh4Nkhxa28tYzBsYVh6TUsxdlBNTXhOU3ZYeV9hbHB1dG5iTFNXM1ZHckgwZkhOYUZwQTFoT0FWMzlFaFpHWXpoZW84NGt2Z1BPbTZGY3JoRWpXc0lPMTZaNVNwbnNPSHc?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-15T18:19:00+00:00",
+   "summary": "Saudi Airstrikes on Homes in Yemen's Taiz Province Kill Three Children, Injure Others: Health Ministry Antiwar.com",
+   "body": "Saudi Airstrikes on Homes in Yemen's Taiz Province Kill Three Children, Injure Others: Health Ministry Antiwar.com",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1769,151 +1948,6 @@
     "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Justin Timberlake Speaks Out for the First Time About Britney Spears’ Abortion: It ‘Was a Decision Between the Both of Us’ - Variety",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFN4LVJqUGVSUW5hZ01Gb1o4bTZiZFRpVEVUbmp0eGJpS0N3SlN5T1dmNkotSjByTkRaYmJ6NUwyemdvWXBJWnN3Wktldi1iT0hCQUNmX1VXa3hic21OVUhzdGZhQlNENXFWc0ZoZTVuMWFUdFlITFBublIyY0xtNUxJZ3N2cE8wZnFjVzBaQmJod29NSk9yTGRyZTIyMmpTZHpxeEtuRWQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:11:00+00:00",
-   "summary": "Justin Timberlake Speaks Out for the First Time About Britney Spears’ Abortion: It ‘Was a Decision Between the Both of Us’ Variety Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era Yahoo Timberlake review ",
-   "body": "Justin Timberlake Speaks Out for the First Time About Britney Spears’ Abortion: It ‘Was a Decision Between the Both of Us’ Variety Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era Yahoo Timberlake review – you end up really hoping the scandal-hit pop star is OK The Guardian Justin Timberlake’s BFF Jimmy Fallon Reacts to “Brutally Honest” Documentary E! News Justin Timberlake Doth Protest Too Much Defector",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Singapore to expand youth esports league, build talent pipeline ahead of 2029 SEA Games",
-   "link": "https://www.channelnewsasia.com/singapore/esports-youth-talent-expand-pipeline-sea-games-6717381",
-   "source": "CNA World",
-   "published": "2026-12-15T18:04:20+08:00",
-   "summary": "Funding pressures and the demands of competitive gaming remain challenges to sustaining the industry's growth.",
-   "body": "Funding pressures and the demands of competitive gaming remain challenges to sustaining the industry's growth.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s---pO8j0EA--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/885726381_1817304803734043_6553069201277344158_n.jpg?itok=cmfkGcvu",
-   "lang": "en"
-  },
-  {
-   "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:00:31+00:00",
-   "summary": "Google announces Lyria 4 music AI with more \"creative control\" Ars Technica Lyria 4: Evolving music generation into co-production blog.google Google’s Lyria 4 promises new drums without a whole-song do-over Digg Lyria 4 and Gemini Decision 2: Google's Unlisted Models OrcaRouter G",
-   "body": "Google announces Lyria 4 music AI with more \"creative control\" Ars Technica Lyria 4: Evolving music generation into co-production blog.google Google’s Lyria 4 promises new drums without a whole-song do-over Digg Lyria 4 and Gemini Decision 2: Google's Unlisted Models OrcaRouter Google Introducing Lyria 4 In Google Flow Music TradingView",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Aid network SG for Humanity contributes more than S$200,000 for Gaza winter relief supplies",
-   "link": "https://www.channelnewsasia.com/singapore/sg-humanity-winter-aid-volunteer-gaza-6716591",
-   "source": "CNA World",
-   "published": "2026-12-15T18:00:00+08:00",
-   "summary": "The winter relief supplies, sourced from Singapore and Egypt, form part of the first joint humanitarian initiative by the network that brings together Singapore’s aid groups, companies, community partners and volunteers.",
-   "body": "The winter relief supplies, sourced from Singapore and Egypt, form part of the first joint humanitarian initiative by the network that brings together Singapore’s aid groups, companies, community partners and volunteers.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Palestine",
-    "Egypt"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--qGXmSupD--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/_wal7089.jpg?itok=lbYrdW67",
-   "lang": "en"
-  },
-  {
-   "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos - Space",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-15T18:00:00+00:00",
-   "summary": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos Space NASA releases first images from its new Roman Telescope Denver7 NASA’s Roman Telescope Is Surveying the Cosmos. Here Are the Stunning First Images Yahoo Tech",
-   "body": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos Space NASA releases first images from its new Roman Telescope Denver7 NASA’s Roman Telescope Is Surveying the Cosmos. Here Are the Stunning First Images Yahoo Tech",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
-   "link": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-15T17:59:00+00:00",
-   "summary": "The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.",
-   "body": "The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80227337_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump ‘doesn’t have much credibility’ in Ukraine deal making: Mulvaney",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUVOMWlLVE9lalMzLWJHWm5qejg4X0s3ZGgyUTl6Y09tYnIybEdfRVAzMXR5TkVyXzBQOUhyWFN1Qk56WnhOTHNDa1FWbWRWNFhoVlQ4RUtBdUNGS0xwQXViVlFxdWpkeTBmWndoOFcwWGlBeXhjeC0tNkd1czJoSlFGaHh0NFFlSE1rSmNvc0hudlZqR2fSAZsBQVVfeXFMTlRLRHNlTWV1LTBmX1QzNGdMODBKbHhoanpZMWZ6eTBNYXIzalVnM0JrM210TXoxbzFrUnlhcUpUWlNKdkNxME5JM0l3SkJGaEFidFl6V1FTWW5USGR4LXhlRkFQWlNtZmE3U0xzUm1pREw0RkpDZHFzOUZ4N1F0NnVQTHRqVzNQZFN4c1FmRzlXNHUtV0lNSTRibnM?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T17:52:00+00:00",
-   "summary": "Trump ‘doesn’t have much credibility’ in Ukraine deal making: Mulvaney The Hill",
-   "body": "Trump ‘doesn’t have much credibility’ in Ukraine deal making: Mulvaney The Hill",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "HDB blocks could feature solar panels inspired by Peranakan tiles",
-   "link": "https://www.channelnewsasia.com/singapore/hdb-blocks-solar-panels-peranakan-tiles-design-6717366",
-   "source": "CNA World",
-   "published": "2026-12-15T17:44:11+08:00",
-   "summary": "First showcased in 2022, the technology is being developed with the aim of bringing it to market within the next three years.",
-   "body": "First showcased in 2022, the technology is being developed with the aim of bringing it to market within the next three years.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--YnCdtewf--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/screenshot_2026-12-15_172655.png?itok=6vfCLkhl",
-   "lang": "en"
-  },
-  {
-   "title": "What Do Putin’s Controversial G20 Address—And Europe’s Rebukes—Mean For Russia-Ukraine War? - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3FVVVZxZkM0RU5xSGlmcXlRelZwR2VWTlByTVdTekpjWnhiSkV1bDg0TzUwc2pRclo2cmd1Q1MyZGVsSG9NQmRYZERaMXdKTDFuUmxOeUs2TnNYMk5YS25zMHdQNVM4YmxDVEo1d0RRVTFZRGQ2M1NEWFBoWTJmWWJ5MzhRRDRHbFg5U2JPSVEzeC1JR2hfVXplei02UzEtbUxnV3hMUzhmQ2Z5VWdvbDAyM0QxWWhLc2Fmdm1KM3I3bzNtZjZVbl9ScG0wWk1vaFV4ZQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-15T17:43:29+00:00",
-   "summary": "What Do Putin’s Controversial G20 Address—And Europe’s Rebukes—Mean For Russia-Ukraine War? Forbes",
-   "body": "What Do Putin’s Controversial G20 Address—And Europe’s Rebukes—Mean For Russia-Ukraine War? Forbes",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-   "link": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-   "source": "The Guardian",
-   "published": "2026-12-15T17:42:51+00:00",
-   "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision t",
-   "body": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/4b1e040017ed1189ed97e3f4614357fd86146ce6/401_0_4728_3783/master/4728.jpg?width=140&quality=85&auto=format&fit=max&s=b07529e73650ca1cdfed5a3c0da3b030",
    "lang": "en"
   },
   {
