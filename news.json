@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T13:38:57.694415+00:00",
- "updated_yangon": "2026-12-16 20:08",
+ "updated": "2026-12-16T14:39:06.808069+00:00",
+ "updated_yangon": "2026-12-16 21:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,8 +9,10 @@
   "CNA World",
   "DW",
   "Google News",
+  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now Burmese",
   "NYT World",
@@ -20,11 +22,11 @@
  "countries": [
   [
    "United States",
-   47
+   45
   ],
   [
    "Ukraine",
-   21
+   26
   ],
   [
    "Russia",
@@ -32,35 +34,27 @@
   ],
   [
    "Myanmar",
-   17
+   16
+  ],
+  [
+   "China",
+   11
   ],
   [
    "India",
    9
   ],
   [
-   "China",
-   8
-  ],
-  [
-   "Israel",
+   "Iran",
    7
   ],
   [
-   "Palestine",
+   "Israel",
    6
   ],
   [
-   "Iran",
-   5
-  ],
-  [
-   "Germany",
+   "Palestine",
    4
-  ],
-  [
-   "France",
-   3
   ],
   [
    "United Kingdom",
@@ -71,11 +65,35 @@
    2
   ],
   [
-   "European Union",
+   "France",
    2
   ],
   [
    "NATO",
+   2
+  ],
+  [
+   "Pakistan",
+   2
+  ],
+  [
+   "Germany",
+   2
+  ],
+  [
+   "Turkey",
+   1
+  ],
+  [
+   "Yemen",
+   1
+  ],
+  [
+   "Saudi Arabia",
+   1
+  ],
+  [
+   "Iraq",
    1
   ],
   [
@@ -83,15 +101,7 @@
    1
   ],
   [
-   "Pakistan",
-   1
-  ],
-  [
    "Japan",
-   1
-  ],
-  [
-   "Turkey",
    1
   ]
  ],
@@ -106,10 +116,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 16,
+ "war_count": 24,
  "languages": {
-  "my": 28,
-  "en": 112
+  "my": 27,
+  "en": 113
  },
  "items": [
   {
@@ -234,6 +244,22 @@
    "lang": "en"
   },
   {
+   "title": "ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာက အဆင့် ၁ ဖြစ်လာ",
+   "link": "https://www.bbc.co.uk/burmese/live/cr20vw8x9eypt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-16T14:39:23+00:00",
+   "summary": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
+   "body": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Palestine",
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3593/live/0225d480-f8ec-11f1-be88-f75d4ac67e35.jpg",
+   "lang": "my"
+  },
+  {
    "title": "Iris Koh loses defamation suit against vaccine injury Telegram group founder",
    "link": "https://www.channelnewsasia.com/singapore/iris-koh-defamation-vaccine-injury-telegram-beatrice-choong-6719421",
    "source": "CNA World",
@@ -244,6 +270,200 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--btFc1qPe--/c_crop,h_1125,w_2000,x_0,y_131/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/1000143443.jpg?itok=dHjJzlNL",
+   "lang": "en"
+  },
+  {
+   "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+   "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+   "source": "NYT World",
+   "published": "2026-12-16T14:33:42+00:00",
+   "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+   "body": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU1djTVY1cjRYdU9XbGpTZWNTVFZoaTRCVmg3SlhQOVFXZTB6VE1wMl9xMFFFSjBzd1FpekZuOWxUTGpxTlhvU0hiOGRVRGhzNDJndV8ybUl5cTFpQ3M0dHY1RVh2OV9vUUZVSTd3X1loRjVyczFleU42RXBEaFdjUm0wOW5scTF5YWlYSEJpSHdNaGhGSVZGSTZRdTBZTEJTNkMzc0p6eEVPeEhyZ2Jxem1CUDR5ZGQ0ODJHckk1VWZJYS1BU0tqNFpaWVh0OEQwaDFHOGExcGlhV0l6SVMw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T14:31:00+00:00",
+   "summary": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released Sky News",
+   "body": "Ukraine war latest: Trump responds to leaked UK memo - as prisoners are released Sky News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Iran: How war and poverty are militarizing classrooms",
+   "link": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-16T14:31:00+00:00",
+   "summary": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+   "body": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://static.dw.com/image/80227588_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HOEh1QWFXYWVBNmxOTnRrQ195V1FkZkhnVFRJamRabU9SQzRCbnpEWjMxMm9zSUJUX1UzSlROUVpVakdOLUtTYU1CdnJ5QWdRZkRSQ1BXck5hNGZrc2dmMlVDaEhvQ2c?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T14:28:09+00:00",
+   "summary": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Reuters",
+   "body": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "India-US trade deal: What's at stake for the Indian economy?",
+   "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-16T14:27:00+00:00",
+   "summary": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+   "body": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "India"
+   ],
+   "image": "https://static.dw.com/image/80225742_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:26:34+00:00",
+   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third run",
+   "body": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/583656d05838d457f38c3fa388ace431a9c62a50/449_0_4910_3928/master/4910.jpg?width=140&quality=85&auto=format&fit=max&s=c7cdace61dfd58448a531012193d8950",
+   "lang": "en"
+  },
+  {
+   "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:26:11+00:00",
+   "summary": "Far-right activist told by judge he would probably go to prison if he committed any offence in next two years The far-right activist known as Tommy Robinson has been given a 12-month suspended prison sentence after his conviction over a campaign of harassment against journalists.",
+   "body": "Far-right activist told by judge he would probably go to prison if he committed any offence in next two years The far-right activist known as Tommy Robinson has been given a 12-month suspended prison sentence after his conviction over a campaign of harassment against journalists. He was found guilty in October of two counts of harassment causing fear of violence after targeting journalists from the Daily Mail who had reported on his alleged role influencing unrest that broke out after the 2024 Southport murders. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/648c9a72659a9124718488d56120d7126bc14e0f/1025_0_6759_5407/master/6759.jpg?width=140&quality=85&auto=format&fit=max&s=4d66d10c5d2aa917cf62491822e02acb",
+   "lang": "en"
+  },
+  {
+   "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:25:33+00:00",
+   "summary": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek Sign up for the Breaking News US email Amid mounting speculation over a possible rivalry for th",
+   "body": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek Sign up for the Breaking News US email Amid mounting speculation over a possible rivalry for the White House in 2028, secretary of state Marco Rubio may have stolen the spotlight from JD Vance at the G20, Politico reports from Doral. While the vice-president has spent December so far giving interviews and speeches laying out his vision for the United States, Rubio’s approval ratings have risen ( this poll found him “the best-liked Republican”, leading Vance 42% to 17% as “the clear early frontrunner for the 2028 Republican nomination”) – and he hasn’t ruled out launching a bid. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://i.guim.co.uk/img/media/314baf56623687b07bb396591b0dfe06777f8d2f/392_0_3342_2675/master/3342.jpg?width=140&quality=85&auto=format&fit=max&s=ae40e28fe6d71f325e2c6582ecd84200",
+   "lang": "en"
+  },
+  {
+   "title": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
+   "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:24:00+00:00",
+   "summary": "Brands’ owner, CDS Superstores, advises shoppers at The Range to change their passwords after some payment card details accessed The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers after a “cybersec",
+   "body": "Brands’ owner, CDS Superstores, advises shoppers at The Range to change their passwords after some payment card details accessed The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers after a “cybersecurity incident”. CDS Superstores told its customers that an unauthorised third party had accessed its systems, and had accessed contact information for shoppers at all three of its main brands. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4",
+   "lang": "en"
+  },
+  {
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T14:22:58+00:00",
+   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+   "body": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
+   "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:20:23+00:00",
+   "summary": "This blog is now closed, you can read more on this story here: Full story: Tommy Robinson given suspended sentence for campaign of harassment against journalists Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intend",
+   "body": "This blog is now closed, you can read more on this story here: Full story: Tommy Robinson given suspended sentence for campaign of harassment against journalists Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intended to cause some fear and distress. By the jury’s verdict this is plainly made out.” Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/58eff70304ab4c9ac3f64fd5cc12940a5eebdaf0/889_0_4917_3933/master/4917.jpg?width=140&quality=85&auto=format&fit=max&s=3da14db2da28eff4261ea5ee3b3b638d",
+   "lang": "en"
+  },
+  {
+   "title": "Will the upsides of the new £150 universal BBC licence fee outweigh the downsides?",
+   "link": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:17:07+00:00",
+   "summary": "While 22m households will see a £30 saving, some say it is bad news for the BBC and question how it will work in practice The pensioner was read her rights in her front room and interrogated there and then. Her crime? Watching Murder, She Wrote on a non-BBC Freeview channel. She ",
+   "body": "While 22m households will see a £30 saving, some say it is bad news for the BBC and question how it will work in practice The pensioner was read her rights in her front room and interrogated there and then. Her crime? Watching Murder, She Wrote on a non-BBC Freeview channel. She didn’t have a TV licence. “It’s just I’m a pensioner and can’t afford it,” the 69-year-old told the TV licensing officers. “I only get my pension, nothing else.” Any mitigation? “I have had a nervous breakdown,” she claimed. “I was under the hospital for a period of time.” Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/50cedb6292cf2c040808df4c5b54b9beac0ceac6/300_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=cc521e8cf351f503ae97af4f73f90def",
+   "lang": "en"
+  },
+  {
+   "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+   "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T14:16:44+00:00",
+   "summary": "This is a breaking news story.",
+   "body": "This is a breaking news story.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Turkey"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -260,20 +480,205 @@
    "lang": "en"
   },
   {
-   "title": "ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာက အဆင့် ၁ ဖြစ်လာ",
-   "link": "https://www.bbc.co.uk/burmese/live/cr20vw8x9eypt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-16T13:39:14+00:00",
-   "summary": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
-   "body": "ACLED ရဲ့ ၂၀၂၆ ခုနှစ် ပဋိပက္ခအညွှန်းကိန်းအရ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်တက်ပြီး ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံ အဆင့် ၁ ဖြစ်လာတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၆ ရက် ကမ္ဘာနဲ့ မြန်မာက ထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
+   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+   "source": "NYT World",
+   "published": "2026-12-16T14:13:20+00:00",
+   "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
+   "body": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Palestine",
-    "Myanmar"
+    "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3593/live/0225d480-f8ec-11f1-be88-f75d4ac67e35.jpg",
-   "lang": "my"
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Florida couple charged after pet raccoon kills baby at nursery",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T14:08:06+00:00",
+   "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+   "body": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c1e/live/69beb890-f951-11f1-b36e-f5b06db2f034.png",
+   "lang": "en"
+  },
+  {
+   "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news - The Tribune-Democrat",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOFEtTmtpQVVoYkNWVGlmRk4wa0ROZ29pTFZHMm92Qzc5aEFVbklnUmxKVDlPVWdCYTdlSWpIUUgxYWhfMkQzQklmSHQwTTk0YkRqNm8yWU00bEM5YU1mLTBkLTVUdmJ3TmRmblNDNnY4RHYwUi1TTlYtbG9oVktGUmc1STlQYng3NTYwQ2l1dE9ZV3ZTa3hIQzI5MVpzckVXVUJDMWdfUko1ZlhBRFZHRURKUkR5VEtYQzdxU2dBZGNhS2VpdGlYdFNYbTRmaDI2QmNvWWNVWmQ4eUV4TjFRNk5CWlV0RmNrdmN0aXA5MnREQ0Y5Q3R0NThRelZMQQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-16T14:06:00+00:00",
+   "summary": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news The Tribune-Democrat",
+   "body": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news The Tribune-Democrat",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+   "source": "NYT World",
+   "published": "2026-12-16T14:04:56+00:00",
+   "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+   "body": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T14:04:07+00:00",
+   "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+   "body": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T14:02:00+00:00",
+   "summary": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ The Guardian Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say NBC News Nvidia CEO Huang ",
+   "body": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ The Guardian Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say NBC News Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters Another Jensen Huang Bombshell The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:00:41+00:00",
+   "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after ",
+   "body": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people living in its vicinity. Members of the Cadia Community Sustainability Network (CCSN) have been concerned about potential air, land and water pollution emanating from the Cadia goldmine near Orange in the state’s central west. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=08cf7926f3986ae750111348426970cf",
+   "lang": "en"
+  },
+  {
+   "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+   "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
+   "source": "The Guardian",
+   "published": "2026-12-16T14:00:40+00:00",
+   "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones",
+   "body": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/06cade57e20a1f1009ebd734d5e605a4bfb26d7a/634_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=663d6c9044de0868c11ba552a8c3b9e7",
+   "lang": "en"
+  },
+  {
+   "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+   "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+   "source": "NYT World",
+   "published": "2026-12-16T13:54:58+00:00",
+   "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+   "body": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "source": "The Guardian",
+   "published": "2026-12-16T13:54:51+00:00",
+   "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several",
+   "body": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States",
+    "France"
+   ],
+   "image": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20",
+   "lang": "en"
+  },
+  {
+   "title": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T13:45:14+00:00",
+   "summary": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner arrive in Belarus amid major prisoner swap between Russia and Ukraine CNN Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass pris",
+   "body": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner arrive in Belarus amid major prisoner swap between Russia and Ukraine CNN Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap CBS News Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Emotional return home for Ukrainian soldiers after prisoner swap with Russia Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T13:45:14+00:00",
+   "summary": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News",
+   "body": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "source": "The Guardian",
+   "published": "2026-12-16T13:43:32+00:00",
+   "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable",
+   "body": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in Rhode ⁠Island district court by a bipartisan coalition of attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island, targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+   "lang": "en"
   },
   {
    "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
@@ -304,38 +709,56 @@
    "lang": "my"
   },
   {
-   "title": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – live updates",
-   "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-16T13:29:57+00:00",
-   "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, sentenced to 12 months in prison, suspended for two years Full story: Tommy Robinson given suspended sentence for campaign of harassment against journalists Holt said Yaxley-Lennon used private investigators to locate ",
-   "body": "Far-right activist, whose real name is Stephen Yaxley-Lennon, sentenced to 12 months in prison, suspended for two years Full story: Tommy Robinson given suspended sentence for campaign of harassment against journalists Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intended to cause some fear and distress. By the jury’s verdict this is plainly made out.” Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/58eff70304ab4c9ac3f64fd5cc12940a5eebdaf0/889_0_4917_3933/master/4917.jpg?width=140&quality=85&auto=format&fit=max&s=3da14db2da28eff4261ea5ee3b3b638d",
+   "title": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOF9teWJEcmpXc1JYcUNDVnhDUXhqUzVyQk9tYVhyY2lLQlhVTFpuLWlXTHNOeVdsYndsRUFsRzV6MzEzNEtLYnNXa1dJZEw0ZWNwSVlON0VzSHlOZVlNMHZ1UjJJTVVkY1dyOXZSRC1wZnZxZ3JGM2o1Nnh3WTVyUkVobXgzTUU3WF9PSWt3c0tqa1hBZlE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T13:31:07+00:00",
+   "summary": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Yahoo",
+   "body": "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "",
    "lang": "en"
   },
   {
-   "title": "Nandy says new BBC licence fee will be £100 for poorer households – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "source": "The Guardian",
-   "published": "2026-12-16T13:25:25+00:00",
-   "summary": "Nandy says existing BBC licence fee concessions would remain in place Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on ",
-   "body": "Nandy says existing BBC licence fee concessions would remain in place Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading...",
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T13:30:46+00:00",
+   "summary": "States sue OpenAI, Anthropic, other labs to halt frontier AI development Axios States sue AI companies to block ‘out-of-control’ models CNN AI companies sued by 4 states, including Kentucky, seeking more safety measures WLWT Four state attorneys general sue leading AI companies o",
+   "body": "States sue OpenAI, Anthropic, other labs to halt frontier AI development Axios States sue AI companies to block ‘out-of-control’ models CNN AI companies sued by 4 states, including Kentucky, seeking more safety measures WLWT Four state attorneys general sue leading AI companies over safety concerns CNBC Four states sue US and Chinese AI giants in demand for safety oversight The Guardian",
    "category": "Global",
    "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/583656d05838d457f38c3fa388ace431a9c62a50/449_0_4910_3928/master/4910.jpg?width=140&quality=85&auto=format&fit=max&s=c7cdace61dfd58448a531012193d8950",
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Family of Kurdish film-maker Yılmaz Güney call for retrial over 1974 murder conviction",
+   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T13:27:46+00:00",
+   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+   "body": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
    "link": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
    "source": "The Guardian",
    "published": "2026-12-16T13:25:17+00:00",
    "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipalit",
-   "body": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Precisely what happened next has been disputed for the past half century. What is certain is that Mutlu’s lifeless body exited the nightclub on a stretcher, with brain damage and a haemorrhage sustained through a bullet to the head, and Güney was prosecuted for his murder. Continue reading...",
+   "body": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -358,20 +781,33 @@
    "lang": "en"
   },
   {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T13:16:43+00:00",
-   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-   "body": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-   "category": "Ukraine / Russia",
+   "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T13:21:00+00:00",
+   "summary": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after ",
+   "body": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot told Netanyahu, Trump he would back joint US-Israeli military action in Iran, Yashar says - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMWZ4MEhpNXZsR0ZMTl9qTlpLZVJHWEo5endsWlRYMHQ1dFFEOG5xb1EzR3Fob1FjYXdGRHl1NVE3RVNDa0EwMU01NTVTdVBCUDIwcmF3ZTB6RjQ5UmVlYjdBalVaZkdHdjZxVkhfelBDbnFEMFZ5bnVwTQ?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-16T13:18:25+00:00",
+   "summary": "Eisenkot told Netanyahu, Trump he would back joint US-Israeli military action in Iran, Yashar says The Jerusalem Post",
+   "body": "Eisenkot told Netanyahu, Trump he would back joint US-Israeli military action in Iran, Yashar says The Jerusalem Post",
+   "category": "Middle East",
    "is_war": false,
    "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
+    "United States",
+    "Israel",
+    "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -388,20 +824,46 @@
    "lang": "en"
   },
   {
-   "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "source": "The Guardian",
-   "published": "2026-12-16T13:12:21+00:00",
-   "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several",
-   "body": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
-   "category": "Ukraine / Russia",
+   "title": "Asian NATO is a Necessity - RealClearWorld",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUFVCaHJJa0tfbWt4aERXRktiNThhanNYTUdIdlotbGZ1S1BoRm5JUS1UUW4zUElVS3lpT2MtSDhXQmJXSzVRTmlzYlFZdzNzTnlfYlVLSWh3N2N2SXhrUVpKNEFBRlh6bkI3YUdJRC1LRXNGOGtiUURUUFhkVmkxRS1rNlVlblloWHpWNG9fdmpzVzQ?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-16T13:12:50+00:00",
+   "summary": "Asian NATO is a Necessity RealClearWorld",
+   "body": "Asian NATO is a Necessity RealClearWorld",
+   "category": "Europe / NATO",
    "is_war": false,
    "countries": [
-    "Ukraine",
-    "United States",
-    "France"
+    "NATO"
    ],
-   "image": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "A Realist Approach to Ending the Ukraine War - RealClearWorld",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnRJTUJGa1pfMndQOVNDWVhQNXlGUlhnaFR3dGdqcG1nbFRWVVhoM3BzQm5QUmdOckNQbzhCUEpXUmtFWEY3eHQ0V1pXUDZNdFFBUENCUUk3MFNHTHN3YXV3SmtjMlFFRFJSU0JMU0NJSVZlX3hvZUE0U3RQelp6Mm5lOHU3LVg1RGwta1Yxb1hna3RWZ0k2a0NiUG56TmdDUDhFR2VRbWNQWEw4?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T13:12:49+00:00",
+   "summary": "A Realist Approach to Ending the Ukraine War RealClearWorld",
+   "body": "A Realist Approach to Ending the Ukraine War RealClearWorld",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Avengers: Doomsday review – This is the worst film in Marvel history",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUZOdUFiclFHYW1RTExxOVVacHhzbDRldWRQeHVJSkFsdnpDQkRyd0h2STczT09vYXM3RHlBX1VNV25pT2lLSXpKY0w4OFJqcEtFMWJUMWlWTU5XSmhGZVFrTXpuaVl1OHVSZUtsRk1sM3h1WllTc1psUl9MWndaeHFIem4xRG1nUVB6YnZYVDRlSm1ZNnd6a2dIY3hoempkZW9B?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T13:12:00+00:00",
+   "summary": "Avengers: Doomsday review – This is the worst film in Marvel history The Independent Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids The Guardian ‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent",
+   "body": "Avengers: Doomsday review – This is the worst film in Marvel history The Independent Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids The Guardian ‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better IMDb It’s time for these ‘Avengers’ to disassemble The Boston Globe \"Avengers: Doomsday\" Reactions As It Gets Low Initital Ratings Yahoo",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -409,8 +871,8 @@
    "link": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
    "source": "The Guardian",
    "published": "2026-12-16T13:11:47+00:00",
-   "summary": "Scott’s grant is biggest donation in the non-profit’s history as US faces high food prices and Snap aid cuts from Trump Feeding America, the largest domestic network of hunger-relief groups in the United States, announced Tuesday a $1bn gift from billionaire philanthropist MacKen",
-   "body": "Scott’s grant is biggest donation in the non-profit’s history as US faces high food prices and Snap aid cuts from Trump Feeding America, the largest domestic network of hunger-relief groups in the United States, announced Tuesday a $1bn gift from billionaire philanthropist MacKenzie Scott. The grant is the biggest donation in the non-profit’s history – and the greatest publicly disclosed gift from Scott, who has become one of modern philanthropy’s most prolific donors . Continue reading...",
+   "summary": "Scott’s grant is biggest donation in the non-profit’s history as US faces high food prices and Snap aid cuts from Trump Feeding America, the largest domestic network of hunger-relief groups in the United States, announced on Tuesday a $1bn gift from the billionaire philanthropist",
+   "body": "Scott’s grant is biggest donation in the non-profit’s history as US faces high food prices and Snap aid cuts from Trump Feeding America, the largest domestic network of hunger-relief groups in the United States, announced on Tuesday a $1bn gift from the billionaire philanthropist MacKenzie Scott. The grant is the biggest donation in the non-profit’s history – and the greatest publicly disclosed gift from Scott, who has become one of modern philanthropy’s most prolific donors . Continue reading...",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -420,51 +882,20 @@
    "lang": "en"
   },
   {
-   "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-16T13:10:53+00:00",
-   "summary": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek Sign up for the Breaking News US email Four US states have sued major American and Chinese AI c",
-   "body": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek Sign up for the Breaking News US email Four US states have sued major American and Chinese AI companies, seeking a court order to block the development and release ⁠of AI systems they ⁠say pose unacceptable risks to ​children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in Rhode Island District Court by a bipartisan coalition of attorneys general of Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island, targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek. Continue reading...",
-   "category": "Global",
+   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T13:09:47+00:00",
+   "summary": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+   "body": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+   "category": "Middle East",
    "is_war": false,
    "countries": [
-    "United States",
-    "China"
+    "Iran",
+    "Pakistan",
+    "Iraq"
    ],
-   "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0aeacc1d1898229d41c3c1c741ebbb1d",
-   "lang": "en"
-  },
-  {
-   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-   "source": "NYT World",
-   "published": "2026-12-16T13:09:46+00:00",
-   "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-   "body": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine live: Trump claims only his ‘friend’ Putin wants peace in divisive end to G20",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWtDejh6RDlUQ2pDelhrMWZEbTBiVWFTRjVOWGh6NnNrSU5wNV9WS1ZMcW9mTHh0Q19nUVZYZjRQS2xkYl9ZZVItb2ZQd3R1eWI3T2ZWSlktMTdHdllDYjZVWkpJdTRkamFIREg2MEpkTFJWXzJ6WWxpcWZ2QWREYktXWmJ6NFBweHR3NGRHQl9RYWtyMnNscDFjQTlvclhibzZ2aVlzal9nOVp5RW41RUhlUFpvYkxQX2c?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T13:09:26+00:00",
-   "summary": "Ukraine live: Trump claims only his ‘friend’ Putin wants peace in divisive end to G20 The Independent",
-   "body": "Ukraine live: Trump claims only his ‘friend’ Putin wants peace in divisive end to G20 The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2266154837-1797427493.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -500,12 +931,27 @@
    "lang": "en"
   },
   {
+   "title": "Zelensky says he’d be willing to step down if it would end war",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTm1oY18xMXpnanoyc0lRczBiYXNNZTlRMXZQQWs1ZGVsSEthZ1hrTThyMEVtT2EwN1RpeV9SWWhwcUNraE5NdjlMdE03cGNKbTVwWGZGY3FxU0RFUzZDRnA1SVpBSVBoUUViNy1fMWxKMlVhb2Z0NmxhQ01McWpEcEVJUnh3eUVYOVh2cEUyMVltZnVFc3pXT185S29oU01rVExjQWtSbUl6M2PSAbABQVVfeXFMTlY2eEhVMmNIcjN1S1dpc3FTVVZzYkFwTkRCSDh5WURaWVhpellyTTF3RjNmckxveTJwUE1Yd2pGTDRIUzhad21LNnNVa0dVa1BfQUEtWWpqek45M0lSSTVob0lqYlhTWHY5eTY2V25yajdBb0pQUnhDZGFjb3h1Z3oyY2dRNHRBd1RvZzJrcXc1YnBZQ3NwSXVzUktRWUNvNGhHd3lWVzJNdzJYendKUFE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-16T12:53:00+00:00",
+   "summary": "Zelensky says he’d be willing to step down if it would end war The Hill",
+   "body": "Zelensky says he’d be willing to step down if it would end war The Hill",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
    "link": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
    "source": "The Guardian",
    "published": "2026-12-16T12:52:22+00:00",
-   "summary": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention ",
-   "body": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention of Ukraine or Russia’s invasion of the country, hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov. While the summit delivered few firm trade deals, it led to fierce controversy after the Russian foreign ministry posted photos of Lavrov chatting warmly with US figures a day after European leaders had confronted him over Ukraine. Russian diplomats hailed the images as proof that the Kremlin was breaking out of western isolation. It drew sharp condemnation from senior US Democrats, former diplomats and prominent Ukrainians. What did Trump say about AI after meeting with China’s Xi? Experts and tech bosses in the US have been calling on Washington to implement guardrails to constrain AI’s advancement and ensure it does not slip out of human control. However, the US president said the future of AI safety would depend on Beijing’s actions . “If they’re going to do guardrails, we’re going to do guardrails,” he told reporters. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
+   "summary": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Don’t already get First Thing in your inbox? Sign up here Good morning. The White House has published a 3,000-word dec",
+   "body": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Don’t already get First Thing in your inbox? Sign up here Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention of Ukraine or Russia’s invasion of the country, hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov. While the summit delivered few firm trade deals, it led to fierce controversy after the Russian foreign ministry posted photos of Lavrov chatting warmly with US figures a day after European leaders had confronted him over Ukraine. Russian diplomats hailed the images as proof that the Kremlin was breaking out of western isolation. It drew sharp condemnation from senior US Democrats, former diplomats and prominent Ukrainians. What did Trump say about AI after meeting with China’s Xi? Experts and tech bosses in the US have been calling on Washington to implement guardrails to constrain AI’s advancement and ensure it does not slip out of human control. However, the US president said the future of AI safety would depend on Beijing’s actions . “If they’re going to do guardrails, we’re going to do guardrails,” he told reporters. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
    "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
@@ -514,6 +960,23 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=6ed2c741bc9c1106c957ad32fce9fad4",
+   "lang": "en"
+  },
+  {
+   "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0tNZnNBS243MnNORmVUbE9JME9TMmEySkNuRGJUQ0s3MDFSTmE0a05lZDE2LUFzd2NnZHAtVmRjeTI2dnNyM0QyV1NsVzJHTWgxX1dUU09xTmRyOWc5QjliRkpkMWk0Z05Wb2VtYU5pWHRwUDZfQWdOdlBqS2pVeWhwYk5ETWRiUzlRcHowVmo5QjZzMlV5U0JuUUI1MDJSRmVYc09WS0xsN2puSnRDdXNjeTBjRXdzNlgtcndsUExHUUhoTmM3a1lnejNRekt6dFBBcWI3ejREQ0dScXB1aw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T12:50:03+00:00",
+   "summary": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live The Guardian The one real, significant shift from Trump’s G20 summit CNN The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China The New York",
+   "body": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live The Guardian The one real, significant shift from Trump’s G20 summit CNN The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China The New York Times World leaders warn of AI-driven catastrophe within months, possibly weeks POLITICO.eu As fellow leaders warn of AI dangers, Trump shrugs The Washington Post",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United States",
+    "China"
+   ],
+   "image": "",
    "lang": "en"
   },
   {
@@ -573,6 +1036,19 @@
     "India"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/liam-livingstone-1797421208.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXF5WThFMkZHUG5mSS1YcHlSU3kxVnlWWVFTWDAtTlZTZEtIYnZDTWQ0bmh3X1lMekFyTUp0LVhZNnFubFZUUUJFMmRqaW9hUndTbVVUMjhwZm4xVUxwWmZLck5Pb1p1MGtxdHNHaUNlTXR3TUJMMnZtd3ZpaElxaHZ4UFJQbzQ1cUNvU1BmRjhRWTlIc2JZVHplX2EzR3Y3LXB3b3ZwaWJ5QmUxaUE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T12:39:59+00:00",
+   "summary": "Stolen Nvidia chips worth $200 million recovered from trailers in California NBC News See more headlines & perspectives on Google News",
+   "body": "Stolen Nvidia chips worth $200 million recovered from trailers in California NBC News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
    "lang": "en"
   },
   {
@@ -666,19 +1142,6 @@
    "lang": "en"
   },
   {
-   "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
-   "source": "The Guardian",
-   "published": "2026-12-16T12:14:21+00:00",
-   "summary": "Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies Twelve more women have accused the West Ham United co-owner David Sullivan of sexual abuse or predatory behaviour. The businessman is alleged to have engaged in an unwa",
-   "body": "Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies Twelve more women have accused the West Ham United co-owner David Sullivan of sexual abuse or predatory behaviour. The businessman is alleged to have engaged in an unwanted sex act with two women without discussing it first in addition to claims of sexual assault and groping, according to an investigation by BBC News and the Times. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/29cc6d53585ab02eae5fe05b36bd4f12caf31fea/242_0_2202_1763/master/2202.jpg?width=140&quality=85&auto=format&fit=max&s=0d80fffebd513f104e3b544f0a3450f5",
-   "lang": "en"
-  },
-  {
    "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
    "link": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
    "source": "The Guardian",
@@ -752,42 +1215,12 @@
    "lang": "en"
   },
   {
-   "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-   "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-   "source": "NYT World",
-   "published": "2026-12-16T12:04:02+00:00",
-   "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-   "body": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
-   "source": "The Guardian",
-   "published": "2026-12-16T12:02:01+00:00",
-   "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, sentenced after being found guilty of harassing two journalists Tommy Robinson sentenced for harassing journalists – live updates The far-right activist known as Tommy Robinson has been given a 12 months suspended pris",
-   "body": "Far-right activist, whose real name is Stephen Yaxley-Lennon, sentenced after being found guilty of harassing two journalists Tommy Robinson sentenced for harassing journalists – live updates The far-right activist known as Tommy Robinson has been given a 12 months suspended prison sentence following his conviction over a campaign of harassment against journalists. He was found guilty in October of two counts of harassment causing fear of violence after targeting journalists from the Daily Mail. The custodial sentence was suspended for two years. More details soon… Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/d2fef87157d27cc7a64e3c363aeaafa9f495d83e/986_0_4914_3933/master/4914.jpg?width=140&quality=85&auto=format&fit=max&s=51e28e64bdd077e9816c997e27fa9a0a",
-   "lang": "en"
-  },
-  {
    "title": "Bucky Irving says he’s “closing a chapter” in apparent retirement announcement - NBC Sports",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWHJSNWpfN3YtR1NCOWpQT01JSU9EaktDLUdlRzRnZFhrQTYxd3I0ci1ncXphR0FWcHExYk9PSGJQcWJGN3gxeTBhSUljVlQ0UENjLVV6M0FtdzZPU1Nud0IzUzZfQWVGWm5kUzExR2R3cWFKSHVjeV9DSTY5X1FMMjg1dkJfZjJPdUNUUm8zZ1FkUm5BOUhxdGlpREUtbzk3eTV6LU5NWWpKQ0NzMzFMdEg0Ylg2X0h2VGRmSl9XS09Ka0FnYkJCcm94Y2RUSmtZaWV3?oc=5",
    "source": "Google News",
    "published": "2026-12-16T12:01:54+00:00",
-   "summary": "Bucky Irving says he’s “closing a chapter” in apparent retirement announcement NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement Blea",
-   "body": "Bucky Irving says he’s “closing a chapter” in apparent retirement announcement NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement Bleacher Report Bucky Irving announces retirement from NFL at age 24 SB Nation Bucky Irving retirement: Best 3 candidates to replace Buccaneers RB Yahoo Sports",
+   "summary": "Bucky Irving says he’s “closing a chapter” in apparent retirement announcement NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Buccaneers’ Bucky Irving appears to announce retirement in Instagram post The New York Times Bucs Repor",
+   "body": "Bucky Irving says he’s “closing a chapter” in apparent retirement announcement NBC Sports Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility ESPN Buccaneers’ Bucky Irving appears to announce retirement in Instagram post The New York Times Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement Bleacher Report Bucky Irving sparks retirement rumors after cryptic posts: 'It’s been real Tampa … 7 logging off' Yahoo Sports",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -838,39 +1271,6 @@
    "lang": "en"
   },
   {
-   "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-   "source": "NYT World",
-   "published": "2026-12-16T11:58:00+00:00",
-   "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "body": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine and Russia begin second day of biggest prisoner swap",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T11:55:00+00:00",
-   "summary": "Ukraine and Russia begin second day of biggest prisoner swap Reuters Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Russia and Ukraine Swap Record Number of POWs The New York Times Russia and Ukraine begin largest prisoner exchan",
-   "body": "Ukraine and Russia begin second day of biggest prisoner swap Reuters Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Russia and Ukraine Swap Record Number of POWs The New York Times Russia and Ukraine begin largest prisoner exchange of the war BBC Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Russia urges Israel’s new government to maintain ‘balanced’ stance on Ukraine war - Ynetnews",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPSGt1aXBQSmFTSW9aNGQ3dHZrcnRWSkpCTlN6ZWZJa04xX3dVUzVGblgxY3laZXJNdzZvWGRRWVNZUTVtSDNjM01PYW9MS1BENlJCOFN3?oc=5",
    "source": "Google News · Ukraine",
@@ -916,19 +1316,6 @@
     "India"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T11:38:08+00:00",
-   "summary": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns The New York Times Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ The Guardian Jensen Huang's ",
-   "body": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns The New York Times Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ The Guardian Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony Yahoo Finance Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs Kotaku",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1014,21 +1401,6 @@
    "lang": "en"
   },
   {
-   "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-   "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-   "source": "The Guardian",
-   "published": "2026-12-16T11:08:31+00:00",
-   "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previou",
-   "body": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
-   "lang": "en"
-  },
-  {
    "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
    "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
    "source": "The Guardian",
@@ -1061,19 +1433,6 @@
    "lang": "en"
   },
   {
-   "title": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T11:00:44+00:00",
-   "summary": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children The Boston Globe As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times Does your baby need an early measles shot? Consider these factors P",
-   "body": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children The Boston Globe As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times Does your baby need an early measles shot? Consider these factors PBS In light of measles increase, extra vaccine dose recommended for some young travelers Charleston Gazette-Mail New MMR guidance offers earlier vaccine options for some children Spectrum News 13",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
    "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
    "source": "The Guardian",
@@ -1091,46 +1450,15 @@
    "lang": "en"
   },
   {
-   "title": "‘Part of the job’: US snowplow driver carves 50-mile path to help baby get emergency care",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/snowplow-emergency-care-baby",
-   "source": "The Guardian",
-   "published": "2026-12-16T11:00:36+00:00",
-   "summary": "Idaho snowplow driver clears path for ambulance to help infant get specialized emergency hospital care during storm An Idaho snowplow driver carved a 50-mile (80km) path through a snowstorm to help a baby get specialized emergency hospital care, a volunteer mission that potential",
-   "body": "Idaho snowplow driver clears path for ambulance to help infant get specialized emergency hospital care during storm An Idaho snowplow driver carved a 50-mile (80km) path through a snowstorm to help a baby get specialized emergency hospital care, a volunteer mission that potentially saved the newborn’s life recently – then shrugged off the family’s ensuing gratitude as “just part of the job”. Deloy Kunz’s intervention on behalf of infant Amaya Faith Sullivan has captured attention within sectors of the internet dedicated to uplifting human interest stories after officials reported that the baby has since been discharged from a neonatal intensive care unit (NICU) in time to spend her first Christmas at home with her family. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/846effca994e2b1cb0ffdd0f7dcbc68808ace3ed/100_352_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=40c9aff6a620dc3a9f4cba2126a19a62",
-   "lang": "en"
-  },
-  {
    "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmV5YWw2d3JWQUxxcmZTNDFpOTFtNENjZnYyRHJESVZWR0hhT0tiMjFZeEh2eUVURHd5QWJQWW02RW1ibjBqbmREYkF4T2VjY3NMY3BuSGItN2VpYkJTSE9TSlFrR0QxQW9faHZvblczVEQ5WEljelpHdWlCcjc5TWk1cE5DcUNCUEY0Z3BwSk9qY2RZZE9FekQ1Nm1uQVpOU3REc3ZSTWx1UmhQNXZTVjdUREVzd1dlY2VPZnpn?oc=5",
    "source": "Google News",
    "published": "2026-12-16T11:00:00+00:00",
-   "summary": "OpenAI's Skydive kicks off a new era of self-driving computers Yahoo Finance What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters AI Companies' Fight to Get You Off Your iPhone Is Beginning Business Insider OpenAI Skydive further upends digital attenti",
-   "body": "OpenAI's Skydive kicks off a new era of self-driving computers Yahoo Finance What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters AI Companies' Fight to Get You Off Your iPhone Is Beginning Business Insider OpenAI Skydive further upends digital attention economy Axios Will OpenAI's Skydive Lift The Doctor's Veil? Forbes",
+   "summary": "OpenAI's Skydive kicks off a new era of self-driving computers Yahoo Finance Meet Skydive OpenAI AI Companies' Fight to Get You Off Your iPhone Is Beginning Business Insider What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters OpenAI’s Skydive offers h",
+   "body": "OpenAI's Skydive kicks off a new era of self-driving computers Yahoo Finance Meet Skydive OpenAI AI Companies' Fight to Get You Off Your iPhone Is Beginning Business Insider What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters OpenAI’s Skydive offers high-speed voice-controlled computer use TechCrunch",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran to dominate PM Gadi Eisenkot's first meeting with Donald Trump next week - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMWZ4MEhpNXZsR0ZMTl9qTlpLZVJHWEo5endsWlRYMHQ1dFFEOG5xb1EzR3Fob1FjYXdGRHl1NVE3RVNDa0EwMU01NTVTdVBCUDIwcmF3ZTB6RjQ5UmVlYjdBalVaZkdHdjZxVkhfelBDbnFEMFZ5bnVwTQ?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-16T10:57:50+00:00",
-   "summary": "Iran to dominate PM Gadi Eisenkot's first meeting with Donald Trump next week The Jerusalem Post",
-   "body": "Iran to dominate PM Gadi Eisenkot's first meeting with Donald Trump next week The Jerusalem Post",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1154,8 +1482,8 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmZsNVZQSkUxbHJ2cmtWNDZ3UWEyMjRTaVgtV2ZJZWcteURlekFsM1puZmdYTnFNeHFlRElXN2V5NVRlVW4yVWg4dEx4d1BxdjJ2UXFPRnZ5RWlWMVdmYjQ1RzhFMGMydG5sM0dUY1ppRGxlMEtNV2tYdHFLdXFhNHpQWlBsc0poQm1nTTBOOV9QbG5X?oc=5",
    "source": "Google News",
    "published": "2026-12-16T10:55:00+00:00",
-   "summary": "Republicans’ newest 2028 problem: Texas Politico Texas GOP says RINO label must go as party eyes 2028 comeback The Texas Tribune Texas is having a bipartisan honeymoon. Will it last? CNN Do Republicans not understand what voters are trying to tell them? | Opinion Houston Chronicl",
-   "body": "Republicans’ newest 2028 problem: Texas Politico Texas GOP says RINO label must go as party eyes 2028 comeback The Texas Tribune Texas is having a bipartisan honeymoon. Will it last? CNN Do Republicans not understand what voters are trying to tell them? | Opinion Houston Chronicle Why Tarrant County could have clout in the new Democrat-led Texas House Fort Worth Report",
+   "summary": "Republicans’ newest 2028 problem: Texas Politico Do Republicans not understand what voters are trying to tell them? | Opinion Houston Chronicle Texas GOP says RINO label must go as party eyes 2028 comeback The Texas Tribune Texas is having a bipartisan honeymoon. Will it last? CN",
+   "body": "Republicans’ newest 2028 problem: Texas Politico Do Republicans not understand what voters are trying to tell them? | Opinion Houston Chronicle Texas GOP says RINO label must go as party eyes 2028 comeback The Texas Tribune Texas is having a bipartisan honeymoon. Will it last? CNN Why Tarrant County could have clout in the new Democrat-led Texas House Fort Worth Report",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [],
@@ -1178,6 +1506,19 @@
    "lang": "en"
   },
   {
+   "title": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children - The Boston Globe",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T10:35:04+00:00",
+   "summary": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children The Boston Globe As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times Does your baby need an early measles shot? Consider these factors P",
+   "body": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children The Boston Globe As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times Does your baby need an early measles shot? Consider these factors PBS In light of measles increase, extra vaccine dose recommended for some young travelers Charleston Gazette-Mail New MMR guidance offers earlier vaccine options for some children Spectrum News 13",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Music retailer Swee Lee hit by data breach at service provider",
    "link": "https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066",
    "source": "CNA World",
@@ -1191,17 +1532,32 @@
    "lang": "en"
   },
   {
+   "title": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+   "source": "Google News",
+   "published": "2026-12-16T10:13:04+00:00",
+   "summary": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News What Trump’s post-tariff playb",
+   "body": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News What Trump’s post-tariff playbook should look like with China CNN G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
    "source": "Google News",
    "published": "2026-12-16T10:12:03+00:00",
-   "summary": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming Yahoo Finance Stock Market News, Dec. 15, 2026: Dow Drifts Into Red ",
-   "body": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming Yahoo Finance Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally WSJ COMMENTARY: Trading Day: S&P 500 posts lowest close since April Reuters The Dow just wiped out its 2026 gains CNN",
+   "summary": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC COMMENTARY: Trading Day: S&P 500 posts lowest close since April Reuters Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally WSJ The Dow just wiped out its 2026 gain",
+   "body": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC COMMENTARY: Trading Day: S&P 500 posts lowest close since April Reuters Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally WSJ The Dow just wiped out its 2026 gains CNN World stocks fall after losses in major technology stocks deepen on Wall St AP News",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1241,8 +1597,8 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRMZldBcUtlVTZIOHVPMVlJZk56czRTa2pSeVRqRGVnU1VmX2xsOXZfcVRfV09wQU84aDRiV2dnNXdMZVp1V2hRdTNMS0dtRGRyM0Rsd1ZBU3FuNGhaWDgtckNMcVl1UUhvSUtzNEpoWnQ0RUQ5eHJMeVl2ZWM4R0dHSjhSMWVsRjNqcmgwenJ4cVc5ZUlKampB?oc=5",
    "source": "Google News",
    "published": "2026-12-16T10:07:00+00:00",
-   "summary": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times How Europe Frustrated Trump and Putin Paul Krugman | Substack Europeans dismayed as Trump closes Miami G20 by flaun",
-   "body": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times How Europe Frustrated Trump and Putin Paul Krugman | Substack Europeans dismayed as Trump closes Miami G20 by flaunting closeness to Putin Le Monde.fr Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post",
+   "summary": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today How Europe Frustrated Trump and Putin Paul Krugman | Substack Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders ",
+   "body": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today How Europe Frustrated Trump and Putin Paul Krugman | Substack Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1318,8 +1674,8 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEpZTU45TWh2akVPSWZLcjFDbnh1a2h5Q2hxaWl6TmtRNmVKMXd1ckZEVVdtNkNoMm44dW9YYkVPa1RWTmZiYi1ldFFiUTdleS1nMXBfaG5tZnBzZHpqaktvcmxSeWRLS0cxOGg1SlF4R2tkWExVczIwVFAwanFvT0N4cDdRTWd3cl9VOTdrV0Z6M1IzcjFCTUhta0dqbllOWTlfZ2xIUGFPdzFCRTBvazkxR2M2RlZFMnRzSUhtRWVLVHM?oc=5",
    "source": "Google News",
    "published": "2026-12-16T10:00:00+00:00",
-   "summary": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Five takeaways from the murder charges filed in Alex Pretti’s killing Star Tribune Immigration off",
-   "body": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Five takeaways from the murder charges filed in Alex Pretti’s killing Star Tribune Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis PBS An immigration officer is charged with murder for shooting Alex Pretti, takeaways from the G20 AP News",
+   "summary": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis AP News Nationwide warrant out for immigration agent in Alex Pretti death USA Today Five t",
+   "body": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis AP News Nationwide warrant out for immigration agent in Alex Pretti death USA Today Five takeaways from the murder charges filed in Alex Pretti’s killing Star Tribune Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1331,8 +1687,8 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlRfeUtkWXVDNDlkcWcxYWppQzlOQXE0MFFjUHV5MjF0Q3pQUzYtQW1odHl0bXQtQXRlOXN5c2QyUE9JOEEzR0NWVzlxU25hQTRFREMxbzU1ZkU5cWZTQV9yb2diaTFFYVZneXNPd3FMWm1oQ0RTUzM5eFZlLU1JRmViRQ?oc=5",
    "source": "Google News",
    "published": "2026-12-16T10:00:00+00:00",
-   "summary": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR",
-   "body": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR",
+   "summary": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News",
+   "body": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1385,19 +1741,6 @@
     "Japan"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T023008Z_819938152_RC2RSU9HU0NE_RTRMADP_3_JAPAN-BONDS-1797394001_869482-1797411369.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return - Deadline",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFNtWjJDV0JtbTRTWkZYMmVYWFdLOTU0QldmNjVtVUsybmpEaTRpaGVHR2tvbGlxLW4tSE5MTWdyTHZEdEdRa2NRUURXcjdXaHNGaEdqdUhlZVY2ZFZfMllsSk5NUWZyZ3hidWk4b0l0Q0JkTW5ZWXBIZU1LTFpCOEh0aFVmUTB3dTFvMm1kTWdxYVpTT3N3Vg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T09:44:00+00:00",
-   "summary": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return Deadline Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids The Guardian 'Avengers: Doomsday': Disney Analyst Rings the Alarm Bells on Quality The Hollywood Reporter Mo",
-   "body": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return Deadline Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids The Guardian 'Avengers: Doomsday': Disney Analyst Rings the Alarm Bells on Quality The Hollywood Reporter Movie review: Marvel characters collide in 'Avengers: Doomsday' Porterville Recorder Avengers: Doomsday review — 36 superheroes in search of a decent plot The Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1462,19 +1805,6 @@
     "Russia",
     "United States"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "At least five die in Kenya after eating anthrax-infected hippo meat - Euronews",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXdjbWFFV1hvMU80T053WHVwNmV4b2JGRG5fTDVvS1R2WERRdlV6cm9MOEZMZHBlZVJPNGhXRTVFaTk0WVNscGpCWFROelQtUlZRZkZmTThuOGVGT1VtUFRiVDdSaEdHdmhSdmEtUkxCVE5TTWxKSUtGRG1kU2RneVRjUzdJemVIdjM3UnNzd01kM21ZZWRnd0I4Y2pGM2VObUEtd1gtQWhfb0Y1Wm9YVkhFUTI5QQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T09:26:46+00:00",
-   "summary": "At least five die in Kenya after eating anthrax-infected hippo meat Euronews Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax ",
-   "body": "At least five die in Kenya after eating anthrax-infected hippo meat Euronews Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com At least 4 dead in Kenya after eating anthrax-infected hippo NBC News",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1573,47 +1903,6 @@
    "lang": "en"
   },
   {
-   "title": "AirPods Max 3: Everything to Expect - MacRumors",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NSmhWdUF6NnlXa1hFTUxZSU1faHJpZ2VtTWdYaWhfVGptM2ZYQm0tZHpnVDJubjRGRVllWDBzRURfZzZBXzlucmJKQWN1bE4yVkd1MU9nNmNhcGxUZUJRaUxyRS1CZ3lWYlVVUUNQNmQyUFo5LVlZeklBM1k?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T09:00:00+00:00",
-   "summary": "AirPods Max 3: Everything to Expect MacRumors Today in Apple history: AirPods Max supersize Apple’s audio magic Yahoo Tech Six Years After Launch, AirPods Max Retain Their Original Design MacRumors",
-   "body": "AirPods Max 3: Everything to Expect MacRumors Today in Apple history: AirPods Max supersize Apple’s audio magic Yahoo Tech Six Years After Launch, AirPods Max Retain Their Original Design MacRumors",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2s5WVJzZkFQMGdXTW03RVZFLW1vXy1hWXI4eEFUejBCUUZXMVF4M2ZJTlpkUnl4cFc2aDZnUmpJSHlfblpJZC1ObHVkZ3FJMzdhRDJYV1VWYzBlaVJwRWM0bkMyMFg1akJNM3dBc0lMdlJqNUJSOGx6N0FzVzJNMmZ1Q0NlSERrTUdOUWZhOFRWMDNnY0VhWlFfLUwzZE1VYTV0M1hyYmlhQ1k?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T09:00:00+00:00",
-   "summary": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia The Guardian",
-   "body": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia The Guardian",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Mapping the growing threats facing mosques across the US",
-   "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T08:56:33+00:00",
-   "summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
-   "body": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-US-map-attacks-mosque-community-1797406202.png?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "ဆောင်းနှင်းဖွေးဖွေးကြား အသက်ရှူကျပ်နေသော နယ်စပ် မူဆယ်မြို့",
    "link": "https://myanmar-now.org/mm/news/83098/",
    "source": "Myanmar Now Burmese",
@@ -1625,264 +1914,6 @@
    "countries": [],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/မင်္ဂလာမူဆယ်လမ်းပိုင်းရှိ-ပြည်သူ့စစ်-စစ်ဆေးရေးဂိတ်တစ်ခုအားတွေ့ရစဉ်-1.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
-   "link": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-16T08:44:00+00:00",
-   "summary": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
-   "body": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80227831_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T08:17:07+00:00",
-   "summary": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-   "body": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797409020.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
-   "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T08:01:55+00:00",
-   "summary": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-   "body": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2244ec-1797407980.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Zelenskyy says he will step down if Putin ends the war - POLITICO.eu",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejdwM28xallQZW5LZHlZTkUxR2U1bHJSQXFUUW5kaWhmTW9RcEVPY3FaXzN6aFRfck02QldrU2JtTGJoN2JSaVM5UG9ZMkI4NURzZkxfM3hmYWVRWUZ3YzM3N1Znc0I4TGFNZml5VlZlN2M3QmkyWUYzZnc5SmRLdFJLaWNHb04zb2VSY1RLSEZFdVBIUm1mQldB?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T07:59:00+00:00",
-   "summary": "Zelenskyy says he will step down if Putin ends the war POLITICO.eu",
-   "body": "Zelenskyy says he will step down if Putin ends the war POLITICO.eu",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "European Union"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-   "link": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:54:11+00:00",
-   "summary": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-   "body": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22367d09ab-1797404285.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-   "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:52:47+00:00",
-   "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-   "body": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-   "link": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:52:08+00:00",
-   "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
-   "body": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-home-owned-by-Hindu-family-near-the-demolition-site-1797399039.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Sex Pistols cancel show as Steve Jones rushed to hospital - Louder",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2dRUVBWOWR3RUJrcFFfSlVBWjcwTFl6bDUxS2xmOVZxSWtJNEJ2clphQ0Z5SFlFRlJsYTlLdGxfbG41cThPaVItQ0VVRXJHcWNaX3pXSmxaeEhrd0xqZGRtcng2ZzBFMEM5OTdUQVZNVmVGSy1Wb2c3RFZJX1cza21PZC1KYTRMWGN3Tg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T07:49:11+00:00",
-   "summary": "Sex Pistols cancel show as Steve Jones rushed to hospital Louder Sex Pistols suddenly cancel show after guitarist Steve Jones, 71, was rushed to hospital with mysterious ‘health issue’ Page Six Sex Pistols star rushed to hospital with heart issues - axing gig 45mins before The Su",
-   "body": "Sex Pistols cancel show as Steve Jones rushed to hospital Louder Sex Pistols suddenly cancel show after guitarist Steve Jones, 71, was rushed to hospital with mysterious ‘health issue’ Page Six Sex Pistols star rushed to hospital with heart issues - axing gig 45mins before The Sun Update: Sex Pistols featuring Frank Carter cancel second concert as band member battles health issue Female First Sex Pistols cancel concert minutes before showtime as Steve Jones rushed to hospital The Independent",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
-   "link": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-16T07:45:00+00:00",
-   "summary": "The governing coalition is criticizing Alternative for Germany's plan to establish a \"remigration\" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.",
-   "body": "The governing coalition is criticizing Alternative for Germany's plan to establish a \"remigration\" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80229511_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "AI is opening a new frontier of exploitation in the Global South",
-   "link": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:32:30+00:00",
-   "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
-   "body": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b223de955-1797406185.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows - Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYmUyWjdRbXcwNUREbVZLNzE4QVVGX3VoTzhyYjQteER4QVRSanB3Tndkc2pQLVJ0S2FkejFfNXZMXzBuNTFvR1pJQ1BKTGZvLXRBNGJJUG11TTg4dkgwUDIybnYtSnFqS0ZIWW9OWlAtc3dCZXBWRWM5T0phYUlYbElWZW93NElRUU9r0gGOAUFVX3lxTE9Ic3FDQVZpMzFzSDNKbEh2OVNPejBmREhOaTVxR3ZUTDZYV1pfdTc5WV9vRXVQV1VEN0pxdFcyOHYyTmhrclFWZHlBcmVFSzNxZ0xjM3oxdlRHUnE0OFVHRld5djZNY1FiT09MRGJTYmFRazFuZ3RGLVItazBXZkRiUHZieDlYZk9aMmtEb2c?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-16T07:27:04+00:00",
-   "summary": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows Radio Free Europe/Radio Liberty",
-   "body": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows Radio Free Europe/Radio Liberty",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:24:57+00:00",
-   "summary": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-   "body": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China",
-    "Turkey"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2135e18a87-1797338593.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "At 10, she co-founded a free violin programme for low-income kids – a decade later, she’s still teaching",
-   "link": "https://www.channelnewsasia.com/lifestyle/women/heema-izzati-zainudin-heartstrings-free-violin-lessons-children-6601741",
-   "source": "CNA World",
-   "published": "2026-12-16T07:22:28+08:00",
-   "summary": "What began with four students has grown into a programme that has supported more than 40 young musicians, including children with special needs. For singer-songwriter Heema Izzati Zainudin, music is about giving others opportunities they might otherwise miss out on.",
-   "body": "What began with four students has grown into a programme that has supported more than 40 young musicians, including children with special needs. For singer-songwriter Heema Izzati Zainudin, music is about giving others opportunities they might otherwise miss out on.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--quuufEQu--/c_crop,h_719,w_1278,x_0,y_124/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/03/heema-izzati-zainudin-heartstrings-co-founder.jpg?itok=dsz0vUvS",
-   "lang": "en"
-  },
-  {
-   "title": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlA3aG5VRFVFUUo3RWM1dS1RU0hMRGhyUWl5QUhYQmVUTWVyYTc4aElRRkV3LS0xVndSU2xhMXZGYmRzSFlnQmt6VmJxUkZoSHpkd3J6amtMbHQ4dW0wamwtZFowN0RtSUppZF9pX3FZZ0c5TXo4Szg1anhlWU1CSzJ4bDExX3ZQQmVFcEVVMFJqZGh1WHdadldiNG03WHA3UHgyVjdtMFNjcGQ2WlE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-16T07:15:00+00:00",
-   "summary": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan The Washington Post Pennsylvania Will Join the National Voucher Program Dividing Democrats The New York Times Shapiro opts PA into Trump-backed tax credit for scholarships Spotlight PA FSTC Guidance for Pennsylvan",
-   "body": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan The Washington Post Pennsylvania Will Join the National Voucher Program Dividing Democrats The New York Times Shapiro opts PA into Trump-backed tax credit for scholarships Spotlight PA FSTC Guidance for Pennsylvania’s Public Schools PA Department of Community & Economic Development (.gov) Gov. Shapiro says Pa. will participate in controversial Federal Scholarship Tax Credit Program 6abc Philadelphia",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-   "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
-   "source": "The Guardian",
-   "published": "2026-12-16T07:12:46+00:00",
-   "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, includin",
-   "body": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his 10-year plan would set out new options for a deeper relationship. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom",
-    "France",
-    "European Union"
-   ],
-   "image": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=140&quality=85&auto=format&fit=max&s=21f0defffa756345b159c9e6b549bc33",
-   "lang": "en"
-  },
-  {
-   "title": "Should AI be shaped by faith?",
-   "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T07:12:22+00:00",
-   "summary": "Should AI be shaped by faith?",
-   "body": "Should AI be shaped by faith?",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Copy-of-AJ_TH_AIFAITH_THUMB_HORIZ-01-1797405027.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Europe, US and Australia increasingly buy cocaine from Latin America",
-   "link": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-16T07:08:00+00:00",
-   "summary": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
-   "body": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Australia"
-   ],
-   "image": "https://static.dw.com/image/77654452_6.jpg",
-   "lang": "en"
   },
   {
    "title": "တိမ်းရှောင်နေသည့် မြန်မာဟိုင်ရှိန်း ပိုင်ရှင်ကို လစာကြွေးကျန်များပေးဖို့ အလုပ်သမားရုံး အမိန့်ချ",
@@ -2161,21 +2192,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/VTPKJA534NHP7HYPEPSUBDBOSM.jpg?auth=a29bb4712b822032195e6541da0418ccc7a4b7b4d643b0284a6f2c2295b36bb2&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "ကမ္ဘာမှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာကို ACLED သတ်မှတ်",
-   "link": "https://rfa.org/burmese/news/2026/12/14/myanmar-tops-acled-global-conflict-index-2026/",
-   "source": "RFA Burmese",
-   "published": "2026-12-14T23:08:10+00:00",
-   "summary": "ပဋိပက္ခအများဆုံးဒေသတွေကတော့ စစ်ကိုင်း၊ မကွေး၊ ရခိုင်၊ မန္တလေးနဲ့ တနင်္သာရီတို့ ဖြစ်ပါတယ်။",
-   "body": "၂၀၂၆ ခုနှစ်အတွက် ကမ္ဘာ့ပဋိပက္ခအညွှန်းကိန်းမှာ မြန်မာနိုင်ငံဟာ ပါလက်စတိုင်းကို ကျော်လွန်ပြီး ထိပ်ဆုံးရောက်လာတယ်လို့ နိုင်ငံတကာ လက်နက်ကိုင်ပဋိပက္ခတွေကို စောင့်ကြည့်လေ့လာနေတဲ့ အဖွဲ့အစည်းတစ်ခုဖြစ်တဲ့ “လက်နက်ကိုင်ပဋိပက္ခ ဖြစ်ပွားရာနေရာနဲ့ ဖြစ်စဉ်ဆိုင်ရာ အချက်အလက်” စုဆောင်းရေးအဖွဲ့ (Armed Conflict Location & Event Data - ACLED) က ဒီဇင်ဘာ ၁၄ ရက်နေ့မှာ ထုတ်ပြန်ပါတယ်။\n\nမြန်မာနိုင်ငံမှာ တစ်ရက်ကို ပျမ်းမျှ ပဋိပက္ခဖြစ်စဉ် ၂၇ ကြိမ် ဖြစ်ပွားပြီး လူ ၃၂ ဦး သေဆုံးနေသလို နိုင်ငံ့လူဦးရေရဲ့ ထက်ဝက်ကျော်ဟာလည်း ပဋိပက္ခတွေ ဖြစ်ပွားခဲ့တဲ့ နေရာတွေအနီးမှာ နေထိုင်နေကြတယ်လို့ ACLED က ဖော်ပြပါတယ်။\n\nကရင်ပြည်နယ်၊ မူတြော်ခရိုင်၊ ဥမီထာ (U Mi Hta) ရှိ ဆေးကုသဆောင်တစ်ခုကို စစ်တပ်က ဗုံးကြဲတိုက်ခိုက်ခဲ့ပြီးနောက် အပျက်အစီးများကို ၂၀၂၆ ခုနှစ်၊ ဇူလိုင်လ ၇ ရက်နေ့က တွေ့ရစဉ်။ (Athit Perawongmetha/REUTERS) ၂၀၂၅ ခုနှစ် ဒီဇင်ဘာ ၁ ရက်နေ့ကနေ ၂၀၂၆ ခုနှစ် နိုဝင်ဘာ ၃၀ ရက်နေ့အထိ နိုင်ငံနဲ့ နယ်မြေ ၁၅၆ ခုက ပဋိပက္ခဖြစ်စဉ်တွေကို ACLED အဖွဲ့က အဆင့်သတ်မှတ်ခဲ့တာပါ။\n\nအဲဒီလိုသတ်မှတ်ရာမှာ ပဋိပက္ခတွေကြောင့် သေဆုံးတာ၊ အရပ်သားတွေကို ပစ်မှတ်ထားတိုက်ခိုက်တာ၊ ပဋိပက္ခဖြစ်ပွားရာ နယ်မြေအကျယ်အဝန်း၊ ပဋိပက္ခမှာပါဝင်တဲ့ လက်နက်ကိုင်အဖွဲ့ အရေအတွက်… ဆိုတဲ့ အချက်လေးချက်ကို အခြေခံထားပါတယ်။\n\nကမ္ဘာ့အဆင့်သတ်မှတ်ချက်အရ မြန်မာနိုင်ငံဟာ လက်နက်ကိုင်အဖွဲ့ အရေအတွက် အဆင့် ၁၊ သေဆုံးမှု အဆင့် ၄၊ အရပ်သားတွေကို ပစ်မှတ်ထားတိုက်ခိုက်မှု အဆင့် ၆ နဲ့ ပဋိပက္ခဖြစ်ပွားတဲ့နယ်မြေ အကျယ်အဝန်း အဆင့် ၁၀ မှာ ရှိနေပါတယ်။\n\nတစ်နှစ်အတွင်း ပဋိပက္ခဖြစ်စဉ် အနည်းဆုံးအကြိမ် ၂၀ စီမှာ ပါဝင်ခဲ့တဲ့ အစိုးရတပ်ဖွဲ့မဟုတ်တဲ့ လက်နက်ကိုင်အဖွဲ့ ၅၁ ဖွဲ့ရှိပြီး ကမ္ဘာပေါ်မှာ လက်နက်ကိုင်အဖွဲ့ အများဆုံး ပါဝင်နေတဲ့ ပဋိပက္ခလည်း ဖြစ်တယ်လို့ ဆိုပါတယ်။\n\nအဲဒီထဲမှာ အာရက္ခတပ်တော် (AA) ပါဝင်ခဲ့တဲ့ ပဋိပက္ခဖြစ်စဉ် ၈၂၀၊ ကရင်အမျိုးသားအစည်းအရုံး (KNU) ပါဝင်ခဲ့တဲ့ ဖြစ်စဉ် ၅၆၆ ခု၊ ကချင်လွတ်လပ်ရေးတပ်မတော် (KIA) ပါဝင်ခဲ့တဲ့ ဖြစ်စဉ် ၄၉၂ ခုနဲ့ ပြည်သူ့ကာကွယ်ရေးတပ်ဖွဲ့ (PDF) တွေ ပါဝင်ခဲ့တဲ့ ဖြစ်စဉ် ၄၁၂ ခုရှိတယ်လို့ ACLED က မှတ်တမ်းတင်ထားပါတယ်။\n\nမကွေးတိုင်း၊ မြစ်ခြေဒေသတွင် စစ်တပ်နှင့် ပြည်သူ့ကာကွယ်ရေးတပ်ဖွဲ့ (PDF) တို့အကြား တိုက်ပွဲများကြောင့် ထွက်ပြေးတိမ်းရှောင်လာသူများ ပခုက္ကူမြို့အနီးရှိ ဘုန်းကြီးကျောင်းဝင်းတစ်ခုတွင် ခိုလှုံနေကြသည်ကို ၂၀၂၆ ခုနှစ်၊ ဇွန်လ ၁၆ ရက်နေ့က တွေ့ရစဉ်။ (STR/AFP) ပဋိပက္ခအများဆုံးဒေသတွေကတော့ စစ်ကိုင်းတိုင်း၊ မကွေးတိုင်း၊ ရခိုင်ပြည်နယ်၊ မန္တလေးတိုင်းနဲ့ တနင်္သာရီတိုင်းတို့ ဖြစ်ပါတယ်။\n\nစစ်ကိုင်းတိုင်းမှာ ပဋိပက္ခဖြစ်စဉ် ၁,၇၀၁ ကြိမ်နဲ့ အများဆုံးဖြစ်ပြီး မကွေးတိုင်းမှာ ၁,၄၂၁ ကြိမ်နဲ့ ရခိုင်ပြည်နယ်မှာ ၁,၀၁၆ ကြိမ် ရှိခဲ့ပါတယ်။ အဲဒီဒေသငါးခုထဲမှာ သေဆုံးသူအများဆုံးက မကွေးတိုင်းဖြစ်ပြီး လူ ၂,၂၀၃ ဦး သေဆုံးခဲ့တယ်လို့ ACLED က မှတ်တမ်းတင်ထားပါတယ်။\n\nACLED ရဲ့ အညွှန်းကိန်းအရ မြန်မာနိုင်ငံပြီးရင် နိုင်ဂျီးရီးယားနဲ့ ယီမင်တို့က ဒုတိယနဲ့ တတိယနေရာမှာ ရှိနေပြီး အရင်နှစ်က ထိပ်ဆုံးမှာရှိခဲ့တဲ့ ပါလက်စတိုင်းကတော့ စတုတ္ထနေရာမှာ ရှိနေပါတယ်။\n\nကမ္ဘာတစ်ဝန်း နိုင်ငံရေးပဋိပက္ခတွေ အရင်နှစ်ထက် ၁၆ ရာခိုင်နှုန်း မြင့်တက်လာသလို လေကြောင်းနဲ့ ဒရုန်းတိုက်ခိုက်မှုတွေလည်း ၆၃ ရာခိုင်နှုန်း မြင့်တက်လာပါတယ်။ ကမ္ဘာ့လူဦးရေ ခြောက်ဦးမှာ တစ်ဦးဟာ ပဋိပက္ခတွေနဲ့ ထိတွေ့နေတယ်လို့ ACLED က ဖော်ပြထားပါတယ်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://www.rfa.org/resizer/v2/KKK4KCCFEFDX5KTMSSUT35BWI4.jpg?auth=9effab19d6de626e84e806ac5723b1fcadfc5090fb511a7bf93c5f7372bc18ab&smart=true&width=1500",
    "lang": "my"
   }
  ]
