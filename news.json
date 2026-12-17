@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T15:39:19.254343+00:00",
- "updated_yangon": "2026-12-17 22:09",
+ "updated": "2026-12-17T16:39:03.657281+00:00",
+ "updated_yangon": "2026-12-17 23:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -12,6 +12,7 @@
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now Burmese",
   "NYT World",
@@ -21,63 +22,71 @@
  "countries": [
   [
    "United States",
-   31
+   29
   ],
   [
    "Ukraine",
-   15
+   16
+  ],
+  [
+   "Russia",
+   12
   ],
   [
    "Myanmar",
    12
   ],
   [
-   "European Union",
-   12
-  ],
-  [
    "China",
-   12
-  ],
-  [
-   "Russia",
    11
   ],
   [
-   "Israel",
-   7
+   "European Union",
+   10
   ],
   [
    "Iran",
-   7
-  ],
-  [
-   "India",
-   7
+   9
   ],
   [
    "United Kingdom",
+   7
+  ],
+  [
+   "Israel",
    6
   ],
   [
-   "NATO",
+   "India",
    6
   ],
   [
    "Palestine",
-   6
+   5
   ],
   [
-   "Germany",
-   3
-  ],
-  [
-   "Australia",
-   3
+   "NATO",
+   5
   ],
   [
    "France",
-   3
+   4
+  ],
+  [
+   "Australia",
+   4
+  ],
+  [
+   "Germany",
+   2
+  ],
+  [
+   "Yemen",
+   2
+  ],
+  [
+   "Saudi Arabia",
+   2
   ],
   [
    "Taiwan",
@@ -106,14 +115,6 @@
   [
    "Belarus",
    1
-  ],
-  [
-   "Yemen",
-   1
-  ],
-  [
-   "Saudi Arabia",
-   1
   ]
  ],
  "categories": [
@@ -127,10 +128,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 17,
+ "war_count": 20,
  "languages": {
-  "my": 25,
-  "en": 115
+  "my": 26,
+  "en": 114
  },
  "items": [
   {
@@ -153,8 +154,8 @@
    "link": "https://www.channelnewsasia.com/singapore/singaporean-nsf-medic-jailed-russia-ukraine-war-6722861",
    "source": "CNA World",
    "published": "2026-12-17T18:17:00+08:00",
-   "summary": "Lance Corporal Donovan Liaw Wei Heng, 24, had been serving full-time National Service as a medic when he deserted his post and departed Singapore to participate in the war.",
-   "body": "Lance Corporal Donovan Liaw Wei Heng, 24, had been serving full-time National Service as a medic when he deserted his post and departed Singapore to participate in the war.",
+   "summary": "Lance Corporal Donovan Liaw Wei Heng, 24, had been serving full-time National Service as a combat medic when he deserted his post and departed Singapore to participate in the war.",
+   "body": "Lance Corporal Donovan Liaw Wei Heng, 24, had been serving full-time National Service as a combat medic when he deserted his post and departed Singapore to participate in the war.",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
@@ -178,6 +179,102 @@
    "lang": "en"
   },
   {
+   "title": "EV ကား ၀ယ်မရလို့ ဝေဖန်မှုကြုံနေတဲ့နေပြည်တော်ကုန်စည်ပြပွဲ",
+   "link": "https://www.bbc.co.uk/burmese/live/ck9d77l2yd3et?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-17T16:39:20+00:00",
+   "summary": "ICJ စီရင်ချက်အပြီး မြန်မာကို ပိတ်ဆို့အရေးယူမှုတွေ ထပ်တိုးဖို့ ဥရောပပါလီမန် EU တောင်းဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၇ ရက် ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "ICJ စီရင်ချက်အပြီး မြန်မာကို ပိတ်ဆို့အရေးယူမှုတွေ ထပ်တိုးဖို့ ဥရောပပါလီမန် EU တောင်းဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၇ ရက် ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar",
+    "European Union"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/036c/live/9d524b50-f9e1-11f1-b3d4-d165ef0066c3.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "How the Ebola Response Collapsed in This Congolese Town",
+   "link": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
+   "source": "NYT World",
+   "published": "2026-12-17T16:35:25+00:00",
+   "summary": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away",
+   "body": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away, officials warn the outbreak could spread towards the town of Kinshasa. An earlier version of this video included a graphic with an incorrect potential path for the spread of the disease. It has been replaced.",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "BBC လိုင်စင်အသစ်အတွက် အခကြေးငွေ ဘယ်လောက်ကုန်ကျမလဲ၊ ဘယ်သူက ပေးဆောင်မှာလဲ။",
+   "link": "https://www.bbc.com/burmese/articles/cjdx112n610zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-17T16:34:05+00:00",
+   "summary": "နှစ်စဉ်ကုန်ကျစရိတ်ကို လျှော့ချပေးမည်ဖြစ်သော်လည်း ပြန်လည်ပြုပြင်ထားသောစနစ်အောက်တွင် အိမ်ထောင်စုအားလုံး ပေးဆောင်ရန် လိုအပ်မည်ဖြစ်သည်။",
+   "body": "နှစ်စဉ်ကုန်ကျစရိတ်ကို လျှော့ချပေးမည်ဖြစ်သော်လည်း ပြန်လည်ပြုပြင်ထားသောစနစ်အောက်တွင် အိမ်ထောင်စုအားလုံး ပေးဆောင်ရန် လိုအပ်မည်ဖြစ်သည်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea58/live/8e00f6c0-f94a-11f1-8195-9b194497d3ab.png",
+   "lang": "my"
+  },
+  {
+   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-17T16:30:04+00:00",
+   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “divers",
+   "body": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b",
+   "lang": "en"
+  },
+  {
+   "title": "House overrides Trump’s veto of Epstein bill – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-17T16:23:48+00:00",
+   "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US email The House deba",
+   "body": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
+   "lang": "en"
+  },
+  {
+   "title": "Bank of England leaves interest rates on hold at 4%",
+   "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "source": "The Guardian",
+   "published": "2026-12-17T16:19:44+00:00",
+   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter ",
+   "body": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East. In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=140&quality=85&auto=format&fit=max&s=a29f635f35dac47f69959dce5da099c8",
+   "lang": "en"
+  },
+  {
+   "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:16:57+00:00",
+   "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+   "body": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524184.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
    "title": "Robinsons’ loyalty programme service provider hit by data breach",
    "link": "https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576",
    "source": "CNA World",
@@ -188,6 +285,54 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--RtaiCybR--/c_crop,h_1992,w_3543,x_1,y_0/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/tdy-migration/20200527_raj_covid_malls2.jpg?itok=XPNhIBQu",
+   "lang": "en"
+  },
+  {
+   "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
+   "link": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+   "source": "The Guardian",
+   "published": "2026-12-17T16:09:50+00:00",
+   "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors t",
+   "body": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=140&quality=85&auto=format&fit=max&s=1e0df2619af7dcd83886f71eedc65e1c",
+   "lang": "en"
+  },
+  {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHFnaU9CQ0pGeVhzS1kwVXczMWFuX0E4UHVYOWtsX0RrUnE0SFZtN2NXRkJ6NE5PVFZlQzluVnhUS2R5RDRtYUNCMFMySkVHNnpRNFhsc0tucjNtU2toMjhudlNnMXdKcEVFQklvZHJFbFpkN1pza2d4Qjl5U2o5YmVIYnNNYmRUZlpJUHJobGRSNWIzM2tRedIBngFBVV95cUxNdUpOVUlwZTB3LVF2LUY3Rk5iTDZvZWpZTkZIeWpocGJQQzZVbURUZDcxMHdnYW54NUlxb2lDU2JWOFVDWm0yemxlSkRBT21mWTdnMkpGR1g2WU9CVms5czVGYzlrc0U4Z21nX05Kd2VKeXJlX0lSVFE5NHJ2V2pXOUU5VTk4UjV4cjliSmx5My0tMmsxZmZhX25DYW1Gdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T16:08:22+00:00",
+   "summary": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump CNBC US set to ban Chinese cars despite fears it will backfire Reuters US Senate passes Chinese car ban through at least 2042 Yahoo! Finance Canada Detroit can’t hide from Chinese cars forever The Verge Senate ",
+   "body": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump CNBC US set to ban Chinese cars despite fears it will backfire Reuters US Senate passes Chinese car ban through at least 2042 Yahoo! Finance Canada Detroit can’t hide from Chinese cars forever The Verge Senate passes Chinese vehicle ban, sends it back to the House Automotive News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/17/luke-favaloro-inquest-drugs-nhs-doctor-relationship",
+   "source": "The Guardian",
+   "published": "2026-12-17T16:00:42+00:00",
+   "summary": "Exclusive: Family of Luke Favaloro, 35, say they found no evidence of prescriptions of painkillers and sedatives listed in toxicology report The family of a man who died unexpectedly in the UK with a cocktail of painkillers and sedatives in his system have told a coroner that he ",
+   "body": "Exclusive: Family of Luke Favaloro, 35, say they found no evidence of prescriptions of painkillers and sedatives listed in toxicology report The family of a man who died unexpectedly in the UK with a cocktail of painkillers and sedatives in his system have told a coroner that he was in an abusive relationship with an NHS doctor and want a forthcoming inquest to examine how he came to take the drugs. West London coroners have opened an inquest into the death of Luke Favaloro, an Australian investigator with the Serious Fraud Office (SFO), at his home in Fulham in May. The cause of death given in the 17 November hearing was pneumonia and multi-drug toxicity. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "United Kingdom",
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/dbcd69564ddcbb668996f435d1528db09b1abe20/0_352_3021_2415/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=6c0a83247915c351d0767d5f0993beb0",
    "lang": "en"
   },
   {
@@ -204,6 +349,111 @@
    "lang": "en"
   },
   {
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T15:55:52+00:00",
+   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T15:54:00+00:00",
+   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "body": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war live: Kyiv sounds alarm bells over ‘uranium in Russian missiles’",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-17T15:53:04+00:00",
+   "summary": "Ukraine war live: Kyiv sounds alarm bells over ‘uranium in Russian missiles’ The Independent",
+   "body": "Ukraine war live: Kyiv sounds alarm bells over ‘uranium in Russian missiles’ The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+   "source": "The Guardian",
+   "published": "2026-12-17T15:52:24+00:00",
+   "summary": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute veto of a bill compellin",
+   "body": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute veto of a bill compelling the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump’s veto, issued late on Wednesday night, sparked bipartisan criticism, with lawmakers from both parties urging US Congress to vote to override it. The bill would require the Department of Justice to release more documents related to its investigations into Epstein. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=d172d2b6468f4c91249e201dfcff6c6d",
+   "lang": "en"
+  },
+  {
+   "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T15:51:41+00:00",
+   "summary": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote NPR House votes to override Trump’s veto of the Epstein files enforcement bill NBC News Trump rages about Congress amid Epstein veto override threat Politico House overrides Trump’s veto on Epstein ",
+   "body": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote NPR House votes to override Trump’s veto of the Epstein files enforcement bill NBC News Trump rages about Congress amid Epstein veto override threat Politico House overrides Trump’s veto on Epstein files bill The Hill How Every House Member Voted to Override Trump’s Veto on the Epstein Bill The New York Times",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "US Congress overrides Trump veto of Epstein bill",
+   "link": "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-17T15:50:00+00:00",
+   "summary": "The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. He has vowed to veto the legislation \"again and again,\" even though that is not possible under the US Constitution.",
+   "body": "The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. He has vowed to veto the legislation \"again and again,\" even though that is not possible under the US Constitution.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static.dw.com/image/80238187_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+   "source": "The Guardian",
+   "published": "2026-12-17T15:49:29+00:00",
+   "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware a",
+   "body": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between. It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://i.guim.co.uk/img/media/e110958ccfeae5c06aa6371d34f8bd9837635657/46_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c64b78e653fb1ced50b2c69a1c58303e",
+   "lang": "en"
+  },
+  {
    "title": "Shining through the city: BTS fans go all out as 4-night Singapore concert run begins",
    "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concert-2026-army-fans-national-stadium-6721866",
    "source": "CNA World",
@@ -217,20 +467,47 @@
    "lang": "en"
   },
   {
-   "title": "EV ကား ၀ယ်မရလို့ ဝေဖန်မှုကြုံနေတဲ့နေပြည်တော်ကုန်စည်ပြပွဲ",
-   "link": "https://www.bbc.co.uk/burmese/live/ck9d77l2yd3et?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-17T15:39:31+00:00",
-   "summary": "ICJ စီရင်ချက်အပြီး မြန်မာကို ပိတ်ဆို့အရေးယူမှုတွေ ထပ်တိုးဖို့ ဥရောပပါလီမန် EU တောင်းဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၇ ရက် ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "ICJ စီရင်ချက်အပြီး မြန်မာကို ပိတ်ဆို့အရေးယူမှုတွေ ထပ်တိုးဖို့ ဥရောပပါလီမန် EU တောင်းဆိုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၁၇ ရက် ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Global",
+   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T15:43:36+00:00",
+   "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+   "body": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+   "category": "Middle East",
    "is_war": false,
    "countries": [
-    "Myanmar",
-    "European Union"
+    "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/036c/live/9d524b50-f9e1-11f1-b3d4-d165ef0066c3.jpg",
-   "lang": "my"
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T085209Z_315266852_RC2J7PA8XPL9_RTRMADP_3_IRAN-CRISIS-HORMUZ-1797508095.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Republican lawyer group is behind push to install Trump-aligned judges",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
+   "source": "The Guardian",
+   "published": "2026-12-17T15:42:06+00:00",
+   "summary": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked In the spring of 2025, Donald Trump ripped on Leonard Leo , the influential conservative who had quietly and dramatically moved the federal judiciary to the right. ",
+   "body": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked In the spring of 2025, Donald Trump ripped on Leonard Leo , the influential conservative who had quietly and dramatically moved the federal judiciary to the right. Federal judges had just ruled against Trump’s tariff plans and Trump blamed Leo and the Federalist Society for sending him nominees for the federal bench who weren’t sufficiently supportive. Leo was a “sleazebag”, Trump said, and a “bad person who, in his own way, probably hates America”. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/d4f46454073277c4254867586d56ed9fd6bdcb8a/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=ad1fbe0059e7bb1b4b1d3865d94110bd",
+   "lang": "en"
+  },
+  {
+   "title": "Tennessee woman fired over Charlie Kirk posts wins $400,000 settlement from state",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/tennessee-woman-fired-charlie-kirk-posts-wins-settlement",
+   "source": "The Guardian",
+   "published": "2026-12-17T15:41:17+00:00",
+   "summary": "Pam Owens was fired from her state government job after criticizing the late far-right commentator on social media A woman who was fired from her Tennessee government job over social media posts criticizing Charlie Kirk after the far-right political activist was fatally shot has ",
+   "body": "Pam Owens was fired from her state government job after criticizing the late far-right commentator on social media A woman who was fired from her Tennessee government job over social media posts criticizing Charlie Kirk after the far-right political activist was fatally shot has secured a $400,000 settlement from the state. Pam Owens’s attorneys announced her award on Wednesday, making her the latest among several to have lost their employment or otherwise endured professional consequences for commentary after Kirk’s death – before recouping six figures or more in compensation having argued that their constitutional right to free speech had been infringed. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/7109f044a03caa46c9ad3415cb499ca22b918c5a/100_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=22e947ffde51fee2dc602b5c288cc957",
+   "lang": "en"
   },
   {
    "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
@@ -264,6 +541,22 @@
    "lang": "en"
   },
   {
+   "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-17T15:31:00+00:00",
+   "summary": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships The Guardian",
+   "body": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships The Guardian",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
    "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
    "source": "Al Jazeera",
@@ -276,34 +569,6 @@
     "China"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23fba3-1797520291.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Palace emphasises ‘existing strengths’ of House of Lords in response to Burnham’s 10-year plan – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-17T15:30:21+00:00",
-   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker ",
-   "body": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/7d308b126d214c0c4debd27e859ee7caf1d85ab6/0_0_6165_4932/master/6165.jpg?width=140&quality=85&auto=format&fit=max&s=ed8c15c754c328368c145551ffb8ef23",
-   "lang": "en"
-  },
-  {
-   "title": "House voting under way in effort to override Trump’s veto of Epstein bill – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-17T15:24:50+00:00",
-   "summary": "Trump called his last-minute veto ‘courageous’ and vowed to repeatedly veto future Epstein bills, despite not having that power House to vote on overriding Trump veto of Epstein bill Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour v",
-   "body": "Trump called his last-minute veto ‘courageous’ and vowed to repeatedly veto future Epstein bills, despite not having that power House to vote on overriding Trump veto of Epstein bill Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4",
    "lang": "en"
   },
   {
@@ -334,21 +599,6 @@
    "is_war": true,
    "countries": [
     "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T15:15:41+00:00",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing Yahoo Finance S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates CNBC Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps",
-   "body": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing Yahoo Finance S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates CNBC Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage) Investor's Business Daily Wall Street rallies to its best day in weeks as AI chip stocks lead the way AP News US futures poised to extend rally after Wall Street posts its best day in weeks Boston Herald",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -397,6 +647,21 @@
    "lang": "en"
   },
   {
+   "title": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54d2YwcEJRZzEta0lvNFhSbWtXNlNEalVubUtQQjBBRGlQZnl5a08zVmp0QjRscHZqQUhvOVR0eUVhVF9Wa2M0M05qUk9CQkZROVZFaXJoXzFHTW9VXzJOcDllbzZRMjQ2VTNFUy1iZ3g?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T15:09:48+00:00",
+   "summary": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show The New York Times Nation's Net International Migration Hits Historic Low Census.gov US population sees sharp decline in growth as more leave country than enter BBC Opinion | Trump is making America small again ",
+   "body": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show The New York Times Nation's Net International Migration Hits Historic Low Census.gov US population sees sharp decline in growth as more leave country than enter BBC Opinion | Trump is making America small again MS NOW US Population Growth Slows as Immigration Drops, Census Says Bloomberg",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
    "source": "The Guardian",
@@ -412,16 +677,20 @@
    "lang": "en"
   },
   {
-   "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
+   "title": "Iran hits at least eight oil tankers in a day, sources say",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
    "source": "Google News",
-   "published": "2026-12-17T15:04:14+00:00",
-   "summary": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise Reuters An mRNA Vaccine Shows Promise for Bladder Cancer The New York Times Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial CNBC MSD, Moderna",
-   "body": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise Reuters An mRNA Vaccine Shows Promise for Bladder Cancer The New York Times Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial CNBC MSD, Moderna’s cancer vaccine shows multi-indication promise on Phase II UC win Yahoo Finance mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer STAT",
-   "category": "Global",
+   "published": "2026-12-17T15:05:36+00:00",
+   "summary": "Iran hits at least eight oil tankers in a day, sources say Reuters Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong Bloomberg Iran broadens strikes on tankers Semafor Iran war updates: Vesse",
+   "body": "Iran hits at least eight oil tankers in a day, sources say Reuters Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong Bloomberg Iran broadens strikes on tankers Semafor Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh Al Jazeera",
+   "category": "Middle East",
    "is_war": false,
-   "countries": [],
-   "image": "",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -440,7 +709,7 @@
    "lang": "en"
   },
   {
-   "title": "Executive Alice Huang expected to be indicted over Nvidia scandal, Lutnick says",
+   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
    "source": "The Guardian",
    "published": "2026-12-17T15:03:56+00:00",
@@ -484,6 +753,37 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--HJBWPH_G--/c_crop,h_449,w_799,x_85,y_30/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:mediacorp,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/secondary-school-students-singapore---3376400_3.png?itok=d9FOs4tW",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-17T15:00:04+00:00",
+   "summary": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine The New York Times",
+   "body": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine The New York Times",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T14:59:07+00:00",
+   "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times TikTok Fined $2B by European Union for ‘Addictive Design’ That’s Proven ‘Harmful’ to Young Users People.com TikTok fined $2 billion as EU targets features that keep users scrolling AP News TikTo",
+   "body": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times TikTok Fined $2B by European Union for ‘Addictive Design’ That’s Proven ‘Harmful’ to Young Users People.com TikTok fined $2 billion as EU targets features that keep users scrolling AP News TikTok Hit by Record $2 Billion EU Fine WSJ TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ Billboard",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "European Union"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -551,21 +851,6 @@
    "lang": "en"
   },
   {
-   "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-   "source": "The Guardian",
-   "published": "2026-12-17T14:53:07+00:00",
-   "summary": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass An image of a fire look-out tower in Colorado’s Medicine Bow-Routt national forest has been selected to replace an image on the National Park Service’s annual “Ame",
-   "body": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass An image of a fire look-out tower in Colorado’s Medicine Bow-Routt national forest has been selected to replace an image on the National Park Service’s annual “America the Beautiful” pass that last year featured a photograph of Donald Trump. The rollback of Trump’s image, which had been set alongside a picture of George Washington, is being greeted as a victory for some – at least on social media where numerous people made celebratory posts . Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/19fb6a287ab96a13fcf9fa7fd68d9bbc502da5e2/464_0_7135_5708/master/7135.jpg?width=140&quality=85&auto=format&fit=max&s=2f16dd6d884e520e64f9e254f38f27d3",
-   "lang": "en"
-  },
-  {
    "title": "North-South Line rail reliability drops 20% in November, while Bukit Panjang LRT's doubles to new record",
    "link": "https://www.channelnewsasia.com/singapore/mrt-rail-reliability-november-2026-lta-6722331",
    "source": "CNA World",
@@ -605,6 +890,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--hzbi0YUS--/c_crop,h_337,w_600,x_0,y_132/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/drinkies-2.jpg?itok=V9Nl8T2O",
+   "lang": "en"
+  },
+  {
+   "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3FGYTF3Nlk4amw2a2UtQjVPT055bFFCX2xpcmhYVlFvTUxDLU1WcXdSRjVtQkZHQjIyR3JnQTdyZnJZS2hublNxNEdia0xiRWRnMU50UzBzV24tRXRJWFViM1h3TXAxTnZJa01TYm5vekhzT0JlTGhINlJqa05uWV9tVmxjakFaam4tM1RKMWRSUE8xZE1tT0hJUERVQ29MMTZNTEZObVJscHlpd3M2V3JQRlR1akJjZ3dUVG9zbEl2UdIBxwFBVV95cUxQalNTdHh3MlAtc28xRUNVc0hyUFEzdS1Dc2dNZWkzcXc0Q2RrVHdHTVF3UGNnb1p2NHVCYlgyRlRSTkdlbmYyQ21sTThoODZhS2VPQU1aOUI0OGVzcEQyQXJZMVYyb0lwaEVHY0lacnIzci1HWEtYcmM1V2dTYXFZS1NxMnU0SjBUOElvekU5NzJmY0paWHV1TnhWNkVYTkdyMkl2YlhuVjZ2Z1JGR3c2UWJnRHpLQ0tDemNsRTQ0YXY5Q0VRR0FR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T14:44:00+00:00",
+   "summary": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says The Hill Trump’s Former Head of Immigration Enforcement Says Agent Charged with Murder in Alex Pretti Death Is a ‘Hero’ People.com Minnesota Seeks Arrest of Agent Charged With Murder in Ale",
+   "body": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says The Hill Trump’s Former Head of Immigration Enforcement Says Agent Charged with Murder in Alex Pretti Death Is a ‘Hero’ People.com Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting The New York Times Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis MPR News Authorities are working to bring federal agent charged in Alex Pretti’s killing into custody. Here’s how it could play out CNN",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -684,18 +984,19 @@
    "lang": "en"
   },
   {
-   "title": "House to vote on overriding Trump veto of Epstein Files Transparency Act",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
-   "source": "The Guardian",
-   "published": "2026-12-17T14:15:41+00:00",
-   "summary": "Trump doubles down on blocking release of more files, as lawmakers proceed with effort to make bill a law without his signature US politics live – latest updates Donald Trump has vowed to try to block legislation seeking to compel the US federal government to release more files f",
-   "body": "Trump doubles down on blocking release of more files, as lawmakers proceed with effort to make bill a law without his signature US politics live – latest updates Donald Trump has vowed to try to block legislation seeking to compel the US federal government to release more files from an investigation into the late convicted sex offender Jeffrey Epstein “again and again” after vetoing the bill on Wednesday night . The US president faced a barrage of criticism after announcing his decision to veto the Epstein Files Transparency Act II on Wednesday night, with relatives of Epstein’s victims attacking the decision. Continue reading...",
-   "category": "USA / Americas",
+   "title": "Philippine conviction crushes Sara Duterte's hopes of being president",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNk9WbGdNNWIxMVZLNlA1bjVBTG1wdENCdVlDZ01JZE9aQ1dBSm1BaElsZnl3NGxJcEVsSHdrblFubkVLSkNOd2FfbnlRMGhPNTRCQnlVbjBuOFAwTWh0ZGRHYnFKRUotcWNtLVE1dUo5aVRrRkRhNVVLVkdlazZCOElndExzMzhQSmRlUnhjblEtMHpLZU9Ld1NBeEtzeUJNOF9ucFBORVM1d2o5ZE5MYUpacEo5dE95QlJBdWZoMA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T14:24:57+00:00",
+   "summary": "Philippine conviction crushes Sara Duterte's hopes of being president Reuters Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators remove Vice President Sara Duterte from office over unexplained wealth Los Angeles Times ",
+   "body": "Philippine conviction crushes Sara Duterte's hopes of being president Reuters Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators remove Vice President Sara Duterte from office over unexplained wealth Los Angeles Times Philippine Vice President Sara Duterte is impeached and barred from running for president CNN Sara Duterte convicted in Philippines impeachment trial, will be removed from office The Washington Post",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "NATO"
    ],
-   "image": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=d172d2b6468f4c91249e201dfcff6c6d",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -715,12 +1016,28 @@
    "lang": "en"
   },
   {
+   "title": "From Taiz’s Mountains to Riyadh’s Skyline: Yemen’s War in Numbers - مركز سوث24",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTdVYWp5bWYwb2pRWmdob0VYekJsbm1TaVZOeURVWFdQaUZoNjRmekpnU05xeFJuMmFyN1YtbWtlUTdacHZORHUzTkotemE0NnpRendWaW5SdktoSFdneDRNbTJXLUU4eUhUTmxPUFBXYk9oZE9jYUV2TmVrTEZ5QVBBR1BZN2NBZE1DNVY3SWFtM0lLcDlLY2VmWmV1eGJ6eDJ5WTNTTnBvNEQyZ2hF?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-17T14:11:01+00:00",
+   "summary": "From Taiz’s Mountains to Riyadh’s Skyline: Yemen’s War in Numbers مركز سوث24",
+   "body": "From Taiz’s Mountains to Riyadh’s Skyline: Yemen’s War in Numbers مركز سوث24",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1ZWc3RUX1F4MFNJUjlBcFNwT3M0Sk95TEJjcWp5OVJsYXFLXzRYNWJZUWN6ZEpPVWNNeGkyNGFYVm5MZkRIanB1dTA3dDctSEM4RDRGVGZ4V0tXTmYzZXFMTlFlYXFibnJBb3FpT0ZOajdlamgyMHplZ1k5Ujd4VmhvQnZUM1NFQ1RZV18wNmZBYzNEOThXS0ZSRlVhSU9fR1hBSlRR?oc=5",
    "source": "Google News",
    "published": "2026-12-17T14:10:45+00:00",
    "summary": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app Ars Technica Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70% — experimental preview build now live for Xbox Insiders to begin testing Tom's Hardware XBOX Insi",
-   "body": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app Ars Technica Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70% — experimental preview build now live for Xbox Insiders to begin testing Tom's Hardware XBOX Insiders Can Already Test the Rust-Based XBOX PC App, as Startup Drops From 4.6 to 1.7 Seconds and Memory Usage Falls by 70% Wccftech Even Microsoft's own engineers are skipping Windows 11's WinUI, as its rebuilt Xbox app uses Rust and GPUI instead and boots in under two seconds Windows Latest Xbox on PC now has a Rust version in testing — with huge performance gains Windows Central",
+   "body": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app Ars Technica Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70% — experimental preview build now live for Xbox Insiders to begin testing Tom's Hardware XBOX Insiders Can Already Test the Rust-Based XBOX PC App, as Startup Drops From 4.6 to 1.7 Seconds and Memory Usage Falls by 70% Wccftech Xbox on PC now has a Rust version in testing — with huge performance gains Windows Central You can now try the faster Xbox app for Windows space4games",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -797,21 +1114,6 @@
    "lang": "en"
   },
   {
-   "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-   "source": "The Guardian",
-   "published": "2026-12-17T14:00:41+00:00",
-   "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the area’s history. Public lands advoc",
-   "body": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the area’s history. Public lands advocates celebrated the move, announced by federal officials on Tuesday, which will prevent real estate development in the region’s forest and meadows and support wildlife habitats, ecological restoration and “sustainable recreation”. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/2a247e609a6905319fece7f57c2b0b37e53a927a/359_0_4313_3450/master/4313.jpg?width=140&quality=85&auto=format&fit=max&s=ddf5eaf9892c56af25db0b9155d21df8",
-   "lang": "en"
-  },
-  {
    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
    "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
    "source": "The Guardian",
@@ -827,12 +1129,12 @@
    "lang": "en"
   },
   {
-   "title": "LIVE: US House votes on whether to override Trump veto of Epstein bill",
+   "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-17T14:00:16+00:00",
-   "summary": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
-   "body": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
+   "summary": "The House voted 415-5 to override Trump's veto of bill seeking to force the release of more records on Jeffrey Epstein.",
+   "body": "The House voted 415-5 to override Trump's veto of bill seeking to force the release of more records on Jeffrey Epstein.",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -846,8 +1148,8 @@
    "link": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-17T14:00:00+00:00",
-   "summary": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.",
-   "body": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.",
+   "summary": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression. DW has more.",
+   "body": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression. DW has more.",
    "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
@@ -856,21 +1158,6 @@
     "United States"
    ],
    "image": "https://static.dw.com/image/80253667_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
-   "link": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
-   "source": "The Guardian",
-   "published": "2026-12-17T13:58:14+00:00",
-   "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged 80 after a brief illness. A statement described the news as “",
-   "body": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged 80 after a brief illness. A statement described the news as “a profound shock to his family and friends”, and heralded him as “the last of an era, a true giant of the business who helped create the industry as we know it”. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/3740f219c46bfa1796dc5a1dbe45d9b1bc7eb15d/127_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=0c56d2e6b1d38a15b0dc38308aa2ef88",
    "lang": "en"
   },
   {
@@ -904,25 +1191,12 @@
    "lang": "en"
   },
   {
-   "title": "Conman who killed and dismembered friend jailed for at least 35 years",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
-   "source": "The Guardian",
-   "published": "2026-12-17T13:50:35+00:00",
-   "summary": "George Gordon, 65, murdered artist Delia McInerney, 62, and kept her body in freezer for almost three years A conman who murdered his friend and hid her dismembered body in a freezer for three years has been jailed for life. A judge at Liverpool crown court told George Gordon, 65",
-   "body": "George Gordon, 65, murdered artist Delia McInerney, 62, and kept her body in freezer for almost three years A conman who murdered his friend and hid her dismembered body in a freezer for three years has been jailed for life. A judge at Liverpool crown court told George Gordon, 65, he will serve at least 35 years in prison. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/f80edf18fae93a834f23ba7fcd8b095b3a1985dd/0_387_1273_1017/master/1273.jpg?width=140&quality=85&auto=format&fit=max&s=8eb2f97812840b2f68805b6e2ebe5c52",
-   "lang": "en"
-  },
-  {
    "title": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win - Yahoo Sports",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUWR2bjlmNG9tU0F5WTNTMDFTQkwyNE9VbDVVdmg4TjdGS3dqWVdtd3ZTMHktWmRRcTdqY25ZNk1CNE12Q0xoYXVILWZ3ZWJZM0drU1I2bVhRbmlLYlB5VXdwMkEtc3dDUUkxM29NTTVrVkNJV1dBOEFXdE5nQ2J1NWFYZnRRVEt4cE9QVXN4Xy1UZTRvZWVmTmRPNWlheHFZdktFRWJ3cmNlWlRqNmczdUs1SmVzUDhnT1RaRUt3bjlpcjFHRm1GMmM4djZvSUpqQTFsRy11V0xyYzExb294TlVUdw?oc=5",
    "source": "Google News",
    "published": "2026-12-17T13:49:35+00:00",
-   "summary": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win Yahoo Sports Lakers 121-118 Timberwolves (Dec 16, 2026) Game Recap ESPN JJ Redick explained his decision not to foul at end of Wolves win Silver Screen and Roll Lakers nip Wolves l",
-   "body": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win Yahoo Sports Lakers 121-118 Timberwolves (Dec 16, 2026) Game Recap ESPN JJ Redick explained his decision not to foul at end of Wolves win Silver Screen and Roll Lakers nip Wolves late in playoff-like atmosphere at Target Center Star Tribune Luka Dončić and Austin Reaves combined for 77, but JJ Redick saved the Lakers’ day - The Athletic The New York Times",
+   "summary": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win Yahoo Sports Lakers 121-118 Timberwolves (Dec 16, 2026) Game Recap ESPN Former All-Star sends stern warning to NBA as Luka Doncic, Lakers put league on notice Yahoo Sports Lakers n",
+   "body": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win Yahoo Sports Lakers 121-118 Timberwolves (Dec 16, 2026) Game Recap ESPN Former All-Star sends stern warning to NBA as Luka Doncic, Lakers put league on notice Yahoo Sports Lakers nip Wolves late in playoff-like atmosphere at Target Center Star Tribune Luka Drops 42 as Lakers Beat Wolves, Box Score Stats & Highlights for LaMelo Ball, Reaves, More Bleacher Report",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -991,19 +1265,35 @@
    "lang": "en"
   },
   {
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-17T13:27:38+00:00",
-   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWdYTXpoV2VJXzgxUHBEck4yMGhXcHROLXFpM1h5eDAwLXA2SHYzUHIzYVc4bTd2SFJaVExIdXI5U3NWSmhhM2c0TU1WOUxIQWVac0dXSEFQQUtlYnotaEdFRW43MVlyYUdyZngyOTltTVFQUTY4dkZ4ekFrcU5QdzJoM3g3cEMzM21iUGxwZTc2T18wRDFqQmEtTnlVQjRj0gGmAUFVX3lxTFBNWVJaOEZOSVU2TWR5TlNCZ2s1YldtWUhZMTBKTE9YekhYQ1R6TmtGTWx1QjJJZDgtWXdMY2JDRVZWWV9BUU8yT0VCUHhzUlc1V2o5WHhGZGFOQk8xUXdPaGJ2V0pIbWthTHR2Mm9qNkhfaV9pQllhdl9EZF9yRWVHVVNrdDRUeFE5b0JBYlJTTFhjcHlpU3ZVNW13bUxhbGpsNVJUNFE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:30:00+00:00",
+   "summary": "Strike on UN peacekeepers: Why are Israeli troops in Syria? Al Jazeera Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says BBC At least 4 dead, 11 injured in Israeli strike on UN facility, Nepali army says ABC News - Breaking News, Latest News and Vide",
+   "body": "Strike on UN peacekeepers: Why are Israeli troops in Syria? Al Jazeera Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says BBC At least 4 dead, 11 injured in Israeli strike on UN facility, Nepali army says ABC News - Breaking News, Latest News and Videos Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops WSJ Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan UN News",
    "category": "Middle East",
-   "is_war": false,
+   "is_war": true,
    "countries": [
     "Israel",
-    "Palestine"
+    "Syria"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYklPN3hyX2pLVkEzamNFZWxQREJtNWxTWE9CSjVNTTc1MjFwc1lLWlVxTk9NSjh3Uk00aUx6eEF4MG1OVVJFYVBSMFNHQ1dSMHNuOWRsVExMTnF3VkhYTFp4NzFqdWI5TTl2Ymo0dHFIbmladDh3cWV3TG9GbmZOWUJEOTVjUk1CbnlRR3B5WlhmdnVQMEJ0NlhXMkl1R1pweUxFOHRQdGJKeFZBT0lpR0h5WEFjNTNsdzFZdU9hUDgwSG8yaG43SGl1emxDUjRyYWNTWWxYUENjQ3plT2FlZlBFcEJKOFRXT1NURTlB?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:26:45+00:00",
+   "summary": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal Yahoo Finance Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates CNBC 'Completely dissembling': Senators not buying Lutnick argument Nvidia sale",
+   "body": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal Yahoo Finance Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates CNBC 'Completely dissembling': Senators not buying Lutnick argument Nvidia sales ban meant Commerce didn’t have to act Politico Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing WSJ Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "China",
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1019,22 +1309,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine-Russia war latest: Kyiv sounds alarm bells over suspected uranium found in Putin’s missiles",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-17T13:23:02+00:00",
-   "summary": "Ukraine-Russia war latest: Kyiv sounds alarm bells over suspected uranium found in Putin’s missiles The Independent",
-   "body": "Ukraine-Russia war latest: Kyiv sounds alarm bells over suspected uranium found in Putin’s missiles The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1068,6 +1342,19 @@
    "lang": "en"
   },
   {
+   "title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmtsLURDVUlHbTRNSmk4WHF1eElNRVV3cllINnhHSDZHOWllekJpVU1HMGFicThuRmVYcmFKd2pGRnBSZlpiNHA5c3lCMDNEdU1PcW9TcmlkdXVfMUlHS185TUZIenhDc2ExamotRllNUk00U3pTQTNNX3RQM3B5aHVmb2x0ZHJKMEg3Y0VzSWNjR1dGQ2c?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:17:55+00:00",
+   "summary": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ Yahoo Finance NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries The New York Times Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs d",
+   "body": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ Yahoo Finance NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries The New York Times Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas Fox News NYC Delivery Protection Act: Amazon warns of $5 surcharge ABC7 New York New York City Council votes on delivery bill Amazon has fought for months CNBC",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Police investigate woman for public nuisance, harassment at Yishun MRT station",
    "link": "https://www.channelnewsasia.com/singapore/woman-yishun-mrt-public-nuisance-harassment-police-6722211",
    "source": "CNA World",
@@ -1078,6 +1365,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--aXmkqfW4--/c_crop,h_759,w_1350,x_0,y_148/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/woman-mrt-yishun-nuisance.png?itok=ofQaCtET",
+   "lang": "en"
+  },
+  {
+   "title": "Jeff Probst reacts to crazy ‘Survivor 51’ finale fire-making do-over - Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3Y3M0pUbEVOY3pKVUs3UWtHQVZNeGtObS1WUTJ2UHJiR1F4V2tuVklONlh4TmxEbDdnemJsRUp2WWJuS2V2U2FfeXR1N0ZaNWdhSkVrNnRpMW5BTzlncUdGcXNIVE9MdHVVYnpxc1VaakkwaXc5UVoyX1djM0JpR3BlZEJpNUZuRFhQY3AzTFY?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:15:00+00:00",
+   "summary": "Jeff Probst reacts to crazy ‘Survivor 51’ finale fire-making do-over Entertainment Weekly ‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown The Hollywood Reporter Survivor 51’s Fire-Making Challenge Was So Awful The Worst Fire-Maker In S",
+   "body": "Jeff Probst reacts to crazy ‘Survivor 51’ finale fire-making do-over Entertainment Weekly ‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown The Hollywood Reporter Survivor 51’s Fire-Making Challenge Was So Awful The Worst Fire-Maker In Show History Dunked On It Yahoo ‘Survivor 51’ finale recap: A dominant performance for the ages Entertainment Weekly ‘Survivor’ Season-51 Finale Recap: Helicopter Parents Vulture",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1113,8 +1413,34 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjZTVElLclMzTmhscXNwYVpOZ05JTUhEanNzRGpHZ0ZkVlZZWDBNWkE0ZVJ5ck8ybFRGYmxWMHdxRURRUEVPUGRfZEZmREN5d0ZSY1ZXSVlwSjFNU2IxVXRBV25ONzdKZWFseC1IblVHNDdlTHdpRWw0LURsRHZUOXpkVVp4SmN1Q1BvMTFvYUtKNE5Pb2lIVWpCeHRvVGVqdWV5T0J1RmhwbVg1dkhleTlXcEh3cHMxNnNkbG5NMjQ1OHRIdVFiODNzd2xVVGtRRTdJ?oc=5",
    "source": "Google News",
    "published": "2026-12-17T13:13:00+00:00",
-   "summary": "Texas Tech faces stunning CFP forfeit threat over Thomas Castellanos ruling USA Today CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible CNN CFP Issues Statement on Student-Athlete Eligibility College Football Playoff Texas Tech’s star ",
-   "body": "Texas Tech faces stunning CFP forfeit threat over Thomas Castellanos ruling USA Today CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible CNN CFP Issues Statement on Student-Athlete Eligibility College Football Playoff Texas Tech’s star quarterback will play vs. Miami even if CFP rules team must forfeit, board chair says NBC News Perkins: Ex-Texas Tech star and Dolphins LB Jacob Rodriguez weighs in on Castellanos saga: ‘It’s unfair’ Sun Sentinel",
+   "summary": "Texas Tech faces stunning CFP forfeit threat over Thomas Castellanos ruling USA Today CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible CNN Thomas Castellanos’ Season With UCF Created Texas Tech Problem Yahoo Sports CFP Issues Statemen",
+   "body": "Texas Tech faces stunning CFP forfeit threat over Thomas Castellanos ruling USA Today CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible CNN Thomas Castellanos’ Season With UCF Created Texas Tech Problem Yahoo Sports CFP Issues Statement on Student-Athlete Eligibility College Football Playoff Texas Tech’s star quarterback will play vs. Miami even if CFP rules team must forfeit, board chair says NBC News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHoxNWl6QTlVa3NIOHJ5R1ZCQjVUREJGOW9INjhDUWl3RFNYcnRPLUIwT3VGNXJ2YmNvV25lX3RuWVR0el9IcGEwYmt3MWgzRmZsZ0RHQmNFUjh3ME0xWkdiN2dVdlpPaGh0YjFVNUZmeXFiclB2SExzNWxrdUl5V0ZpVVlHZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:11:57+00:00",
+   "summary": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances CBS Sports NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15 NBC Sports NFL Playoff Picture Week 15, Bracket Scenarios and AFC, NFC Standings Bleacher ",
+   "body": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances CBS Sports NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15 NBC Sports NFL Playoff Picture Week 15, Bracket Scenarios and AFC, NFC Standings Bleacher Report The Bills have a chance to take care of business Saturday. Here's what's at stake Syracuse.com Which fringe NFL playoff teams could do the most damage? Here are 5 that are still in the hunt - The Athletic The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "ECB readies hike after pound downed by BoE rate hold",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:11:40+00:00",
+   "summary": "ECB readies hike after pound downed by BoE rate hold Reuters ECB raises interest rates again under \"cloud of uncertainty\" Reuters European Central Bank follows Fed with rate hike after surprise UK hold CNBC Why Europe’s Central Banks Are Cooling on Rate Hikes WSJ Monetary policy ",
+   "body": "ECB readies hike after pound downed by BoE rate hold Reuters ECB raises interest rates again under \"cloud of uncertainty\" Reuters European Central Bank follows Fed with rate hike after surprise UK hold CNBC Why Europe’s Central Banks Are Cooling on Rate Hikes WSJ Monetary policy decisions European Central Bank",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1149,6 +1475,21 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797512851.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJ2V0RlOXhIU0h1S3hGTmgwaERBN2dTUGd5NEVhTGlySERhdlRWNnpOLTN5OWVQbHhWbW5leGhuRHFSbEdZekw0YWVRRk1kdUE0WDhKRWdZTVFFWVR5b2tQeXBaWmR3T3VkQ2VLMWI1a3hWUFU4Vi1KLVhHa0ZadUVKODI0bTE1aEo5X09sMDVZYmpqcDdvM2k4RDJkSHM?oc=5",
+   "source": "Google News",
+   "published": "2026-12-17T13:02:00+00:00",
+   "summary": "U.K. leader Andy Burnham announces plan to abolish House of Lords CBS News Britain’s prime minister unveils plan to replace 700-year-old House of Lords with elected senate CNN UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords Financial Times Britain’s le",
+   "body": "U.K. leader Andy Burnham announces plan to abolish House of Lords CBS News Britain’s prime minister unveils plan to replace 700-year-old House of Lords with elected senate CNN UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords Financial Times Britain’s leader lays out a plan to abolish the House of Lords NBC News In House of Lords, Can Andy Burnham Finish What Oliver Cromwell Started? Bloomberg",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1195,31 +1536,16 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmF3TG1mcDUwN1h5YW5lRU5Eejc2bnNZT0MwM25Ga09rYl94NEM3eElZUWpTcGZUS2JpVWc2UmY5X3VpLVJCd0U5d1dYeFhwWlVBSm1HRkFidl8wNUZCd3drUXlTMzEySWRRMTV6Zm0tWmtmeURSZUlDUDl0ZXc5VG45Szd5MG5kek1TNk1rTFY?oc=5",
    "source": "Google News",
    "published": "2026-12-17T12:45:58+00:00",
-   "summary": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules The New York Times Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? The New York Times Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up WSJ State Dept. cable r",
-   "body": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules The New York Times Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? The New York Times Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up WSJ State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others The Washington Post",
+   "summary": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules The New York Times U.S. Diplomats Flagged 12 Suspected Nvidia Chip Smugglers. The Commerce Department Took No Action: Report Yahoo US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chip",
+   "body": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules The New York Times U.S. Diplomats Flagged 12 Suspected Nvidia Chip Smugglers. The Commerce Department Took No Action: Report Yahoo US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan — sensitive memo contradicts Commerce Sec. Lutnick’s claims of ‘toughest export enforcement record’ Yahoo Report: NSC Pressed Lutnick on China Chip Smuggling Yahoo Lutnick Says ‘Smuggling Happens’ WSJ",
    "category": "Global",
    "is_war": false,
    "countries": [
     "United States",
-    "China"
+    "China",
+    "Taiwan"
    ],
    "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T12:36:44+00:00",
-   "summary": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe Reuters At least 4 dead, 11 injured in Israeli strike on UN facility, Nepali army says ABC News - Breaking News, Latest News and Videos Israel Debates Its Position in Syria After Errant Strike Kill",
-   "body": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe Reuters At least 4 dead, 11 injured in Israeli strike on UN facility, Nepali army says ABC News - Breaking News, Latest News and Videos Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops WSJ Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says BBC Strike on UN peacekeepers: Why are Israeli troops in Syria? Al Jazeera",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Syria"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1239,29 +1565,16 @@
    "lang": "my"
   },
   {
-   "title": "Nuggets Trade Aaron Gordon To Clippers In Five-Player Deal - Hoops Rumors",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3Z2WmRHTmVWczhyYnpYZ0h1emNvaWNuUFlyUUJLNklGNi03NGRUckhuYmlCTDZvU0VWbmhGZl9aanJfRUVyMnpmdTNyWTFSTUVscG84NnRXSmc3bDlEdUdTTU1KeDhjQzZzc0Y3M2JMODhkaUxnc1drY2RKd1J3b2pyZE96ZnVlV3FxdXdDZzJwSWlHaWNseGFhdXMzSHFpdGJaMg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T12:35:00+00:00",
-   "summary": "Nuggets Trade Aaron Gordon To Clippers In Five-Player Deal Hoops Rumors Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn ESPN The Nuggets Made the Trade Nikola Jokic Needed The Ringer Nuggets trading Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones and",
-   "body": "Nuggets Trade Aaron Gordon To Clippers In Five-Player Deal Hoops Rumors Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn ESPN The Nuggets Made the Trade Nikola Jokic Needed The Ringer Nuggets trading Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones and Kris Dunn Yahoo Sports NUGGETS ACQUIRE RUI HACHIMURA, DERRICK JONES JR. AND KRIS DUNN NBA.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T12:33:15+00:00",
-   "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times TikTok fined $2B by EU over harmful impact of its ‘addictive design’ TechCrunch TikTok Hit by Record $2 Billion EU Fine WSJ Europe slaps TikTok with record $2 billion fine over addictive design ",
-   "body": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times TikTok fined $2B by EU over harmful impact of its ‘addictive design’ TechCrunch TikTok Hit by Record $2 Billion EU Fine WSJ Europe slaps TikTok with record $2 billion fine over addictive design CNN EU fines TikTok 1.9 billion euros over 'harmful' design Tech Xplore",
-   "category": "Global",
-   "is_war": false,
+   "title": "Ukraine hopes to boost mobilization despite war fatigue - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVhlQkk0dmdDN3BVc0FicWhLeXpOeWZzZjJfMk5TMnRUdU9nQlhSV3ByMTE5dm4yYVJVOVhSeW1Cc2hheHBNSXMtVjZXS0JjY19IdDZvaHMwLV8xcUY3eFZBamhVZGdDR1JVWG5tM1F1N19TODRKX2VRMWVvdTNBclVHakVoT3FpZVlfWXg1QjBjQdIBkgFBVV95cUxOZFZBNjVMRXN4SndhejZSellOWEplWWF2Y040cDN6XzBTRy12bDJHakM0RTJuZkNZQVZJOEhORUFfSXhpUWI2bURvb1l5YUdfanR2MWN5eUZ0a204bjYyRmJfZDVlRGI5TV9HQXl0UkJlamJ4N0lmZUJDTFlVZHRSbzhHdl9PbmwwTVd5ZDQzVDNRUQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-17T12:36:09+00:00",
+   "summary": "Ukraine hopes to boost mobilization despite war fatigue DW.com",
+   "body": "Ukraine hopes to boost mobilization despite war fatigue DW.com",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "European Union"
+    "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1345,6 +1658,23 @@
    "lang": "en"
   },
   {
+   "title": "Russia blocking grain corridor proposal by India: Zelenskyy tells Modi - Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU5nSHYxWnpsS0lXdWk3UlhtdmktWVdXSl9HYTVfR2JZQzdSZ0ZINlhGVGhJQl9Ua3g0SGZMY1lJQndQMGh0clRJXzNyaTlqMUxzdk4tU2l5MllMODdCOEhidmlhMHZwSFBRd3REcXJRLTU5VnFwTUY2QUZnSUc0V2RTMG1Bd2RPeW80LU9oWjk2dC1aelRsdWZxM1lTQmsyM1hQclZ1VdIBqgFBVV95cUxNUnJpZHRrUm1jOUxNWTM3ZFZ0UTEzM2FVNUJZLWZCc2lBaEc0a0UzZmJsZDdMWFJNenNnalBtMUJ2dE9JaHRSbjU5SEdIaUgxcXlWRkpiVVBYc2REOUowNFcwTE5rejhyQVZ4UW82QTd1ajhEamgwZG5KeWNzT1ZEWERfVWlVMkllczU3V0JRTVN4ZVQ2MmU5SnZfZlowNmdrQ3B4Zy1EZ3o0Zw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-17T12:21:32+00:00",
+   "summary": "Russia blocking grain corridor proposal by India: Zelenskyy tells Modi Rediff.com",
+   "body": "Russia blocking grain corridor proposal by India: Zelenskyy tells Modi Rediff.com",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "India"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
    "link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1374,21 +1704,6 @@
    "lang": "en"
   },
   {
-   "title": "Danish police seize seven reindeer from van and launch search for owner",
-   "link": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-   "source": "The Guardian",
-   "published": "2026-12-17T12:17:34+00:00",
-   "summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest area in southern Denm",
-   "body": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest area in southern Denmark. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://i.guim.co.uk/img/media/8c197c2a8cec00adb1f0729059797d39397f1dc4/307_72_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=91e58026adcb5e19373d06af9f07c025",
-   "lang": "en"
-  },
-  {
    "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
    "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
    "source": "NYT World",
@@ -1401,22 +1716,6 @@
     "Australia"
    ],
    "image": "https://static01.nyt.com/images/2026/12/17/world/17int-oz-hack-awer/17int-oz-hack-awer-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmhVUGd3ckVaNzAySm12bHpyejAtZUVyVmxxMkRyN0VOd3ZIcy1FaWlfRjAwZF9tQktWeHFQZWlDUkZHMWdPa0ptYUlBVVVHWXdsV3R3cUYyLVpyZU9HOWs2VlVDc3JkRG5JblNNWFhhRjNMVlk1aEZZaUxIdDFwTzZqcWpmQTF1ZzMzZWRHTzNVTXc0anBFZzJudDB4OG9xNkV0YVZERXplN0IwNTRBb0FlTUlPMU1ndlQ3NERvVV9jeFNDV1pieU5fTUg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T12:13:24+00:00",
-   "summary": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case NPR Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times Trump rages about Congress amid Epstein veto override threat Politico US Congress live: Hous",
-   "body": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case NPR Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times Trump rages about Congress amid Epstein veto override threat Politico US Congress live: House debates overriding Trump's Epstein bill veto while senators grill Lutnick Reuters Epstein bill veto shows Trump is in burn-it-all-down mode CNN",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "NATO"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1477,22 +1776,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--o_lAUhSc--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/mar_5955.jpg?itok=KfURI4LO",
-   "lang": "en"
-  },
-  {
-   "title": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYklPN3hyX2pLVkEzamNFZWxQREJtNWxTWE9CSjVNTTc1MjFwc1lLWlVxTk9NSjh3Uk00aUx6eEF4MG1OVVJFYVBSMFNHQ1dSMHNuOWRsVExMTnF3VkhYTFp4NzFqdWI5TTl2Ymo0dHFIbmladDh3cWV3TG9GbmZOWUJEOTVjUk1CbnlRR3B5WlhmdnVQMEJ0NlhXMkl1R1pweUxFOHRQdGJKeFZBT0lpR0h5WEFjNTNsdzFZdU9hUDgwSG8yaG43SGl1emxDUjRyYWNTWWxYUENjQ3plT2FlZlBFcEJKOFRXT1NURTlB?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T12:00:00+00:00",
-   "summary": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal Yahoo Finance Lutnick to defend his department’s efforts on chip exports at Senate hearing: Live updates CNN Trump’s commerce secretary says he expects Chinese national involved ",
-   "body": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal Yahoo Finance Lutnick to defend his department’s efforts on chip exports at Senate hearing: Live updates CNN Trump’s commerce secretary says he expects Chinese national involved with Nvidia’s Jensen Huang will soon be indicted – live The Guardian Alice Huang, tied to Nvidia scandal, set to be indicted, Commerce Secretary Lutnick says at Senate hearing The Washington Post Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing WSJ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1590,8 +1873,8 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
    "source": "Google News · Ukraine",
    "published": "2026-12-17T11:30:09+00:00",
-   "summary": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" CBS News Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 BBC Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, strug",
-   "body": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" CBS News Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 BBC Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war NBC News",
+   "summary": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" CBS News Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 BBC Zelensky ready to step down if Russia agrees to end Ukraine war! Robb",
+   "body": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" CBS News Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 BBC Zelensky ready to step down if Russia agrees to end Ukraine war! Robby Soave | RISING The Hill",
    "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
@@ -1600,21 +1883,6 @@
     "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-   "link": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-   "source": "The Guardian",
-   "published": "2026-12-17T11:23:09+00:00",
-   "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into poss",
-   "body": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO) on Thursday morning, appears to be part of an investigation into contracts relating to assistants within Vox’s delegation to the parliament. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "European Union"
-   ],
-   "image": "https://i.guim.co.uk/img/media/6abb9e1488219b8059dedcf00bd421b9f3e49934/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=616d1ed3cbda8554020ec8f9feaf7f30",
    "lang": "en"
   },
   {
@@ -1643,277 +1911,6 @@
     "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Is China's AI boom starting to show signs of being a bubble?",
-   "link": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-17T11:07:00+00:00",
-   "summary": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
-   "body": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://static.dw.com/image/79568114_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-   "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-   "source": "The Guardian",
-   "published": "2026-12-17T11:00:40+00:00",
-   "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a",
-   "body": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross hanging above his head, St Rose explains why he believes there is a mounting war between a divine God and satanic forces intent on destroying human beings. “I have seen a woman transform into a pig, right before my eyes,” he says. Satan, he adds, has the ability to “incarnate himself” in a human being. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
-   "lang": "en"
-  },
-  {
-   "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free - WRAL",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0dRLVJBRWNJS1FUTlZYZ3UzSm5uWEtmcm5ac3lvZW9XTGhfX1k1VlQ3UndTcUwtakhGdHZHdnlxQ3hMamRlc3ZKU3JxSC16X0xmMjhqX0JjNndfWHlsVXQ5d0hocnlYVFk2eUhIcXk4MUFLZktVanlDemlOMFcwVVprTDNqbkJGTzdqRFNxNHR0ZE1LN0FWa0tpZFB1ZkxKRERSLWpqODhpUkllUDlCc1d6ZFU1UFBta1BLVWJkZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T11:00:25+00:00",
-   "summary": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free WRAL Richard Glossip spent nearly 30 years on death row. Prosecutors want him back in prison CNN Oklahoma man who was on the brink of execution 3 times back in court for pivotal hearing CBS N",
-   "body": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free WRAL Richard Glossip spent nearly 30 years on death row. Prosecutors want him back in prison CNN Oklahoma man who was on the brink of execution 3 times back in court for pivotal hearing CBS News The Real Story Behind Richard Glossip’s Conviction Has Never Been Told The Intercept Richard Glossip, who spent nearly 30 years on Oklahoma's death row, set to be sentenced KOCO",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzM4c0ZpX0lJSS1Bd2tOeDBwTTRNNTVoZGx1TGtIN0wzUGlfRVJ2anhlYlRwLVBrTjRNODVfVl9NMGI0RTVKaElYc2lNRDQ2UkVvaExFUE52UGh5dldBX2dVUUNMLTFhSF81TEdPNG9Va25CV0Y5cHEtZHZFVF9fS0dfMEo3blnSAYwBQVVfeXFMTlJSbWsyZHNnY0JManBzN1VWTXdiU09jZ2RsdmM3UjFvWnBpZk5PUnBJbHRydENNUVhPS0twd2w3U29hdVozaW1wUTEzZDhIdVRudDRLM0tXT1FuRHRhY3pPc012Y0YtbTBzc1ZpNGhmV09YRDhNZ1RDVmxEWlQ2b25YY2pKbTBkZzZmbXg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T11:00:01+00:00",
-   "summary": "New York City Council votes on delivery bill Amazon has fought for months CNBC Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas Fox News Amazon warns of 5,000 lost jobs, higher delivery costs under Mamdani-backed bill KATU NY",
-   "body": "New York City Council votes on delivery bill Amazon has fought for months CNBC Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas Fox News Amazon warns of 5,000 lost jobs, higher delivery costs under Mamdani-backed bill KATU NYC Delivery Protection Act: Amazon warns of $5 surcharge ABC7 New York Organized labor is a big winner as NYC advances delivery bill over Amazon’s objections Gothamist",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-17T10:59:20+00:00",
-   "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-   "body": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-17T10:58:14+00:00",
-   "summary": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says BBC",
-   "body": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says BBC",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-   "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:58:02+00:00",
-   "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-   "body": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "European Union"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-17T10:55:00+00:00",
-   "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-   "body": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-   "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:49:08+00:00",
-   "summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-   "body": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1TnrSAbwBQVVfeXFMTmh0aFZFN01rMUE2TG13OFF3T240Ui10anh4ZzVzVTBkd0w1dm5XTVlCMVFVMDdRS2J6S2JOYVJqM1ZrUTBYYWIzdllFNk0xdlVDS1JCb3B3eXBrVndnSE9UT3lBemtZR1BOSFN0QmhlYzQ4dWpjZUZ6TGN5Q2NnaVRTZVU3dXVRY0hvYkpXcVgtbVNGNVdIZXFFREIxbnhBYjJGT0ZvOWI2MUVKRFhnLUdOMnJtWmZrYkhJNDE?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-17T10:46:00+00:00",
-   "summary": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources NDTV",
-   "body": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources NDTV",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "India"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-   "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:41:29+00:00",
-   "summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-   "body": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2297081237-1797503641.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "NFL Week 15 Picks From the MMQB Staff: Caleb Williams Poised to Upset Josh Allen in Buffalo - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02cDIza0paRTh4WnB6WWxvOENLWVBXanNLQ0xWTHJ5azJ1cTdYOVU0cXFYZ1dyOG1Edi0zWXp3R1czWGcyV1R3NGhJTzc4MHA2QThLVi1rcGhNak1TMXc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-17T10:30:00+00:00",
-   "summary": "NFL Week 15 Picks From the MMQB Staff: Caleb Williams Poised to Upset Josh Allen in Buffalo Sports Illustrated NFL Week 15 ATS picks: It’s elimination weekend, and a lot of bad coaches can finally exhale - The Athletic The New York Times Week 15 NFL odds, picks, predictions: Comp",
-   "body": "NFL Week 15 Picks From the MMQB Staff: Caleb Williams Poised to Upset Josh Allen in Buffalo Sports Illustrated NFL Week 15 ATS picks: It’s elimination weekend, and a lot of bad coaches can finally exhale - The Athletic The New York Times Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts CBS Sports NFL Week 15 picks straight up, against the spread: Vikings or Lions in NFC North showdown? USA Today Early bets for Week 15: 2 'dogs, 2 favorites to take before the lines move ESPN",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Taiwan’s Kinmen islands: A tourist hotspot on the frontline with China",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalBOSl9NeU9adXpJWEZlNkRrNkxrNGFVQlhrN3E0VldaMWNrTENOTFRFR3lSV2Fha3hJbHhNbTFoalBmRkZRbTN2ZjdsZDRneUVIQnozcjhkS0VUTlNPb0V4NWJYRE9aY1d1d2tXWWJTM0I4Z1RTb2dlN3Q1ODRYUklYVE13THRmZDhPQi10aFhZUUplQ2hjTg?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-17T10:27:00+00:00",
-   "summary": "Taiwan’s Kinmen islands: A tourist hotspot on the frontline with China The Independent",
-   "body": "Taiwan’s Kinmen islands: A tourist hotspot on the frontline with China The Independent",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-   "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:22:54+00:00",
-   "summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-   "body": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A5521-copy-1797495458.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:20:52+00:00",
-   "summary": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
-   "body": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "NATO"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797502841.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:20:38+00:00",
-   "summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
-   "body": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b233fa7-1797472167.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months - Stomp Singapore",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0xZdjY2Ynd6UDJqbno2OS1qUUtVLU05MW1EaFNZNHVjQ3pZc0ktTVVrYWlacVFIamdWX0NVRktWWTdVcWNJaUliejFaQ2k3ZGJCeEprS3BKTUZ0Zmg2QUxYTXF6YWJDaHF1Mzc3aDZQbng5WWJPbDVERXB0N3o1Q3cyZy1VSkZidXdsbUdCYnZNM3pKVkFCTG8yeDFHZWhRQ2FIZTRWRQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-17T10:20:02+00:00",
-   "summary": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months Stomp Singapore",
-   "body": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months Stomp Singapore",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-17T10:12:48+00:00",
-   "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-   "body": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "NATO"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
    "lang": "en"
   },
   {
