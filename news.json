@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T03:39:04.454362+00:00",
- "updated_yangon": "2026-12-20 10:09",
+ "updated": "2026-12-20T04:39:01.218334+00:00",
+ "updated_yangon": "2026-12-20 11:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,11 +8,6 @@
   "BBC News",
   "CNA World",
   "DW",
-  "Google News",
-  "Google News · China Taiwan",
-  "Google News · Middle East",
-  "Google News · Ukraine",
-  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now Burmese",
   "NYT World",
@@ -22,82 +17,78 @@
  "countries": [
   [
    "United States",
-   50
-  ],
-  [
-   "Israel",
-   14
-  ],
-  [
-   "Ukraine",
-   14
-  ],
-  [
-   "Russia",
-   10
-  ],
-  [
-   "Iran",
-   8
+   45
   ],
   [
    "Myanmar",
-   8
+   11
   ],
   [
-   "Australia",
-   6
+   "Israel",
+   10
+  ],
+  [
+   "Russia",
+   9
+  ],
+  [
+   "Ukraine",
+   7
   ],
   [
    "France",
    6
   ],
   [
+   "Australia",
+   5
+  ],
+  [
    "China",
    5
   ],
   [
-   "Palestine",
+   "Iran",
    4
   ],
   [
-   "Yemen",
-   3
+   "United Kingdom",
+   4
   ],
   [
-   "Saudi Arabia",
+   "India",
    3
   ],
   [
    "Germany",
-   2
-  ],
-  [
-   "India",
-   2
-  ],
-  [
-   "United Kingdom",
-   2
+   3
   ],
   [
    "Lebanon",
-   1
+   2
+  ],
+  [
+   "Poland",
+   2
+  ],
+  [
+   "NATO",
+   2
+  ],
+  [
+   "North Korea",
+   2
+  ],
+  [
+   "South Korea",
+   2
   ],
   [
    "Iraq",
    1
   ],
   [
-   "Taiwan",
-   1
-  ],
-  [
-   "Poland",
-   1
-  ],
-  [
-   "NATO",
+   "Palestine",
    1
   ],
   [
@@ -120,13 +111,14 @@
   "Global",
   "Middle East",
   "Myanmar",
+  "South Asia",
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 23,
+ "war_count": 10,
  "languages": {
-  "my": 21,
-  "en": 119
+  "my": 28,
+  "en": 112
  },
  "items": [
   {
@@ -171,6 +163,49 @@
    "lang": "en"
   },
   {
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T03:55:02+00:00",
+   "summary": "Australia’s most powerful government department has come under cyber attack.",
+   "body": "Australia’s most powerful government department has come under cyber attack.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Australia"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797738779.png?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "US Vice President JD Vance jeered at conservative convention",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T03:47:48+00:00",
+   "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+   "body": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T233705Z_367449030_RC27BPABJOH6_RTRMADP_3_USA-TURNING-POINT-1797732191.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Thief robs Brazilian reporter live on air",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T03:41:10+00:00",
+   "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+   "body": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797738034.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
    "title": "5.7 magnitude earthquake hits eastern Turkiye",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
    "source": "Al Jazeera",
@@ -181,19 +216,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797737513.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Bears vs. Bills live updates, inactives, where to watch: Josh Allen, Caleb Williams face off in battle of star QBs in Week 15 - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXNteThScklNZHk1MUhxUHB2cUZVa05nU2ZNS2Vrc1Y3QnNoelNDaGRad0w2NnUycFRFd0s0UHBHNUpOTjVxeWpqRUhYYmg3S2phazVmekxhZnRzZlNYYWRad2ItRXN0ckphSmh2OFJUTTh0SkFUdmRxRDkxUW9sQ0xzWTM4WmpObGFYYUR5MXVMd0VlTjlENXdadzh0WmVGSlgyeVZCTQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T03:30:39+00:00",
-   "summary": "Bears vs. Bills live updates, inactives, where to watch: Josh Allen, Caleb Williams face off in battle of star QBs in Week 15 Yahoo Sports Bears dominate first half but lead Bills only 14-9 at halftime NBC Sports Bears, Caleb Williams lead Bills at halftime Chicago Sun-Times How ",
-   "body": "Bears vs. Bills live updates, inactives, where to watch: Josh Allen, Caleb Williams face off in battle of star QBs in Week 15 Yahoo Sports Bears dominate first half but lead Bills only 14-9 at halftime NBC Sports Bears, Caleb Williams lead Bills at halftime Chicago Sun-Times How to bet Bears-Bills: Tips, analysis and our top prop plays ESPN Bills vs. Bears weather: How cold will it feel at kickoff? Democrat and Chronicle",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -217,7 +239,7 @@
    "source": "The Guardian",
    "published": "2026-12-20T03:19:54+00:00",
    "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-",
-   "body": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flying. Continue reading...",
+   "body": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -271,22 +293,6 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-20T02:38:00+00:00",
-   "summary": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea The Guardian",
-   "body": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea The Guardian",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
    "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
    "source": "The Guardian",
@@ -318,18 +324,19 @@
    "lang": "en"
   },
   {
-   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T02:11:34+00:00",
-   "summary": "JD Vance Is Jeered During Speech at Conservative Conference The New York Times Vance calls out hecklers as he's booed at conservative conference BBC Turning Point opens AmericaFest as it confronts a post-Trump Republican Party AP News JD Vance booed and heckled at Turning Point c",
-   "body": "JD Vance Is Jeered During Speech at Conservative Conference The New York Times Vance calls out hecklers as he's booed at conservative conference BBC Turning Point opens AmericaFest as it confronts a post-Trump Republican Party AP News JD Vance booed and heckled at Turning Point conference Politico Vance spars with hecklers as he addresses Turning Point USA crowd ABC7 Los Angeles",
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T02:00:53+00:00",
+   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "body": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
    "category": "Global",
    "is_war": false,
    "countries": [
+    "Russia",
     "United States"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
    "lang": "en"
   },
   {
@@ -345,19 +352,6 @@
     "Iran"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Boise State Broncos vs. Texas Longhorns Live Score and Stats - December 19, 2026 Gametracker - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1lJZE1ST25NdktmdEhvWDJtMmRrOWZ2M1BKdkxmcFp5djJkNXZIN0ZId012NWRGQkhIU1VXaWVhbGg4LWZOWXZRWURraWhnRFVYWlkxcmgySFB0TWxiQzFneFpSMzlLN1M5OHN6SWRON003Z2dScTVzX2hQalZCOUtzX0RaVDROejZ6cDltRUlXZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T01:16:38+00:00",
-   "summary": "Boise State Broncos vs. Texas Longhorns Live Score and Stats - December 19, 2026 Gametracker CBS Sports Sarkisian: Manning's toughness personified in win over Boise ESPN Longhorns win big as Austin fans bring the playoff energy to watch parties KEYE Arch Manning, Texas make easy ",
-   "body": "Boise State Broncos vs. Texas Longhorns Live Score and Stats - December 19, 2026 Gametracker CBS Sports Sarkisian: Manning's toughness personified in win over Boise ESPN Longhorns win big as Austin fans bring the playoff energy to watch parties KEYE Arch Manning, Texas make easy work of Boise State in CFP NBC Sports College Football Playoff: Live updates, schedule, scores for the first round NCAA.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -400,34 +394,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T01:03:33+00:00",
-   "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets CNN Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot ",
-   "body": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets CNN Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News Thousands of anti-government protesters rally in Tel Aviv with Netanyahu's support CBS News Violent clashes rock Tel Aviv as thousands rally against Israel's new government Fox News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Seahawks beat Eagles 25-17, maintain position as NFC’s No. 7 seed - NBC Sports",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXA4STZRQ1BwcUUtYU1LUi1CS005dFFEblAzMGF0bnhYdjdEYUdWRi1kZURfWENwU09sbzQ3TllmOWRsYS1UM1VST3VEVm51VFgtQTJNOGxyakQ2d3JqZ1ZzalFFc21PRnRFbEQ5VHpFNmIzak1URUJiY0VUY2FXNFFaN2hwRHc3elJiUXdac3I3N0hBODRFTHZJeV9WYkVtb3hsakpQcTJHWVdmR3hmZzNwS3F6RWk4bEVfc3RSdXIxZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T01:03:14+00:00",
-   "summary": "Seahawks beat Eagles 25-17, maintain position as NFC’s No. 7 seed NBC Sports Week 15 NFL highlights: Best plays, moments, touchdowns, more ESPN Reporter Bob Condotta grades Seahawks’ win vs. Eagles | Analysis The Seattle Times Live updates: Eagles lose to Seahawks, officially eli",
-   "body": "Seahawks beat Eagles 25-17, maintain position as NFC’s No. 7 seed NBC Sports Week 15 NFL highlights: Best plays, moments, touchdowns, more ESPN Reporter Bob Condotta grades Seahawks’ win vs. Eagles | Analysis The Seattle Times Live updates: Eagles lose to Seahawks, officially eliminated from playoffs NBC Sports Philadelphia Game Recap: Seahawks 25, Eagles 17 Philadelphia Eagles",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -505,29 +471,14 @@
    "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
    "source": "The Guardian",
    "published": "2026-12-20T00:29:45+00:00",
-   "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continu",
-   "body": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+   "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks con",
+   "body": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
-   "lang": "en"
-  },
-  {
-   "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-20T00:26:00+00:00",
-   "summary": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding FOX Weather A massive storm threatens travel ahead of Christmas across the Eastern half of the US AP News 'Pack your patience,' DOT says, as storms threaten holiday travel NP",
-   "body": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding FOX Weather A massive storm threatens travel ahead of Christmas across the Eastern half of the US AP News 'Pack your patience,' DOT says, as storms threaten holiday travel NPR Winter storm timeline: Minnesota storm likely before Christmas, but snow totals up in air FOX 9 Minneapolis-St. Paul A coming storm system could impact preholiday travel: See a day-by-day forecast The Washington Post",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -546,21 +497,6 @@
    "lang": "en"
   },
   {
-   "title": "Russian Offensive Campaign Assessment, December 19, 2026 - Institute for the Study of War",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-20T00:11:56+00:00",
-   "summary": "Russian Offensive Campaign Assessment, December 19, 2026 Institute for the Study of War",
-   "body": "Russian Offensive Campaign Assessment, December 19, 2026 Institute for the Study of War",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
    "source": "Al Jazeera",
@@ -573,6 +509,21 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797725122.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Police officers injured as Israel anti-government protests turn violent",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T00:05:23+00:00",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "body": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
    "lang": "en"
   },
   {
@@ -621,21 +572,6 @@
    "lang": "en"
   },
   {
-   "title": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T23:55:00+00:00",
-   "summary": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says Fortune",
-   "body": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says Fortune",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Why has Nigeria’s national power grid crashed again?",
    "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
    "source": "Al Jazeera",
@@ -661,21 +597,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26f40fa4aa-1797714959.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1N0U3hsVUduX1p0TlRZOGtBaGNZdlExendEX0FGSjJzZlpZN2dUT0JRb0ZmbWNZTVNwTWF1eHlSN3Vla0gtRVJfNlhiZTBBTUFhV0E5aTI2QXhySDVrajFXaHNwOUtCRlhKQjZoSnkxX09FeWRxeFRfLV9ueUpnOUFhZTFSaG5FX2ZyZVgxdENXc01LY1QwREtQOVREeHlnODdaSV9qY3BpUm8?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T23:45:00+00:00",
-   "summary": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive CBS News Rubio says Somali refugees are a 'threat,' moves to deport thousands NPR Rubio Targets Somali Refugees for Deportation WSJ Trump administration clears way to begin deporting thousands of Som",
-   "body": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive CBS News Rubio says Somali refugees are a 'threat,' moves to deport thousands NPR Rubio Targets Somali Refugees for Deportation WSJ Trump administration clears way to begin deporting thousands of Somali refugees CNN Somali refugees without permanent residence can be deported, Rubio determines PBS",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -710,23 +631,6 @@
    "lang": "en"
   },
   {
-   "title": "German FM Wadephul urges Israel to improve Gaza aid fast, curb settler violence - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUE9rNEJaaGZPS2xFRTRSNUNYaTFRUTNUNGQ5eE9DdDJqemNILXJSRmxvM0d2dUNWLW84QUJfeE81Wmdac1hCT2ZDVkdTem16SlFpbGR4SUF5VGto?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-19T23:42:58+00:00",
-   "summary": "German FM Wadephul urges Israel to improve Gaza aid fast, curb settler violence The Jerusalem Post",
-   "body": "German FM Wadephul urges Israel to improve Gaza aid fast, curb settler violence The Jerusalem Post",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine",
-    "Germany"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "King Charles to give Christmas message from Highgrove home for first time",
    "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
    "source": "The Guardian",
@@ -737,23 +641,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f",
-   "lang": "en"
-  },
-  {
-   "title": "Trump blasted for ‘troubling’ comments referring to Taiwan as China - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa05kMENGSlZjNHM2Zm1Db0ZNcFdPNjlDS242NGd0Y3NLNzhXamxTa0E5QVdRd1hvTTZ0UnowN01WS0l0X3pFSjUwT1RxR3pjcHNxTzRwMkNydDg5X081N010U0pBY3FrUjJXYjVDbGR3WkdDUVpKekN2LXhqNUVlRFlidFJPN2ZtcnlHeVBrcUZEOFFIYk40TmpHWnF1N3daSGNXcg?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-19T23:16:09+00:00",
-   "summary": "Trump blasted for ‘troubling’ comments referring to Taiwan as China Yahoo",
-   "body": "Trump blasted for ‘troubling’ comments referring to Taiwan as China Yahoo",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -780,23 +667,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzFJOUUzTl9lX045V3F1SXpfNTM2a2NjXzR3VWo4VzB5YnRFdmo1MHdQT0JmVUJrZlVRSENOYzVBR1RLNTJYOGtjUzVFd2RYd1NuUmFmMUpMM2JpRTktSUdRYVI3U2hFMHI3UGpzb2lQNEhkU2thcDJLQm5wWmwzZWhZcEhuM3FjN1phdmJyd1pqY3VsVmgtZmstTlptd2lZZnEwSEtYUmRRbWlwbHl4UWM5dGJYTFpUTTFVVm9ucW5CQQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T22:57:24+00:00",
-   "summary": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on a",
-   "body": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. Facebook",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -845,91 +715,6 @@
    "lang": "en"
   },
   {
-   "title": "Holodomor survivor on 'the worst war' - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tVmNGM1lvS1c5TkhZSlFRVlJCQVBjNUdCUVRSOGwwZkcwV3UtQjZNN3pQYXRMb0p4WDFWRDhyQUE1bVcyVFhGY2N6Zi1SSHVDUWdDVDItVWFaaG9uaTE5V0lTcWVFT1J6SC1hS3pJYXhUZi1heUFHV0RocnI?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T22:35:06+00:00",
-   "summary": "Holodomor survivor on 'the worst war' DW.com",
-   "body": "Holodomor survivor on 'the worst war' DW.com",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday - WRAL",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzVFYnk4bUFHSGdNQ1BDTFV4Y2hsY2ZfY0IyeUtpRE9YXzhOOXpDem9mS0ozRXVSYmZEU3N0a1BrVEl6LXJlcDNndEhDdklwR2xxQVNRQ0h2UnVOS0NMVmMwQkxXZkJQT25tZzRobnZtWF9ETGhJclNJQmxwOWpWTjJJOE16NGhPaWhNM3QyNlk?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T22:25:17+00:00",
-   "summary": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday WRAL The last Saturday before Christmas means it’s time for millions of people to go shopping AP News Super Saturday brings heavy crowds to The Mall in Columbia CBS News Super Saturday brings ho",
-   "body": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday WRAL The last Saturday before Christmas means it’s time for millions of people to go shopping AP News Super Saturday brings heavy crowds to The Mall in Columbia CBS News Super Saturday brings holiday shopping rush to Oakbrook Center, more Chicago-area stores ahead of Christmas 2026 ABC7 Chicago Still shopping for gifts? These Super Saturday deals will arrive in time NBC News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHN6MW1KTVA3cnNEaTRvX3BWZURoQm9EU3QwUU4xc19RdHVDaW5JalItSGRYLW41dndTMS1jUjB4dUFPWDRHUS1CVVhZZTFfU2tXLUpZUFplQWhITVcwN0drM2V0YXhGMmRNa2JrbWhoaHN2Wmd4c25GQkNHck1fOHpILW9nSE5iWGfSAY8BQVVfeXFMT3k3Rlh1ekdRU1ZEakpUVmVBZWFjclo2RnJkRVdTQ01pTmpMal9uY3hIRkNlOGJIVHN2UzFtMi1KSEVVLXF1WFZPb3lmY29BVjRacFFSdi1lbm1HRnA3elZXOHIxMGE1YWpKZjItaVA5TWZsRV94enhLTXowRmNVeWc3U1lkNzBFbmd4V0pBYzA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T22:18:00+00:00",
-   "summary": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT The Hill Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. The New York Times Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report Fox News Supreme Court’s Se",
-   "body": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT The Hill Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. The New York Times Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report Fox News Supreme Court’s Secret Battle With Trump Goons Exposed in Shock Leak The Daily Beast Supreme Court is secretly fighting DOJ probe of Dobbs leak, new report says MS NOW",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Bombs cut power and water, but Kyiv’s Christmas won’t be dimmed",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczJNXy1DSVdqWk5wNHc3MlVveXRKY2RHczhHTXNYZFZlbUM0SXh1WF9CeHZrem5fWUJyM1dlS3dnRFFWUExveUJUOXBzcGNobFFSYlZxRHFmS2dPbVJudFZVRTVqVlZSYjU5QWJySVFNSW5ONXBYQUl3cW4taTNLVkdVd0R0bmptQklKU3JMM0VYZUZicUh5eVZjQ2YxWmNSUjVwbmpsbG1CU0FNUXlBSlNaYw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T22:15:00+00:00",
-   "summary": "Bombs cut power and water, but Kyiv’s Christmas won’t be dimmed The Times",
-   "body": "Bombs cut power and water, but Kyiv’s Christmas won’t be dimmed The Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "France deploys 70,000 police to stanch protests over high costs - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T22:10:34+00:00",
-   "summary": "France deploys 70,000 police to stanch protests over high costs The Washington Post French police arrest hundreds as cost-of-living protests sweep country Al Jazeera France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest Fox News Police a",
-   "body": "France deploys 70,000 police to stanch protests over high costs The Washington Post French police arrest hundreds as cost-of-living protests sweep country Al Jazeera France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest Fox News Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters Small crowds in France defy bans on cost of living protests as 70,000 police are deployed ABC News - Breaking News, Latest News and Videos",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit - InStyle",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUxxRTAweExsT1ppVlg2TGotM0dzbW9aUkFELXNRNEplNHd2X2lESjFUdU9LQWhmejBRU1lpZG1XUENoM05kMFRtRlJjdWM2SEdlQXAybUczVktyUkRyakR0bGd2Z2lnN3dNLWFSTVRxOVVyLXVmSnFHbmFYYmRWZDR6MkdGLXFrOXdVeEotSnJqQlNoSmxVa1VmWkY?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T22:01:57+00:00",
-   "summary": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit InStyle",
-   "body": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit InStyle",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
    "source": "Al Jazeera",
@@ -940,22 +725,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797717425.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T22:00:00+00:00",
-   "summary": "Trump officials approve $6B arms sale to Israel over Democratic objections The Washington Post Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel BBC Jeffries says Trump’s $6 billion arms sale to Israel is ‘unacceptable’ The Washington Post Trump Administration Byp",
-   "body": "Trump officials approve $6B arms sale to Israel over Democratic objections The Washington Post Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel BBC Jeffries says Trump’s $6 billion arms sale to Israel is ‘unacceptable’ The Washington Post Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel The New York Times Proposed $7bn US weapons deal for Israel: What we know Al Jazeera",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -974,37 +743,6 @@
    "lang": "en"
   },
   {
-   "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFVLdmR5R2VENmVSejZhSEo2MTRrTU1qa2RncmJ1MjhucnRBcTNFMzB5Y3VmOFNQZUI4MGZmVVhNYmhBY0dVenBpb1BnYWk3NHR1SE1JMnNpR01uTmdDN0hWbGVDS21PZHRvc05tSG10MjZIclI4UW8temllbVRkUGVkYU42dDlTallySF9USF95VUIzRS1fUGVR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T21:52:31+00:00",
-   "summary": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist CBS News Lutnick Raised Interesting Questions About Bessent and Greer Bloomberg A Kill Switch for AI Chips Is a Security Nightmare WIRED ‘As Serious as Four Heart Attacks’: Joh",
-   "body": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist CBS News Lutnick Raised Interesting Questions About Bessent and Greer Bloomberg A Kill Switch for AI Chips Is a Security Nightmare WIRED ‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move Yahoo Finance Prediction market odds of Lutnick leaving Commerce fall after Senate hearing CNBC",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T21:38:35+00:00",
-   "summary": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews The New York Times ‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $370M+ Deadline EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track",
-   "body": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews The New York Times ‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $370M+ Deadline EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts Boxoffice Pro Is ‘Avengers: Doomsday’ the Most Star-Studded Movie Ever? The Ringer 'Avengers: Doomsday' Breaks Opening Day Record with $180 Million Variety",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Chile suspends Anglo American copper mine after pollution spill",
    "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1017,37 +755,6 @@
     "United States"
    ],
    "image": "https://static.dw.com/image/80182359_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Rae Sremmurd's DJ Jay Sremm Shot Outside Waffle House - TMZ",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SWTZ0TmZNUFBoNXJCY2tCRG5oTExxYjVLMHR6SEdzQlpUQ0tQMTRQalhEa1dFWF8wOWhxZml1NC1oZXZLUkdMUXBvNjhVdHF4WmF0RFJjSUEwcVN0enNuaGFySmMyaGFqcktn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T21:24:30+00:00",
-   "summary": "Rae Sremmurd's DJ Jay Sremm Shot Outside Waffle House TMZ Tupelo police investigating a weekend shooting that left one injured WTVA Rae Sremmurd’s DJ Jay Sremm Hospitalized After Being Shot Outside Mississippi Waffle House Complex Man shot outside of Waffle House in Tupelo, MS: P",
-   "body": "Rae Sremmurd's DJ Jay Sremm Shot Outside Waffle House TMZ Tupelo police investigating a weekend shooting that left one injured WTVA Rae Sremmurd’s DJ Jay Sremm Hospitalized After Being Shot Outside Mississippi Waffle House Complex Man shot outside of Waffle House in Tupelo, MS: Police Yahoo Rae Sremmurd’s DJ Jay Sremm Shot in Tupelo, Recovering After Undergoing Emergency Surgery: Report Us Weekly",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjVaUV9QRUNPa0IwTlY0cHFrVi1Ybmh1Slhldm9MY2hJdF9yZzJxTks2dklIODhkMHRxZDk0WDJZYk5GMVRSdDJaTW9oOWRXbFVrZm1tcURiLV9pbVNMVnBYanVUZUlQWEM5OUFDTnVmTjZPMnVzTW9qY3g4bVlRSXRpWXI?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T21:12:00+00:00",
-   "summary": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War Newsweek",
-   "body": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War Newsweek",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1128,19 +835,6 @@
    "lang": "en"
   },
   {
-   "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlY2WGFRLU5VRmpCc08tNlZZQVphUkJzZ3cwMklVbXlIRjFOS2l6WDdvNmhXMFZXTWYtdThMLTZiTEFGWWxsQXNlMmttTmt2MjdwS3VfLXk4Y2d2bW16VmZEaGhwVVpKRnZYYm4xVVF3Z2ZpeE9waXlzNGk4bVFzNXJDbEhrTHJCSXdJNm1SS0o2cWNnam90Mklob09mMDZlb1VPTFZvd2VnV1VZRzIxcE1zZHNBdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T20:34:25+00:00",
-   "summary": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting NBC News In Road Rage Killing, Anger Fell on the Officer. Then Came the Video. The New York Times Origin of Olivia Quinn road rage incident revealed by SFPD KRON4 Olivia Kim Quinn's fa",
-   "body": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting NBC News In Road Rage Killing, Anger Fell on the Officer. Then Came the Video. The New York Times Origin of Olivia Quinn road rage incident revealed by SFPD KRON4 Olivia Kim Quinn's family to file wrongful death lawsuit after fatal shooting by CBP officer in San Francisco road rage incident ABC7 Bay Area CBP officer only called 911 once to report he shot Olivia Quinn, SFPD gives new presentation KTVU",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
    "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1185,140 +879,10 @@
    "lang": "en"
   },
   {
-   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T20:02:06+00:00",
-   "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-   "body": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmZYQzE4M1pUUlJKeUpvVm5oNmZBVy1WTU9LVGgwOHB4cFRMVG1GOGRrY25MQ1VMblN6MnU1c3lRd1M5UDVVdkt5dmF1TjhhZ2xXdW9vOWpYSXQ2VDgydy12WUtfdnpqZnE3a1VJV2lWOFAtX1MtQUI2Z2pMdlhVYUZTQTE5bnQ5aHNoZThxZXpJT2gwYlpPNnR0N0ZjVmxhOVpFblh6bXpUSjQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T20:02:00+00:00",
-   "summary": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws WSJ The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway The New York Times Jacky Liang case: Girl, 15, released to mother's custody ABC7 New York 17-year-old will be tried as an adult in Lian",
-   "body": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws WSJ The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway The New York Times Jacky Liang case: Girl, 15, released to mother's custody ABC7 New York 17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court NBC News Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? Fox News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Spotify Wrapped: How much does it know about you?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T20:00:48+00:00",
-   "summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-   "body": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797710434.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-   "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T19:53:00+00:00",
-   "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-   "body": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b26c9af-1797704111.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T19:51:04+00:00",
-   "summary": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy Al Jazeera China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama The New York Times ‘Dune 3’ screenings are being canceled in China. Is it because of the costume designer’s Dalai Lama remark? CNN Dun",
-   "body": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy Al Jazeera China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama The New York Times ‘Dune 3’ screenings are being canceled in China. Is it because of the costume designer’s Dalai Lama remark? CNN Dune distributor apologises for costume designer's comments after China premiere cancelled BBC 'Dune: Part Three' China Dust-Up: Denis Villeneuve Not Traveling, Beijing Premiere Canceled Deadline",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm95YUZSZXZqWXIyT2l6bFoyTEZyeEVRQkQxZU04R1NTaU1pUXZEaVJTUmpXLXVndEN2eHlNZU9rRDlJd3ZWS0VlaHRpRWNwaWhwSXJUcldlZzZGLTZCcWtMVng1Q1R3RW1NTHFSaEtGQ21zWmR5aWhDSlVQTzZnaXdXZ1lvakdK?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T19:50:50+00:00",
-   "summary": "James Bond Will Return In a ‘007 First Light’ Sequel Gizmodo ‘We found an amazing Bond’: a sequel to 007 First Light is in development The Guardian Jon Snow Returns to Westeros in a New ‘Game of Thrones’ Game Release in 2027 Collider 007 First Light will return - IO Interactive w",
-   "body": "James Bond Will Return In a ‘007 First Light’ Sequel Gizmodo ‘We found an amazing Bond’: a sequel to 007 First Light is in development The Guardian Jon Snow Returns to Westeros in a New ‘Game of Thrones’ Game Release in 2027 Collider 007 First Light will return - IO Interactive working on sequel to James Bond game BBC 'Made With a Human Heart' — IO Interactive CEO Says ‘Zero AI’ Was Used in Making of 007: First Light IGN",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdk95MXpWN29fTUNmenBQWl9tSXdnWUdLbzYwMTZEdlhHRkpSMW1DWVlZUTZEcmRUdUpYbmtfbFBNSDU0VWpFS3ZBdHg0aG93QjR5RWpNTFBJaXg5OEc0SVA3QTNqZDJ2S2ZMSDRCUjd1WTJjUGtxRXRuOXdTbVdoclJseHNFU0VQTUZBdDI2MVFpSm12cmVqaTJPY0VGbG8?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T19:30:00+00:00",
-   "summary": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ New York Post",
-   "body": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ New York Post",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Houthis threaten Red Sea ports after Saudi strikes - ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2FQYmpOOGtnUThvdDZxY214NDhiTS05UWNBQTJxeXZxc1NUcW92d2JmMjRETDVXN2J4WS1VeHc2bWFfdlJfakM2aTFZd0stdmFVNHpuazZsZGlNR25aelo5UndsTzVTbUw3NW83eFpCaXN5UmJINWw1TXdwQ1NMYzBZQUxWczZVV2UxMjJLU24zWjBDMFh2SGt2SnFJa0o2VGRCYw?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-19T19:28:03+00:00",
-   "summary": "Houthis threaten Red Sea ports after Saudi strikes ABC News & Headlines – Australian Broadcasting Corporation",
-   "body": "Houthis threaten Red Sea ports after Saudi strikes ABC News & Headlines – Australian Broadcasting Corporation",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Australia",
-    "Saudi Arabia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Saudi strikes hit Yemen as Houthis target Saudi power grid - ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHphb1BJS0pDOVdzQlJzQVVPT0NhVjFiVXBYYTFabUNBSFNpNUl1X3pLSFlzbFBUMDctc1RONmF1Z3BLOG5xYTdkZjZTalI4MFRmOFNnanhjcklYc0hHVl8zekc0QlQtVnU4VXVoVmN0dGs5eExZbDM5a3RfZEpOUkc3SE9CZkJGYjhDYWY3M3dGeERHU0poTWJUV2taRHRaazNyVnZPaGo?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-19T19:28:03+00:00",
-   "summary": "Saudi strikes hit Yemen as Houthis target Saudi power grid ABC News & Headlines – Australian Broadcasting Corporation",
-   "body": "Saudi strikes hit Yemen as Houthis target Saudi power grid ABC News & Headlines – Australian Broadcasting Corporation",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Yemen",
-    "Australia",
-    "Saudi Arabia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
    "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
    "source": "NYT World",
-   "published": "2026-12-19T19:21:33+00:00",
+   "published": "2026-12-19T19:21:34+00:00",
    "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
    "body": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
    "category": "Europe / NATO",
@@ -1343,21 +907,6 @@
     "France"
    ],
    "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a",
-   "lang": "en"
-  },
-  {
-   "title": "Ukrainian star welcomes war veteran to the Spurs training ground - Flashscore.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVThwS1JBY0p5Mkd2c3ZOMS1CLV9uSU5BQnI1bkJhdkJXMnlSM0JoSm9FaUlsZkU1WjQzSldXeTBuYm9SYWRfbjhpSDlNZTJzS1FoUUdDY0ZJRUFSbUZHVkh2MWw1YXVabzNTcWJXd0pKeUtwbVNXMVVCakRORktQZWNBUG4yTDYtT0YtREtSVDZqVktpTjE5aUFSU1hITEpsTEhHUkJ0TE9OaG8ydHVZWnZjc1hYTlk3RlJlakc0bWpfa3RNMW1R?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T19:15:24+00:00",
-   "summary": "Ukrainian star welcomes war veteran to the Spurs training ground Flashscore.com",
-   "body": "Ukrainian star welcomes war veteran to the Spurs training ground Flashscore.com",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1422,39 +971,6 @@
    "lang": "en"
   },
   {
-   "title": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1NvX3JFOHJzaGFRT1ZGd1pQLU9WZm9SVC1uQndNZHV6b2VTdXNtNV9qMW9xdFNnVXQ0WTdaX1ltZUJnX3N2T29xN0FDYjFlQXpOSlBfNlp2b2YyM2JseWNoVllka2VjbUEtVlFvOGxvTElGSWo3R292Xy1yRDFtSE9kTHRGS3NjMUdpamw2LVhZOFdHWkhUVWNEenJISHBiTlgwekxFT0llazlu0gGyAUFVX3lxTFBDSEozRDY0NWtTMlFwN0piUVduRWF6UGZJSEZNMVhXdWhtSEdLYTlIRU0xOW5ZNVZ4NDRMZ0VXTlFsZkU5OW1pU0NtYzg0blBpNV9KYi1tYkRpdEdLSGZSZWRvUzIyLXllWnRJbENKNVM2ZXBueXNjWlBfMUJsOThhaXpaWWFRTlV0XzFpRmZnbnBsc3dnTnBGNVgwalo5LUdkNzFEX1BUNXd0eE45RU52ZVE?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-19T18:52:00+00:00",
-   "summary": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report The Times of Israel",
-   "body": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report The Times of Israel",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Turkish Foreign Minister Hakan Fidan says the foreign ministers of eight countries discussed the war in Ukraine, negotiations with Iran and developments in Gaza at a meeting in Berlin. See more… - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc3FMcUFZSlVTWlVueWxSdFVQcjJfWkFHTVB0NDZGaWpiRlVIdENzR2hRcC1XOVc4Vm9jZ1FMclM1SVlBd2hlVkM4S3ZEOUNXdHBJeVpwcWhTVzBKUlpCUUo0VmZNcjk5aElpR1E0Zk9qNEZrUC1HLVlFX2JiUkJCN3JDcWlQMEp6aFRRcmxvY1JEY0NzWEdYSWRKYWpKXzBSZU1RT2lMWGVKZzlMekVzc2JpMDJndE9PelNEV3g0blRwZ0NpVmhtR2RBREFzLUxwRzdzUGdB?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-19T18:44:44+00:00",
-   "summary": "Turkish Foreign Minister Hakan Fidan says the foreign ministers of eight countries discussed the war in Ukraine, negotiations with Iran and developments in Gaza at a meeting in Berlin. See more… Facebook",
-   "body": "Turkish Foreign Minister Hakan Fidan says the foreign ministers of eight countries discussed the war in Ukraine, negotiations with Iran and developments in Gaza at a meeting in Berlin. See more… Facebook",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Palestine",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
    "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1515,23 +1031,6 @@
    "lang": "en"
   },
   {
-   "title": "Trump Pressed Eisenkot To Meet Earlier, With Iran And Gaza On Agenda: 10 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnVaRjlSeWRURWN6cEZsSlRLVG9yLThza1ZzU19sbnZ4UmtaazdJMHdpY3Nzb3JjY3hnOGRvbU1rc2xSVFRTSEVNaV9HM2hDcFh4a0E3U3VXUXlQeDlfM3hGT2djYjJ4dXRYaFc0a2liLVdDMkpSc0pMNlEyMHFyR1FscHNMbVppTjNFd1U3Wm52MXljaV9SVlZWSVZiOVNDWml4TWdQOVN1ZmNiOU1UV2NadU9hVDhFTmpEZUE2UUpoMFNMMkJNQjc3bVpIZlhIZG9ZalNvZXc?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-19T18:20:15+00:00",
-   "summary": "Trump Pressed Eisenkot To Meet Earlier, With Iran And Gaza On Agenda: 10 outlets compared NewsCord",
-   "body": "Trump Pressed Eisenkot To Meet Earlier, With Iran And Gaza On Agenda: 10 outlets compared NewsCord",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Palestine",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
    "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
    "source": "NYT World",
@@ -1549,21 +1048,6 @@
    "lang": "en"
   },
   {
-   "title": "The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3ZySUJPUF9jUTRJWWtPMVptVG1TSExzZnlwQkFyZmhBMTZsaXhsanpUMjhRQ1gwMUlkMzRhLXVBZnkzTTJteVFfRFd5Ykd2UndQaUFYS2JsY2pWY2VxR1J3OUNSeVdIb1pYRXgyRXhkamc5YmNyQVRqX0dyRVcxRnM0SG1tQlF2X3dhcV8wNFBrRDk0aDhFby1reE9YOXduT2ZoMTFnWWxyR2pWblE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T17:41:03+00:00",
-   "summary": "The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays. NBC News The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays AP News What to know about holiday heart syndrome and how to prevent it The Washington Post Ba",
-   "body": "The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays. NBC News The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays AP News What to know about holiday heart syndrome and how to prevent it The Washington Post Baptist Health cardiologist shares holiday tips to protect your heart WPEC Christmas coronary: Protecting the heart from the holiday, winter worries FOX 5 Atlanta",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1578,21 +1062,6 @@
     "NATO"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T17:07:00+00:00",
-   "summary": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander AP News",
-   "body": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander AP News",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1623,21 +1092,6 @@
     "United States"
    ],
    "image": "https://dam.mediacorp.sg/image/upload/s--JJi-ozeq--/c_crop,h_893,w_1588,x_0,y_148/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/18/dsc_9193.jpg?itok=zBn4Ijlr",
-   "lang": "en"
-  },
-  {
-   "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T16:56:00+00:00",
-   "summary": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor New York Post Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? Al Jazeera Iran hits 8 oil ta",
-   "body": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor New York Post Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? Al Jazeera Iran hits 8 oil tankers in a day, sources say NewsNation COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? Reuters",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1728,21 +1182,6 @@
    "lang": "en"
   },
   {
-   "title": "Scrolling for Love as the Missiles Fall in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkZmVEFtcHdUaXVNYWJmQWhiR0pPb0ZjNnRVRWMxVHFidHZsZHhGVTFEMWJUU3FCUDFVbFB0NHVfWTR3a1VEOHFTdlBCZzR3cW84MmJNVGp5dXFPUzc0N3MxN3BKMVZoMVRwczBHeVBtbG1DTV9VOFBkRWppMThtTndPeXU2cGxrVV93dUR1LXpybnlrYW1EZ1hMeXhpQQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-19T16:31:00+00:00",
-   "summary": "Scrolling for Love as the Missiles Fall in Ukraine The New York Times",
-   "body": "Scrolling for Love as the Missiles Fall in Ukraine The New York Times",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
    "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
    "source": "The Guardian",
@@ -1755,23 +1194,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/3909ab81ab8a444b8ba7a5ffe0a4ec308a0159e0/425_0_4514_3611/master/4514.jpg?width=140&quality=85&auto=format&fit=max&s=57d6fc609c2ace65b6f13bc581d53b42",
-   "lang": "en"
-  },
-  {
-   "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGFhT2dsTTB5M1NJZ01JXzRFV0h3WjNPMUtSRVZjWmI1WHdiMkJTdWR6OWRkaHJxUUZFaDBHWmgxc3A5WmxaeXo4eC0tMjh2cFlkSWVDcXJEZ1N3WGRrZ2xRbHE4YU9EWnZhVHJ6U01qb0NwdGpnY2N2S0hsMFAxV1RVeGE3QWxrdDg2SHhTUE9qa245bGl5cklOQ3NDeTgtMG96UnI3VkhPZ9IBrwFBVV95cUxNQng0UmUtY2xrbjhKeXloM1g4eHBRYXZtZV85aVBIRVBZcEFTbzNZVnlsc2l6SWVjNjhqNE9jMkh6MWJUS3dlQXlYenpIdEJseXlJeXJCajhhTTg3aWEwby0zWGdjb1ZCemYxbDl4NHBleHE0Y3dSLXFXTUVCcnNHZnF4X1d4MDFad3M1dEpMOGFkNmlWSlFUdkdLdHByWldRUmRfblFwdmw2dVZQNHFN?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-19T16:12:00+00:00",
-   "summary": "Senate to investigate how Trump took US to war in Iran, senior Democrat says The Times of Israel",
-   "body": "Senate to investigate how Trump took US to war in Iran, senior Democrat says The Times of Israel",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1790,19 +1212,6 @@
    "lang": "en"
   },
   {
-   "title": "Christmas Countdown 19 – Wallpapers from Astartes II - Warhammer Community",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDFhcG5BSU1fUjd4WGZkX1VLLU5uNlJuTjB4Yi1CRzY5cy1LM05VemNPcmtRYVg5Wmp4RDBBRFRlckVZYkVWWUdQVGVPTDdxal95REtZTnJfNkMtUXMxTlpDQUZOLUF6NE1NTG16dkRidWhNeHNaM1dLbzJJc1lJa29VSlhIZWxGZWstdmdLdGh3emMtVzJuc1pQem5PSERmWHhycEZfZktMQ2YyLVdkWA?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T15:57:31+00:00",
-   "summary": "Christmas Countdown 19 – Wallpapers from Astartes II Warhammer Community Watch Astartes II on Warhammer TV right now Warhammer Community Astartes 2 Is Out: Where to Watch Astartes II and What Warhammer+ Costs Digital Boom Warhammer 40k: Astartes II Premieres Today Bell of Lost So",
-   "body": "Christmas Countdown 19 – Wallpapers from Astartes II Warhammer Community Watch Astartes II on Warhammer TV right now Warhammer Community Astartes 2 Is Out: Where to Watch Astartes II and What Warhammer+ Costs Digital Boom Warhammer 40k: Astartes II Premieres Today Bell of Lost Souls Animated Sequel Astartes II Arrives on Games Workshop Warhammer TV Platform 재경일보",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
    "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
    "source": "The Guardian",
@@ -1816,19 +1225,6 @@
     "Israel"
    ],
    "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
-   "lang": "en"
-  },
-  {
-   "title": "The Top Stocks to Double Up on for 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcnNrSF9DRHdlOU85dVFHdjFxSE0zS3NxLThweFBKYWFBRDJka2tuSEVQZFY1dHRHd3NhbXNVTlJRTThwMEpXc1pobTJ3UTBjNXFZMVNCWkxDLWg5b2wzVDRDQkd2Vm12bFFPNUVUa2l5QU9ZWGJSZk50VWxqWHlfNm9KVmw3M1kwQXM4SGswdnpveXhCTVE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T15:50:01+00:00",
-   "summary": "The Top Stocks to Double Up on for 2027 The Motley Fool See more headlines & perspectives on Google News",
-   "body": "The Top Stocks to Double Up on for 2027 The Motley Fool See more headlines & perspectives on Google News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1895,16 +1291,87 @@
    "lang": "en"
   },
   {
-   "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
-   "source": "Google News",
-   "published": "2026-12-19T15:26:32+00:00",
-   "summary": "The security nightmare hiding inside OpenAI's Skydive Axios Meet Skydive OpenAI Will We Just Tell Our Computers What to Do? New York Magazine ChatGPT’s Skydive voice control is now on Windows The Verge Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the",
-   "body": "The security nightmare hiding inside OpenAI's Skydive Axios Meet Skydive OpenAI Will We Just Tell Our Computers What to Do? New York Magazine ChatGPT’s Skydive voice control is now on Windows The Verge Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPhone Duo PCMag",
+   "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+   "source": "The Guardian",
+   "published": "2026-12-19T15:19:00+00:00",
+   "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was st",
+   "body": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&quality=85&auto=format&fit=max&s=9902a6031f025f838f2dbc533b615e4e",
+   "lang": "en"
+  },
+  {
+   "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+   "link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T15:14:00+00:00",
+   "summary": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.",
+   "body": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/80266558_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
+   "link": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
+   "source": "CNA World",
+   "published": "2026-12-19T15:01:00+08:00",
+   "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
+   "body": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "https://dam.mediacorp.sg/image/upload/s--VMrvGeDf--/c_crop,h_807,w_1435,x_1,y_285/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/479365251_945218977797213_7409867609759913228_n.jpg?itok=BPe1ymhb",
+   "lang": "en"
+  },
+  {
+   "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+   "source": "NYT World",
+   "published": "2026-12-19T14:20:43+00:00",
+   "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+   "body": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T13:01:23+00:00",
+   "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "body": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+   "link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T12:34:00+00:00",
+   "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+   "body": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/68744088_6.jpg",
    "lang": "en"
   },
   {
@@ -1923,6 +1390,32 @@
    "lang": "my"
   },
   {
+   "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+   "link": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+   "source": "CNA World",
+   "published": "2026-12-19T11:35:00+08:00",
+   "summary": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
+   "body": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--qprxEcT6--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/resized-ws-store.png?itok=bpZaCjn-",
+   "lang": "en"
+  },
+  {
+   "title": "Short Story",
+   "link": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+   "source": "NYT World",
+   "published": "2026-12-19T11:23:10+00:00",
+   "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
+   "body": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/19themorning-nl/19themorning-nl-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
    "title": "ဂျပန်ကာကွယ်ရေးအသုံးစရိတ် စံချိန်တင်တိုးမြှင့်",
    "link": "https://www.bbc.com/burmese/articles/c6ge3e5x1j0ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
@@ -1938,6 +1431,92 @@
    "lang": "my"
   },
   {
+   "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+   "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+   "source": "The Guardian",
+   "published": "2026-12-19T11:00:36+00:00",
+   "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous ",
+   "body": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!” Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54",
+   "lang": "en"
+  },
+  {
+   "title": "The Canadian Books We Loved in 2026",
+   "link": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+   "source": "NYT World",
+   "published": "2026-12-19T11:00:08+00:00",
+   "summary": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
+   "body": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-canada-letter-wtgp/19int-canada-letter-wtgp-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Germany news: Berlin marks 10 years since Christmas market attack",
+   "link": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T10:48:00+00:00",
+   "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
+   "body": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/80212978_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027",
+   "link": "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561",
+   "source": "CNA World",
+   "published": "2026-12-19T09:47:00+08:00",
+   "summary": "The F-35B, together with the F-35A and F-15SG fighter jets, will form the Republic of Singapore Air Force's future fighter fleet.",
+   "body": "The F-35B, together with the F-35A and F-15SG fighter jets, will form the Republic of Singapore Air Force's future fighter fleet.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--831_Wtih--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/photo-4-the-rsaf-s-first-f-35b-fighter-aircraft.jpg?itok=PpvQkjU5",
+   "lang": "en"
+  },
+  {
+   "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "link": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T09:22:00+00:00",
+   "summary": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "body": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "North Korea",
+    "South Korea"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Scammers posing as buyers steal BTS concert tickets from Ticketmaster accounts; at least S$5,000 lost",
+   "link": "https://www.channelnewsasia.com/singapore/bts-concert-ticket-scam-ticketmaster-6726546",
+   "source": "CNA World",
+   "published": "2026-12-19T09:05:14+08:00",
+   "summary": "Victims were persuaded to share screens during video calls, exposing Ticketmaster login details that let scammers access accounts and transfer tickets.",
+   "body": "Victims were persuaded to share screens during video calls, exposing Ticketmaster login details that let scammers access accounts and transfer tickets.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--taaRaIQv--/c_crop,h_1125,w_2000,x_0,y_208/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/18/bts-singapore-arirang-pose.jpeg?itok=nW9uTLX0",
+   "lang": "en"
+  },
+  {
    "title": "စွဲလမ်းအောင် ဖန်တီးထားတယ် ဆိုပြီး EU က TikTok ကို ယူရို ၁ ဒသမ ၉ ဘီလီယံ ဒဏ်တပ်",
    "link": "https://burma.irrawaddy.com/news/2026/12/19/418548.html",
    "source": "Irrawaddy Burmese",
@@ -1951,6 +1530,213 @@
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/tteu19def-900x476.png",
    "lang": "my"
+  },
+  {
+   "title": "China 'Dune' premiere canceled amid rumored costume furor",
+   "link": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T08:53:00+00:00",
+   "summary": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.",
+   "body": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://static.dw.com/image/80152733_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "India news: Watchdog proposes social media curbs for children",
+   "link": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T08:44:00+00:00",
+   "summary": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+   "body": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "India"
+   ],
+   "image": "https://static.dw.com/image/79301168_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "source": "NYT World",
+   "published": "2026-12-19T07:46:10+00:00",
+   "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+   "body": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "NATO"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "US says thousands of Somali refugees could be deported",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T07:27:23+00:00",
+   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "body": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+   "link": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T07:24:00+00:00",
+   "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
+   "body": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/76757339_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump administration moves to deport 4,400 Somali refugees",
+   "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T07:00:00+00:00",
+   "summary": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
+   "body": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static.dw.com/image/74936719_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "source": "The Guardian",
+   "published": "2026-12-19T06:49:56+00:00",
+   "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly und",
+   "body": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+   "lang": "en"
+  },
+  {
+   "title": "British man deported from Sweden ended up sleeping rough in UK",
+   "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+   "source": "The Guardian",
+   "published": "2026-12-19T06:00:29+00:00",
+   "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, a",
+   "body": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/c808798f8dc5a0cf5d9987e32c5c7f36baff4e19/984_0_5120_4098/master/5120.jpg?width=140&quality=85&auto=format&fit=max&s=d359b00a7deea6d176f39a40a7e33a21",
+   "lang": "en"
+  },
+  {
+   "title": "What raising a child prodigy looks like: The cost, pressures and challenges alongside talent",
+   "link": "https://www.channelnewsasia.com/cna-insider/insider/child-prodigy-cost-pressures-talent-call-us-wunderkind-6719586",
+   "source": "CNA World",
+   "published": "2026-12-19T06:00:00+08:00",
+   "summary": "Behind the exceptional talent of some children, from a 14-year-old pianist tackling Beethoven’s 32 sonatas to a swimming sensation aged seven, are families grappling with tough choices. The series, Call Us Wunderkind, meets five of them.",
+   "body": "Behind the exceptional talent of some children, from a 14-year-old pianist tackling Beethoven’s 32 sonatas to a swimming sensation aged seven, are families grappling with tough choices. The series, Call Us Wunderkind, meets five of them.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://dam.mediacorp.sg/image/upload/s--gQ_-y26s--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/12/call-us-wunderkind-composite-hero-1.jpg?itok=Ea9tiRac",
+   "lang": "en"
+  },
+  {
+   "title": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
+   "link": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
+   "source": "CNA World",
+   "published": "2026-12-19T06:00:00+08:00",
+   "summary": "Reports on the tax savings of major US companies booking profits in Singapore have prompted questions about the new global minimum tax.",
+   "body": "Reports on the tax savings of major US companies booking profits in Singapore have prompted questions about the new global minimum tax.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://dam.mediacorp.sg/image/upload/s--wzi7DfCP--/c_crop,h_450,w_800,x_0,y_83/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-06-18t040225z_1_lynxmpel5h04d_rtroptp_3_singapore-tourism.jpg?itok=NN0G0ibo",
+   "lang": "en"
+  },
+  {
+   "title": "She left a promising law career to co-found Seek Sophie and rethink the way we travel",
+   "link": "https://www.channelnewsasia.com/luxury/people/seek-sophie-jacinta-lim-sustainable-travel-6719266",
+   "source": "CNA World",
+   "published": "2026-12-19T05:56:00+08:00",
+   "summary": "From supporting former poachers turned wildlife guides to championing female trekking guides in Indonesia, Jacinta Lim believes that our travel choices can make a difference.",
+   "body": "From supporting former poachers turned wildlife guides to championing female trekking guides in Indonesia, Jacinta Lim believes that our travel choices can make a difference.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--Ue7kaDXt--/c_crop,h_546,w_971,x_1,y_218/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/seek-sophie-s-co-founder-jacinta-lim.jpg?itok=umfllTln",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T05:13:33+00:00",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+   "source": "The Guardian",
+   "published": "2026-12-19T05:00:28+00:00",
+   "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regula",
+   "body": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading...",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United Kingdom",
+    "Poland"
+   ],
+   "image": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
+   "lang": "en"
+  },
+  {
+   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T04:47:47+00:00",
+   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "body": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+   "lang": "en"
   },
   {
    "title": "ရန်ကုန်က နှစ်သစ်ကူးပွဲ ကိုရီးယား မင်းသား Rain လာမှာလား",
@@ -1983,6 +1769,34 @@
    "lang": "my"
   },
   {
+   "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+   "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+   "source": "NYT World",
+   "published": "2026-12-19T03:25:47+00:00",
+   "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+   "body": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+   "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-19T03:22:00+00:00",
+   "summary": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+   "body": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
    "title": "ဒယ်နီလှိုင်ရဲ့ တရုတ်ကုန်စည်ပြပွဲ",
    "link": "https://burma.irrawaddy.com/video/2026/12/19/418535.html",
    "source": "Irrawaddy Burmese",
@@ -1998,6 +1812,32 @@
    "lang": "my"
   },
   {
+   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T01:58:10+00:00",
+   "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+   "body": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "2026 in Pictures",
+   "link": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+   "source": "NYT World",
+   "published": "2026-12-19T01:51:33+00:00",
+   "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
+   "body": "New York Times photographers showcase some of their most powerful images of 2026.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
    "title": "ပြည်တွင်းစစ်ကြားက သားသည်မိခင် CDM ရဲမေ",
    "link": "https://rfa.org/burmese/news/2026/12/19/podcast-ep-46-cdm-police-nwe-nwe-win/",
    "source": "RFA Burmese",
@@ -2009,6 +1849,38 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/LRK2HVNCURAABL2WDOTA5BT6CA.jpg?auth=b0f512464f953bc8cab2d1fd582f892413873ef46e1f367530fa3de02e23a90d&smart=true&width=1500",
    "lang": "my"
+  },
+  {
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+   "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "source": "The Guardian",
+   "published": "2026-12-19T01:17:07+00:00",
+   "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade defi",
+   "body": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "North Korea",
+    "South Korea"
+   ],
+   "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+   "lang": "en"
+  },
+  {
+   "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-19T01:13:58+00:00",
+   "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+   "body": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
+   "lang": "en"
   },
   {
    "title": "မောင်သစ်ရဲ့ စာဆိုတော်နေ့ မိန့်ခွန်းကြီး",
@@ -2189,6 +2061,105 @@
     "Myanmar"
    ],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/AFP__20250611__48AQ3LA__v1__HighRes__ThailandMyanmarMiningPollution-1024x683.jpeg",
+   "lang": "my"
+  },
+  {
+   "title": "တရုတ်ကုမ္ပဏီတွေက ဂိမ်းကစားဖို့ အာဖရိကလူငယ်တွေကို ဘာကြောင့် အလုပ်ခန့်နေလဲ",
+   "link": "https://www.bbc.com/burmese/articles/c6dj114m3v03o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-18T08:25:03+00:00",
+   "summary": "တရုတ်နိုင်ငံက Delta Force ကစားသူတွေဟာ ဂိမ်းထဲက ပျင်းစရာကောင်းတဲ့ အပိုင်းတွေကို ကစားပေးဖို့ အာဖရိကလူငယ် ဂိမ်းကစားသူတွေကို ငွေပေးခန့်ထားကြပါတယ်။",
+   "body": "တရုတ်နိုင်ငံက Delta Force ကစားသူတွေဟာ ဂိမ်းထဲက ပျင်းစရာကောင်းတဲ့ အပိုင်းတွေကို ကစားပေးဖို့ အာဖရိကလူငယ် ဂိမ်းကစားသူတွေကို ငွေပေးခန့်ထားကြပါတယ်။",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
+   "lang": "my"
+  },
+  {
+   "title": "ထားဝယ် အထူးစီးပွားရေးဇုန် ပါဝင်သည့် နယ်မြေအချို့တွင် KNU တပ်မဟာသစ် ဖွဲ့စည်း",
+   "link": "https://myanmar-now.org/mm/news/83160/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-18T07:13:58+00:00",
+   "summary": "လုံခြုံရေးအရ အကဲဆတ်ပြီး ထားဝယ် SEZ နှင့် ခဲသတ္တု တူးဖော်သည့်လုပ်ငန်း အများအပြားရှိသည့် တနင်္သာရီတိုင်း ထားဝယ်ခရိုင်ထဲမှ နယ်မြေအချို့တွင် KNU က တပ်မဟာသစ်တစ်ခု ဖွဲ့စည်းလိုက်သည်။",
+   "body": "လုံခြုံရေးအရ အကဲဆတ်ပြီး ထားဝယ် SEZ နှင့် ခဲသတ္တု တူးဖော်သည့်လုပ်ငန်း အများအပြားရှိသည့် တနင်္သာရီတိုင်း ထားဝယ်ခရိုင်ထဲမှ နယ်မြေအချို့တွင် KNU က တပ်မဟာသစ်တစ်ခု ဖွဲ့စည်းလိုက်သည်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/KNLA-27-1024x681.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "ICJ စီရင်ချက်အလွန် အာရက္ခပြည်၏ တရားမျှတမှုနှင့် ပြန်လည်သင့်မြတ်ရေး စိန်ခေါ်မှု",
+   "link": "https://burma.irrawaddy.com/opinion/viewpoint/2026/12/18/418511.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2026-12-18T04:48:55+00:00",
+   "summary": "လူမျိုး၊ ဘာသာမရွေး ပြည်သူအားလုံး လူ့ဂုဏ်သိက္ခာနှင့်အညီ ဘေးကင်းလုံခြုံစွာ နေထိုင်နိုင်ပြီး တန်းတူ အခွင့်အလမ်းများ ရရှိသည့် အာရက္ခပြည်ကို တည်ဆောက်နိုင်ရန် လိုအပ်သည်။",
+   "body": "နိုင်ငံတကာတရားမျှတမှုကို နယ်သာလန်နိုင်ငံ၊ သည်ဟိတ်မြို့ရှိ တရားရုံးတွင် ဖော်ဆောင်ပေးနိုင်သော်လည်း ရေရှည်တည်တံ့သော ပြန်လည်သင့်မြတ်ရေးကိုမူ အကြမ်းဖက်မှု၊ ခွဲခြားဆက်ဆံမှုနှင့် နေရပ်စွန့်ခွာရမှုများကို ကြုံတွေ့ခံစားခဲ့ရသည့် လူမှုအသိုင်းအဝိုင်းများအကြား တည်ဆောက်ရမည်ဖြစ်သည်။\n\n၂၀၁၇ ခုနှစ်က အာရက္ခ (ရခိုင်) ပြည်မြောက်ပိုင်းတွင် မြန်မာစစ်တပ်၏ စစ်ဆင်ရေးများအတွင်း ရိုဟင်ဂျာ (မွတ်ဆလင်) များအပေါ် လူမျိုးတုံးသတ်ဖြတ်မှု ကျူးလွန်ခဲ့သည့်အတွက် မြန်မာနိုင်ငံတွင် တာဝန်ရှိကြောင်း အပြည်ပြည်ဆိုင်ရာတရားရုံး (ICJ) က ၂၀၂၆ ခုနှစ်၊ နိုဝင်ဘာလ ၁၉ ရက်တွင် စီရင်ဆုံးဖြတ်ခဲ့သည်။ ယင်း စီရင်ချက်သည် ကျူးလွန်မှုများအတွက် တာဝန်ခံမှုရှိစေရေး ကြိုးပမ်းမှုတွင် သမိုင်းဝင်မှတ်တိုင်တခု ဖြစ်သည်။\n\nတချိန်တည်းမှာပင် အာရက္ခပြည်အတွင်း၌လည်း အရေးပါသည့် အခြားလုပ်ငန်းစဉ်တရပ် ဖြစ်ပေါ်နေသည်။ ယင်းမှာ ဆယ်စုနှစ်များစွာ ခွဲခြားဆက်ဆံမှု၊ အပြန်အလှန် မယုံကြည်မှုနှင့် ပဋိပက္ခများကြောင့် ကွဲပြား သွားခဲ့သည့် လူမှုအသိုင်းအဝိုင်းများအကြား ဆက်ဆံရေးကို ပြန်လည်တည်ဆောက်ရမည့် ခက်ခဲသော လုပ်ငန်းစဉ်ပင်ဖြစ်သည်။\n\nနိုင်ငံတကာတရားမျှတမှုနှင့် ဒေသတွင်း ပြန်လည်သင့်မြတ်ရေးတို့သည် အပြန်အလှန် အထောက်အကူပြု သည့် လုပ်ငန်းစဉ်များဖြစ်သည်။ တခုက အခြားတခုကို အစားထိုး၍ မရနိုင်ပေ။\n\nICJ က မြန်မာနိုင်ငံအား ကျူးလွန်သူဟု သံသယရှိသူများကို စုံစမ်းစစ်ဆေးရန်၊ သင့်လျော်ပါက တရားစွဲဆို အရေးယူရန်၊ နောက်ထပ်ချိုးဖောက်မှုများ မဖြစ်ပွားစေရန် တားဆီးကာကွယ်ရန်နှင့် ထိခိုက်နစ်နာမှုများ အတွက် ပြန်လည်ကုစားပေးရန် အမိန့်ချမှတ်ခဲ့သည်။ ထို့ပြင် နေရပ်စွန့်ခွာခဲ့ရသည့် ရိုဟင်ဂျာ (မွတ်ဆလင်) များ မိမိတို့ ဆန္ဒအလျောက် ဘေးကင်းလုံခြုံစွာ၊ လူ့ဂုဏ်သိက္ခာနှင့်အညီ နေရပ်ပြန်နိုင်ရေး ဆောင်ရွက်ပေးရန်လည်း ပါဝင်သည်။\n\nသို့ရာတွင် အာရက္ခပြည်၏ နိုင်ငံရေးအခင်းအကျင်းသည် ၂၀၁၇ ခုနှစ်ကနှင့် အခြေခံကျကျ ပြောင်းလဲသွားပြီ ဖြစ်သည်။ ရက္ခိုင်အမျိုးသားအဖွဲ့ချုပ်/အာရက္ခတပ်တော် (ULA/AA) သည် အာရက္ခပြည်၏ နယ်မြေအများစုကို ထိန်းချုပ်အုပ်ချုပ်နေသည့် အဓိကအင်အားစု ဖြစ်လာပြီး အုပ်ချုပ်ရေး၊ တရားစီရင်ရေး၊ ပညာရေးနှင့် ကျန်းမာရေးဆိုင်ရာ အဖွဲ့အစည်းများကိုလည်း ထူထောင်ထားသည်။\n\nULA/AA သည် ICJ အမှုတွင် အမှုသည်အဖြစ် ပါဝင်နေသည့် အဖွဲ့အစည်းမဟုတ်ပေ။ သို့သော် နယ်မြေထိန်းချုပ်မှုနှင့် အုပ်ချုပ်ရေးအာဏာ ကျယ်ပြန့်လာသည်နှင့်အမျှ ပြန်လည်သင့်မြတ်ရေး၊ အရပ်သားကာကွယ် စောင့်ရှောက်ရေးနှင့် အနာဂတ်တွင် ဒုက္ခသည်များ နေရပ်ပြန်နိုင်ရေးအတွက် လိုအပ်သည့် အခြေအနေများ ဖန်တီးပေးရာ၌ အရေးပါသော အခန်းကဏ္ဍမှ ပါဝင်လာသည်။\n\nလူထုအဆင့်မှ ယုံကြည်မှု ပြန်လည်တည်ဆောက်ရေး Development Media Group (DMG) ၏ မကြာသေးမီက သတင်းဖော်ပြချက်များတွင် လူမှုအသိုင်းအဝိုင်း များအကြား ပြန်လည်သင့်မြတ်ရေးအတွက် ပေါ်ပေါက်လာနေသည့် အခွင့်အလမ်းများကို တွေ့မြင်နိုင်သည်။\n\nဩဂုတ်လကုန်ပိုင်းက ကျောက်တော်မြို့နယ်တွင် ရခိုင်၊ မြို၊ သက္ကမ၊ ခမီ၊ မွတ်ဆလင်နှင့် ဟိန္ဒူအသိုင်းအဝိုင်းများမှ လူငယ် ၁၀၀ ခန့် စုပေါင်းတွေ့ဆုံခဲ့ကြသည်။ ယင်းတွေ့ဆုံပွဲတွင် ရိုးရာယဉ်ကျေးမှုများကို အပြန်အလှန်ဖလှယ်ခဲ့ကြပြီး လူမှုအသိုင်းအဝိုင်းများအကြား ရင်းနှီးချစ်ကြည်မှု တိုးမြှင့်ရန် ကြိုးပမ်းခဲ့ကြသည်။\n\nမွတ်ဆလင်လူငယ်တဦးဖြစ်သူ ကိုမောင်မောင်သန်းက မွတ်ဆလင်များသည် ရခိုင်ပြည်တွင် ယခုမှ ရောက်ရှိ နေထိုင်လာကြသူများ မဟုတ်ဘဲ ရှေးယခင်ကတည်းက အခြားလူမျိုးစုများနှင့် တမြေတည်းနေ၊ တရေတည်းသောက်ကာ အတူယှဉ်တွဲနေထိုင်လာခဲ့ကြသူများဖြစ်ကြောင်း DMG ကို ပြောဆိုခဲ့သည်။\n\nယင်းကဲ့သို့ ရိုးရာယဉ်ကျေးမှုများ ဖလှယ်ခြင်းဖြင့် ပဋိပက္ခများ လျော့နည်းလာပြီး အပြန်အလှန်ယုံကြည်မှု ပိုမိုခိုင်မာလာမည်ဟု မျှော်လင့်ကြောင်းလည်း ၎င်းက ဆိုသည်။\n\nလူမှုအသိုင်းအဝိုင်းများအကြား အကြမ်းဖက်ပဋိပက္ခများနှင့် အတင်းအကျပ် နေရပ်စွန့်ခွာရမှုများကို အကြီး အကျယ် ကြုံတွေ့ခဲ့ရသည့် မောင်တောနှင့် ဘူးသီးတောင်မြို့နယ်တို့တွင်လည်း အလားတူ ကြိုးပမ်းမှုများ ပေါ်ပေါက်လာနေသည်။\n\nဩဂုတ်လအတွင်းက မောင်တောမြို့တွင် ဘာသာပေါင်းစုံ ပူးပေါင်းပါဝင်သည့် လူမှုသဟဇာတဖြစ်ရေး လှုပ်ရှားမှုတရပ် ပြုလုပ်ခဲ့ရာ လူဦးရေ ၂၄၀ ပါဝင်ခဲ့ကြပြီး ဘာသာရေးဆိုင်ရာ နေရာများ၌ သန့်ရှင်းရေး လုပ်ငန်းများ အတူတကွ ဆောင်ရွက်ခဲ့ကြသည်။\n\nဘူးသီးတောင်မြို့နယ်တွင်လည်း ရေကြီးမှုကြောင့် ပျက်စီးသွားသည့် သောက်ရေကန်တကန်ကို ရခိုင်၊ ဟိန္ဒူနှင့် မွတ်ဆလင်ဒေသခံများက ULA/AA နှင့်အတူ ပူးပေါင်း၍ သန့်ရှင်းရေးလုပ်ငန်းများ ဆောင်ရွက်ခဲ့ကြသည်။\n\nထိုသို့ ပူးပေါင်းဆောင်ရွက်ခြင်းသည် မတူကွဲပြားသည့် လူမှုအသိုင်းအဝိုင်းများအကြား အပြန်အလှန် နားလည်မှု၊ ယုံကြည်မှုနှင့် လေးစားမှုတို့ တည်ဆောက်နိုင်ရေးအတွက် အရေးကြီးကြောင်း မောင်တောဒေသခံ မွတ်ဆလင်လူငယ်တဦးက DMG ကို ပြောဆိုခဲ့သည်။\n\nအတိတ်က ကြုံတွေ့ခဲ့ရသည့် ကြီးမားလှသော နစ်နာမှုများနှင့် နှိုင်းယှဉ်ပါက ယင်းကြိုးပမ်းမှုများသည် သေးငယ်သည့် လုပ်ဆောင်ချက်များဟု ထင်မြင်နိုင်သည်။ သို့သော် နေ့စဉ်ဘဝတွင် အားလုံးနှင့်သက်ဆိုင်သည့် လိုအပ်ချက်များကို အတူတကွ ဖြေရှင်းဆောင်ရွက်ခြင်းက ကာလရှည်ကြာ မယုံကြည်မှုများ ကြီးစိုးခဲ့သည့် လူမှုအသိုင်းအဝိုင်းများအကြား ဆက်ဆံရေးကို ပြန်လည်တည်ဆောက်ပေးနိုင်သည်။\n\nသို့ရာတွင် ယင်းတိုးတက်မှုများကို ကြည့်၍ စနစ်ပိုင်းဆိုင်ရာ ခွဲခြားဆက်ဆံမှုများ ပျောက်ကွယ်သွားပြီဟု မဆိုနိုင်သေးပေ။\n\nအတူယှဉ်တွဲနေထိုင်မှုမှ တန်းတူပါဝင်ခွင့်ဆီသို့ ပို၍အရေးကြီးသည့် စိန်ခေါ်မှုမှာ လူထုအဆင့် ပူးပေါင်းဆောင်ရွက်မှုများမှတဆင့် အုပ်ချုပ်ရေးနှင့် အခြားအဖွဲ့အစည်းများတွင် အားလုံး တန်းတူပါဝင်ခွင့် ရရှိလာနိုင်ခြင်း ရှိ၊ မရှိဆိုသည့် အချက်ဖြစ်သည်။\n\nဇူလိုင်လအတွင်းက ဘူးသီးတောင်မြို့နယ်၌ မွတ်ဆလင်ကျောင်းသားလူငယ်များ ခေတ်ပညာသင်ကြားခွင့် ပိုမိုရရှိရေးအတွက် ULA တာဝန်ရှိသူများက မော်လဝီဆရာများနှင့် မဒရာဆာ ဘာသာရေးကျောင်းအုပ်များကို တွေ့ဆုံဆွေးနွေးခဲ့ကြသည်။ လာမည့်ပညာသင်နှစ်တွင် မွတ်ဆလင်ကျောင်းဆရာ၊ ဆရာမ ၅၀၀ အထိ ခန့်အပ်နိုင်ရန် စီစဉ်ထားကြောင်း မောင်တောခရိုင် ပညာရေးမှူးက ပြောဆိုခဲ့သည်။\n\nဩဂုတ်လအတွင်းကလည်း ၂၀၁၇ ခုနှစ်တွင် မြန်မာစစ်တပ်က မွတ်ဆလင်များအပေါ် သတ်ဖြတ်ကျူးလွန်ခဲ့မှုများကို ရှုတ်ချသည့် အခမ်းအနားတရပ်၌ အစိုးရဌာနများတွင် မွတ်ဆလင်များ ပိုမို ပါဝင် တာဝန်ထမ်းဆောင်ကြရန် AA တာဝန်ရှိသူများက တိုက်တွန်းဖိတ်ခေါ်ခဲ့ကြသည်။\n\nယင်းကတိကဝတ်များသည် အလေးထားသင့်သည့် အချက်များဖြစ်သည်။ သို့သော် ထိုကတိကဝတ်များအပေါ် လူထု၏ ယုံကြည်မှု ရရှိနိုင်ရေးမှာ လက်တွေ့အကောင်အထည်ဖော် ဆောင်ရွက်နိုင်မှုအပေါ်တွင်သာ မူတည်နေမည်ဖြစ်သည်။\n\nပညာသင်ကြားခွင့်၊ အစိုးရဌာနများတွင် အလုပ်အကိုင်ရရှိခွင့်နှင့် တရားမျှတမှု ရရှိနိုင်ခွင့်တို့တွင် တန်းတူ ညီမျှမှုရှိစေရန် ပွင့်လင်းမြင်သာသော လုပ်ထုံးလုပ်နည်းများ၊ အခွင့်အရေးများကို အကာအကွယ်ပေးနိုင်သည့် စနစ်များနှင့် ခွဲခြားဆက်ဆံမှုများကို ထိရောက်စွာ ဖြေရှင်းပေးနိုင်သည့် ယန္တရားများ လိုအပ်သည်။\n\nယင်းအခြေခံမူသည် အာရက္ခပြည်ရှိ အခြားလူနည်းစု တိုင်းရင်းသားများနှင့်လည်း သက်ဆိုင်သည်။\n\nနိုဝင်ဘာလအတွင်းက တိုင်းရင်းသားလူမျိုးစုများ၏ လူမှုဘဝ ဖွံ့ဖြိုးတိုးတက်ရေးအတွက် ပိုမိုပံ့ပိုးဆောင်ရွက်ပေးမည်ဟု ULA က ကတိပြုခဲ့သည်။ ယင်းတွင် လူမျိုးစုများ၏ ယဉ်ကျေးမှု၊ ဘာသာစကားနှင့် ရိုးရာဓလေ့ ထုံးတမ်းများကို ထိန်းသိမ်းမြှင့်တင်ပေးရေးတို့ ပါဝင်သည်။\n\nသို့သော် လူမျိုးစုကိုယ်စားလှယ်များကမူ ရိုးရာယဉ်ကျေးမှုများကို အသိအမှတ်ပြုပေးရုံထက် ကျော်လွန်သည့် မျှော်မှန်းချက်များကို ထုတ်ဖော်ပြောဆိုခဲ့ကြသည်။\n\nအာရက္ခပြည်ရှိ အစိုးရဌာနတိုင်းတွင် မိမိတို့လူမျိုးများ ပါဝင်တာဝန်ထမ်းဆောင်ခွင့် ရရှိစေလိုကြောင်း သက္ကမ လူငယ်ကိုယ်စားလှယ်တဦးက DMG ကို ပြောဆိုခဲ့သည်။ လက်နက်ကိုင်တပ်ဖွဲ့အတွင်း တာဝန်ထမ်းဆောင်ခွင့်သာမက အုပ်ချုပ်ရေးနှင့် တရားစီရင်ရေးဆိုင်ရာ ဌာနများတွင်လည်း တိုက်ရိုက်ခန့်အပ် တာဝန်ပေးစေလိုကြောင်း ၎င်းက တောင်းဆိုခဲ့သည်။\n\nခမီလူမျိုး ပညာရေးဝန်ထမ်းတဦးကလည်း လူမျိုးစုတခုချင်းစီ၏ မတူကွဲပြားသည့် ကိုယ်ပိုင်လက္ခဏာများကို လေးစားအသိအမှတ်ပြုရန် အရေးကြီးကြောင်း အလေးပေးပြောဆိုခဲ့သည်။\n\nယင်းအမြင်များက လူနည်းစုတိုင်းရင်းသားများသည် ငြိမ်းချမ်းစွာ အတူယှဉ်တွဲနေထိုင်ခွင့်ကိုသာ လိုလားနေကြခြင်းမဟုတ်ဘဲ အာရက္ခပြည်၏ အနာဂတ်ကို ပုံဖော်တည်ဆောက်ရာတွင် အမှန်တကယ် ပါဝင်ခွင့်ရရှိလိုကြောင်း ဖော်ပြနေသည်။\n\nတာဝန်ခံမှုကို အခြေခံသည့် ပြန်လည်သင့်မြတ်ရေး ပြန်လည်သင့်မြတ်ရေးသည် ကျူးလွန်မှုများအတွက် တာဝန်ခံမှုရှိစေရေးကို အစားထိုး၍ မရနိုင်ကြောင်း ICJ စီရင်ချက်က အလေးအနက် ဖော်ပြနေသည်။\n\nလူထုအဆင့် ပူးပေါင်းဆောင်ရွက်မှုများဖြင့် ရိုဟင်ဂျာ(မွတ်ဆလင်)များအပေါ် ကျူးလွန်ခဲ့သည့် လူမျိုးတုံး သတ်ဖြတ်မှုကို ဖျောက်ဖျက်ပစ်နိုင်မည် မဟုတ်ပေ။ ထိခိုက်နစ်နာမှုများအတွက် ပြန်လည်ကုစားပေးခြင်းနှင့် ဆုံးရှုံးခဲ့ရသည့် အခြေခံအခွင့်အရေးများ ပြန်လည်ရရှိစေခြင်းတို့ကိုလည်း အစားထိုးနိုင်မည် မဟုတ်ပေ။\n\nထို့အတူ မြန်မာစစ်တပ်က ကျူးလွန်ခဲ့သည့် ရာဇဝတ်မှုများအတွက် ရခိုင်လူထုတရပ်လုံး သို့မဟုတ် အခြား လူမှုအသိုင်းအဝိုင်းများအပေါ် စုပေါင်းအပြစ်ပုံချ၍လည်း မရပေ။\n\nဘင်္ဂလားဒေ့ရှ်နိုင်ငံရှိ ဒုက္ခသည်များအပါအဝင် အကြမ်းဖက်မှုများကို ကြုံတွေ့ခံစားခဲ့ရသည့် ရိုဟင်ဂျာများနှင့် အခြားမွတ်ဆလင်များသည် မိမိတို့၏ အနာဂတ်ကို ဆုံးဖြတ်ရာတွင် အမှန်တကယ် ပါဝင်ပြောဆိုခွင့် ရရှိရမည် ဖြစ်သည်။\n\nမိမိတို့၏ လူမျိုးရေးကိုယ်ပိုင်လက္ခဏာကို ကိုယ်တိုင်သတ်မှတ်ဖော်ပြခွင့်၊ ဘေးကင်းလုံခြုံစွာ နေထိုင်ခွင့်၊ လွတ်လပ်စွာ သွားလာခွင့်နှင့် အများပြည်သူဆိုင်ရာ ဝန်ဆောင်မှုများကို တန်းတူညီမျှ ရယူခံစားခွင့်တို့သည် အခြေခံကျသည့် အခွင့်အရေးများဖြစ်သည်။\n\nULA/AA ၏ လူ့အခွင့်အရေးဆိုင်ရာ မှတ်တမ်းကိုလည်း စိစစ်သုံးသပ်ရန် လိုအပ်သည်။\n\n၂၀၂၄ ခုနှစ်က ဘူးသီးတောင်မြို့နယ်တွင် ရိုဟင်ဂျာအရပ်သားများအပေါ် ပြင်းထန်သည့် လူ့အခွင့်အရေး ချိုးဖောက်မှုများ ကျူးလွန်ခဲ့သည်ဆိုသော စွပ်စွဲချက်များကို လူ့အခွင့်အရေးစောင့်ကြည့်လေ့လာရေးအဖွဲ့ (Human Rights Watch) က ၂၀၂၆ ခုနှစ်၊ မေလအတွင်း မှတ်တမ်းတင်ဖော်ပြခဲ့သည်။\n\nULA/AA ကမူ အစုလိုက်အပြုံလိုက် သတ်ဖြတ်မှု ကျူးလွန်ခဲ့သည်ဆိုသော စွပ်စွဲချက်ကို ငြင်းဆိုခဲ့ပြီး ၎င်း၏ တပ်ဖွဲ့ဝင်များသည် နိုင်ငံတကာ လူသားချင်းစာနာထောက်ထားမှုဥပဒေကို လိုက်နာခဲ့ကြောင်း ပြောဆိုထားသည်။\n\nပြည်သူလူထု၏ ယုံကြည်မှုကို တည်ဆောက်နိုင်ရန် လွတ်လပ်သော စုံစမ်းစစ်ဆေးမှုများ ပြုလုပ်ခြင်း၊ အရပ်သားများကို ကာကွယ်စောင့်ရှောက်ခြင်းနှင့် မည်သည့်အဖွဲ့အစည်းက ကျူးလွန်သည်ဖြစ်စေ လူ့အခွင့်အရေးချိုးဖောက်မှုများအတွက် တာဝန်ခံမှုရှိစေခြင်းတို့သည် မရှိမဖြစ် လိုအပ်သည်။\n\nလက်နက်ကိုင်ပဋိပက္ခများနှင့် နေရပ်စွန့်ခွာရမှုများကြောင့် အခြားလူမှုအသိုင်းအဝိုင်းများ ကြုံတွေ့ခံစားခဲ့ရသည့် ဒုက္ခဆင်းရဲမှုများကိုလည်း အသိအမှတ်ပြုရမည်ဖြစ်သည်။ သို့သော် ထိုသို့ အသိအမှတ်ပြုခြင်းသည် တရားရုံးက အတည်ပြုဆုံးဖြတ်ခဲ့သည့် လူမျိုးတုံးသတ်ဖြတ်မှု၏ သီးခြားလေးနက်မှုကို လျော့ပါးစေခြင်းမျိုး မဖြစ်သင့်ပေ။\n\nတရားမျှတမှုဆိုသည်မှာ နစ်နာခံစားခဲ့ရသူများအကြား အပြိုင်အဆိုင် ရယူရမည့်အရာ မဟုတ်ပေ။\n\nICJ စီရင်ချက်ကို အကောင်အထည်ဖော်ရန် နိုင်ငံတကာဥပဒေအရ မြန်မာနိုင်ငံတွင် ဆက်လက်တာဝန်ရှိနေသည်။ သို့သော် မြေပြင်အခြေအနေများ တိုးတက်ကောင်းမွန်လာစေရန် လက်တွေ့နယ်မြေထိန်းချုပ် အုပ်ချုပ်နေသည့် အာဏာပိုင်အဖွဲ့အစည်းများနှင့် ထိတွေ့ဆက်ဆံရန်လည်း လိုအပ်သည်။\n\nထိုသို့ ထိတွေ့ဆက်ဆံခြင်းသည် နိုင်ငံရေးအရ တရားဝင်အသိအမှတ်ပြုခြင်း သို့မဟုတ် ခြွင်းချက်မရှိ ထောက်ခံခြင်းဟု မဆိုလိုပေ။\n\nအာရက္ခပြည်၏ အပြောင်းအလဲများကို တိုင်းတာရမည့် အဆုံးစွန်သော စံနှုန်းမှာ နယ်မြေမည်မျှ ထိန်းချုပ်နိုင်သည်၊ အုပ်ချုပ်ရေးအဖွဲ့အစည်း မည်မျှ ထူထောင်နိုင်သည်ဆိုသည့် အချက်များသာ မဟုတ်ပေ။ ပို၍အရေးကြီးသည်မှာ ယင်းအဖွဲ့အစည်းများက လူမျိုး၊ ဘာသာမရွေး ပြည်သူအားလုံးကို တန်းတူညီမျှစွာ အကာအကွယ် ပေးနိုင်ခြင်း ရှိ၊ မရှိဆိုသည့် အချက်ဖြစ်သည်။\n\nICJ က လူမျိုးတုံးသတ်ဖြတ်မှုအတွက် မြန်မာနိုင်ငံတွင် ဥပဒေအရ တာဝန်ရှိကြောင်း အတည်ပြုဆုံးဖြတ်ခဲ့ပြီး ဖြစ်သည်။ ယခုရင်ဆိုင်နေရသည့် စိန်ခေါ်မှုမှာ ထိုတရားမျှတမှုကို ပြည်သူများ၏ လက်တွေ့ဘဝတွင် ထင်သာ မြင်သာရှိသည့် တိုးတက်ပြောင်းလဲမှုများအဖြစ် ဖော်ဆောင်ပေးနိုင်ရန်ဖြစ်သည်။\n\nလူမျိုး၊ ဘာသာမရွေး ပြည်သူအားလုံး လူ့ဂုဏ်သိက္ခာနှင့်အညီ ဘေးကင်းလုံခြုံစွာ နေထိုင်နိုင်ပြီး တန်းတူ အခွင့်အလမ်းများ ရရှိသည့် အာရက္ခပြည်ကို တည်ဆောက်နိုင်ရန် လိုအပ်သည်။\n\nအာရက္ခပြည်သည် မိမိတို့အားလုံးနှင့် သက်ဆိုင်သည့် ဘုံအိမ်တစ်ခုဖြစ်သည်ဟု လူမှုအသိုင်းအဝိုင်းအားလုံးက အမှန်တကယ် ခံယူလာနိုင်ခြင်းသည်သာ ရေရှည်တည်တံ့သော ပြန်လည်သင့်မြတ်ရေးနှင့် ငြိမ်းချမ်းရေး အတွက် ခိုင်မာသည့် အခြေခံအုတ်မြစ် ဖြစ်လာမည်ဖြစ်သည်။\n\n(အောင်မင်းဦးသည် ရခိုင်ပြည်နှင့် မြန်မာနိုင်ငံအရေးကို သတင်းဖော်ပြနေသည့် လွတ်လပ်သော သတင်း မီဒီယာအဖွဲ့အစည်းတစ်ခုဖြစ်သည့် Development Media Group (DMG) ၏ အယ်ဒီတာချုပ်နှင့် အမှုဆောင်ဒါရိုက်တာဖြစ်သည်။)",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/ICJAAFuture18Dec26feat-900x476.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "နေပြည်တော်ငြိမ်းချမ်းရေးပုံစံသစ်ရဲ့နောက်ကွယ်",
+   "link": "https://www.bbc.com/burmese/articles/cm93rz5763pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-18T02:15:53+00:00",
+   "summary": "စိတ်ဝင်စားစရာအကောင်းဆုံးအချက်ကတော့ ဝပြည်သွေးစည်းညီညွတ်ရေးတပ်မတော် UWSA ရဲ့နယ်မြေတွေကို ပြည်ထောင်စုနယ်မြေအဖြစ် သတ်မှတ်ပေးဖို့ကမ်းလှမ်းခဲ့ခြင်းဖြစ်ပါတယ်။ နေပြည်တော်ကကြိုးစားနေတဲ့ငြိမ်းချမ်းရေးအတွက် စိန်ခေါ်ချက်ကတော့ တိုက်ပွဲတွေဖြစ်နေတဲ့ကချင်လွတ်လပ်ရေးတပ်မတော် KIA၊ အာရက္ခတပ်တော် AA ",
+   "body": "စိတ်ဝင်စားစရာအကောင်းဆုံးအချက်ကတော့ ဝပြည်သွေးစည်းညီညွတ်ရေးတပ်မတော် UWSA ရဲ့နယ်မြေတွေကို ပြည်ထောင်စုနယ်မြေအဖြစ် သတ်မှတ်ပေးဖို့ကမ်းလှမ်းခဲ့ခြင်းဖြစ်ပါတယ်။ နေပြည်တော်ကကြိုးစားနေတဲ့ငြိမ်းချမ်းရေးအတွက် စိန်ခေါ်ချက်ကတော့ တိုက်ပွဲတွေဖြစ်နေတဲ့ကချင်လွတ်လပ်ရေးတပ်မတော် KIA၊ အာရက္ခတပ်တော် AA တို့နဲ့ ဆွေးနွေးနိုင်မလားဆိုတာပါပဲ။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e635/live/ecd07790-f9e8-11f1-a427-219a16e113e9.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "ရှေ့နေတွေက တရားရုံးဆုံးဖြတ်ချက်ကို ဆန္ဒပြခွင့်ရှိသလား",
+   "link": "https://burma.irrawaddy.com/video/2026/12/18/418496.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2026-12-18T00:33:16+00:00",
+   "summary": "အပြည်ပြည်ဆိုင်ရာ တရားရုံး (ICJ) က မြန်မာနိုင်ငံကို ရိုဟင်ဂျာလူမျိုးတုံးသတ်ဖြတ်မှုအပေါ် တာဝန်ရှိတယ်လို့ စီရင်ချက်ချမှတ်လိုက်ပြီးနောက် အမျိုးဘာသာသာသနာစောင့်ရှောက်ရေးအဖွဲ့ (မဘသ) တွေနဲ့ အာဏာသိမ်းစစ်တပ်ထောက်ခံသူတွေဦးဆောင်ပြီး ICJ ဆုံးဖြတ်ချက် ကန့်ကွက်ဆန္ဒပြပွဲတွေ ဆက်တိုက်လုပ်နေပါတယ်။",
+   "body": "အပြည်ပြည်ဆိုင်ရာ တရားရုံး (ICJ) က မြန်မာနိုင်ငံကို ရိုဟင်ဂျာလူမျိုးတုံးသတ်ဖြတ်မှုအပေါ် တာဝန်ရှိတယ်လို့ စီရင်ချက်ချမှတ်လိုက်ပြီးနောက် အမျိုးဘာသာသာသနာစောင့်ရှောက်ရေးအဖွဲ့ (မဘသ) တွေနဲ့ အာဏာသိမ်းစစ်တပ်ထောက်ခံသူတွေဦးဆောင်ပြီး ICJ ဆုံးဖြတ်ချက် ကန့်ကွက်ဆန္ဒပြပွဲတွေ ဆက်တိုက်လုပ်နေပါတယ်။\n\nထူးခြားတာကတော့ ဒီဆန္ဒပြပွဲတွေမှာ ရှေ့နေတွေလည်း ပါဝင်နေတာကိုတွေ့ရပါတယ်။\n\nမြန်မာနိုင်ငံဟာ ကုလသမဂ္ဂအဖွဲ့ဝင်နိုင်ငံဖြစ်ပြီး ICJ ဟာ ကုလသမဂ္ဂပဋိညာဉ်စာတမ်းအရ တည်ထောင်ခဲ့တဲ့ နိုင်ငံတကာ တရားစီရင်ရေးအဖွဲ့ဖြစ်ပါတယ်။ ဒီလိုတရားစီရင်ရေးစနစ်တခုရဲ့ ဆုံးဖြတ်ချက်ကို ဥပဒေဘက်တော်သားတွေဖြစ်တဲ့ ရှေ့နေတွေက ဆန္ဒပြခွင့်ရှိကြလား။\n\nဒါနဲ့ပတ်သက်ပြီး အပြည်ပြည်ဆိုင်ရာဥပဒေပညာရှင်များကော်မရှင် (ICJ) ရဲ့ ဥပဒေအကြံပေးဖြစ်တဲ့ တရားလွှတ်တော်ရှေ့နေ ဒေါ်ဇာလီအေးကို သတင်းထောက်ဂျူချန်းက တွေ့ဆုံမေးမြန်းထားပါတယ်။\n\nဧရာဝတီရဲ့ YouTube membership ကို Support လုပ်ချင်တဲ့ပရိတ်သတ်တွေအနေနဲ့ ဒီ https://www.youtube.com/@irrawaddynews1993 Link လေးမှ join button ကို နှိပ်ပြီးတော့ ပါဝင်နိုင်ပါပြီ။\n\nစာဖတ်သူများ၏ ပံ့ပိုးမှုက ပြည်သူများ လိုအပ်နေသည့် အကောင်းဆုံး နှင့် အရည်အသွေးမီ သတင်းများကို ဖော်ပြစေနိုင်မည်။\n\nSupport The Irrawaddy: https://www.irrawaddy.com/donation",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Lawer-900x506.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "ရိုဟင်ဂျာနေရပ်ပြန်ပို့ရေး ပူးပေါင်းဆောင်ရွက်ဖို့ ဘင်္ဂလားဒေ့ရှ်တောင်းဆို",
+   "link": "https://rfa.org/burmese/news/2026/12/17/myanmar-bangladesh-unhcr-rohingya-icj-repatriation/",
+   "source": "RFA Burmese",
+   "published": "2026-12-17T21:41:52+00:00",
+   "summary": "မြန်မာကို ICJ တရားရုံးအမိန့် အပြည့်အဝလိုက်နာအောင် နိုင်ငံတကာက ဝိုင်းဝန်းဆောင်ရွက်ဖို့ ဘင်္ဂလားဒေ့ရှ် တိုက်တွန်း။",
+   "body": "မြန်မာစစ်တပ်ခန့်အစိုးရအနေနဲ့ အပြည်ပြည်ဆိုင်ရာတရားရုံး (ICJ) အမိန့်ကို အပြည့်အဝ လိုက်နာလာရေးနဲ့ မြန်မာ ပြည်တွင်းပဋိပက္ခဖြေရှင်းရေးမှာ ကုလသမဂ္ဂနဲ့ သက်ဆိုင်ရာအစိုးရတွေ၊ နိုင်ငံတကာ အဖွဲ့အစည်းတွေ လက်တွေ့ကျတဲ့ ပူးပေါင်း‌ဆောင်ရွက်မှုတွေနဲ့ ကူညီဆောင်ရွက်ပေးဖို့ ဘင်္ဂလားဒေ့ရှ် နိုင်ငံခြားရေးဒုတိယဝန်ကြီး ဟူမေဟွန် ကိုဘီးယား (Humaiun Kobir) က ဒီဇင်ဘာ ၁၇ ရက်နေ့က တိုက်တွန်းလိုက်ပါတယ်။\n\nကုလသမဂ္ဂ ဒုက္ခသည်များဆိုင်ရာ မဟာမင်းကြီးရုံး (UNHCR) ရဲ့ ဘင်္ဂလား‌ဒေ့ရှ်နိုင်ငံဆိုင်ရာ ကိုယ်စားလှယ် အီဗို ဖရေဆန် (Ivo Freijsen) ကို လက်ခံတွေ့ဆုံစဥ်မှာ အခုလို ပြောကြားလိုက်တာဖြစ်ပါတယ်။\n\nဘင်္ဂလားဒေ့ရှ်-မြန်မာနယ်စပ်မှာ ကာလကြာရှည် ဖြစ်ပွားနေတဲ့ ရိုဟင်ဂျာ လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းကို ကူညီဖြေရှင်းရာမှာ UNHCR ရဲ့ အခန်းကဏ္ဍအတွက် ကျေးဇူးတင်ကြောင်းလည်း ပြောကြားခဲ့တယ်လို့ နိုင်ငံခြားရေးဝန်ကြီးဌာနက ကြေညာချက်မှာ ဖော်ပြထားပါတယ်။\n\n“ ICJ ရဲ့ သမိုင်းဝင်စီရင်ချက်ဟာ ရိုဟင်ဂျာတွေ မြန်မာနိုင်ငံ ရခိုင်ပြည်နယ်ကို မိမိဆန္ဒအလျောက် ဘေးကင်းလုံခြုံစွာနဲ့ ဂုဏ်သိက္ခာရှိရှိ ပြန်လည်ပို့ဆောင်နိုင်ရေး လုပ်ငန်းစဥ် တိုးမြှင့်လုပ်ဆောင်နိုင်ဖို့အတွက် ခိုင်မာတဲ့ အခြေခံအုတ်မြစ်တစ်ခု ဖြစ်ပါတယ် ”လို့လည်း ဘင်္ဂလား‌ဒေ့ရှ် ဒုတိယနိုင်ငံခြားရေးဝန်ကြီးက ပြောကြားခဲ့တယ်လို့ သိရပါတယ်။\n\n၂၀၁၇ ခုနှစ်က ရခိုင်ပြည်နယ်မြောက်ပိုင်း နယ်မြေရှင်းလင်းရေးစီမံချက်အတွင်း ရိုဟင်ဂျာ မွတ်စလင်တွေအပေါ် မြန်မာစစ်တပ်က လူမျိုးတုံးသတ်ဖြတ်မှု ကျူးလွန်ခဲ့ကြောင်း ICJ က နိုဝင်ဘာ ၁၉ ရက်နေ့က ဆုံးဖြတ်ခဲ့ ပါတယ်။\n\nဒီဆုံးဖြတ်ချက်အပြီး မစ္စတာ ကိုဘီးယားက “ ICJ ဆုံးဖြတ်ချက်ကို ကျေနပ်အားရကြောင်း၊ ဒီဆုံးဖြတ်ချက်ကြောင့် ဥပဒေကြောင်းအရ နစ်နာချက်တွေ ပြန်လည်ရရှိဖို့၊ လျော်ကြေးငွေရရှိဖို့ လမ်းစပွင့်နိုင်ကြောင်း ”လည်း ပြောကြားခဲ့တယ်လို့ ဘင်္ဂလား‌‌ဒေ့ရှ် ထုတ် ဒါကာထရီဗျူးသတင်းမှာ ဖော်ပြပါတယ်။\n\nနိုဝင်ဘာ ၁၁ ရက်နေ့ကလည်း ဘင်္ဂလား‌ဒေ့ရှ်ပြည်ထဲရေးဝန်ကြီး ဆာလာဟူဒင် အာမက် (Salahuddin Ahmed) က ဘင်္ဂလားဒေ့ရှ်နိုင်ငံကို ရောက်နေတဲ့ မြန်မာနိုင်ငံဆိုင်ရာ ကုလသမဂ္ဂ လူ့အခွင့်အရေး အထူးကိုယ်စားလှယ် ကယ်လီကာရီ(Kelley E. Currie) နဲ့ တွေ့ဆုံရာမှာ “ ဘင်္ဂလားဒေ့ရှ် ဒုက္ခသည်စခန်းတွေမှာ ရိုဟင်ဂျာမွတ်စလင် လူဦးရေ တစ်သန်းခွဲ ကျော်သွားပြီဖြစ်တဲ့အတွက် မြန်မာနိုင်ငံ ပြန်လည်ပို့ဆောင်နိုင်ရေး နိုင်ငံတကာ အသိုင်းအဝိုင်းက ဝိုင်းဝန်းညှိနှိုင်း ကူညီဆောင်ရွက်ပေးဖို့ “ တောင်းဆိုခဲ့ပါတယ်။ ဒါ့အပြင် “ICJ ရိုဟင်ဂျာလူမျိုးတုံးသတ်ဖြတ်မှုစွဲချက်ကို စစ်ဆေးဆုံးဖြတ်ရာမှာ နိုင်ငံတကာအနေနဲ့ တာဝန်ရှိရှိ ဆုံးဖြတ်ပေးကြဖို့”လည်း တောင်းဆိုခဲ့ ပါတယ်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://www.rfa.org/resizer/v2/TRWXOTONCRANDKLATBMOLSQ5EQ.jpg?auth=781c0c8a726fa98f7dd71fb02bc5b2bf1195451008f69fd60a513f62df91148c&smart=true&width=1500",
+   "lang": "my"
+  },
+  {
+   "title": "စစ်ဘေးကြားက ကလေးတွေရဲ့ ဖန်တီးနိုင်စွမ်း",
+   "link": "https://burma.irrawaddy.com/video/2026/12/17/418507.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2026-12-17T13:13:43+00:00",
+   "summary": "လတ်တလော လူမှုကွန်ရက်ပေါ်မှာ ကျောင်းသားကလေးငယ်တွေ ကိုယ်တိုင်တီထွင်ဖန်တီးထားတဲ့ လက်တွေ့ပရောဂျက်တွေကို ချီးကျူး မျှဝေနေတာတွေ တွေ့ရပါတယ်။",
+   "body": "လတ်တလော လူမှုကွန်ရက်ပေါ်မှာ ကျောင်းသားကလေးငယ်တွေ ကိုယ်တိုင်တီထွင်ဖန်တီးထားတဲ့ လက်တွေ့ပရောဂျက်တွေကို ချီးကျူး မျှဝေနေတာတွေ တွေ့ရပါတယ်။\n\nအဲဒီပရောဂျက်တွေကတော့ မကွေးတိုင်း၊ ဂန့်ဂေါမြို့နယ်က အမျိုးသား ညီညွတ်ရေး အစိုးရ (NUG) လက်အောက်ခံ ကြားကာလ ပညာသင်ကျောင်းတွေမှာ သင်ယူမှုပုံစံသစ်အနေနဲ့ စတင် အကောင်အထည်ဖော်နေတဲ့ လက်တွေ့အခြေပြုသင်ယူမှု Project-Based Learning (PBL) ရဲ့ ရလဒ်တွေ ဖြစ်ပါတယ်။\n\nကလေးတွေ ဖန်တီးထားတဲ့ ပရောဂျက်တွေမှာ ရေမော်တာတီထွင်မှု၊ ရေမှုန်ရေမွှားနဲ့ ပန်ကာလို လက်တွေ့အသုံးချနိုင်တဲ့ လျှပ်စစ်ပစ္စည်းတွေကနေ နှလုံးရဲ့ အလုပ်လုပ်ပုံကို ပုံဖော်ထားတဲ့ ခန္ဓာဗေဒပရောဂျက်၊ မီးတောင်ပုံစံတည်ဆောက်မှု၊ စိုက်ပျိုးရေးဆိုင်ရာ လက်တွေ့အသုံးချ နိုင်တဲ့ နမူနာပြလုပ်ဆောင်မှုတွေအထိ ပါဝင်ပါတယ်။ ဒါ့အပြင် ကလေးတွေ ကိုယ်တိုင်တက်ရောက်သင်ယူချင်တဲ့ သူတို့ရဲ့ စိတ်ကူးထဲက စာသင်ကျောင်း ပုံစံတွေကိုလည်း ပုံဖော်ပြသထားကြပါတယ်။\n\nထူးခြားတာက ဒီလိုဖန်တီးနိုင်စွမ်းတွေကို ပြသနေကြတဲ့ ကလေးငယ်တွေဟာ ပညာသင်ယူခွင့်နဲ့ အခွင့်အလမ်းတွေ အကန့်အသတ်ရှိနေတဲ့ စစ်ဘေးသင့် ဒေသမှာ နေထိုင်နေကြရသူတွေဖြစ်ပြီး လေကြောင်းတိုက်ခိုက်မှု အန္တရာယ်နဲ့ စစ်ရေးပဋိပက္ခတွေကြားကနေ ပညာသင်ယူနေကြရသူတွေ ဖြစ်ပါတယ်။ အဲဒီလို အခက်အခဲတွေကြားမှာတောင် သူတို့ရဲ့ စူးစမ်းလိုစိတ်နဲ့ ဖန်တီးနိုင်စွမ်းတွေက ဖော်ထုတ်ခွင့်ရတဲ့အခါ ထင်ထင်ရှားရှား ပေါ်ထွက်လာခဲ့တာပါ။\n\n#မြန်မာ #ဧရာဝတီ #ဂန့်ဂေါ #ပညာရေး #NUG #BPL #Education #WhatsHappensInMyanmar",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Gant-Gaw-Dec-17-Cover-3-900x506.jpg",
    "lang": "my"
   }
  ]
