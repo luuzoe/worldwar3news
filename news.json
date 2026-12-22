@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T14:38:56.057418+00:00",
- "updated_yangon": "2026-12-22 21:08",
+ "updated": "2026-12-22T15:39:02.187485+00:00",
+ "updated_yangon": "2026-12-22 22:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,7 +9,7 @@
   "CNA World",
   "DW",
   "Google News",
-  "Google News · China Taiwan",
+  "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
   "Irrawaddy Burmese",
@@ -22,15 +22,19 @@
  "countries": [
   [
    "United States",
-   38
+   49
+  ],
+  [
+   "Israel",
+   22
+  ],
+  [
+   "Palestine",
+   15
   ],
   [
    "Ukraine",
-   18
-  ],
-  [
-   "Russia",
-   15
+   14
   ],
   [
    "Iran",
@@ -38,42 +42,50 @@
   ],
   [
    "China",
-   11
+   10
   ],
   [
-   "Israel",
-   9
-  ],
-  [
-   "Palestine",
-   7
-  ],
-  [
-   "Iraq",
-   7
+   "Russia",
+   10
   ],
   [
    "Myanmar",
    6
   ],
   [
-   "Japan",
-   4
-  ],
-  [
    "India",
-   4
+   6
   ],
   [
    "Yemen",
+   4
+  ],
+  [
+   "Japan",
    3
+  ],
+  [
+   "Iraq",
+   3
+  ],
+  [
+   "Australia",
+   2
+  ],
+  [
+   "Saudi Arabia",
+   2
   ],
   [
    "United Kingdom",
    2
   ],
   [
-   "Lebanon",
+   "European Union",
+   2
+  ],
+  [
+   "North Korea",
    2
   ],
   [
@@ -81,11 +93,7 @@
    2
   ],
   [
-   "Australia",
-   2
-  ],
-  [
-   "European Union",
+   "Syria",
    1
   ],
   [
@@ -97,19 +105,7 @@
    1
   ],
   [
-   "Saudi Arabia",
-   1
-  ],
-  [
-   "Taiwan",
-   1
-  ],
-  [
-   "Germany",
-   1
-  ],
-  [
-   "North Korea",
+   "Lebanon",
    1
   ]
  ],
@@ -124,10 +120,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 41,
+ "war_count": 37,
  "languages": {
-  "my": 28,
-  "en": 112
+  "my": 26,
+  "en": 114
  },
  "items": [
   {
@@ -183,6 +179,21 @@
    "lang": "en"
   },
   {
+   "title": "ရပ်စောက်မှာ RCSS နဲ့ စစ်တပ် တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုရှိ",
+   "link": "https://www.bbc.co.uk/burmese/live/c6eqqn54wjdnt?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-22T15:39:02+00:00",
+   "summary": "ရှမ်းပြည်နယ်၊ ရပ်စောက်မြို့နယ်ထဲမှာ ရှမ်းတပ်(RCSS)နဲ့ စစ်တပ်တို့တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၂ ရက် ဘီဘီစီရဲ့ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "ရှမ်းပြည်နယ်၊ ရပ်စောက်မြို့နယ်ထဲမှာ ရှမ်းတပ်(RCSS)နဲ့ စစ်တပ်တို့တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၂ ရက် ဘီဘီစီရဲ့ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d668/live/a4c14530-fdba-11f1-a178-a59b0bd09e0f.jpg",
+   "lang": "my"
+  },
+  {
    "title": "Singapore flu cases expected to remain elevated as flu season starts early in several countries",
    "link": "https://www.channelnewsasia.com/singapore/flu-cases-elevated-season-early-overseas-countries-6731501",
    "source": "CNA World",
@@ -193,6 +204,38 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--FFcffz-C--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/tdy-migration/istock-1178103107_720.jpg?itok=XGVWB4S3",
+   "lang": "en"
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "source": "NYT World",
+   "published": "2026-12-22T15:28:27+00:00",
+   "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+   "body": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot To Meet Trump For First Time As Iran, Gaza Top Agenda - Arise News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMmR1OXpvWHJ5VTJYbUxUb3RvRHF0LWxpYmFYOVU0UE9IMjY5M3hhNXpvSkFleVpsZ05DZWI4MVNVRkQ1VDFIZ3B3bWViUzJEZ2R1bWlSVVZKRVl6UWJVNHNNUXF1X3QxelFWSnJyeU9qQkRsMnFiSUFTYnNYNjB6U3l6WXd4M0RheWtZ?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T15:27:06+00:00",
+   "summary": "Eisenkot To Meet Trump For First Time As Iran, Gaza Top Agenda Arise News",
+   "body": "Eisenkot To Meet Trump For First Time As Iran, Gaza Top Agenda Arise News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -209,19 +252,346 @@
    "lang": "en"
   },
   {
-   "title": "ရပ်စောက်မှာ RCSS နဲ့ စစ်တပ် တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုရှိ",
-   "link": "https://www.bbc.co.uk/burmese/live/c6eqqn54wjdnt?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-22T14:39:14+00:00",
-   "summary": "ရှမ်းပြည်နယ်၊ ရပ်စောက်မြို့နယ်ထဲမှာ ရှမ်းတပ်(RCSS)နဲ့ စစ်တပ်တို့တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၂ ရက် ဘီဘီစီရဲ့ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "ရှမ်းပြည်နယ်၊ ရပ်စောက်မြို့နယ်ထဲမှာ ရှမ်းတပ်(RCSS)နဲ့ စစ်တပ်တို့တိုက်ပွဲအတွင်း အရပ်သားထိခိုက်မှုတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၂ ရက် ဘီဘီစီရဲ့ကမ္ဘာနဲ့မြန်မာ ထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "title": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
+   "link": "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-22T15:24:00+00:00",
+   "summary": "The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.",
+   "body": "The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Syria"
+   ],
+   "image": "https://static.dw.com/image/74235212_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:23:51+00:00",
+   "summary": "Alex Jenkinson, 39, sprinted towards the former prince’s Land Rover in Norfolk wearing a balaclava A man who sprinted towards Andrew Mountbatten-Windsor’s Land Rover wearing a balaclava has been found guilty of causing the former prince to fear violence. The chief magistrate, Pau",
+   "body": "Alex Jenkinson, 39, sprinted towards the former prince’s Land Rover in Norfolk wearing a balaclava A man who sprinted towards Andrew Mountbatten-Windsor’s Land Rover wearing a balaclava has been found guilty of causing the former prince to fear violence. The chief magistrate, Paul Goldspring, told the court that Alex Jenkinson’s online searches, his 75-mile journey to former prince’s location, and his actions once there “are in my view powerful circumstantial evidence that you planned and targeted Andrew Mountbatten-Windsor”. He found the defendant’s account to be “unreliable and on material matters untrue”. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/3a9bcedec6a6f1f67758531af544b048e4079cf4/694_196_4246_3397/master/4246.jpg?width=140&quality=85&auto=format&fit=max&s=d648d55f32e7a4aee2650ff080ce52eb",
+   "lang": "en"
+  },
+  {
+   "title": "Judges to deliver verdict in trial over Maradona's death",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-22T15:23:32+00:00",
+   "summary": "The court will rule whether six members of Maradona's medical team were criminally responsible for his death.",
+   "body": "The court will rule whether six members of Maradona's medical team were criminally responsible for his death.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:23:17+00:00",
+   "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Dona",
+   "body": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=13824dee354e963104231d8d47d3899b",
+   "lang": "en"
+  },
+  {
+   "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:19:34+00:00",
+   "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Aus",
+   "body": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of people across the three states faced soaring temperatures amid the third major heatwave of the summer. In Tasmania, an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in some Launceston suburbs were told to take shelter. Continue reading...",
    "category": "Global",
    "is_war": true,
    "countries": [
-    "Myanmar"
+    "Australia"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d668/live/a4c14530-fdba-11f1-a178-a59b0bd09e0f.jpg",
-   "lang": "my"
+   "image": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
+   "lang": "en"
+  },
+  {
+   "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:14:47+00:00",
+   "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing",
+   "body": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=34c2126f150b15fa7dbc9f3e8d5ced46",
+   "lang": "en"
+  },
+  {
+   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+   "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:12:44+00:00",
+   "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post. Liam Byrne, the chair of ",
+   "body": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post. Liam Byrne, the chair of the business select committee, which has called the new chief executive in for questioning on 5 January, said repeated Ofcom fines and demands for an improvement in delivery service had had little visible impact. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/e7e7ee5323c3a4209076317094cd197cf5653493/1621_697_6012_4814/master/6012.jpg?width=140&quality=85&auto=format&fit=max&s=124e50e89a264afe1b2e29cf87ddd232",
+   "lang": "en"
+  },
+  {
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T15:06:08+00:00",
+   "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+   "body": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-25T120236Z_1414124486_RC2BAOAU0ISE_RTRMADP_3_IRAN-CRISIS-SAUDI-1797949826.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "From Iran to Syria, Eisenkot seeks US-Israel reset in first meeting with Trump - Al-Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVhMY19VR1hXNkh2b0pXam1ET1FoODhaVkplZ3lRWmRianVVX2JwYlZMN3QxZ3NnTnlodUxGcXRGTUlwYkk1T3p1ZHFOYnlsdzUzalI3T2VwbDNYU1NHRXpYYTJlV3UxanVjdDlaLWN1YVhDMlg1Yy1VNkdGdGR0cXRobU00b2stZFl1LTRkY1FQOXd0d1l3U0xKZXpaSlU2LVZCME9jSS11QQ?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T15:05:29+00:00",
+   "summary": "From Iran to Syria, Eisenkot seeks US-Israel reset in first meeting with Trump Al-Monitor",
+   "body": "From Iran to Syria, Eisenkot seeks US-Israel reset in first meeting with Trump Al-Monitor",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQ2JvaEJBTGRGbVFLeVRqdTIzM09fSS1LUEkyamF0WUdOczhHZ1REZW9yckpESTNTMHdkWjFWMW1tYkg1TTdiM0JhMGh2UFB3QzdkYk1kZlRvaUtST25GWUU2SXpjVUdJZjEtWjhsNExaZGI4WlljcEYyLWd6bjhMR2pwR0daZi03WkZKb0I5U3pYUzI5VDdRakJFT2FWS1dDWGZlRTZ6SXJ5SEZEcUtvTjhQRWZIMWxsYi1EbVBaVWtaLUJGNUZndENrTS1UWk5WcGw5bk5ERzBqYUR3TGp5TE96eWpJZ1ZKU2FnanhWaVowZ3BjY2NEYXdPYTBJV0lMNENlamN4MzZheDBscGc?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-22T15:04:16+00:00",
+   "summary": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news Idaho State Journal",
+   "body": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news Idaho State Journal",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
+   "link": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:03:49+00:00",
+   "summary": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs A Reform UK council has been accused of “cultural vandalism” after it set in motion plans to shut a town’s museum, art gallery and a cafe run by young people with special nee",
+   "body": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs A Reform UK council has been accused of “cultural vandalism” after it set in motion plans to shut a town’s museum, art gallery and a cafe run by young people with special needs. The executive members of Hartlepool council in north-east England met on Tuesday to consider a package of proposed money-saving measures drawn up by officials . Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/9fd454027623acd13f9428bdc2ce9d0e428d2f27/206_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=bac5ef9102f62bc7ba01344b7d9118c5",
+   "lang": "en"
+  },
+  {
+   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:00:06+00:00",
+   "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic w",
+   "body": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats. Continue reading...",
+   "category": "Europe / NATO",
+   "is_war": true,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=140&quality=85&auto=format&fit=max&s=932d767ea0c78a40e4d24aad0f858b97",
+   "lang": "en"
+  },
+  {
+   "title": "At least nine civilians killed in four days of junta airstrikes in southern Chin State - Burma News International",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcERJYXFNT2pUa2JOdTdfbjd6TVJ1LVdJZTJhZ2k0RVY1OU1YZHNYbnFFendnckNxX09UbWF3YjlmdVREbTNid2VVTXlpSGtuTkFBVUdIZG5raDVhY19sb3llM05NSDJETXoydElsZmR6VDBpTlRiS0ZyZFBkVVVlbEdxMkdBVV9FczZjbmFGUVVDX1VDRkRlWTZEdXB3Y3dYcFNTMXd5Q2c4ak52?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-22T14:59:50+00:00",
+   "summary": "At least nine civilians killed in four days of junta airstrikes in southern Chin State Burma News International",
+   "body": "At least nine civilians killed in four days of junta airstrikes in southern Chin State Burma News International",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Grieving families receive bodies of miners killed in India blast",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T14:58:17+00:00",
+   "summary": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+   "body": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "China",
+    "India"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797951484.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "source": "The Guardian",
+   "published": "2026-12-22T14:55:11+00:00",
+   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial i",
+   "body": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "European Union"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+   "lang": "en"
+  },
+  {
+   "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support - Dawn",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzV285dUdBMWhocE5SbFNrLXNMRnBOaW9fQWg1QlNQLU44Z3huX3JHQURiRmFQME9NYnR6cEZPQjJZNFFtd1dqVg?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T14:53:49+00:00",
+   "summary": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support Dawn",
+   "body": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support Dawn",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘Mr SantaCon’ accused of $1.4m fraud expected to plead guilty on tax charge",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
+   "source": "The Guardian",
+   "published": "2026-12-22T14:53:40+00:00",
+   "summary": "Man behind New York City’s festive bar crawl is expected to place himself on the naughty list by admitting lesser charge The man behind New York City’s drunken, debauched SantaCon bar crawl is getting ready to tell a federal judge he’s been a naughty boy in a case that began with",
+   "body": "Man behind New York City’s festive bar crawl is expected to place himself on the naughty list by admitting lesser charge The man behind New York City’s drunken, debauched SantaCon bar crawl is getting ready to tell a federal judge he’s been a naughty boy in a case that began with allegations that he pilfered $1.4m in donations. Stefan Pildes, the former organizer and promoter of the annual Big Apple booze fest, is expected to plead guilty on Tuesday to filing a false tax return after originally being accused of embezzling more than half of the $2.7m the Santa Claus-themed charitable event raised from 2019 to 2024. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/ee9d16e62ce2b52e98633b38e248d3bace77cf55/0_0_2704_2164/master/2704.jpg?width=140&quality=85&auto=format&fit=max&s=233a2b0eae7be7d8bea52f0548e997b0",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:53:03+00:00",
+   "summary": "Ukraine claims first successful FP-7 ballistic missile strike Reuters See more headlines & perspectives on Google News",
+   "body": "Ukraine claims first successful FP-7 ballistic missile strike Reuters See more headlines & perspectives on Google News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+   "source": "The Guardian",
+   "published": "2026-12-22T14:51:31+00:00",
+   "summary": "Thousands have been killed since Trump administration and Israel launched war on Iran in February US politics live – latest updates Pete Hegseth, the US defense secretary, has been summoned by Democrats to testify before Congress over his handling of the Iran war. Jack Reed, the ",
+   "body": "Thousands have been killed since Trump administration and Israel launched war on Iran in February US politics live – latest updates Pete Hegseth, the US defense secretary, has been summoned by Democrats to testify before Congress over his handling of the Iran war. Jack Reed, the incoming chair of ⁠the US ⁠Senate armed ​services committee, said on Tuesday he ⁠had called Hegseth ‌to answer questions in January. Continue reading...",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://i.guim.co.uk/img/media/4d8d0c361fd5e8ba518d7a7099062b665768e34c/467_0_6882_5504/master/6882.jpg?width=140&quality=85&auto=format&fit=max&s=5e135bf28167de8ef542a82067d174c9",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXBYamViWEJ3SmdxY1NnZE5PdmQxUWhteWFOcDRoY1l6RXRhc29JS1JPbDZLcDN6dVJaSXhxMnhfbHEtS0x4dC1kcmE2a0RuR0tBbHRaOTdTZ3N2Tk5yQUUwRGRNLWg2Y1M1Z0hlM3EwOTkyVDNZLWpLMTlvLUhDQVdPWjZ2aDZvYkJ0bU5sZ2ZuTmpKaVlnTmZOalhUdGg0LWRmNXE5X09wNWV4TzI3Z3c1YUhzR0R6X3FzUmxJRE1IaEhi?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-22T14:49:12+00:00",
+   "summary": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud The Independent",
+   "body": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Chilean police use water cannons against river pollution protesters",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T14:46:32+00:00",
+   "summary": "Chilean police use water cannons against river pollution protesters",
+   "body": "Chilean police use water cannons against river pollution protesters",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797950784.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Can West fend off North Korea's cryptocurrency hackers?",
+   "link": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-22T14:39:00+00:00",
+   "summary": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.",
+   "body": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "North Korea"
+   ],
+   "image": "https://static.dw.com/image/80026900_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "link": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-22T14:39:00+00:00",
+   "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
+   "body": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://static.dw.com/image/80148568_6.jpg",
+   "lang": "en"
   },
   {
    "title": "China and EU criticise US move to restrict AI chip exports",
@@ -241,6 +611,70 @@
    "lang": "en"
   },
   {
+   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:38:17+00:00",
+   "summary": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk Yahoo Finance ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times Congress passes AI chip export controls amid fallout from Nvidia scandal Yahoo Chip stoc",
+   "body": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk Yahoo Finance ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times Congress passes AI chip export controls amid fallout from Nvidia scandal Yahoo Chip stocks fall after House passes bill tightening AI export controls CNBC Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak Pittsburgh Post-Gazette",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Japan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T14:37:56+00:00",
+   "summary": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "body": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a72bb5094-1797943995.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXlxWmd4dnZfRnpnTzI0TlVmUE1Iam8ydjJveWpCcnZ2U2tacjlRWUtDN0g3NmJ5WnJqQ1FMUWZhaXM1dHhkS3hJZmtRcGVrdDJUZWw5aDIybVpTc05aTE55eWo0QkVfWnlaVTFnX1Z5WDJuV09TSHVSdm13em9GQTJwQ2tkb19EQVpzclJuTTktclQ0OGI0?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-22T14:33:00+00:00",
+   "summary": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat The Independent",
+   "body": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat The Independent",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDhBeWgyc3BrdnpLYUg0emVqV2JqZXpTaEVqUGMtSzV6MzFyZktJNDVRN2R3MGNmOER6YlM0bFpUdV9fcEw4d1BnWDlnTVJ2M1JGUElSaUE2V19KWmNkN1VueUtzTjl6N1ZMT3VhOERrVk9rOFRxbUdTY2NRZUx5ZzZiVHNNYXl3Nk9nV1ltVnh5RXd4eWZwcHloYzZTdG45LXMwcnFGYkhuOFdzZkxhSF81eVhRUmZZOTFr?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T14:32:55+00:00",
+   "summary": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship The Washington Post",
+   "body": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship The Washington Post",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "What to Know About the Mysterious New MERS Cases in China",
    "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
    "source": "NYT World",
@@ -257,45 +691,19 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXBYamViWEJ3SmdxY1NnZE5PdmQxUWhteWFOcDRoY1l6RXRhc29JS1JPbDZLcDN6dVJaSXhxMnhfbHEtS0x4dC1kcmE2a0RuR0tBbHRaOTdTZ3N2Tk5yQUUwRGRNLWg2Y1M1Z0hlM3EwOTkyVDNZLWpLMTlvLUhDQVdPWjZ2aDZvYkJ0bU5sZ2ZuTmpKaVlnTmZOalhUdGg0LWRmNXE5X09wNWV4TzI3Z3c1YUhzR0R6X3FzUmxJRE1IaEhi?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T14:24:09+00:00",
-   "summary": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud The Independent",
-   "body": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
+   "title": "What to Know About the Mysterious New Coronavirus Cases in China",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:23:43+00:00",
+   "summary": "What to Know About the Mysterious New Coronavirus Cases in China The New York Times Deadly MERS virus returns to China after 11 years. Should Americans worry? Cleveland.com EXPERT REACTION: China reports 3 cases of Middle East Respiratory Syndrome (MERS) and 1 death Scimex Health",
+   "body": "What to Know About the Mysterious New Coronavirus Cases in China The New York Times Deadly MERS virus returns to China after 11 years. Should Americans worry? Cleveland.com EXPERT REACTION: China reports 3 cases of Middle East Respiratory Syndrome (MERS) and 1 death Scimex Health officials race for answers over fatal camel virus outbreak in China The Telegraph MERS cases confirmed in China: Here’s what you need to know Al Jazeera",
+   "category": "Asia-Pacific",
+   "is_war": false,
    "countries": [
-    "Ukraine",
-    "Russia"
+    "United States",
+    "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Major Xbox outage stops some gamers from logging in and playing games",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-22T14:22:21+00:00",
-   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "body": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-   "source": "The Guardian",
-   "published": "2026-12-22T14:18:50+00:00",
-   "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing",
-   "body": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=34c2126f150b15fa7dbc9f3e8d5ced46",
    "lang": "en"
   },
   {
@@ -374,18 +782,35 @@
    "lang": "en"
   },
   {
-   "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-22T14:11:32+00:00",
-   "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email As public pressure grows for new guardrails on artificial intelligen",
-   "body": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email As public pressure grows for new guardrails on artificial intelligence, Donald Trump ’s task force on the technology has reportedly laid out in a memo the suite of federal laws that already exists and can be enforced to protect against dangers posed by the rapidly advancing tools. The Associated Press obtained a copy of the White House Super Intelligence Force’s legal memo, a 19-page document that acknowledges broad risks posed by the technology yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides. Continue reading...",
-   "category": "USA / Americas",
+   "title": "'Tripledemic' of 3 surging viruses may complicate the holidays",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUh0NzZTNnJhRVR2UmtqSUlKMHozV3pua19PMC1HZUduenZDdmlfcTdTZFJhZ01qNEh3RzJyOUk2Z2hHbU9mZTlkYnFSa0puQ0pUUjRLcHpaOHFHRjA1WFZUT2xFYUFYOTZSNHJhdlowd2hyM1NQMlN5aGttbGFaWDYxdVNvWm14ZGN0dUFzcnpYNzJXMTdjc3N0ZmFqZkFVMENJ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:09:00+00:00",
+   "summary": "'Tripledemic' of 3 surging viruses may complicate the holidays USA Today Video What to know about the tripledemic and mpox ABC News - Breaking News, Latest News and Videos Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings C",
+   "body": "'Tripledemic' of 3 surging viruses may complicate the holidays USA Today Video What to know about the tripledemic and mpox ABC News - Breaking News, Latest News and Videos Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings CIDRAP The holiday ‘tripledemic’: COVID, flu and RSV are all rising San Francisco Chronicle The holidays are here and so are flu and Covid NBC News",
+   "category": "Global",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=13824dee354e963104231d8d47d3899b",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T14:08:18+00:00",
+   "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+   "body": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -406,12 +831,25 @@
    "lang": "en"
   },
   {
+   "title": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie - Variety",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmpnazBUZmFkd0pKUWJGYzlUSGp1cXIyUktkdjBsWUlFYzA3SnBZcjF1MFhtNGpwLVQ0T1Y1dFRlRTRSM2FoUlNsSVdxRkNEOTBQeVVqN094RXZlYWc4UnBPX0JCZVF6cHZNbl9VNV9kVTBoNEp2R1JmOGJSdnFZeWgzNHpRaGRPMndFbzBLWVB5SUtuOUNiVVdMem9hbHhZRDRSSk9tMlNQeEE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:07:00+00:00",
+   "summary": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie Variety The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo Link seeks the Triforce (and looks pretty cool) in new The Legend Of Zelda trailer A.V. Club Nin",
+   "body": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie Variety The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo Link seeks the Triforce (and looks pretty cool) in new The Legend Of Zelda trailer A.V. Club Nintendo's epic 1st 'Legend of Zelda' trailer showcases Sam Neill's final movie role Yahoo ‘The Legend of Zelda’ Movie Trailer: Link, Zelda and That Mermaid Seek the Triforce The Hollywood Reporter",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
    "source": "Google News",
    "published": "2026-12-22T14:03:16+00:00",
-   "summary": "Tens of thousands without power as winter storms threaten year’s busiest travel day NBC News Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power The New York Times Western Washington braces for 'challenging night' as uncleared roads face freezing temps KING5.co",
-   "body": "Tens of thousands without power as winter storms threaten year’s busiest travel day NBC News Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power The New York Times Western Washington braces for 'challenging night' as uncleared roads face freezing temps KING5.com SEA Operations Recovering after Winter Weather Event Port of Seattle Seattle weather updates, road conditions as power outages drag on The Seattle Times",
+   "summary": "Tens of thousands without power as winter storms threaten year’s busiest travel day NBC News Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power The New York Times Winter storm snarls Christmas travel from Seattle to Salt Lake City AccuWeather Western Washingto",
+   "body": "Tens of thousands without power as winter storms threaten year’s busiest travel day NBC News Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power The New York Times Winter storm snarls Christmas travel from Seattle to Salt Lake City AccuWeather Western Washington braces for 'challenging night' as uncleared roads face freezing temps KING5.com SEA Operations Recovering after Winter Weather Event Port of Seattle",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -421,12 +859,12 @@
    "lang": "en"
   },
   {
-   "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+   "title": "Judge orders release of woman arrested by ICE on jet bridge at Seattle’s airport",
    "link": "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
    "source": "The Guardian",
    "published": "2026-12-22T14:00:41+00:00",
-   "summary": "Woman and her father were arrested by agents on a crowded jet bridge at Seattle-Tacomaone month ago A federal judge on Monday ordered the release of a woman who has been held in immigration detention since she and her father were arrested by agents on a crowded jet bridge at Seat",
-   "body": "Woman and her father were arrested by agents on a crowded jet bridge at Seattle-Tacomaone month ago A federal judge on Monday ordered the release of a woman who has been held in immigration detention since she and her father were arrested by agents on a crowded jet bridge at Seattle-Tacoma international airport a month earlier. Sofia Larrondo Hernandez Mejia, 25, and her father, 56-year-old Ricardo Larrondo Mendoza, were traveling with other immediate family members to a baptism in California on 21 November when US Immigration and Customs Enforcement ( ICE ) agents grabbed them as they were boarding an Alaska Airlines flight. The chaotic scene was captured on cellphone video and shared widely on social media. Continue reading...",
+   "summary": "Woman and her father were arrested by agents on a crowded jet bridge at Seattle-Tacoma one month ago A federal judge on Monday ordered the release of a woman who has been held in immigration detention since she and her father were arrested by agents on a crowded jet bridge at Sea",
+   "body": "Woman and her father were arrested by agents on a crowded jet bridge at Seattle-Tacoma one month ago A federal judge on Monday ordered the release of a woman who has been held in immigration detention since she and her father were arrested by agents on a crowded jet bridge at Seattle-Tacoma international airport a month earlier. Sofia Larrondo Hernandez Mejia, 25, and her father, 56-year-old Ricardo Larrondo Mendoza, were traveling with other immediate family members to a baptism in California on 21 November when US Immigration and Customs Enforcement ( ICE ) agents grabbed them as they were boarding an Alaska Airlines flight. The chaotic scene was captured on cellphone video and shared widely on social media. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -436,29 +874,37 @@
    "lang": "en"
   },
   {
-   "title": "Greens propose UK network of community diners to tackle cost of living and loneliness",
-   "link": "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
-   "source": "The Guardian",
-   "published": "2026-12-22T14:00:18+00:00",
-   "summary": "Exclusive: Diners would be located in under-used council buildings to help revive high streets and would create jobs UK politics live – latest updates The Green party has proposed setting up a network of state-supported low-cost community diners around the country as a way to hel",
-   "body": "Exclusive: Diners would be located in under-used council buildings to help revive high streets and would create jobs UK politics live – latest updates The Green party has proposed setting up a network of state-supported low-cost community diners around the country as a way to help with the cost of living as well as tackling loneliness and creating jobs. Loosely based on the national canteens that sprung up around the UK during the two world wars, the diners would be located in under-used council buildings and provide hot, healthy meals for under £5. Continue reading...",
-   "category": "Global",
+   "title": "Hegseth Summoned to Testify Before Senate Panel in January",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXdoMXBtQWdrN0NaT0V6eGNBYUV0Q2pEWFR3SDZEeDV0eE5IcjFTOU1CUUc0d1hEOXEtc3UtOWcxemZhaFZ6V3hjcTFvcG9DUkEtQXNHZEFRZ1d6dFpfMy12bmJjQUpHRVJjZnRGeVlmcHVMdExyRmRLRjUzdER3R05pSGVhQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T14:00:08+00:00",
+   "summary": "Hegseth Summoned to Testify Before Senate Panel in January The New York Times Democrats call Pete Hegseth to testify before Congress over handling of Iran war The Guardian Hegseth called to testify before Senate Armed Services Committee next month MS NOW Senate committee orders H",
+   "body": "Hegseth Summoned to Testify Before Senate Panel in January The New York Times Democrats call Pete Hegseth to testify before Congress over handling of Iran war The Guardian Hegseth called to testify before Senate Armed Services Committee next month MS NOW Senate committee orders Hegseth to testify about Iran war in January USA Today US Defense Secretary Hegseth called to testify in Senate on Iran next month The Times of Israel",
+   "category": "USA / Americas",
    "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/651013032236c0df1208d34d087ab75f51a1081a/719_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=9252c45f8505c7d25e1d9e6e9fff029a",
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "California faces more destructive king tides, peaking over holiday weekend",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-   "source": "The Guardian",
-   "published": "2026-12-22T14:00:08+00:00",
-   "summary": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through Christmas Day and coincide with heavy rains in p",
-   "body": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through Christmas Day and coincide with heavy rains in parts of the state. The National Weather Service has issued a coastal flood advisory , warning that the San Francisco Bay Area could see up to 2.1ft of flooding in low-lying areas. The advisory adds that the area could see high surf, with large breaking waves up to 35ft, through Monday. Continue reading...",
-   "category": "Global",
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T13:59:00+00:00",
+   "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister The New York Times What to Expect From Trump’s First Meeting With Israel’s New Prime Minister Time Maga",
+   "body": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister The New York Times What to Expect From Trump’s First Meeting With Israel’s New Prime Minister Time Magazine Eisenkot lands in Florida for Trump meeting; Netanyahu appears on Fox Haaretz Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says Fox News",
+   "category": "Middle East",
    "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/375a9a10cb64cf1c3d9c6a914bff1534cac0c717/0_0_10243_8192/master/10243.jpg?width=140&quality=85&auto=format&fit=max&s=b8ad8a2a0e045131346cdc0e26d9c983",
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -478,6 +924,23 @@
    "lang": "en"
   },
   {
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks - Mainline Media News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6cVV2eUdmWU9HX2ZrXzdVWld4RjhSdVJZcVpZdG90RGwyTWRWcFNiSm93Q3lIMWxIVVpZSFYwaGhYQldQSUp1Y3kwWWI0NFFpdXhNVm92bXhOSUc2aDkxbmpBYU9ydWFSMnZuX0pPQVJPVWlfX0N3?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T13:57:03+00:00",
+   "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks Mainline Media News",
+   "body": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks Mainline Media News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Russia Storms Village It Already Claimed to Capture—Ukraine Crushes Armored Assault - UNITED24 Media",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZmpkdWR3bnU1Ykt5S3ZUZkw4TzVCTmRyYnoxWHAxbHdIenZ6b2pvUG5rMXc1WVF4M0JMQ1FMUnRld3lvUEl6d0lIUWJZSk5OWjZZVjdWT0NYZlJYNnk2d01HajRlMDdHMDhpNzcwMDFEXzR1cksycE1JSnJoR1Z6VjZscUx1Xy1UTU9lckFHeDNRbWk4LWVFR3QzUzlxVms3eWNYZHlySGRObFBLUHlEclgzMDlYaDNUd0RjV2lmNjRqVnEydGszQ0hn?oc=5",
    "source": "Google News · Ukraine",
@@ -489,6 +952,21 @@
    "countries": [
     "Ukraine",
     "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Destruction of One of Europe’s Explosives Factories Endangers Weapons Production Plans, Undercutting Ukraine’s War Effort - Military Watch Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2VGTklTY3NUUkNMNU1Pb3J5YVlCd2x5LXRUWEdPM2MzQmtQT0Z5ZzlWanlfdVl6OXBfOVFXdnBBQmc2UWN1ZERud2VGT3NmQ3EyaXBRdm9uUGRGUGhZM3J3TTZDbWUxeHBDSTRGX2t5YmJuaEtOVVFPeHhJb1d6NXc0X1dxaXRuWkFmajBvQUUwNjhwMmtqR3VPRm95TE1DWVhuclFaM19WY3VOa2JN?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-22T13:53:00+00:00",
+   "summary": "Destruction of One of Europe’s Explosives Factories Endangers Weapons Production Plans, Undercutting Ukraine’s War Effort Military Watch Magazine",
+   "body": "Destruction of One of Europe’s Explosives Factories Endangers Weapons Production Plans, Undercutting Ukraine’s War Effort Military Watch Magazine",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -521,23 +999,6 @@
     "Iran"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2a621943c3-1797939737.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel - Military.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFdkVWEwWFp1NVJ4dXBRUmk0dHJKU0FzNHJjZUJUemEtLUYtQmlpQmxRaG9XZDNLNFVodTJZb1JZOEU0UWpJRXExZVN2QW5YaWxBNWZ1WDBsZGFEQVZkb0pFOGx6WkM5c2t1UFNnWmFRcFNoOVI5QUVTNmMxb1BpUHBKeG8wZzM1RkNxOHlGTERucGV4djRiYXNDaWVLalBKTi00UTJQWTZIdUtXbHc1Tl9R?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T13:45:16+00:00",
-   "summary": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel Military.com",
-   "body": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel Military.com",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Lebanon"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -621,6 +1082,22 @@
    "lang": "my"
   },
   {
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T13:30:00+00:00",
+   "summary": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction NPR Lutnick must go The Hill The Costs of Lutnick’s Blame-Game Defense The New York Times GOP Senator Says 1 Scandal Could Be Jeopardizing Trump’s Reputation – Even On The Right HuffPost Sen. Tim",
+   "body": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction NPR Lutnick must go The Hill The Costs of Lutnick’s Blame-Game Defense The New York Times GOP Senator Says 1 Scandal Could Be Jeopardizing Trump’s Reputation – Even On The Right HuffPost Sen. Tim Scott says he’s unsure if Lutnick gave ‘whole truth’ in testimony The Washington Post",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
    "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
    "source": "The Guardian",
@@ -681,6 +1158,23 @@
    "lang": "en"
   },
   {
+   "title": "Iran, Gaza Top Agenda As Israel’s Eisenkot Meets Trump - The Whistler Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFZINlFmQ2ptWUk2d1pwN0szZUhZZ2thNTRwV2YzVmQ2RzVsSVM5cS1VNy12cGFMd2tlYmVueTRvRUxVbG0wSXE0N2dLT1ZvZ2VWeGhzMU43YnNaS1JreDhVdXhfNk1OTEItSjl2OTZPd3NieThLeWNNelg2Q1dnOVhR?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T13:14:36+00:00",
+   "summary": "Iran, Gaza Top Agenda As Israel’s Eisenkot Meets Trump The Whistler Newspaper",
+   "body": "Iran, Gaza Top Agenda As Israel’s Eisenkot Meets Trump The Whistler Newspaper",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Chinese spies thought to have targeted US news site reporting on national security",
    "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
    "source": "The Guardian",
@@ -697,18 +1191,16 @@
    "lang": "en"
   },
   {
-   "title": "‘Scrooges’ cancel Hampstead’s mixed Christmas Day swim",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim",
-   "source": "The Guardian",
-   "published": "2026-12-22T13:11:31+00:00",
-   "summary": "Pond devotees condemn City of London’s decision to end ‘a beloved tradition for countless families’ The City of London Corporation has been compared to Scrooge for cancelling a “beloved” mixed Christmas swim in the ponds on Hampstead Heath. Swimmers at the famed ladies’ pond in t",
-   "body": "Pond devotees condemn City of London’s decision to end ‘a beloved tradition for countless families’ The City of London Corporation has been compared to Scrooge for cancelling a “beloved” mixed Christmas swim in the ponds on Hampstead Heath. Swimmers at the famed ladies’ pond in the north London park, which has attracted celebrities including Helena Bonham Carter, Emma Thompson and Kate Moss for a dip, also branded the corporation “ridiculous” for banning nudity in the showers. Continue reading...",
+   "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups - NBC Sports",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1FlSmFpblZ3WlNuME9BVjNVUUFVN1JxNVBRWFdZSlVMM280Y2dneUVqVXJmYXJpeGQ4b3E3V2ZqUGlSSFA4OGc4bGFtWktZdHZRRzExVi04eGhPZFc5MXFUeXByaDQxcXp3X2J4bFgteVJkZ3d5RE0tZDA1MlhkVjBXYzdWeXdSeFA5aHFJZmZXUXF0QnBieTRlU3FhUGhJODFjS2JJcmdpNlBSaWw4bkRrZFZXbnVfbTlqVEZlQU1hbjh0OTdncF9pNHJVYXlvOVlMUnhKbFhkRk9zazdxbjhvWTFQUQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T13:11:09+00:00",
+   "summary": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups NBC Sports Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF ESPN Andy Reid explains why he didn't let Patrick Mahomes throw a Hail Mary on final play in loss vs.",
+   "body": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups NBC Sports Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF ESPN Andy Reid explains why he didn't let Patrick Mahomes throw a Hail Mary on final play in loss vs. Patriots Yahoo Sports Patriots’ coaching masterclass in win over Chiefs shows they still have an edge, no matter the roster The Boston Globe The Patriots made Patrick Mahomes see ghosts on Monday night Pats Pulpit",
    "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/80051fc6aabbfccf035e2d7af695d876281d90e8/199_0_4162_3330/master/4162.jpg?width=140&quality=85&auto=format&fit=max&s=68dde1cbd1e2ac31cb78f3ece7e7343d",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -716,42 +1208,14 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
    "source": "Google News",
    "published": "2026-12-22T13:07:33+00:00",
-   "summary": "Xbox is down, stopping users from signing in and playing games The Verge Xbox outage: Thousands are unable to log in to their accounts or play games Yahoo Tech Is Xbox Network Down Right Now? Xbox Live Server Status (December 22) VICE Is Minecraft Down? The Latest on the Outage M",
-   "body": "Xbox is down, stopping users from signing in and playing games The Verge Xbox outage: Thousands are unable to log in to their accounts or play games Yahoo Tech Is Xbox Network Down Right Now? Xbox Live Server Status (December 22) VICE Is Minecraft Down? The Latest on the Outage Men's Journal Xbox is down for thousands. See which devices may be affected by the \"major outage.\" CBS News",
+   "summary": "Xbox is down, stopping users from signing in and playing games The Verge Is Xbox Network Down Right Now? Xbox Live Server Status (December 22) VICE An Xbox Outage Is Stopping Users From Playing 'Most Games' Engadget Xbox Live Is Down Lifehacker Xbox is down for thousands. See whi",
+   "body": "Xbox is down, stopping users from signing in and playing games The Verge Is Xbox Network Down Right Now? Xbox Live Server Status (December 22) VICE An Xbox Outage Is Stopping Users From Playing 'Most Games' Engadget Xbox Live Is Down Lifehacker Xbox is down for thousands. See which devices may be affected by the \"major outage.\" CBS News",
    "category": "Global",
    "is_war": false,
    "countries": [
     "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Trump Administration Will Sell Red Cross Headquarters To His Library Foundation For $25 Million—Drawing Backlash - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWTExT2FxN1hNRmRCRDJPb0hNOVd1eTdXU2ZHZmlVcXExbTQ4ZTVNb0Uxbk1fWXRFWHVqUDZKWDJhSVp1UlFQUTdZczlITHVDWGNsd0JqQkc5UFVYc2Q0bjc3MkZhWDc0UklNOE1JT2lYb09xNjhZdFBiZ3F1bk5Id0FDemRsSXllTnpFMnRZcEFQMmNSTnZBSjFqb2tHVTJpYkt1eC01Z0sxNEVqdi1MaXcxRkNITGszY1g4N2ZGUmRYb3FEU29nNmMwOEM5eEYxdzFNUHNjMUd1dTdnX2FkYUVjMHl4clA4bktnelk3ekdaZnREUFFsWHJ3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T13:06:57+00:00",
-   "summary": "Trump Administration Will Sell Red Cross Headquarters To His Library Foundation For $25 Million—Drawing Backlash Forbes Red Cross Wants White House Meeting Over Sale of D.C. Headquarters The New York Times Red Cross unaware of potential deal to sell D.C. headquarters to Trump lib",
-   "body": "Trump Administration Will Sell Red Cross Headquarters To His Library Foundation For $25 Million—Drawing Backlash Forbes Red Cross Wants White House Meeting Over Sale of D.C. Headquarters The New York Times Red Cross unaware of potential deal to sell D.C. headquarters to Trump library foundation CBS News Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation CNN Trump administration agrees to sell Red Cross buildings to president's library in $25M deal sparking backlash ABC News - Breaking News, Latest News and Videos",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Judge calls on digital platforms for full disclosure as sixth man jailed in Joanne Young case",
-   "link": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young",
-   "source": "The Guardian",
-   "published": "2026-12-22T13:06:30+00:00",
-   "summary": "Mohammed Hassan, 38, jailed for eight years after he was recruited online by Philip Young Digital platforms used to arrange sexual offending should disclose all exchanges made by perpetrators, a judge has said, as the last of the men involved in the abuse of Joanne Young was jail",
-   "body": "Mohammed Hassan, 38, jailed for eight years after he was recruited online by Philip Young Digital platforms used to arrange sexual offending should disclose all exchanges made by perpetrators, a judge has said, as the last of the men involved in the abuse of Joanne Young was jailed. Mohammed Hassan, 38, was jailed for eight years on Tuesday for sexually assaulting Young, who was drugged and raped by her then husband and strangers he had recruited online. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=140&quality=85&auto=format&fit=max&s=5457f862a0189c448c15583c8d8be55f",
    "lang": "en"
   },
   {
@@ -784,6 +1248,23 @@
     "Russia"
    ],
    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping agenda - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEpYMDM5clpMMzBiQ0JlUDRKOUdUek5RMjVrWG15c0lCMllpTGhkMnQxUFJRbzU4Ykh4RjB5M2t3Q1k4MkpKNkw0eDhPblIzWmVaeUxNakZvY25HWWNZaGFyX3ZGMGtEbGkweEQ0ak1YbzRmaVZlVE1HNTZXN2hEMEpRX2s?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T13:02:00+00:00",
+   "summary": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping agenda Middle East Eye",
+   "body": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping agenda Middle East Eye",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Palestine",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -832,44 +1313,12 @@
    "lang": "en"
   },
   {
-   "title": "Worried about the apocalypse? Do we have the right home for you",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/colorado-home-underground-bunker",
-   "source": "The Guardian",
-   "published": "2026-12-22T13:00:05+00:00",
-   "summary": "A Colorado home with a five-bedroom underground bunker is on the market for $750,000 – a haven for potential doomsday preppers A Colorado home that promises “unmatched privacy” for potential doomsday preppers is being sold for $750,000 and comes with a handy surprise – a huge fiv",
-   "body": "A Colorado home with a five-bedroom underground bunker is on the market for $750,000 – a haven for potential doomsday preppers A Colorado home that promises “unmatched privacy” for potential doomsday preppers is being sold for $750,000 and comes with a handy surprise – a huge five-bedroom bunker equipped for long-term survival underground. Built in Glade Park near the Colorado National Monument, the above-ground part of the property holds three bedrooms in a 2,340-square-foot interior with modern appliances that looks like any other modern American home. Underground, however, is the real allure. The 1,400-square-foot bunker comes complete with steel walls, five bedrooms, a full kitchen and living space. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/95104d16c262281e84c4586c77dfd89db3cdb713/495_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=9b5cc52e38cea20f298a469ff5df9ab5",
-   "lang": "en"
-  },
-  {
-   "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-   "link": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-   "source": "The Guardian",
-   "published": "2026-12-22T13:00:04+00:00",
-   "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear",
-   "body": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban will halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China",
-    "NATO"
-   ],
-   "image": "https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=64b0e9a84d81d3b5eabb60945e80aebb",
-   "lang": "en"
-  },
-  {
    "title": "The Arc browser is dead. It’s also everywhere - The Verge",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTFlUUpyY3lZaFBFbi13WXJ1aTJzSzFtMFV1bl9mV19EbTlfcHUybmFjaHp4RXA5a2VwMVZRUnItUUVva1RNTjFIVWxZUm43UGJ6UXhqMVRnMUNFRTN4cC1WSDdyZkN1MzdoOExDc1Q1amxSVk1wRUUwODR2WkRObmRQQnY?oc=5",
    "source": "Google News",
    "published": "2026-12-22T13:00:00+00:00",
    "summary": "The Arc browser is dead. It’s also everywhere The Verge Arc was 'doomed to be a niche' browser, says its CEO as it shuts down The Next Web Arc Browser for Mac and Windows Shuts Down Today MacRumors Arc Browser shuts down today: What happens to your tabs and passwords? Notebookche",
-   "body": "The Arc browser is dead. It’s also everywhere The Verge Arc was 'doomed to be a niche' browser, says its CEO as it shuts down The Next Web Arc Browser for Mac and Windows Shuts Down Today MacRumors Arc Browser shuts down today: What happens to your tabs and passwords? Notebookcheck Firefox vs Dia: Which Saves More of Your Arc Setup Before Dec. 22? TechRepublic",
+   "body": "The Arc browser is dead. It’s also everywhere The Verge Arc was 'doomed to be a niche' browser, says its CEO as it shuts down The Next Web Arc Browser for Mac and Windows Shuts Down Today MacRumors Arc Browser shuts down today: What happens to your tabs and passwords? Notebookcheck Arc Goes Dark, but byearc Compares 132 Replacements TidBITS",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -949,23 +1398,6 @@
    "lang": "en"
   },
   {
-   "title": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T12:48:28+00:00",
-   "summary": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran CBS News Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq Al Jazeera Iran Blames US for a Rare Drone Strike in Iraq That Killed 3 Iranians and an Iraqi Milit",
-   "body": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran CBS News Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq Al Jazeera Iran Blames US for a Rare Drone Strike in Iraq That Killed 3 Iranians and an Iraqi Military.com Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq The Guardian Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say Reuters",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran",
-    "Iraq"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Iran blames US for deadly drone strike in Iraq",
    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -980,21 +1412,6 @@
     "Iraq"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXlxWmd4dnZfRnpnTzI0TlVmUE1Iam8ydjJveWpCcnZ2U2tacjlRWUtDN0g3NmJ5WnJqQ1FMUWZhaXM1dHhkS3hJZmtRcGVrdDJUZWw5aDIybVpTc05aTE55eWo0QkVfWnlaVTFnX1Z5WDJuV09TSHVSdm13em9GQTJwQ2tkb19EQVpzclJuTTktclQ0OGI0?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T12:43:00+00:00",
-   "summary": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat The Independent",
-   "body": "Putin is losing thousands of soldiers a week. This is his plan to halt defeat The Independent",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1065,16 +1482,17 @@
    "lang": "my"
   },
   {
-   "title": "'Tripledemic' of 3 surging viruses may complicate the holidays",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUh0NzZTNnJhRVR2UmtqSUlKMHozV3pua19PMC1HZUduenZDdmlfcTdTZFJhZ01qNEh3RzJyOUk2Z2hHbU9mZTlkYnFSa0puQ0pUUjRLcHpaOHFHRjA1WFZUT2xFYUFYOTZSNHJhdlowd2hyM1NQMlN5aGttbGFaWDYxdVNvWm14ZGN0dUFzcnpYNzJXMTdjc3N0ZmFqZkFVMENJ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T12:33:00+00:00",
-   "summary": "'Tripledemic' of 3 surging viruses may complicate the holidays USA Today Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings CIDRAP The holiday ‘tripledemic’: COVID, flu and RSV are all rising San Francisco Chronicle The holi",
-   "body": "'Tripledemic' of 3 surging viruses may complicate the holidays USA Today Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings CIDRAP The holiday ‘tripledemic’: COVID, flu and RSV are all rising San Francisco Chronicle The holidays are here and so are flu and Covid NBC News Respiratory illnesses, including COVID-19 on rise in Sedgwick County ahead of holiday gatherings KWCH",
-   "category": "Global",
+   "title": "Israel begins new chapter with US as Gadi Eisenkot meets Trump - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlFJbGx1LVJLZmVoLVFGWFVOZmpZelJvVy13bm9HNV9EWi1lNGplWnFhY0Q3SVZRWHcxY2RBanQ0RFJQNXJ1d2swNWFJSlJrVUM0dGpLNExCQUxRQmJzWHduNVdNc0FNNENpRk5HQkx6c2dhQlpkZy1nVXdhYzhLOEtKeklsbnZsVjZkN1FXSG9HV0U?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T12:31:32+00:00",
+   "summary": "Israel begins new chapter with US as Gadi Eisenkot meets Trump Yahoo",
+   "body": "Israel begins new chapter with US as Gadi Eisenkot meets Trump Yahoo",
+   "category": "Middle East",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "Israel"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1140,6 +1558,22 @@
    "lang": "en"
   },
   {
+   "title": "How the military’s healthcare descended into disaster and Israel’s Eisenkot to meet with Trump: Morning Rundown",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T12:16:03+00:00",
+   "summary": "How the military’s healthcare descended into disaster and Israel’s Eisenkot to meet with Trump: Morning Rundown NBC News See more headlines & perspectives on Google News",
+   "body": "How the military’s healthcare descended into disaster and Israel’s Eisenkot to meet with Trump: Morning Rundown NBC News See more headlines & perspectives on Google News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "13 killed in Saudi airstrike near Yemen's capital: Houthis - Jagonews24",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ySzBXeDBEeXJya1pVYkJFZ3VOb3VBSDU1ejlwVE9JR1N0VGpWdEFUYlJYbXdfMEs1VEp5WWNHRV9DT0xvTFc3N2JyTkhqclpKdUN2U0ZBdFBubUd5T0NGUFhQU0Q?oc=5",
    "source": "Google News · War",
@@ -1196,6 +1630,23 @@
     "Yemen"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - WBAP",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTNFUWNqVm9sUy02ZzMzUEpzM3FwWU03elNfRnpYdmszZVhoZXhkYWE1MkFWMUNNR1g4ajQtTEtjZ2E3eS1lYjBQd0lvVXZ3MGZHelF3a1l2ZFF6YlBHX2VWcUZvOF8zNXpacm9Od1d3NWZjTEJldktQd0JncWxaSTdYQmw2d2RLZWJhU1F4cFRsSUFyWEhLNnl5cUZpLVQ2c1NTUGI0eXlteFQ0d2g1OE5yS1V6bXYxeFcyWVdmdVdvZw?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T12:13:56+00:00",
+   "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks WBAP",
+   "body": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks WBAP",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1264,8 +1715,8 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkVGQlRaNHlKLTRYSWktYkFkVGQ0eGNmV2dUa2RLZk1lWXUtYXZMWjUxa3k4NmVMMnRCeXpJWFNoeWFfdUFvbWVSRTJHbTFuMHRGQ0YxN1l2UjR2ZGhXNnBNSkJZRzk3VmdHMXQ0cGFIc1BzOFRPaUpVak5YVnZSSmN2SWxoQzZnNEQwQ0dIVGlHLVFZOUZ4V1Q1Ym96ZlpUY0E?oc=5",
    "source": "Google News",
    "published": "2026-12-22T12:01:38+00:00",
-   "summary": "Americans went all-in on holiday shopping this year The Washington Post Americans Splurged While Holiday Shopping, Despite Economic Pressures The New York Times US holiday retail spending rose 5% as online sales picked up, Visa says Yahoo Finance Visa: Holiday sales up 5% early t",
-   "body": "Americans went all-in on holiday shopping this year The Washington Post Americans Splurged While Holiday Shopping, Despite Economic Pressures The New York Times US holiday retail spending rose 5% as online sales picked up, Visa says Yahoo Finance Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room AP News Opinion | Hate ‘Christmas creep’? It’s better than the alternative. The Washington Post",
+   "summary": "Americans went all-in on holiday shopping this year The Washington Post US holiday retail spending rose 5% as online sales picked up, Visa says Yahoo Finance US holiday spending grew 5% in 2026, Visa spending data show Reuters Visa: Holiday sales up 5% early this holiday season a",
+   "body": "Americans went all-in on holiday shopping this year The Washington Post US holiday retail spending rose 5% as online sales picked up, Visa says Yahoo Finance US holiday spending grew 5% in 2026, Visa spending data show Reuters Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room Pittsburgh Post-Gazette Greater Cincinnati shoppers trying to save on gifts amid higher costs for holidays WLWT",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1322,6 +1773,22 @@
    "lang": "en"
   },
   {
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-22T11:56:00+00:00",
+   "summary": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile AP News",
+   "body": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile AP News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
    "link": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1334,21 +1801,6 @@
     "India"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-10-10T101830Z_831270863_RC290OARVNP2_RTRMADP_3_INDIA-POLITICS-GEN-Z-1791699803.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Russian Tanks and Armored Vehicles Bog Down Near Robotyne During Failed Assault - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUpyWEhYMVhRZ2dvemxLMTdMSlg3LUV3cFV5MFV0WGp0N3ZiZTRmUTR5WEI5dFVQUVVzRGh4S3EwalpBM3I1c0dsSFowUXQ5M2tQUEVWZXRuTExXNmQ4ZVRYSV9TT1d0cDVUTEI2eXdWd3RJT1Z5czdUbGVsQlBDN2l1STdEMTdJS01sR0FkN2drWDUzQ0VWRjdKTnFsWTFDZFhwcG9yRkVka0w1d2xBLTJKTU9QODNNYjFoRjRGMDA2T1Rp?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T11:49:17+00:00",
-   "summary": "Russian Tanks and Armored Vehicles Bog Down Near Robotyne During Failed Assault UNITED24 Media",
-   "body": "Russian Tanks and Armored Vehicles Bog Down Near Robotyne During Failed Assault UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1396,19 +1848,6 @@
    "lang": "en"
   },
   {
-   "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T11:37:00+00:00",
-   "summary": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport AP News See more headlines & perspectives on Google News",
-   "body": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport AP News See more headlines & perspectives on Google News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
    "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
    "source": "The Guardian",
@@ -1439,6 +1878,23 @@
    "lang": "en"
   },
   {
+   "title": "Trump to discuss Iran, Gaza peace deal in meeting with new Israeli PM",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pTU8zVGU4dThuZFo5RlZNQWYyTHpQMVlwWnp4dlFOSlN2N1E5NkhRVDU5NDE1VUhDamRBSU9KeDNqdFZNSXoxdFItUUJ3c0o5MDNSNGpB?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T11:26:30+00:00",
+   "summary": "Trump to discuss Iran, Gaza peace deal in meeting with new Israeli PM Fox News",
+   "body": "Trump to discuss Iran, Gaza peace deal in meeting with new Israeli PM Fox News",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
    "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
    "source": "NYT World",
@@ -1455,45 +1911,35 @@
    "lang": "en"
   },
   {
-   "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-   "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-   "source": "The Guardian",
-   "published": "2026-12-22T11:19:18+00:00",
-   "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials ",
-   "body": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
-   "category": "Global",
+   "title": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHNKQjZQaDZBS1g2a2xsZTFUQ2Y3RFZ6dFBsYzJsZXYzaHJKR3VXUjdMNW1rRkVmZlJyanVKZnNmcmx2QUVYbXlwNkwyY00yMUVDVkw4ZHFkbUsyQ1RqVks5cGh6WGlQcXdMbERQckZIWERXYUpGcC14R2ZSUlJqWlVJWHRFaUwtSkxJRkN6cnk5MTExdjhnS1IwODBCNmV3U0x2UFBB?oc=5",
+   "source": "Google News",
+   "published": "2026-12-22T11:25:00+00:00",
+   "summary": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists ESPN Week 16 NFL Power Rankings: Lions climb, Broncos lose ground Yahoo Sports NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts - The Athletic The New York Times N",
+   "body": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists ESPN Week 16 NFL Power Rankings: Lions climb, Broncos lose ground Yahoo Sports NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts - The Athletic The New York Times NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat USA Today NFL Week 16 power rankings: Lions’ resilience is turning heads nationally MLive.com",
+   "category": "USA / Americas",
    "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=140&quality=85&auto=format&fit=max&s=7821f014e4d5e11cf92c4ed55f2317c4",
-   "lang": "en"
-  },
-  {
-   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T11:16:00+00:00",
-   "summary": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile AP News",
-   "body": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile AP News",
-   "category": "Ukraine / Russia",
-   "is_war": true,
    "countries": [
-    "Ukraine",
-    "Russia"
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "PM Wong offers condolences over death of former Thai PM Chavalit Yongchaiyudh",
-   "link": "https://www.channelnewsasia.com/singapore/pm-wong-condolences-chavalit-yongchaiyudh-thailand-6731076",
-   "source": "CNA World",
-   "published": "2026-12-22T11:11:39+08:00",
-   "summary": "Prime Minister Lawrence Wong described Mr Chavalit as a “longstanding and valued friend of Singapore”, highlighting his contributions to bilateral defence cooperation and regional stability.",
-   "body": "Prime Minister Lawrence Wong described Mr Chavalit as a “longstanding and valued friend of Singapore”, highlighting his contributions to bilateral defence cooperation and regional stability.",
-   "category": "Global",
+   "title": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran - RFI",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU1FWZnNmbnZHTzFUXzVsQ0hKekJwWHZwcG16aDBvbnhvUmhWWHdDc0lHc251WXg4Q0gydlVYLXNERE41N3F6LS1Bc0NNSkYtWFRXMDdWd1JZNXo2ei1BUGJzY24wOHRxb01PQ2l4MmhnR2pkSy1xWVF1aWVZdW4taGRXRk5PODg5WWdlWkI0Vmtmbk1ncXNFakxnUjZYQzE0cEhjUUZsUVN5V0ZqTTVwTHQ3LUk5V1RuWnAweWk5WVU?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-22T11:20:00+00:00",
+   "summary": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran RFI",
+   "body": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran RFI",
+   "category": "Middle East",
    "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--WzidR-QW--/c_crop,h_561,w_999,x_1,y_6/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Former_Thailand_PM_2321_.jpg?itok=-hiA6Lxr",
+   "countries": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ],
+   "image": "",
    "lang": "en"
   },
   {
@@ -1510,127 +1956,6 @@
    "lang": "my"
   },
   {
-   "title": "Taiwan overhauls coastal defence to counter PLA grey-zone strategy - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPek1leVlHOFhsVUx4enlMWUtvR3laeVlPb1hjbXpVanFNdkc0OTYxbzBocWs3SVRfTFdlLWFjcWtnWWZpSGFJZklJcDhDX0NkU3lPSUdrZ29MR2U2MGlIa0RpSG40T3V6cFQ2YzZvLXRZOTNpVWxISGF2bzJzZUY3VGxIRjNoblJPV2NfODZDQnNuQTZXMzVkaDNXbjhPdmRVNm9WaGJjWEt4MXBjbzdzREc3QnNjY0ZobDlIV9IBvAFBVV95cUxQQTNlbDJuU0cwSE1hZ285UEhnelA1M1JlVERrOWFDS0hmRlVlNXFYSXFMOG51blE2Mk9JSFpZbWE4OVZaekcwYm5VX2NHTnh2eDY0cm1vaklsaGZLNUlIck1TTDM3cTZJSmlTeVpZVXhBeHEtQXZLQzQyQ1NDSFQ5eVZPU18xOTdMTWNNQXM5Q2pNbTBGTVp5ZHBiSmhtLVdYZWJhZHdTQmwzejlqTVJzbFhMTjRIYmh4QkhxbA?oc=5",
-   "source": "Google News · China Taiwan",
-   "published": "2026-12-22T11:00:12+00:00",
-   "summary": "Taiwan overhauls coastal defence to counter PLA grey-zone strategy South China Morning Post",
-   "body": "Taiwan overhauls coastal defence to counter PLA grey-zone strategy South China Morning Post",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFYtVTdmeTU0VV93OVlDZHpRQmtNd0Y0UzlCbWVNTEFPN3hCZ0dpdk44VUluVVZvNEwyVC1KNTFzU0ZlS2tZWjdpOXB2Q2JZVDBOZk45enhaM3pLd0NvMTZzR2NrT2pxcUlzeldDU0paQ1RsS1NIb2MtQVU0Rm1OdFhHdldWZ9IBiwFBVV95cUxNNUtIYkl1RnlBMnlMUVFZcXpmSDkyYkhyZ3hoWExmMmJ3c1VuQzVJbDNGUTZEcm94cEY1bmd4eGlacFQ0SnFjNFdnNDV3ZGtaYmNWb0FrTkhDYkUyc29hX3gyVkZDaGxDR1NTYVplYkxMWFVlVXhWQmxWbGdlUGpZUzN0WFlCajlHazJJ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T11:00:00+00:00",
-   "summary": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio The Hill President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him. The New York Times Former Trump aide tests if online popularity can support a presidential bid The Washington Post The N",
-   "body": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio The Hill President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him. The New York Times Former Trump aide tests if online popularity can support a presidential bid The Washington Post The New Right Has Crowned Its Next Prince The Free Press Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz Axios",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "John Ivison: How Putin is luring a new crop of foreigners into fighting his war against Ukraine - National Post",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1RMbWFkQnBxOWJOdWpiMkJzVFFDRUw4cVVxYlBkQ3A4LVAzX2htX2d6dlRfWmhvQWUyVkNGWFoySEtSV0xPcWhuUWszZ3U4Y3BMTjdubGh2aVNKak9NWDE4LTdmTlA4QTdRWTI3Y283UXdWUVhrMU1VSWsxdFFFTmpUVElBRGpt?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T11:00:00+00:00",
-   "summary": "John Ivison: How Putin is luring a new crop of foreigners into fighting his war against Ukraine National Post",
-   "body": "John Ivison: How Putin is luring a new crop of foreigners into fighting his war against Ukraine National Post",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T10:58:57+00:00",
-   "summary": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees Yahoo Finance Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees CNBC Forbes Daily: Jensen Huang’s Message To Nvidia Employees Fo",
-   "body": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees Yahoo Finance Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees CNBC Forbes Daily: Jensen Huang’s Message To Nvidia Employees Forbes Jensen Huang sends holiday letter to Nvidia staffers: 'I'm all in' ABC News - Breaking News, Latest News and Videos 💬 Money Quote: Jensen Huang on Nvidia’s Succession Plan WSJ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "source": "NYT World",
-   "published": "2026-12-22T10:57:52+00:00",
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "body": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-   "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-   "source": "The Guardian",
-   "published": "2026-12-22T10:56:13+00:00",
-   "summary": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, ",
-   "body": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that Kyrylo could hear their generator. Continue reading...",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=140&quality=85&auto=format&fit=max&s=1a3513d1046b8419d3942e7a16901974",
-   "lang": "en"
-  },
-  {
-   "title": "Germany: Two arrested over plot to attack weapons factory",
-   "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-22T10:55:00+00:00",
-   "summary": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.",
-   "body": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80058718_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-   "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T10:54:11+00:00",
-   "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
-   "body": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran",
-    "Iraq"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "ကင်ဂျုံအွန်းရဲ့ ပြုပြင်မွမ်းမံထားတဲ့စံအိမ်များ",
    "link": "https://www.bbc.com/burmese/articles/c98rrx2knjgmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
@@ -1644,286 +1969,6 @@
    ],
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Iran vows revenge over 'assassinations' in Iraq",
-   "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-22T10:48:00+00:00",
-   "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
-   "body": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran",
-    "Iraq"
-   ],
-   "image": "https://static.dw.com/image/80274688_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Vance under siege after tough Turning Point - Axios",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkdfTW1GRzktQjlnTjFWRGQ2N3hORUFnYW1jQ2xjSXZEb1FkdjVaYnNJNkpXSWxKWW5KS2Vwa24yRUViemNjWVU3dGxLUjNlRVE0aTEzYmhoZ2xUMktQaUpIM0FYVmtIc2VnQ0otdzZ4bjB4TjRnRElkR0hfMXU3alhn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T10:44:24+00:00",
-   "summary": "Vance under siege after tough Turning Point Axios John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming The New York Times Vance gets booed: Can he unify MAGA? Join the live discussion The Hill Opinion | JD Vance’s Third Way WSJ Opinion | How TPUSA just showed JD ",
-   "body": "Vance under siege after tough Turning Point Axios John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming The New York Times Vance gets booed: Can he unify MAGA? Join the live discussion The Hill Opinion | JD Vance’s Third Way WSJ Opinion | How TPUSA just showed JD Vance’s biggest vulnerabilities MS NOW",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-   "source": "NYT World",
-   "published": "2026-12-22T10:40:42+00:00",
-   "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-   "body": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/13/13vid-iran-motorcycles-63902-cover/13vid-iran-motorcycles-63902-cover-mediumSquareAt3X-v2.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news - The Herald Journal",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHhHek1kVTZhVm54d0tXOHg1UkRTY2tOWktQQ3FMdUNTU21zb0lJSmpxNE5BTzRWV09RV2hGZUVBNnNrUmJra3QtdlUtNDZwR3RtQUpFUHVNU3VLU0tVWHhkWmxLZEZQTHRKMjZ6RWFoX21iNnVjSWthdTM4UjZINGxFZTBkV0JQOG5tLVhIY2ZtazNvSGw3SjhTdEJXMV9UZlYyYjJNWWVvRVVTd09kMXh1VEszMVJpWk5qNklkakRJeDBEejk0VmxpVEVSajA1dlotVEFMTmNIWWowdDRwdXJURWVjd1ZxbkdiZ3hjZHE0Yl9wck0wbXc0dHk2OTh1?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T10:37:17+00:00",
-   "summary": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news The Herald Journal",
-   "body": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news The Herald Journal",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russia – Ukraine War Updates: Key Developments as of December 22, 2026 - EMPR.media",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1NTaUxwZTZxNDVtNWE5VEVCY3FqZjZMUDI5V08zNWRJbGhYcUNXSXpXWVBjQ0ZNcGEtbWRDdmc5MGNuN0UyNmVsQW9oQWJHUzVlXzdvRDFQVklSdXR4NjNacTZkQ3h5M0VaZ2FmQ1JpclQ5blB2R1NNbUsxem9GNXFTd3ZSR2V3aXZIdVBQcXZfOGlYS1EyTW5qNA?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T10:37:10+00:00",
-   "summary": "Russia – Ukraine War Updates: Key Developments as of December 22, 2026 EMPR.media",
-   "body": "Russia – Ukraine War Updates: Key Developments as of December 22, 2026 EMPR.media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Commentary: Forget the cyber apocalypse, prepare for the cyber pandemic",
-   "link": "https://www.channelnewsasia.com/commentary/singapore-cyberattack-ai-data-breach-measures-pandemic-6730431",
-   "source": "CNA World",
-   "published": "2026-12-22T10:32:00+08:00",
-   "summary": "We don’t need to feel helpless while cyberattacks are reported every day. There is a helpful and familiar playbook, say Gaurav Keerthi and Benjamin Ang from the S Rajaratnam School of International Studies.",
-   "body": "We don’t need to feel helpless while cyberattacks are reported every day. There is a helpful and familiar playbook, say Gaurav Keerthi and Benjamin Ang from the S Rajaratnam School of International Studies.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--CjFS54vv--/c_crop,h_762,w_1356,x_0,y_154/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2022/03/29/image-from-ios-18.jpg?itok=tdkjJv65",
-   "lang": "en"
-  },
-  {
-   "title": "Russian Pilots Who Boast About Bombing Ukraine Online Have Been Unmasked - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFpicWRxM1JwV0pnUzBKb1E3MnZRZzFyYVNUcElKQThTYXhULTdGS1FycHdKNlFyUURWVWhwUzFnOEFvdmpZQUJPVFhvNExudXJXRW5oSXJ1SDRXYS1UWURvVTNnT0o4NDFuTm1lZ0Z6dC1CUkxhOHA5Qm1qdlo5bmtkcUNKRkxDUDdiNVlvUWpwbkNxd3RGR1J5V3BfMjBiOHRCLUVwV3F3dkoxcE42RkZpUEp1ZEZSRTFN?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T10:29:40+00:00",
-   "summary": "Russian Pilots Who Boast About Bombing Ukraine Online Have Been Unmasked UNITED24 Media",
-   "body": "Russian Pilots Who Boast About Bombing Ukraine Online Have Been Unmasked UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "MERS cases confirmed in China: Here’s what you need to know",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX056a0dJbERMaC1YbDdST3hEbFJ2VUg0ekViSTVWMHBmR0RFWTl2bDk0RjNHWW1yd1JLTWdKM1NRNnM2RVhHalItbEczbGxyZmQ5TEtoLUQ0WEtWemNxaExqbGNJQzJsVGZtUi1CUU81Smx4djFUcjZ5c3dkMkRVTFZEdmFJdUU2dWlETHVWMXZSTFp1STVtV0s4bThOZDly0gGmAUFVX3lxTE9MSzVzY05MSW00alFvX0JuVUdSaG9JcHBBR01ZdFI1S2xYRThZLVFFVGstdUNQNmUtaFFYcVZwNFVZUEhPOXZ1bHlYenZ3LWVocnlKeGg1SWQ4N3VRUWw3MHJXVE0wMFRFLVEwTi1YZ0RvTHdkMGdodkU2SUF0dklLemJTOW1nTmU1ZDFBb3h2a29HTi14cC0xTXFaSC1fdGZWOFNyQnc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T10:25:31+00:00",
-   "summary": "MERS cases confirmed in China: Here’s what you need to know Al Jazeera A deadly coronavirus has resurfaced in China. Here's what to know Axios China reports first MERS virus cases in over a decade The Washington Post EXPERT REACTION: China reports 3 cases of Middle East Respirato",
-   "body": "MERS cases confirmed in China: Here’s what you need to know Al Jazeera A deadly coronavirus has resurfaced in China. Here's what to know Axios China reports first MERS virus cases in over a decade The Washington Post EXPERT REACTION: China reports 3 cases of Middle East Respiratory Syndrome (MERS) and 1 death Scimex What to Know About the Mysterious New Coronavirus Cases in China The New York Times",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T10:24:45+00:00",
-   "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-   "body": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Japan"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2566d107-1797613265.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Italy’s left agrees platform to challenge Giorgia Meloni - Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWRna3MxNk1ZNFVRYlRWQS00Um1kdUI3eG84MVpEclliTFp6MW5BUVMtUDNIV2tGQjRwTU9TN3JhLTczWENONG9Gd2xkN3F2V2VEcWplOEhPelFVTF9YOW96UkRnTkpBenZObFJtT0VlQTJPMVh5VjQyN1BJLURsOGdDSUQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T10:21:27+00:00",
-   "summary": "Italy’s left agrees platform to challenge Giorgia Meloni Financial Times Italy's opposition agrees common platform to challenge Meloni in 2027 election Reuters Primaries, Magi: “If Conte wins, we’re out of the coalition. Arms for Kyiv is the deal-breaker” la Repubblica Center-Lef",
-   "body": "Italy’s left agrees platform to challenge Giorgia Meloni Financial Times Italy's opposition agrees common platform to challenge Meloni in 2027 election Reuters Primaries, Magi: “If Conte wins, we’re out of the coalition. Arms for Kyiv is the deal-breaker” la Repubblica Center-Left Reaches Agreement on Platform; Schlein: \"A Great Result—We're Ready to Defeat the Right\" jiji press Italy’s Opposition Agrees to Policy Program to Challenge Meloni Bloomberg.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "source": "The Guardian",
-   "published": "2026-12-22T10:19:12+00:00",
-   "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia a",
-   "body": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday and an operation is under way to evacuate more than 170 bushwalkers and staff from a national park in Tasmania threatened by fire. Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia. Continue reading...",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
-   "lang": "en"
-  },
-  {
-   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T10:18:30+00:00",
-   "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-   "body": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a4247f9624e2-1782728697.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Trump’s Spell Is Breaking Across Europe - Foreign Policy",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGZHODVrU29pVTdESllScy1TZ1ZLRTN1VFQzcFlKZUNLNmZFZTZHUUlXWHdCc1VOUC1uanE3QXRPck9aVHNRbXJFb2F3SzJQUnExV1Z4S08wTkR3Y09uZEhCRl9UUVd5RVlSaE1nOGlrdjVUa200RU9vV3NNMlhMRTBVMmlvOW5jd3lIaUQ1dVJkcWw2aGtDeg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T10:16:55+00:00",
-   "summary": "Trump’s Spell Is Breaking Across Europe Foreign Policy",
-   "body": "Trump’s Spell Is Breaking Across Europe Foreign Policy",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi - Stuff",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHhraHJiQnVDSm9EMUp2U1ZCNFY0eTBFd296NkZ3MjFHRnVHRndFQUx3UUFRLVJJMWZvRDNpbnRwNjNnQzE1cGVCWks0ZUYzWHpjZzNMMjZUakp1R09RcXczQjYxQ0RLS3BtajdVWEh3dnUtbjNHY1YtY3hyQ2pjNmM2RTJNOUF3dFRkR3h6Ukd5cmM4bGpocWNJWE0?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T10:13:58+00:00",
-   "summary": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi Stuff",
-   "body": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi Stuff",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran",
-    "Iraq"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Palestinian killed, others wounded in Israeli airstrike on Gaza City - سانا",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXWmhpY2RNdjA2ejZPUGZoU3lwRHhhU2hZRmxDMU9lblRuazRFU0xaTnVkamVQWWJIeU1lbWtQdEhzMkxIVzFyM0UtQm1LWTFUbHlr?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-22T10:13:37+00:00",
-   "summary": "Palestinian killed, others wounded in Israeli airstrike on Gaza City سانا",
-   "body": "Palestinian killed, others wounded in Israeli airstrike on Gaza City سانا",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "This Is What Ukraine’s FP-7 Ballistic Missile May Have Targeted in Its First Successful Strike - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObndmeTQxcWhzM0lGN0QtYy1BRlc0cEtHVnVhYjNueEZTeWd5MkhDQlFCMkJQa1ViQXVxWHY3QmlkejU2RzYwbU9NeTV6M1JoTDc4SGJtd09pU055LXNmcEhSUnVQT2NiaU5KQUU0cGwyUHVURmdrMVRhc0hvVFg4aGNBZXpCSWN6aG9uelVOVjZMc01jZ3pfck0xTHJraDgyMDROeUJ3NUNIM2dEQWIxdFd0bFdRSVRtZ25EdkZBRVZRREhBWHVnaXY2LXpEd283Z3ZwVVhtcw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-22T10:09:23+00:00",
-   "summary": "This Is What Ukraine’s FP-7 Ballistic Missile May Have Targeted in Its First Successful Strike UNITED24 Media",
-   "body": "This Is What Ukraine’s FP-7 Ballistic Missile May Have Targeted in Its First Successful Strike UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-22T10:07:03+00:00",
-   "summary": "China warns of countermeasures if US proceeds with AI export controls passed by Congress AP News ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times Nvidia and Other Chip Stocks Down in Premarket Trading After Congress Passes Export Control ",
-   "body": "China warns of countermeasures if US proceeds with AI export controls passed by Congress AP News ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times Nvidia and Other Chip Stocks Down in Premarket Trading After Congress Passes Export Control Bill Forbes Congress Cracks Down on U.S. AI Chips to China: What You Need to Know WSJ AI export curbs hit global chip stocks, spark diplomatic pushback CNBC",
-   "category": "Asia-Pacific",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "China",
-    "Japan"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-   "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-   "source": "NYT World",
-   "published": "2026-12-22T10:01:41+00:00",
-   "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-   "body": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
-   "lang": "en"
   },
   {
    "title": "စစ်တပ်အပြင်းအထန်ထိုးစစ်ဆင်နေတဲ့ ဝက်လက်မြို့နယ်မှာ ဘာတွေဖြစ်နေလဲ",
@@ -2153,42 +2198,18 @@
    "lang": "my"
   },
   {
-   "title": "အပစ်ရပ် RCSS နဲ့ စစ်တပ်တို့ တိုက်ပွဲဖြစ်",
-   "link": "https://burma.irrawaddy.com/news/2026/12/21/418578.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-21T12:36:18+00:00",
-   "summary": "ဧရာဝတီရဲ့ နေ့စဉ်သတင်းအစီအစဉ်ကနေ ဒီဇင်ဘာ ၂၁ ရက်နေ့ နောက်ဆုံးရသတင်းတွေကို တင်ဆက်ပေးသွားတာ ဖြစ်ပါတယ်။",
-   "body": "• အပစ်ရပ် RCSS နဲ့ စစ်တပ်တို့ တိုက်ပွဲဖြစ်\n\n• နမခ အနီးက စစ်တပ်စခန်းကို တော်လှန်ရေးတပ်တွေ ဝင်တိုက်\n\n• UADP ပါတီ ဥက္ကဋ္ဌ ဖမ်းဆီးစစ်ဆေးခံနေရ\n\n• စစ်တပ်က မော်ချီးကို ဗုံးကြဲလို့ ကလေးငယ်တွေ သေဆုံး\n\n• မြန်မာပြည်သူတွေ သတင်းအချက်အလက်ရရှိဖို့ ပိုပြီးခက်ခဲလာ\n\n• ရှိတ်ဟာဆီနာ ပြန်လာရေး ဆန္ဒပြပွဲမှာ လူ ၈ ဦးသေဆုံး\n\nနေ့စဉ်သတင်း၊ ဒီဇင်ဘာ ၂၁၊ ၂၀၂၆\n\n#မြန်မာ #ဧရာဝတီ #RCSS #ငြိမ်းချမ်းရေး #ရပ်စောက် #တိုက်ပွဲ #နမခ #မုံရွာ #UADP #ဥက္ကဋ္ဌ #ဆေးခန်း #တရုတ် #မော်ချီး #ဗုံးကြဲ #သတင်းအချက်အလက် #Facebook #ဆန္ဒပြ #ဘင်္ဂလားဒေ့ရှ် #ရှိတ်ဟာဆီနာ #နေ့စဉ်သတင်း #DailyNews #WhatsHappeningInMyanmar",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "",
-   "lang": "my"
-  },
-  {
-   "title": "ရေနံချောင်းမြို့နယ် ညောင်ပင်ဝန်းရွာ ဗုံးကြဲခံရပြီး ဆယ်ဦး သေဆုံး",
-   "link": "https://rfa.org/burmese/news/2026/12/21/magway-yaynanchaung-airstrike-injured-civilians-local-residents/",
-   "source": "RFA Burmese",
-   "published": "2026-12-21T12:29:18+00:00",
-   "summary": "ဗုံးကြဲတိုက်ခိုက်မှုအတွင်း နေအိမ် ၁၅ လုံးထပ်မနည်း ပျက်စီးခဲ့သလို ဒေသခံတွေလည်း အိုးအိမ်စွန့်ခွာထွက်ပြေးနေရပါတယ်။",
-   "body": "မကွေးတိုင်း၊ ရေနံချောင်းမြို့နယ် ညောင်ပင်ဝန်းရွာကို ဒီဇင်ဘာလ ၂၀ ရက် ည ၉ နာရီကျော်မှာ စစ်တပ်က ဗုံးကြဲတိုက်ခိုက်တာကြောင့် အရပ်သားဆယ်ဦး သေဆုံးပြီး ကလေးငယ်တွေအပါအဝင် ၁၃ ဦး ဒဏ်ရာရခဲ့တယ်လို့ ဒေသခံတွေက RFA ကို ပြောပါတယ်။\n\nပေါင်သုံးရာဗုံး သုံးလုံး ကြဲချတိုက်ခိုက်တာကြောင့် အသက် ၂၆ နှစ်အရွယ် ကိုထက်မြက်၊ အသက် ၅၀ အရွယ် ဒေါ်ဘီဘီ၊ အသက် ၆၅ နှစ်အရွယ် ဒေါ်မယ်နှင်း၊ အသက် ၇၀ အရွယ် ဒေါ်သန်း နဲ့ နောက်ထပ် အမည်မသိရသေးတဲ့ လူခြောက်ဦး သေဆုံးခဲ့တာပါ။\n\nဒါ့အပြင် အသက် ၁၃ နှစ်အရွယ်တွေဖြစ်တဲ့ မမိယွန်း၊ မကြည်လဲ့ဝင်း၊ အသက် ၁၄ နှစ်အရွယ် မောင်နိုင်လင်းဦး၊ အသက် ၃၀ အရွယ်တွေဖြစ်တဲ့ ကိုရဲလင်းစိုး၊ မဝါဝါမိုး၊ အသက် ၆၀ အရွယ် ဒေါ်မယ်ခင်၊ အသက် ၆၅ နှစ်အရွယ် ဦးကံငြိမ်း၊ အသက် ၆၅ နှစ်အရွယ် ဒေါ်ပိုက်၊ အသက် ၇၀ အရွယ် ဒေါ်ရွှေလှိုင်၊ အသက် ၇၈ နှစ်အရွယ် ဒေါ်စောထွေး၊ အသက် ၈၀ အရွယ် ဦးကနက်၊ အမည်မသိရသေးတဲ့ ဆယ်ရက်သားအရွယ်ကလေးငယ် နဲ့ အသက် ၆၀ အရွယ် အမျိုးသားတစ်ဦး စုစုပေါင်း ၁၃ ဦး ဒဏ်ရာရရှိခဲ့ပါတယ်။\n\nဒဏ်ရာရသူတွေကို မကွေးဆေးရုံကြီးကို ပို့ဆောင်ထားပြီး အဲဒီထဲမှာ ဒဏ်ရာပြင်းထန်တဲ့အတွက် အသက်အန္တရာယ် စိုးရိမ်ရသူ လေးဦးထက်မနည်း ရှိတယ်လို့ လုံခြုံရေးအရ အမည်မဖော်လိုတဲ့ ညောင်ပင်ဝန်းရွာ ဒေသခံတစ်ဦးက ပြောပါတယ်။\n\n“ညကတည်းက နေရာမှာတင် ခြောက်ဦး သေသွားတယ်။ ဒဏ်ရာရတဲ့သူကို သွားပို့တဲ့လမ်းမှာပဲ စစ်တပ်က လမ်းပိတ်ထားတော့ သွားမရလို့ ညက သွေးထွက်လွန်ပြီး ထပ်ဆုံးတာ လေးဦး။ ဒီမနက်တော့ မကွေးဆေးရုံကြီးကို စိုးရိမ်ရတဲ့လူနာတွေ ထပ်ပို့ထားတယ်။ အခုအချိန်က မြေပဲဖော်ချိန်လည်း ဖြစ်တယ်။ အေးလည်းအေးတော့ အိပ်ရာစောစောဝင်ကြတယ်။ တစ်ခါမှလည်း လေကြောင်းဗုံးကြဲတာ မကြုံဖူးကြဘူး။ အများဆုံး စစ်ကြောင်းပဲထိုးတာ ဆိုတော့လေ။ စစ်ကြောင်းထိုးတဲ့အချိန် ရှောင်နိုင်ကြတော့ လူအသေအပျောက်မရှိဘူး။ အခုလေကြောင်းကနေပစ်တာဆိုတော့ ရှောင်မရဘူး ဖြစ်သွားတာ”\n\nညောင်ပင်ဝန်းရွာဟာ အိမ်ခြေ ၁၀၀ ကျော်ရှိပြီး လူဦးရေလေးရာနီးပါး နေထိုင်ပါတယ်။ ဒီတိုက်ခိုက်မှုကြောင့် ဒေသခံတွေဟာ နေအိမ်တွေကနေ စွန့်ခွာထွက်ပြေးနေရတယ်လို့ နောက်ထပ်အမည်မဖော်လိုတဲ့ ဒေသခံတစ်ဦးက ပြောပါတယ်။\n\n“ဘာ PDF စခန်းမှလည်း မရှိဘူး။ အရပ်သားတွေနေအိမ်တွေကို ကြဲသွားတာပါ။ မနေ့ညက ပေါင်သုံးရာဗုံး သုံးလုံးကြဲတာ။ တစ်လုံးက ရွာအလယ်ကိုကျတယ်။ ကျန်တဲ့နှစ်လုံးက စာသင်ကျောင်းကိုတစ်လုံး ရွာအစွန်နားတစ်လုံးကျတာ။ ရွာအလယ်မှာကျတဲ့ တစ်လုံးက လူတော်တော်ထိသွားတာ။ အခုကတော့ သေဆုံးသူတွေကတော့ ဒီနေ့ပဲ သင်္ဂြိုဟ်လိုက်ပြီဆိုတော့ နာရေးအခမ်းအနားလည်း မလုပ်နိုင်သေးဘူး။ ညကလို ထပ်လာကြဲမှာစိုးလို့ ရွာကနေ စစ်ရှောင်နေကြရတယ်”\n\nဗုံးကြဲတိုက်ခိုက်ခံရတာ ညောင်ပင်ဝန်းရွာအတွက် ပထမဆုံးအကြိမ်ဖြစ်ပြီး နေအိမ် ၁၅ လုံးထက်မနည်း ပျက်စီးခဲ့တယ်လို့ သူကဆိုပါတယ်။\n\nဒီတိုက်ခိုက်မှုနဲ့ပတ်သက်ပြီး စစ်တပ်ခန့်အစိုးရက တစ်စုံတစ်ရာ သတင်းထုတ်ပြန်တာမရှိသေးသလို စစ်တပ်ပြောခွင့်ရသူ ဗိုလ်မှူးချုပ် စံညိုဝင်းကို RFA က ဆက်သွယ်ခဲ့ပေမဲ့ အကြောင်းမပြန်ပါဘူး။\n\nပြည်တွင်းစစ်အတွင်း လေကြောင်းအင်အားကို စစ်ဆင်ရေးတွေမှာ ထိထိရောက်ရောက် အသုံးပြုနေတယ်လို့ စစ်တပ်ရဲ့ ကာကွယ်ရေးဦးစီးချုပ် ဗိုလ်ချုပ်ကြီး ရဲဝင်းဦးက ဒီဇင်ဘာ ၁၅ ရက်နေ့မှာ ပြောဆိုထားပါတယ်။\n\nဗိုလ်ချုပ်ကြီး ရဲဝင်းဦး တပ်မတော်ကာကွယ်ရေးဦးစီးချုပ်ဖြစ်လာပြီးနောက်ပိုင်း ချင်းပြည်နယ်၊ စစ်ကိုင်းတိုင်းနဲ့ ရခိုင်ပြည်နယ်တို့ကို သွားရောက်တဲ့ စစ်ဆင်ရေးလမ်းကြောင်းတွေအတွက် အဓိကကျတဲ့ မကွေးတိုင်းဟာ လေကြောင်းတိုက်ခိုက်မှု အများဆုံးခံရတဲ့ဒေသ ဖြစ်တယ်လို့ လွတ်လပ်တဲ့ သုတေသနအဖွဲ့အစည်းတစ်ခုဖြစ်တဲ့ မြန်မာ့မဟာဗျူဟာနဲ့ မူဝါဒလေ့လာရေးအင်စတီကျူ (ISP-Myanmar) က စက်တင်ဘာလအတွင်း အစီရင်ခံစာ ထုတ်ပြန်ခဲ့ပါတယ်။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/4B2WF65GK5BWVEAJPJJODNCRL4.jpg?auth=905d1cb2c84fe6954b21b9bc9e51766d6c704b7975fd3cfb5a12f641df8c4201&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "H&M အတွက်ချုပ်ပေးသည့် နေရွှေလင်း စက်ရုံ အပြီးပိတ်တော့မည်",
-   "link": "https://burma.irrawaddy.com/news/2026/12/21/418579.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-21T11:59:25+00:00",
-   "summary": "စက်ရုံပိတ်မည့် ဇန်နဝါရီလ ၁၇ ရက်နေ့၌ အလုပ်သမားများအား လုပ်သက်အလိုက် နစ်နာကြေး၊ အသုံးမပြုရသေး သည့် လုပ်သက်ခွင့်ရက်များအတွက် ခံစားခွင့်နှင့် နောက်ဆုံးလ လုပ်ခလစာတို့ကို အလုပ်သမား ဥပဒေနှင့်အညီ တွက်ချက်၍ အပြီးပေးချေသွားမည်ဟုလည်း အသိပေးထားသည်။",
-   "body": "နိုင်ငံတကာ အမှတ်တံဆိပ် H&M အထည်များ အော်ဒါသစ်မရ၍ ရန်ကုန် ရွှေပြည်သာမြို့နယ် ဝါးတရာ စက်မှုဇုန်မှ အလုပ်သမား ၅၀၀ နီးပါးရှိ နေရွှေလင်း အထည်ချုပ်စက်ရုံ လာမည့်နှစ် ဇန်နဝါရီ ၁၇ရက်တွင် အပြီးပိတ်တော့ မည်ဖြစ်သည်။\n\nစက်ရုံဝန်ထမ်းရေးရာဌာန ထုတ်ပြန်ချက်တွင် ကမ္ဘာ့စီးပွားရေးအခြေအနေ၊ ဈေးကွက်လိုအပ်ချက်တို့ ပြောင်းလဲ လာခြင်းကြောင့် လုပ်ငန်းဆက်လက်လည်ပတ်ရန် ခက်ခဲလာသဖြင့် ပိတ်သိမ်းရခြင်းဖြစ်ကြောင်း ဖော်ပြထားသည်။\n\nစက်ရုံပိတ်မည့် ဇန်နဝါရီလ ၁၇ ရက်နေ့၌ အလုပ်သမားများအား လုပ်သက်အလိုက် နစ်နာကြေး၊ အသုံးမပြုရသေး သည့် လုပ်သက်ခွင့်ရက်များအတွက် ခံစားခွင့်နှင့် နောက်ဆုံးလ လုပ်ခလစာတို့ကို အလုပ်သမားဥပဒေနှင့်အညီ တွက်ချက်၍ အပြီးပေးချေသွားမည်ဟုလည်း အသိပေးထားသည်။\n\nသွေးစည်းညီညွတ်သော သမဂ္ဂများအဖွဲ့ချုပ် (STUM) က “နေရွှေလင်းဆိုတာ အရင် နေရွှေဝင်းစက်ရုံခွဲပေါ့၊ H&M ဘရန်းကို အဓိကချုပ်တယ်၊ H&M မြန်မာပြည်ကထွက်တော့ သူအနေနဲ့ အော်ဒါ မရတော့လို့လား၊ အခြား ဘရန်းသစ် ကို အော်ဒါလိုက်မရှာတော့တာလားဆိုတာ စက်ရုံစီမံအုပ်ချုပ်သူတွေပဲ သိပါလိမ့်မယ်။ ကျနော်တို့ကတော့ ဒီလို အခြေအနေတွေမှာ အလုပ်သမားတွေ ရပိုင်ခွင့်မဆုံးရှုံးဖို့ အမြဲစောင့်ကြည့်သွားမှာပါ” ဟု ပြောသည်။\n\nအလုပ်ထုတ် နစ်နာကြေးနှင့် ခံစားခွင့်များကို ဥပဒေနှင့်အညီ မရခဲ့ပါက အကူအညီ တောင်းနိုင်ကြောင်းလည်း အလုပ်သမားများအား သတိပေးထားသည်။\n\nအလုပ်သမားတဦးက” ပိတ်ပြီးဆိုတော့လည်း ဘယ်တတ်နိုင်မလဲ။ တခြားအလုပ်ခေါ်နေတဲ့ စက်ရုံတွေရှာပြီး သွားရမှာပေါ့။ နစ်နာကြေးရမှာကိုတော့ စောင့်ရမယ် “ဟု ပြောသည်။\n\nနေရွှေလင်းစက်ရုံဘက်မှ ယခုကဲ့သို့ စက်ရုံပိတ်သိမ်းရခြင်းအပေါ် ဝန်ထမ်းများအနေဖြင့် ကိုယ်ချင်းစာ နားလည်ပေး ကြပါရန် မေတ္တာရပ်ခံထားပြီး၊ ယခုအချိန်အထိ စက်ရုံတွင် စေတနာထား လုပ်ကိုင်ပေးခဲ့ကြသော ဝန်ထမ်းတစ်ဦးချင်း စီကို အထူးပင် ကျေးဇူးတင်ရှိကြောင်းလည်း ထည့်သွင်းဖော်ပြထားသည်။\n\nယခုစက်ရုံသည် ပြီးခဲ့သည့် မေလက အလုပ်သမားအရေးနှင့် သမဂ္ဂဖွဲ့စည်းမှုဆိုင်ရာ အငြင်းပွားမှုများကြောင့် ဆန္ဒပြမှု များဖြစ်ခဲ့သည့် Terranova၊ LC Waikiki၊ Defacto၊ Only နှင့် Calliope နှင့် နိုင်ငံတကာ အမှတ်တံဆိပ်များ ချုပ်နေပြီး နေရွှေဝင်းစက်ရုံ လက်ခွဲဖြစ်သည်။\n\nH & M အမှတ်တံဆိပ်ကို အော်ဒါယူချုပ်လုပ်နေသည့် အလုပ်သမား ထောင်နှင့်ချီရှိသည့် ထိန်ဟွေ့- မြန်မာ အထည်ချုပ်၊ Eternal Fashion အထည်ချုပ်နှင့် Kingsrich၊ အထည်ချုပ်ရုံတို့သည်လည်း အထည်အော်ဒါ လျော့နည်းကျဆင်းမှုကြောင့် ဆက်တိုက် ပိတ်သိမ်းသွားခဲ့ကြသည်။\n\nအထည်ချုပ်ကဏ္ဍတွင် လုပ်ငန်းပိတ်သိမ်းမှုများ ဆက်လက်ဖြစ်ပေါ်နေသလို ၂၀၂၆ ခုနှစ်အတွင်း မြန်မာနိုင်ငံ ရင်းနှီးမြှုပ်နှံမှုကော်မရှင်ထံ စက်ရုံပိတ်သိမ်းခွင့် လျှောက်ထားသည့် အထည်ချုပ်စက်ရုံ အနည်းဆုံး ၁၇ ရုံရှိခဲ့ကြောင်း မြန်မာ့မဟာဗျူဟာနှင့် မူဝါဒလေ့လာရေးအင်စတီကျု (ISP-Myanmar) က နိုဝင်ဘာ ၆ ရက်တွင် ထုတ်ပြန်ထားသည်။\n\nအထည်ချုပ်လုပ်ငန်းများ ပိတ်သိမ်းရသည်မှာ နိုင်ငံခြားအမှာလျော့နည်းလာခြင်း၊ ကုန်ကြမ်း တင်သွင်းမှုနှင့် လိုင်စင်ဆိုင်ရာ အခက်အခဲများ၊ နိုင်ငံခြားငွေလဲလှယ်မှု ထိန်းချုပ်မှုများနှင့် အမြတ်အစွန်းနည်းပါးလာခြင်းတို့ကြောင့် ဖြစ်ကြောင်း လုပ်ငန်းရှင်တို့က ဆိုသည်။\n\nကမ္ဘာ့ဒုတိယ အကြီးဆုံး အဝတ်အထည်ကုမ္ပဏီကြီးဖြစ်သည့် ဆွီဒင်အခြေစိုက် H&M သည် မြန်မာပြည်တွင် စစ်တပ်အာဏာသိမ်းပြီးနောက် အလုပ်သမားအခွင့်အရေး ချိုးဖောက်မှုများ ပိုများလာသဖြင့် မြန်မာ့အထည်ချုပ် လုပ်ငန်းများထံမှ အထည်အမှာစာများကို တဆင့်ချင်း ရုပ်သိမ်းသွားတော့မည်ဟု ၂၀၂၃ ခုနှစ် ဩဂုတ်လက ကြေညာခဲ့သည်။",
-   "category": "Global",
+   "title": "အိန္ဒိယဟာ ကမ္ဘာပေါ်မှာ ဆန္ဒပြပွဲအများဆုံးနိုင်ငံ ဘယ်လိုဖြစ်လာခဲ့သလဲ",
+   "link": "https://www.bbc.com/burmese/articles/cv5y1nr1wz3no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-21T13:22:04+00:00",
+   "summary": "စီးပွားရေးအခက်အခဲတွေ၊ နိုင်ငံရေးနဲ့ပတ်သက်တဲ့မကျေနပ်ချက်တွေနဲ့ မျိုးဆက်သစ် တက်ကြွလှုပ်ရှားသူတွေ ပေါ်ထွက်လာတာကြောင့် ၂၀၂၆ ခုနှစ်အတွင်း အိန္ဒိယနိုင်ငံဟာ ကမ္ဘာပေါ်မှာ ဆန္ဒပြပွဲအများဆုံး ဖြစ်ပွားခဲ့တဲ့နိုင်ငံ ဖြစ်လာပါတယ်။",
+   "body": "စီးပွားရေးအခက်အခဲတွေ၊ နိုင်ငံရေးနဲ့ပတ်သက်တဲ့မကျေနပ်ချက်တွေနဲ့ မျိုးဆက်သစ် တက်ကြွလှုပ်ရှားသူတွေ ပေါ်ထွက်လာတာကြောင့် ၂၀၂၆ ခုနှစ်အတွင်း အိန္ဒိယနိုင်ငံဟာ ကမ္ဘာပေါ်မှာ ဆန္ဒပြပွဲအများဆုံး ဖြစ်ပွားခဲ့တဲ့နိုင်ငံ ဖြစ်လာပါတယ်။",
+   "category": "South Asia",
    "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/2H9A9746-768x358-1.jpg",
+   "countries": [
+    "India"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
    "lang": "my"
   }
  ]
