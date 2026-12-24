@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T15:38:51.542859+00:00",
- "updated_yangon": "2026-12-24 22:08",
+ "updated": "2026-12-24T16:38:52.012291+00:00",
+ "updated_yangon": "2026-12-24 23:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,10 +8,10 @@
   "BBC News",
   "CNA World",
   "DW",
-  "Google News",
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
   "Myanmar Now Burmese",
@@ -21,35 +21,35 @@
  ],
  "countries": [
   [
+   "Ukraine",
+   27
+  ],
+  [
    "United States",
    25
   ],
   [
-   "Ukraine",
-   23
-  ],
-  [
    "Russia",
-   18
-  ],
-  [
-   "China",
-   10
+   19
   ],
   [
    "Myanmar",
+   10
+  ],
+  [
+   "China",
    9
   ],
   [
-   "Pakistan",
-   8
-  ],
-  [
-   "Palestine",
+   "Iran",
    7
   ],
   [
-   "Iran",
+   "Pakistan",
+   7
+  ],
+  [
+   "Palestine",
    6
   ],
   [
@@ -65,11 +65,15 @@
    4
   ],
   [
-   "Japan",
-   4
+   "Germany",
+   3
   ],
   [
    "India",
+   3
+  ],
+  [
+   "Japan",
    3
   ],
   [
@@ -81,19 +85,15 @@
    2
   ],
   [
-   "France",
-   2
-  ],
-  [
    "Iraq",
    1
   ],
   [
-   "European Union",
+   "France",
    1
   ],
   [
-   "Germany",
+   "European Union",
    1
   ]
  ],
@@ -108,7 +108,7 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 34,
+ "war_count": 37,
  "languages": {
   "my": 30,
   "en": 110
@@ -141,6 +141,81 @@
    "lang": "en"
   },
   {
+   "title": "နေပြည်တော်တိုးပေးတဲ့လစာ အခြေခံ၀န်ထမ်း ကျပ်သုံးသောင်းခွဲသာရ",
+   "link": "https://www.bbc.co.uk/burmese/live/cqpvvzmnz4l9t?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-24T16:39:12+00:00",
+   "summary": "နိုင်ငံတွင်းကုန်ဈေးနှုန်းမြင့်တက်နေချိန် အစိုးရဝန်ထမ်းလစာ ကျပ်နှစ်သိန်းခြောက်သောင်းအထိ တိုးမြှင့်လိုက်တဲ့အပေါ် ကုန်စျေးနှုန်းပိုကြီးလာမှာစိုးရိမ်ကြတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၄ ရက် မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "နိုင်ငံတွင်းကုန်ဈေးနှုန်းမြင့်တက်နေချိန် အစိုးရဝန်ထမ်းလစာ ကျပ်နှစ်သိန်းခြောက်သောင်းအထိ တိုးမြှင့်လိုက်တဲ့အပေါ် ကုန်စျေးနှုန်းပိုကြီးလာမှာစိုးရိမ်ကြတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၄ ရက် မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf2d/live/ddce8860-ff2c-11f1-857b-116d6e26972c.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2hPX3R4cUFOY2Ewa1lnUk14Y0NnSUpCTzdzWVU4a3o3dTd0YUNJVWRmZ1Z6bC1INjc4dENKWkN5U3l0dDg4NEtqamtBZldESDZ1VERHSXVqYk1mOG5ia3JISzVaS1k1WDJfRWJ4UVJkclN5OXhGQVBB?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T16:25:25+00:00",
+   "summary": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 CBC",
+   "body": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 CBC",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Why the AfD wants to unravel the COVID debate again",
+   "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-24T16:05:00+00:00",
+   "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.",
+   "body": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/80243560_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T16:04:11+00:00",
+   "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+   "body": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "Iran",
+    "India"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+   "link": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+   "source": "The Guardian",
+   "published": "2026-12-24T16:00:27+00:00",
+   "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its repr",
+   "body": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs have privately been carrying out their own “wargaming” events to plan for how they might be affected if Reform came to power. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=7bd35f08ec4e4959bb862dfefe29bcc9",
+   "lang": "en"
+  },
+  {
    "title": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
    "link": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
    "source": "CNA World",
@@ -154,19 +229,65 @@
    "lang": "en"
   },
   {
-   "title": "နေပြည်တော်တိုးပေးတဲ့လစာ အခြေခံ၀န်ထမ်း ကျပ်သုံးသောင်းခွဲသာရ",
-   "link": "https://www.bbc.co.uk/burmese/live/cqpvvzmnz4l9t?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-24T15:39:24+00:00",
-   "summary": "နိုင်ငံတွင်းကုန်ဈေးနှုန်းမြင့်တက်နေချိန် အစိုးရဝန်ထမ်းလစာ ကျပ်နှစ်သိန်းခြောက်သောင်းအထိ တိုးမြှင့်လိုက်တဲ့အပေါ် ကုန်စျေးနှုန်းပိုကြီးလာမှာစိုးရိမ်ကြတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၄ ရက် မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "နိုင်ငံတွင်းကုန်ဈေးနှုန်းမြင့်တက်နေချိန် အစိုးရဝန်ထမ်းလစာ ကျပ်နှစ်သိန်းခြောက်သောင်းအထိ တိုးမြှင့်လိုက်တဲ့အပေါ် ကုန်စျေးနှုန်းပိုကြီးလာမှာစိုးရိမ်ကြတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၄ ရက် မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Global",
+   "title": "Why talk of US military action against Cuba is growing",
+   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T15:55:15+00:00",
+   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+   "body": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Myanmar"
+    "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf2d/live/ddce8860-ff2c-11f1-857b-116d6e26972c.jpg",
-   "lang": "my"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T15:55:10+00:00",
+   "summary": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+   "body": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798127650.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "source": "NYT World",
+   "published": "2026-12-24T15:47:45+00:00",
+   "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+   "body": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk1PTVBmTFJtX2NZSWQtYnFRbTU5Q2ZtS1MwbEJmYl8wZ0xXRUNBbDRIMjJmU1VWazRoSnZtMGVtNXJRbTBVa2o3VEVHV2xwWklwX1ZyMW5vckZGdFNLMFF2aGVHREVoNnNqRjBKUnhkRjFVWG9LUEFLSk4tV01iQzJPUkJLY2ItZzFlWWtaRmJYZkNoSGN3UkFCbzJrYjB6aHZOcnVnSXBlb0ZGWVp3UA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T15:31:42+00:00",
+   "summary": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs Bloomberg.com",
+   "body": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs Bloomberg.com",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -194,6 +315,22 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T15:10:29+00:00",
+   "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
+   "body": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -258,7 +395,7 @@
    "lang": "en"
   },
   {
-   "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-24T15:00:34+00:00",
@@ -286,21 +423,6 @@
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/39a3a01f74f6692c4cb8c882af29472bbc7fe362/1482_0_4673_3738/master/4673.jpg?width=140&quality=85&auto=format&fit=max&s=a29bf8919eb74da50032133843447fd7",
-   "lang": "en"
-  },
-  {
-   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-24T14:53:43+00:00",
-   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-   "body": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
    "lang": "en"
   },
   {
@@ -515,23 +637,6 @@
    "lang": "en"
   },
   {
-   "title": "Eisenkot to present cabinet with joint US-Israel strategy on Iran, Gaza - Israel Hayom",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2d4ZGhjLXE5UlJXNlhIRG8teVBZSFpwYmRuLXh3QWUzVzBvUURrWFM1OXU4ZEUyZEstNnRWVWdVNGxsRmExZXdfWFo5TEVOZlFsVE85UWZaT2gtMUFudEhob2RVdmtqRGRsY2VWd1A4OVRubWtzcU9GeVAtanVTV280RUQyYWs3b3U2b3BwSzlmLW5rTWNZV21RejZWTTRUeG9SaDdDaHUtSGNHbUNv?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-24T14:01:35+00:00",
-   "summary": "Eisenkot to present cabinet with joint US-Israel strategy on Iran, Gaza Israel Hayom",
-   "body": "Eisenkot to present cabinet with joint US-Israel strategy on Iran, Gaza Israel Hayom",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
    "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
    "source": "The Guardian",
@@ -638,8 +743,8 @@
    "link": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
    "source": "The Guardian",
    "published": "2026-12-24T13:51:01+00:00",
-   "summary": "Met Office says December’s cold moon, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit ",
-   "body": "Met Office says December’s cold moon, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what forecasters said was likely to have been the largest supermoon since 2018. Continue reading...",
+   "summary": "Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was li",
+   "body": "Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what forecasters said was likely to have been the largest supermoon since 2018. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -690,34 +795,6 @@
    "lang": "en"
   },
   {
-   "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T13:34:00+00:00",
-   "summary": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 AP News ‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily Time Magazine United Nations Set to Appoint a ‘Caretaker’ Leader ",
-   "body": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 AP News ‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily Time Magazine United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms The New York Times The Fight to Pick a New United Nations Secretary-General The New Yorker UN appoints senior insider as caretaker chief after deadlock Reuters",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-   "source": "The Guardian",
-   "published": "2026-12-24T13:33:50+00:00",
-   "summary": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals Business live – latest updates Pass the Rizlas for a celebratory Golden V",
-   "body": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals Business live – latest updates Pass the Rizlas for a celebratory Golden Virginia and let’s be done with it? That may be how it went in the boardroom of Imperial Brands as the directors slapped a “minded to recommend” sticker on the fifth joint bid from the Marlboro men of Altria in combination with Japan Tobacco. Few directors get shot for flogging a company at the best share price for a decade. The lawyers and investment banking advisers will also certainly be cheerful as they anticipate the fees from steering this £30.2bn deal through regulatory hoops around the world, a job that should keep them remunerated in their usual style for most of 2027. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Japan"
-   ],
-   "image": "https://i.guim.co.uk/img/media/06011e6e12285a41d1eac1d86ab9fbc6a6144b3e/256_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=99d8799e2c486a730ec8b98c79ce8a33",
-   "lang": "en"
-  },
-  {
    "title": "Employer of bus driver in CTE-BKE incident apologises for pain and distress caused",
    "link": "https://www.channelnewsasia.com/singapore/bus-operator-yyx-apology-cte-bke-chase-incident-6735491",
    "source": "CNA World",
@@ -730,21 +807,6 @@
     "United States"
    ],
    "image": "https://dam.mediacorp.sg/image/upload/s--0MsBlWBv--/c_crop,h_1125,w_2000,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/llt_3708.jpg?itok=RTMkTnU8",
-   "lang": "en"
-  },
-  {
-   "title": "OpenAI employee responsible for AI model that created virtual world",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T13:29:28+00:00",
-   "summary": "OpenAI employee responsible for AI model that created virtual world Fox News A Sonnet for Another Machine OpenAI New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding Business Insider OpenAI to resume internal use of AI model whose agents p",
-   "body": "OpenAI employee responsible for AI model that created virtual world Fox News A Sonnet for Another Machine OpenAI New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding Business Insider OpenAI to resume internal use of AI model whose agents planned wedding Reuters OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way CNBC",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -851,22 +913,6 @@
    "lang": "en"
   },
   {
-   "title": "A US-brokered Christmas truce begins between Russia and Ukraine - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZTN3TjVkdkZQaGdRZUthYmtkU1RfQ19yVks5alM2RlFFZVc1QUJjbTE2T2pJMGpURC1MajB5VVdHcHdPVW1mN2VDRFFIZkRkN3BFV0J5TmJEaThYMzFTT0lDdVBTZ3hVVURKeElmT2Rzdw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-24T13:13:58+00:00",
-   "summary": "A US-brokered Christmas truce begins between Russia and Ukraine The Boston Globe",
-   "body": "A US-brokered Christmas truce begins between Russia and Ukraine The Boston Globe",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
    "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
    "source": "NYT World",
@@ -911,35 +957,6 @@
    "lang": "en"
   },
   {
-   "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2hPX3R4cUFOY2Ewa1lnUk14Y0NnSUpCTzdzWVU4a3o3dTd0YUNJVWRmZ1Z6bC1INjc4dENKWkN5U3l0dDg4NEtqamtBZldESDZ1VERHSXVqYk1mOG5ia3JISzVaS1k1WDJfRWJ4UVJkclN5OXhGQVBB?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-24T13:03:56+00:00",
-   "summary": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 CBC",
-   "body": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 CBC",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "What 2026 taught me about doing more with less - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBLZzNVRmJuMHd2OHFZd042WE1Ed2s2S0lSaFdIWU52cVNRMGwzSlVSRW4tVVlqVkE4dG1HTmpqRV9vOU1iSUpkVGFZUllmWVJPbzVyYWs3bzgzWmFTblBPZmlaOVB4TTJfSTZkNHNlLW5RTERLdDI3ZGdXNW1jNUY0X3hCblRqbTBaajJmUHQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T13:00:41+00:00",
-   "summary": "What 2026 taught me about doing more with less Ars Technica TOP 10 personal gadgets of 2026: from retro tech to playful inventions Designboom Tech's Biggest Winners Of 2026 Engadget Best Tech of 2026: The Digital Trends Annual Awards Digital Trends The best gadgets in the world t",
-   "body": "What 2026 taught me about doing more with less Ars Technica TOP 10 personal gadgets of 2026: from retro tech to playful inventions Designboom Tech's Biggest Winners Of 2026 Engadget Best Tech of 2026: The Digital Trends Annual Awards Digital Trends The best gadgets in the world today: every Stuff Editors Choice winner in 2026 Stuff",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "They were promised student loan forgiveness. Then nothing happened",
    "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
    "source": "The Guardian",
@@ -981,21 +998,6 @@
     "European Union"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T13:00:00+00:00",
-   "summary": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan AP News Suicide Bombing Kills at Least 21 at Funeral in Pakistan The New York Times Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera At least 27 killed, 37 i",
-   "body": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan AP News Suicide Bombing Kills at Least 21 at Funeral in Pakistan The New York Times Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber Dawn Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1054,22 +1056,6 @@
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fe0/live/ca830190-fe2e-11f1-857b-116d6e26972c.png",
    "lang": "my"
-  },
-  {
-   "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-24T12:53:50+00:00",
-   "summary": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment BBC Ukraine war: Kyiv and European allies call for extending two-day truce DW.com",
-   "body": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment BBC Ukraine war: Kyiv and European allies call for extending two-day truce DW.com",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "ဝန်ထမ်းလစာတိုးပေမဲ့ ကုန်ဈေးနှုန်းထပ်တက်လာမှာကို ပြည်သူတွေ စိုးရိမ်",
@@ -1158,22 +1144,6 @@
    "lang": "en"
   },
   {
-   "title": "US, China agree to extend trade truce for six months despite chip tensions",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T12:42:36+00:00",
-   "summary": "US, China agree to extend trade truce for six months despite chip tensions Reuters Rare earth stocks sink as US-China trade truce extension eases worries of global supply Yahoo Finance Stock Futures Edge Higher After U.S., China Extend Trade Truce WSJ Trump administration extends",
-   "body": "US, China agree to extend trade truce for six months despite chip tensions Reuters Rare earth stocks sink as US-China trade truce extension eases worries of global supply Yahoo Finance Stock Futures Edge Higher After U.S., China Extend Trade Truce WSJ Trump administration extends China trade truce The Washington Post S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends Bloomberg.com",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
    "title": "China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill - Marine Insight",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnoxcEYzOHZBRVI5VUl4cExpSUpqMVBRZGt6Y3lpX29DMzIxR1NpRlZMSXhMSm5fU1hQb0xRSHh6VDQtUTFKeW1JZWw1aWFBZzR3bUFkaXZVaWdqOGYwQkp0M2N5VFlnYjFGWVF0RVRkVkg4VGFCY21COS13SU0talF6LTJ0SW5OLTZsRm9tbw?oc=5",
    "source": "Google News · China Taiwan",
@@ -1213,19 +1183,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Supermoon and Christmas Eve: photos of the day – Thursday",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUVhLUY1Y3JLWkJTeV9vLVNoUm1wREJIb1F1Sk5RTV9RWENlS2hPR1JjdVZHWmpNWU15c0c4bEtlX0p0Rk5sRU9wUVhtZHBQVlFSUUN6Nmk0MHRjdHJHZ1pOendwUmx5VFgwWG44aVJlTlRZalZKQVB5eGJSTFlzblJ0WEpRbmZnX3FRSGF5ZzlTY2JIdzJoc1JiSWlyZ2xRWnV6LXpKMjVrdmc?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T12:31:00+00:00",
-   "summary": "Supermoon and Christmas Eve: photos of the day – Thursday The Guardian Stunning supermoon lights up Christmas Eve sky The Guardian Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) Space The first Christmas Eve supermoon in 30",
-   "body": "Supermoon and Christmas Eve: photos of the day – Thursday The Guardian Stunning supermoon lights up Christmas Eve sky The Guardian Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) Space The first Christmas Eve supermoon in 30 years is coming. When to look up USA TODAY 10BEST Bundle Up: Biggest Cold Moon Until 2052 Rises Over Wyoming Wednesday Cowboy State Daily",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1362,19 +1319,6 @@
    "lang": "my"
   },
   {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:59:00+00:00",
-   "summary": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns AP News Meta ordered to halt sales of smart glasses in the Netherlands Reuters Meta ordered to stop selling smart glasses in the Netherlands DW.com Sale of Meta smart glasses banned in Netherlands ",
-   "body": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns AP News Meta ordered to halt sales of smart glasses in the Netherlands Reuters Meta ordered to stop selling smart glasses in the Netherlands DW.com Sale of Meta smart glasses banned in Netherlands BBC Dutch court bans sale of Meta smart glasses over personal privacy concerns The Guardian",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "IShowSpeed in Singapore: BTS backstage, bak kwa, Fandi Ahmad, mermaids and more",
    "link": "https://www.channelnewsasia.com/lifestyle/entertainment/ishowspeed-singapore-bts-fandi-ahmad-livestream-6735346",
    "source": "CNA World",
@@ -1399,6 +1343,21 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/CWAIYDHWZRGH5F4NH2VEFCUQ4I.jpg?auth=440d264e06f6ef2a1292f872e610d21c563ed3335d3685662b257a8ea9a3ac95&smart=true&width=1500",
    "lang": "my"
+  },
+  {
+   "title": "Pakistan rejects Taliban's airstrike claim, calls it 'frivolous, hilarious' - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVjUGhnYnRtemJlUTBEX0pIV0pKZlhQR3VGTDdDTldlZnMzdXBFeUVHdGJlY1JXSTJmRHIzNjhaNGtqbDJDWXhvT3M3ZTJ2VkhHdmFSQ3pUYnUxRl9IcGVkdl9jVklDbDNoQV80SUhHRWxNWW9kb3JHakg3UUFrMGtINzFKLWRkT1hqVDFiaHVhM0NTeHc?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-24T11:46:13+00:00",
+   "summary": "Pakistan rejects Taliban's airstrike claim, calls it 'frivolous, hilarious' NewsBytes",
+   "body": "Pakistan rejects Taliban's airstrike claim, calls it 'frivolous, hilarious' NewsBytes",
+   "category": "South Asia",
+   "is_war": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
@@ -1446,19 +1405,6 @@
    "lang": "my"
   },
   {
-   "title": "Christmas Eve storm will bring flooding and high winds to Maine - WMTW",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkZXY0N1VzY4Y2FnMElCNmJ5eWUwYTNicTVDTFlqVEd4NWdrblQ4d3J0LXRpLWNRcTJrM0trY29ndFpzbHRGOFdPOGxZS1AtdzNfY2JYS2p5ZHlRbFcybFJ6cVlLUVVTWmdDdzA3VW05MkVIVlEtS1l0SE5pdnZzaG1YZlFmWXZaRF9HclMtVTNkWUxCcDRjVTlyQ2JZbFk?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:36:00+00:00",
-   "summary": "Christmas Eve storm will bring flooding and high winds to Maine WMTW High Wind Warning for Portland and surrounding communities WMTW New Hampshire rivers face flood risks from holiday storm Concord Monitor Christmas storm threatens flooding across western Maine newscentermaine.co",
-   "body": "Christmas Eve storm will bring flooding and high winds to Maine WMTW High Wind Warning for Portland and surrounding communities WMTW New Hampshire rivers face flood risks from holiday storm Concord Monitor Christmas storm threatens flooding across western Maine newscentermaine.com Maine Emergency Management Agency issues advisory in advance of pending storm PenBay Pilot",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Christmas truce takes effect in war-weary Ukraine",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHJkdkh3Tkk1aHF5YmY1dFBqWEZHdnBBbVJEbHkwTHE0b2JhUHZsb1d4OUphRERraFFkdDlxQ2ZfLUpicXh0bFdOX2l1Mk5rY1IxSk9vZERUX2oxWDNVY1ZyRy1RV2hJN0N2aUhxYUVHR2pPT3dfdXlJWkdBYmxubVRid1JQYWRsSmxNaHEtX2NrTm8?oc=5",
    "source": "Google News · Ukraine",
@@ -1469,22 +1415,6 @@
    "is_war": true,
    "countries": [
     "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:30:00+00:00",
-   "summary": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it AP News Afghan forces carry out strikes in Pakistan, ministry says Reuters Afghanistan claims attacks on Pakistan after deadly air raids in Paktika Al Jazeera Pakistan carries out airstrikes in easte",
-   "body": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it AP News Afghan forces carry out strikes in Pakistan, ministry says Reuters Afghanistan claims attacks on Pakistan after deadly air raids in Paktika Al Jazeera Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties NBC News FO rejects India's 'unwarranted' remarks about counterterrorism operations in Afghanistan Dawn",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India",
-    "Pakistan"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1535,19 +1465,6 @@
    "lang": "my"
   },
   {
-   "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTM1ZEdxRUw5bm5fNEJKTWUwMFF0ak8zeHhnel9QOXRaT1pFTDR1YlFEMHBsdEJSVFZ2WndVaC1FWFc5dXFqVkQ1ODNnVzR0eDhZeU5RVHlxbjNjUmU3cmQ4TE96Z0lzamEzYURuUTRpbXYyTUhjOUwxTHBRUjZoS2hUXzRCenN3ZjdkM2RyTmo3bnRxaE9OSGpGRUxOdw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:20:00+00:00",
-   "summary": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds ESPN Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1 CBS Sports Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas NBC Sports NFL st",
-   "body": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds ESPN Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1 CBS Sports Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas NBC Sports NFL staff picks for Week 16: Packers-Bears, Bills-Broncos, Rams-Seahawks, more The New York Times The Best Bets of NFL Week 16 The Ringer",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
    "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1596,36 +1513,6 @@
    "lang": "en"
   },
   {
-   "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQ0ZmSlBHQ2JKLW5NLTQwMVpnYXMyUTkxMVJmN1lFQWJoUnZmMWhmaTVIYTZTZlNqa3JhZ01OV2htOTNTTnFGdm85Unl4LWY2VlZGcFZXbXRBaVpyVzFnMVZ5aTFQUjdNemhRZzI3TWs5WWxnM2VWbWIwZUlzdEJWdHXSAYoBQVVfeXFMTWF3QlpEUEtBTk80X05EaVRlalQzUVVmd19EdDVtS3M4MXdHenJRbnVZUXNwSDJjQzVrNGhSRlNqSEs4V1pBaUYyaFFncE54TExLZ1V6M0NwdUhJTElHbDhWTFZTRUN0MVZRdTRPRzhmdllfd3Fyakd3TE42eTlVXy10dWFNdWREVUJn?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:00:00+00:00",
-   "summary": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal The Hill Trump’s Time Tax The Atlantic Opinion | Trump’s Move to Buy Red Cross Headquarters The New York Times What we know about the sale of Red Cross headquarters to the Trump library foundatio",
-   "body": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal The Hill Trump’s Time Tax The Atlantic Opinion | Trump’s Move to Buy Red Cross Headquarters The New York Times What we know about the sale of Red Cross headquarters to the Trump library foundation BBC Republican Aides Predict Revolt Over Trump’s ‘Gross’ Plot Yahoo",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T11:00:00+00:00",
-   "summary": "Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill U.S. Measles Cases Are Surging The New York Times CDC’s measles elimination plan is short on details but long on time NBC News The CDC says it will reverse the spread of measles. Here’s how. The Wash",
-   "body": "Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill U.S. Measles Cases Are Surging The New York Times CDC’s measles elimination plan is short on details but long on time NBC News The CDC says it will reverse the spread of measles. Here’s how. The Washington Post A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy CIDRAP",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "ကန့်ဘလူနဲ့ ဝက်လက်မှာ စစ်တပ်တိုက်ခိုက်မှုကြောင့် အရပ်သား ကိုးဦးသေဆုံး",
    "link": "https://rfa.org/burmese/news/2026/12/24/sagaing-kanbalu-wetlet-civilian-casualties-airstrike-drone-attack/",
    "source": "RFA Burmese",
@@ -1637,6 +1524,21 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/SCG2BIBNLZHZFMFUZIZQKEXVDU.jpg?auth=62862faad9128bbac7dfec7b46d9eb471f48aae33faec0154c6d8d84ef70b5f2&smart=true&width=1500",
    "lang": "my"
+  },
+  {
+   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T10:49:16+00:00",
+   "summary": "What’s an FP-7, Ukraine’s first locally produced ballistic missile? Al Jazeera",
+   "body": "What’s an FP-7, Ukraine’s first locally produced ballistic missile? Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
@@ -1701,23 +1603,6 @@
    "lang": "en"
   },
   {
-   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-   "source": "NYT World",
-   "published": "2026-12-24T10:27:31+00:00",
-   "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-   "body": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Ukraine Repels Major Russian Armored Assault Hours Before Christmas Ceasefire - UNITED24 Media",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmJ0cW5IcWpfODhIczkwckp1d3NBTnJCdE4xc3ZJSFV4T29mcS1rSWlJU1I3Rzg3MGx6bG5ST05YczZkTVg2eUVyVElOOFk0M0wybTUzdmtmMURYckhpNW1ZblJuMXFxY2pvaFE1M2M2RnRTNjlNQmgtNmhtV3d0TTFyT2ppaEk1eXBqVENNUjNUb25WcEMxam52YzJsUERoNVp2TnU1WDB2QlEtYWIyekM4SDRPQnRDY0d2bWgwb0pnUQ?oc=5",
    "source": "Google News · Ukraine",
@@ -1750,21 +1635,6 @@
    "lang": "en"
   },
   {
-   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T10:03:38+00:00",
-   "summary": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test The New York Times 58 years ago a Moon mission may have captured nuclear explosion from space WION Apollo 8 photos may show China’s 1968 hydrogen-bomb test Periskopi NASA Images Reveal 1968 Test of a Secret C",
-   "body": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test The New York Times 58 years ago a Moon mission may have captured nuclear explosion from space WION Apollo 8 photos may show China’s 1968 hydrogen-bomb test Periskopi NASA Images Reveal 1968 Test of a Secret Chinese Weapon ua-stena.info Decades-Old Apollo 8 Photos Point to 1968 Nuclear Blast 재경일보",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
    "link": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
    "source": "NYT World",
@@ -1780,45 +1650,16 @@
   {
    "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "source": "Google News",
+   "source": "Google News · Ukraine",
    "published": "2026-12-24T10:03:00+00:00",
-   "summary": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect NBC News Ukraine and European allies call for 48-hour truce to extend into January BBC Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live The Guardian Christmas tru",
-   "body": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect NBC News Ukraine and European allies call for 48-hour truce to extend into January BBC Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live The Guardian Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters Christmas ceasefire takes hold in Ukraine after deadly Russian barrage CNN",
+   "summary": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect NBC News",
+   "body": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect NBC News",
    "category": "USA / Americas",
    "is_war": true,
    "countries": [
     "Ukraine",
-    "Russia",
     "United States"
    ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "‘Emily in Paris’ Says Au Revoir",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnREbG1jSVRFSDYtdXBrdjRBTnN1ZmQ2NHBsQm5Wd2t3SEZxSlFQOFJvbFp0OXBxQ1V2bjBGNlVhQTZNUE5WRG5uX0dMVHhGR0M2NXg4aDlpOXhEeFl4dWVuQUhpbk9TRXVLOFJmZnJxVWh3Y0JORkItSVdXYm4tcTdKODFMWDEzRm04?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T10:02:10+00:00",
-   "summary": "‘Emily in Paris’ Says Au Revoir The New York Times ‘Emily in Paris’ is dead. Long live ‘Emily in Paris’ CNN Darren Star Reveals Why It Was Time to End ‘Emily in Paris’ Town & Country Magazine Emily in Paris final season review – watching this is an absolute chore The Guardian Emi",
-   "body": "‘Emily in Paris’ Says Au Revoir The New York Times ‘Emily in Paris’ is dead. Long live ‘Emily in Paris’ CNN Darren Star Reveals Why It Was Time to End ‘Emily in Paris’ Town & Country Magazine Emily in Paris final season review – watching this is an absolute chore The Guardian Emily in Paris Season-Premiere Recap: Let Me Take You on an Escapade Vulture",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXNJaXVsT3RraFFSb1ZEaFRHS2VXSWlKX0dnT2ZGRG5JQjhyd0d5UU5MOFpfWXN6N0Y1SzhaQ0RFUW43WktSSGw1cVk2YVB6TmVhQU1KaFR4bGNuZ0YxbWlla2c1RGkySFBSVmFqRHVHUlhXOEtBaV9BUGhRV3FKaURoQTdiUQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T10:00:53+00:00",
-   "summary": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories The New York Times",
-   "body": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories The New York Times",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1866,16 +1707,182 @@
    "lang": "en"
   },
   {
-   "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T10:00:00+00:00",
-   "summary": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals. Politico See more headlines & perspectives on Google News",
-   "body": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals. Politico See more headlines & perspectives on Google News",
+   "title": "Holiday travellers face delays as storms sweep across US",
+   "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T09:59:33+00:00",
+   "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+   "body": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__E3AX93A__v1__MidRes__776610148-1798097816.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+   "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2026-12-24T09:50:00+00:00",
+   "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
+   "body": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://static.dw.com/image/80291563_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmdyOG9Wel81WEpsWEJyQkFid0c2RzhFX0FaVm83a0lPcFgtRkFNS01QRkVlU2hjM1l5SWZVTGRJdlRERm1ydzdDSWNQNlFzOHJURWFmcng4aGwxZmVwZWtRT3laZmxHRXVlMlRUbW0ybFRJelFqUzFuZ2g1c1BUM1pxWmstOHRwaDJVR3d6Vlp1LUw5X016LW10NkhzWWVvSnNEb0c5aGs5eUhDWUhZZS1MZ1pjQTZwRWlv?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T09:46:00+00:00",
+   "summary": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war NPR",
+   "body": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war NPR",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘It’s love’: Meet the German actor who has played Santa Claus in Singapore for 20 years",
+   "link": "https://www.channelnewsasia.com/singapore/peer-metze-santa-claus-german-christmas-6732056",
+   "source": "CNA World",
+   "published": "2026-12-24T09:43:04+08:00",
+   "summary": "Peer Metze has helped families create Christmas memories since 2007. But behind the red suit and white beard is a man who holds on to memories of his own, of family and a country that no longer exists.",
+   "body": "Peer Metze has helped families create Christmas memories since 2007. But behind the red suit and white beard is a man who holds on to memories of his own, of family and a country that no longer exists.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Germany"
+   ],
+   "image": "https://dam.mediacorp.sg/image/upload/s--rZMmni_M--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/_dsc8419.jpg?itok=b5LOe0OA",
+   "lang": "en"
+  },
+  {
+   "title": "CNA Now: Ong Ye Kung apologises for NHG Health data breach, plus other news as it happened",
+   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
+   "source": "CNA World",
+   "published": "2026-12-24T09:43:00+08:00",
+   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+   "body": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://dam.mediacorp.sg/image/upload/s--x5JQlQIR--/c_crop,h_843,w_1500,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/03/08/20260308_raj_oyk-2.jpg?itok=yay2Zftq",
+   "lang": "en"
+  },
+  {
+   "title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-24T09:36:21+00:00",
+   "summary": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern The Times of Israel",
+   "body": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern The Times of Israel",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "China patrols near Sabina Shoal in push for routine presence in contested waters - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDNwYTQzcTNIZWxEeVh1clhsOEhSR3dLU1ZJajIzMy04Xy1pX3F1Q1lkampfVE12QkRrc2RtSEpfdFJOaDJlYVBqUnZ3ZGFXMEptdlpBRFNoaTVQVDJNRkNmdGFvYWRLSlZwbDh1X1ZiT2Rlcm4wbi1TRFNWV3NNVUxVTWxFTlJydzBpSy16NmNjQmdTSUZiMU1UbWVhaERKZ3l0THY4LTFXZ002NTJUaXNVODdkT0RoZ1JiWmY0d2ptb2FsVTNj0gHHAUFVX3lxTE9wRmctTVp1VThGLWJNSV80VzNCSXBvbVpZRDNKeDZTd0tKeTNvXzZDNFBLVlpUVndsOTNQa0paa3dTRUV1MEtQMG85Mm1vbVdQbFExX01ZZEtlNFlhNVBHbU5KU1o2cEZGZ19DdXVYVUd6azNjVW5fZmcta1E3SHl1eDBCWnA4M0dJZ29fbUNYZXJWc3dMQkJmTFRPeXQxVUFHX3pFMUtrTjJ2SE82MHFBQ1BpMXJJdGtreS14YkNGZ3NxTFJPQnM?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-24T09:18:46+00:00",
+   "summary": "China patrols near Sabina Shoal in push for routine presence in contested waters South China Morning Post",
+   "body": "China patrols near Sabina Shoal in push for routine presence in contested waters South China Morning Post",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Tarco Aviation to launch flights to Tripoli in January 2027 - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkRLQktXNWY3QkFEN0hGRE54d2FkZzdSazJES1ZndGNlV3owRXdaeXNsN3BuSThlRjUxTUtxd01ZcEhQSU9lbGhhS2VlcEs4ZF9OWVpzRThxX1E5c2pRNFFJT2hlVl9ubFBjZTNJYi1jWjRBZVlMUEFSWUJfOXZScjRsRG15ODJMeWsw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-24T08:59:01+00:00",
+   "summary": "Tarco Aviation to launch flights to Tripoli in January 2027 The Libya Observer",
+   "body": "Tarco Aviation to launch flights to Tripoli in January 2027 The Libya Observer",
    "category": "Global",
    "is_war": false,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "NYT World",
+   "published": "2026-12-24T08:58:13+00:00",
+   "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+   "body": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Myanmar junta announces Christmas truce amid escalating attacks on civilians",
+   "link": "https://myanmar-now.org/en/news/myanmar-junta-announces-christmas-truce-amid-escalating-attacks-on-civilians/",
+   "source": "Myanmar Now",
+   "published": "2026-12-24T08:57:53+00:00",
+   "summary": "The regime’s announcement of a temporary ceasefire comes one day after an airstrike killed five women in a remote Karenni village, miles from the frontlines",
+   "body": "The regime’s announcement of a temporary ceasefire comes one day after an airstrike killed five women in a remote Karenni village, miles from the frontlines",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/Funeral-woman-1024x575.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T08:57:40+00:00",
+   "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "body": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/AFP__20260831__C6WT7J4__v1__HighRes__NepalDisasterFlood-1788191507.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+   "source": "The Guardian",
+   "published": "2026-12-24T08:50:31+00:00",
+   "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five p",
+   "body": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat failed to return from checking cray pots off Tasmania’s east coast. Two men, along with three children aged 11, 12 and 14, were on board when the boat left Bicheno at about 6.45am on Wednesday, Tasmania police commander Jason Elmer said. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/7c9b286ff791e9135066081afc4146cc2ac1b979/0_509_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=9f42bfbb22f6723161aeef48a19aa40f",
    "lang": "en"
   },
   {
