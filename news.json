@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T05:38:53.750531+00:00",
- "updated_yangon": "2026-12-25 12:08",
+ "updated": "2026-12-25T06:38:59.349130+00:00",
+ "updated_yangon": "2026-12-25 13:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,6 +9,7 @@
   "CNA World",
   "DW",
   "Google News",
+  "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
   "Google News · War",
@@ -21,18 +22,22 @@
  "countries": [
   [
    "United States",
-   43
+   38
   ],
   [
    "Ukraine",
-   22
+   23
   ],
   [
    "Russia",
-   13
+   14
   ],
   [
    "Myanmar",
+   9
+  ],
+  [
+   "Israel",
    8
   ],
   [
@@ -40,27 +45,19 @@
    8
   ],
   [
-   "Israel",
-   7
+   "Palestine",
+   5
   ],
   [
    "Iran",
-   7
-  ],
-  [
-   "Palestine",
-   6
-  ],
-  [
-   "Australia",
-   3
+   5
   ],
   [
    "United Kingdom",
-   3
+   4
   ],
   [
-   "France",
+   "Australia",
    3
   ],
   [
@@ -68,11 +65,15 @@
    2
   ],
   [
-   "Iraq",
+   "France",
    2
   ],
   [
    "Taiwan",
+   2
+  ],
+  [
+   "Egypt",
    1
   ],
   [
@@ -80,11 +81,7 @@
    1
   ],
   [
-   "European Union",
-   1
-  ],
-  [
-   "Lebanon",
+   "Iraq",
    1
   ]
  ],
@@ -97,14 +94,14 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 30,
+ "war_count": 35,
  "languages": {
-  "my": 23,
-  "en": 117
+  "my": 25,
+  "en": 115
  },
  "items": [
   {
-   "title": "I thought I was good at wrapping Christmas gifts. Volunteering taught me it takes more than skill",
+   "title": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
    "link": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
    "source": "CNA World",
    "published": "2026-12-25T12:00:00+08:00",
@@ -117,18 +114,138 @@
    "lang": "en"
   },
   {
-   "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
-   "link": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
-   "source": "CNA World",
-   "published": "2026-12-25T06:00:00+08:00",
-   "summary": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
-   "body": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
+   "title": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ ခုနှစ်က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့",
+   "link": "https://www.bbc.co.uk/burmese/live/c6lyy08v84m9t?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-25T06:39:28+00:00",
+   "summary": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့တဲ့ ဂျပန်မှတ်တမ်းထွက်ပေါ်တဲ့သတင်းအပါအဝင် ဒီဇင်ဘာ ၂၅ ရက် ခရစ္စမတ်နေ့ ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့တဲ့ ဂျပန်မှတ်တမ်းထွက်ပေါ်တဲ့သတင်းအပါအဝင် ဒီဇင်ဘာ ၂၅ ရက် ခရစ္စမတ်နေ့ ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Myanmar",
+    "Japan"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fab3/live/667fe5b0-fffe-11f1-83aa-1be806eb3ef7.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "IDF finds hostage Tamir Nimrodi likely killed in Israeli airstrike two days after October 7, in investigation - i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLXAyckhRWVktbjZJTi11MUJzbXFwODZwODQzRjVHUnhLbG5ZakdwVTNQNGNsQXh4RXR1NU95Vm5vT29hc2E5RWFHSEN5RlQtU19XYm1OY2tLUXBwcU1kc3Bza3pBTFlTZnBTdTNLNXFsc0xJRk9SY0ZoRTF0Y0dwRGctVTR6X25XRnQ1aFFDLTVQRk8tUXNkTlA4ckpjLXZMTU1yYVBHUFZ0RHd1Wnh5anYtekxIdW5rVkw2aTlvYmJRRU45WE0wN1dMWXBEM2lRMXNEZXEyZ2ljamJLaGJWZ0VLUFJhaXBKYjVLd3lPWQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-25T06:35:00+00:00",
+   "summary": "IDF finds hostage Tamir Nimrodi likely killed in Israeli airstrike two days after October 7, in investigation i24NEWS",
+   "body": "IDF finds hostage Tamir Nimrodi likely killed in Israeli airstrike two days after October 7, in investigation i24NEWS",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NWDZid0QxYWtwaVpCampSRktYbE8xNXRGeWFIMEFsSm5lS0YyeUl4aC1ZclRSRGUtSjRtT0VrdHZQTjZhU3RQZ2NnSmZPOHpEZmFpRmhlVQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-25T06:31:07+00:00",
+   "summary": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike Ynetnews",
+   "body": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike Ynetnews",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Christmas ceasefire ‘mostly holding’ as Kyiv’s allies call for extension",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3ZzSm42bnRSVm81Tk4zZnItTXhqd0FkdFdQRDBIYjltbzlSbFZ1X21XVUtaZmhRSVNEdGJCOVltRGVrU0FkZ1RvZWZ1ZHNCTGxHQlZLM2czaXZ1YmRrM0dpWTRrYjhOMFBESkd3QW9vcG9UWHl3V2ZwV0JLVWV2V1VWWHdZanV6cVplYU12NkxMdVEzUmdLZlZMSzNIMXZ3Qkg2T2tPaDJrcHNyRGd5cDRpcndxRk8tOVRhcVhEdTl0eV9YYnFBNUFSTUd5V3Zha0NWTmRldw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-25T06:24:56+00:00",
+   "summary": "Ukraine-Russia war latest: Christmas ceasefire ‘mostly holding’ as Kyiv’s allies call for extension The Independent",
+   "body": "Ukraine-Russia war latest: Christmas ceasefire ‘mostly holding’ as Kyiv’s allies call for extension The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "စစ်တပ် နိုင်နေပြီတဲ့လား",
+   "link": "https://myanmar-now.org/mm/news/83348/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-25T06:20:27+00:00",
+   "summary": "အာဏာသိမ်းပြီး ခြောက်နှစ်နီးပါးအကြာမှာ စစ်တပ်က တန်ပြန်ထိုးစစ်တွေ အရှိန်မြှင့်လာပြီး မြို့တချို့ ပြန်သိမ်းနိုင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ထိုးစစ်ဆင်နိုင်စွမ်း ပြန်ကောင်းလာတာနဲ့ စစ်ပွဲမှာ အနိုင်ရနေတာနဲ့က မတူပါဘူး။",
+   "body": "အာဏာသိမ်းပြီး ခြောက်နှစ်နီးပါးအကြာမှာ စစ်တပ်က တန်ပြန်ထိုးစစ်တွေ အရှိန်မြှင့်လာပြီး မြို့တချို့ ပြန်သိမ်းနိုင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ထိုးစစ်ဆင်နိုင်စွမ်း ပြန်ကောင်းလာတာနဲ့ စစ်ပွဲမှာ အနိုင်ရနေတာနဲ့က မတူပါဘူး။",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/480734224_1027476102748468_3605844786686705746_n-1024x683.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Moment building collapses in Egypt’s Assiut governorate",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T06:17:18+00:00",
+   "summary": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+   "body": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Egypt"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798179403.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Photos: Christmas Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "source": "NYT World",
+   "published": "2026-12-25T06:04:33+00:00",
+   "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+   "body": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+   "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+   "source": "The Guardian",
+   "published": "2026-12-25T06:00:45+00:00",
+   "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analy",
+   "body": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+   "lang": "en"
+  },
+  {
+   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+   "source": "The Guardian",
+   "published": "2026-12-25T06:00:44+00:00",
+   "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no gre",
+   "body": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "Israel",
+    "Palestine"
    ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--l9F_CFPq--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/rogue-bus-chase1.jpg?itok=AnQxvx34",
+   "image": "https://i.guim.co.uk/img/media/a7274c9ab9dac17eb1009b03fd106a7ef8be2bdc/283_0_4104_3285/master/4104.jpg?width=140&quality=85&auto=format&fit=max&s=9f6e38c9564465e4c36513f6612ecf20",
    "lang": "en"
   },
   {
@@ -147,34 +264,103 @@
    "lang": "en"
   },
   {
-   "title": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ ခုနှစ်က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့",
-   "link": "https://www.bbc.co.uk/burmese/live/c6lyy08v84m9t?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-25T05:39:10+00:00",
-   "summary": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့တဲ့ ဂျပန်မှတ်တမ်းထွက်ပေါ်တဲ့သတင်းအပါအဝင် ဒီဇင်ဘာ ၂၅ ရက် ခရစ္စမတ်နေ့ ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့တဲ့ ဂျပန်မှတ်တမ်းထွက်ပေါ်တဲ့သတင်းအပါအဝင် ဒီဇင်ဘာ ၂၅ ရက် ခရစ္စမတ်နေ့ ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Asia-Pacific",
+   "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
+   "link": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
+   "source": "CNA World",
+   "published": "2026-12-25T06:00:00+08:00",
+   "summary": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
+   "body": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
+   "category": "USA / Americas",
    "is_war": false,
    "countries": [
-    "Myanmar",
-    "Japan"
+    "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fab3/live/667fe5b0-fffe-11f1-83aa-1be806eb3ef7.jpg",
-   "lang": "my"
+   "image": "https://dam.mediacorp.sg/image/upload/s--l9F_CFPq--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/rogue-bus-chase1.jpg?itok=AnQxvx34",
+   "lang": "en"
   },
   {
-   "title": "Ukraine war live: Christmas truce ‘mostly holding’ as Kyiv allies call for extension",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3ZzSm42bnRSVm81Tk4zZnItTXhqd0FkdFdQRDBIYjltbzlSbFZ1X21XVUtaZmhRSVNEdGJCOVltRGVrU0FkZ1RvZWZ1ZHNCTGxHQlZLM2czaXZ1YmRrM0dpWTRrYjhOMFBESkd3QW9vcG9UWHl3V2ZwV0JLVWV2V1VWWHdZanV6cVplYU12NkxMdVEzUmdLZlZMSzNIMXZ3Qkg2T2tPaDJrcHNyRGd5cDRpcndxRk8tOVRhcVhEdTl0eV9YYnFBNUFSTUd5V3Zha0NWTmRldw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-25T05:27:29+00:00",
-   "summary": "Ukraine war live: Christmas truce ‘mostly holding’ as Kyiv allies call for extension The Independent",
-   "body": "Ukraine war live: Christmas truce ‘mostly holding’ as Kyiv allies call for extension The Independent",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T05:56:40+00:00",
+   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "body": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "category": "Ukraine / Russia",
-   "is_war": true,
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+   "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T05:55:39+00:00",
+   "summary": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+   "body": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T224143Z_1804876241_UP1EMCO1R1H8L_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE-1798176994.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "A Ukrainian soldier prays for peace on Christmas",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T05:47:58+00:00",
+   "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+   "body": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+   "category": "Global",
+   "is_war": false,
    "countries": [
     "Ukraine"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798177671.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "အာဏာသိမ်းပြီးနောက် ပြန်လည်ပတ်ချဲ့ထွင်လာသည့် စစ်တပ်ပိုင်လုပ်ငန်း ၈ ခု ထက်မနည်းရှိလာ",
+   "link": "https://myanmar-now.org/mm/news/83340/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-25T05:44:46+00:00",
+   "summary": "စစ်အုပ်စု၏ အဓိကစီးပွားရေးလုပ်ငန်းကြီးနှစ်ခုဖြစ်သည့် မြန်မာ့စီးပွားရေးဦးပိုင်လီမိတက် (MEHL) နှင့် မြန်မာ့စီးပွားရေးကော်ပိုရေးရှင်း (MEC) တို့သည် စစ်တပ် အာဏာသိမ်းပြီးနောက် စီးပွားရေးလုပ်ငန်း ရှစ်ခု ထက်မနည်း ချဲ့ထွင်လုပ်ကိုင်လာသည်။",
+   "body": "စစ်အုပ်စု၏ အဓိကစီးပွားရေးလုပ်ငန်းကြီးနှစ်ခုဖြစ်သည့် မြန်မာ့စီးပွားရေးဦးပိုင်လီမိတက် (MEHL) နှင့် မြန်မာ့စီးပွားရေးကော်ပိုရေးရှင်း (MEC) တို့သည် စစ်တပ် အာဏာသိမ်းပြီးနောက် စီးပွားရေးလုပ်ငန်း ရှစ်ခု ထက်မနည်း ချဲ့ထွင်လုပ်ကိုင်လာသည်။",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/MZO_6221-1024x766.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "source": "NYT World",
+   "published": "2026-12-25T05:40:21+00:00",
+   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+   "body": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T05:28:55+00:00",
+   "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+   "body": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+   "category": "Africa",
+   "is_war": true,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/ap_694d8e8bc7bc3-1766690443.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -227,7 +413,7 @@
    "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
    "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
    "source": "NYT World",
-   "published": "2026-12-25T05:01:24+00:00",
+   "published": "2026-12-25T05:01:25+00:00",
    "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
    "body": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
    "category": "Global",
@@ -263,19 +449,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Photos: Christmas Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "source": "NYT World",
-   "published": "2026-12-25T05:01:08+00:00",
-   "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "body": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -364,6 +537,22 @@
    "lang": "en"
   },
   {
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-25T04:54:35+00:00",
+   "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations The New York Times What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+   "body": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations The New York Times What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters Trump says he’ll sign bill restricting export of advanced chips CNN Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down WSJ",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
    "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
    "source": "Al Jazeera",
@@ -399,8 +588,8 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDZTajZmRjRsZ0FzMHVfZGJ1Q0Z4amJ3QVB2c1hIcENSdVI2TDRLQnJpN0t0aHFsNU9pblg4OXFlLWJReWtYTnZVSUxwZUpuanFWdUw2UDVXcnViazBDNFJHYmp2VklTd1ViWG9QNVpvazg0NU9yc2hvblNFXzVRMm8wMTNYcThWTnlWR2ZrYU82cHB1QW5VV2lkZHp5X19tNGo1anluQ3NWNFVkeDk2OUJMR2NIRWE2ZTl5Y004cG1kSWZSUzBVemZzS3UyLWs?oc=5",
    "source": "Google News",
    "published": "2026-12-25T04:33:47+00:00",
-   "summary": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money Bleacher Report Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe ESPN Ryan Garcia Urges Jake Paul to Retire from Boxing After KO Loss to Cedric Doum",
-   "body": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money Bleacher Report Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe ESPN Ryan Garcia Urges Jake Paul to Retire from Boxing After KO Loss to Cedric Doumbe Bleacher Report Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round AP News Jake Paul’s fiancée delivers blunt 5-word reality check after brutal KO loss New York Post",
+   "summary": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money Bleacher Report Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe ESPN Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai Al ",
+   "body": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money Bleacher Report Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe ESPN Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai Al Jazeera Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round AP News Ryan Garcia Urges Jake Paul to Retire from Boxing After KO Loss to Cedric Doumbe Bleacher Report",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -422,22 +611,6 @@
     "United States"
    ],
    "image": "https://static.dw.com/image/79997891_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-25T04:23:59+00:00",
-   "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump signals selective China chip curbs where only ‘elite’ tech is off limits South China Morning Post Trump says he’ll sign bill restricting export of advanced chips CNN Trump Says ",
-   "body": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump signals selective China chip curbs where only ‘elite’ tech is off limits South China Morning Post Trump says he’ll sign bill restricting export of advanced chips CNN Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations The New York Times What Has Trump Said on Bill Passed by Congress to Restrict China's Access to AI Chips? U.S. News & World Report",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -528,22 +701,6 @@
    "lang": "en"
   },
   {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-25T03:16:22+00:00",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "body": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
    "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
    "source": "Al Jazeera",
@@ -561,16 +718,17 @@
    "lang": "en"
   },
   {
-   "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
+   "title": "Russia and Ukraine say Christmas ceasefire mostly holding: Live",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZk1DdzNJLUtsQ3ZOdTRQeENrcHNuVmhXRFc3ZFhCZHFabUxpaFRUTmFPTzJNSEtHdHM1R0Q0NkNaUG9pNF91SmI3OHNiWTdzX1FjbzN2SDM1TXlnU3QxdTdKWlBtR3hucmplMDhHX25MYXRtWkxpSHhVQWY3b0dGNXN2MkhYU1FHN1JZaDFQYklfOUU2aG84UnZibWlOWXNxNy1XbkRvdGh5Vmdia1FkZGY0MEZyZkItMzNNUE1DcW9WMWt0OU11NnN2WFB0VVpsbEwwNnlWdw?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2026-12-25T03:05:00+00:00",
-   "summary": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline The Guardian",
-   "body": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline The Guardian",
+   "published": "2026-12-25T03:03:16+00:00",
+   "summary": "Russia and Ukraine say Christmas ceasefire mostly holding: Live The Independent",
+   "body": "Russia and Ukraine say Christmas ceasefire mostly holding: Live The Independent",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "Ukraine"
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -650,6 +808,22 @@
    "lang": "en"
   },
   {
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-25T02:17:43+00:00",
+   "summary": "Taiwan condemns China maritime drills, urges ships to disregard orders Reuters",
+   "body": "Taiwan condemns China maritime drills, urges ships to disregard orders Reuters",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
    "source": "Google News · Ukraine",
@@ -695,28 +869,12 @@
    "lang": "en"
   },
   {
-   "title": "Russia and Ukraine say Christmas ceasefire mostly holding: Live",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZk1DdzNJLUtsQ3ZOdTRQeENrcHNuVmhXRFc3ZFhCZHFabUxpaFRUTmFPTzJNSEtHdHM1R0Q0NkNaUG9pNF91SmI3OHNiWTdzX1FjbzN2SDM1TXlnU3QxdTdKWlBtR3hucmplMDhHX25MYXRtWkxpSHhVQWY3b0dGNXN2MkhYU1FHN1JZaDFQYklfOUU2aG84UnZibWlOWXNxNy1XbkRvdGh5Vmdia1FkZGY0MEZyZkItMzNNUE1DcW9WMWt0OU11NnN2WFB0VVpsbEwwNnlWdw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-25T01:33:16+00:00",
-   "summary": "Russia and Ukraine say Christmas ceasefire mostly holding: Live The Independent",
-   "body": "Russia and Ukraine say Christmas ceasefire mostly holding: Live The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass - 9to5Mac",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lMDNENk9aSGdwV3JUMU0yMjNWX2tENjJ6TVE0MHJRcXl6Z2lWakFSUGVrVGNHX3hfZnpjbGVqclQtcjN5MVN5LVFkb0NyMWRHU1I0YjhObHRneTFESDNEMTU2M1NZYUtRa3dLTXBJUQ?oc=5",
    "source": "Google News",
    "published": "2026-12-25T01:33:00+00:00",
-   "summary": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass 9to5Mac Why Apple won’t release an iPhone 19 next year Mashable Apple’s Biggest 2027 Bet Isn’t Just New iPhones. It’s a Ton of Novel Gadgets Inc.com Apple Eyes AI Advancements, Smart Glasses In 2027 Investor's B",
-   "body": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass 9to5Mac Why Apple won’t release an iPhone 19 next year Mashable Apple’s Biggest 2027 Bet Isn’t Just New iPhones. It’s a Ton of Novel Gadgets Inc.com Apple Eyes AI Advancements, Smart Glasses In 2027 Investor's Business Daily The iPhone 20 might make the iPhone Air obsolete Macworld",
+   "summary": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass 9to5Mac Why Apple won’t release an iPhone 19 next year Mashable Apple Eyes AI Advancements, Smart Glasses In 2027 Investor's Business Daily The iPhone 20 might make the iPhone Air obsolete Macworld Apple’s Bigge",
+   "body": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass 9to5Mac Why Apple won’t release an iPhone 19 next year Mashable Apple Eyes AI Advancements, Smart Glasses In 2027 Investor's Business Daily The iPhone 20 might make the iPhone Air obsolete Macworld Apple’s Biggest 2027 Bet Isn’t Just New iPhones. It’s a Ton of Novel Gadgets Inc.com",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -747,22 +905,6 @@
    "is_war": false,
    "countries": [
     "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
-   "source": "Google News",
-   "published": "2026-12-25T01:23:00+00:00",
-   "summary": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve AP News Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with u",
-   "body": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve AP News Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’ The Independent Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago The Hill Trump tells kids 'Nobody Plays Games With Us' during Santa calls Newsweek",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Iran"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -822,19 +964,6 @@
    "countries": [
     "United States"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3lDenFIUnhGR0Q1Zy1OYm5GME5STHlXNWNqQ0llRHFtSXYzMHZocFg0VUQ3X0h3V0VDNGw3WENsSG9OUU1lWXgzdGNEcjZoeUluRlp5Z3hYTUNrdVNZdDNDOU95eDNmc3AtbHFndFBrWEpjU0oxWVBaWkNhR1VpRDlWZy1PQ3JGT2V6cjZXRVc0THc1Z2lPMFduZXA2QVZrOWlzbm9LbnUxaGlFQTAzNjR2TllRejlFcmZRLWlGMndEYzZ4WVpRajNBZkFXSXB1T0s0MGNR?oc=5",
-   "source": "Google News",
-   "published": "2026-12-25T01:06:17+00:00",
-   "summary": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever' Fox News Bucky Irving deletes retirement post, says things are improving NBC Sports Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting sev",
-   "body": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever' Fox News Bucky Irving deletes retirement post, says things are improving NBC Sports Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts CBS Sports Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future ESPN Bucky Irving shares good news after concerning NFL retirement saga Yahoo Sports",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1013,21 +1142,6 @@
    "lang": "en"
   },
   {
-   "title": "ICE must disclose location of detainees subject to final removal, judge rules",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnBKeEdpU1lFZEN0Zk9zWE5pUmh2aUxDem00V01KdG0ySVVZYTR2ajRhc1RfM0lpZ3BkWVdqSDVSbXhBenBwWnd3OTYyR1podlJFM1Z0Q0plRkFoNmRFT3hQak9SaHF3ZG9IZ3dVTnBLREFIYkRHSlc0VTBNZldWRTRkZGw0VjE0dnFF?oc=5",
-   "source": "Google News",
-   "published": "2026-12-25T00:02:00+00:00",
-   "summary": "ICE must disclose location of detainees subject to final removal, judge rules The Guardian Judge Orders ICE to Stop Hiding Detainees’ Locations The New York Times Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker KCRA US judge block",
-   "body": "ICE must disclose location of detainees subject to final removal, judge rules The Guardian Judge Orders ICE to Stop Hiding Detainees’ Locations The New York Times Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker KCRA US judge blocks Trump policy that removed migrant detainees' location data Reuters Boston federal judge orders ICE to stop hiding detainees’ locations The Boston Globe",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1044,6 +1158,22 @@
    "lang": "en"
   },
   {
+   "title": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkZhV2NjNXE4Q1ZoNTdOdE1Eb3kxci1UdE9uQ2xud3dhdUlIMFV0YTV2U1AzbXJzQWJyd2JjRTJFcUdNbm1UNjdiZFc0amQzS3hjdnZ3MkduR2dnRjg5a1ppVUZKc04yZEJlSWU0T1l3eE5vbnZDaFkyRGFfaGZqR2ttbTF5ZU1NUHQ3YUNHamVhc2dNWTFkbmpOQWlsNmNmay1XdGw0YVNDOGhQZHdRcFBEV2E?oc=5",
+   "source": "Google News",
+   "published": "2026-12-24T23:59:00+00:00",
+   "summary": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’ The Independent Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Chr",
+   "body": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’ The Independent Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve AP News Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago The Hill Trump Says 'Home Alone 2' Is His Must-Watch Christmas Movie 조선일보",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
    "source": "Google News",
@@ -1056,6 +1186,21 @@
     "Ukraine",
     "Russia",
     "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T23:50:41+00:00",
+   "summary": "As Christmas ceasefire holds, a look at where the Ukraine war stands PBS Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline The Guardian A Ukrainian soldier prays for peace on Christmas Al Jazeera",
+   "body": "As Christmas ceasefire holds, a look at where the Ukraine war stands PBS Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline The Guardian A Ukrainian soldier prays for peace on Christmas Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1092,28 +1237,18 @@
    "lang": "en"
   },
   {
-   "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajExNjdmT1otR0NpNkpPSmVzZXBDNndveDFITm1Pam9uZ1k4QXBfS3oxYlJaNVU2NGo5OUpIemRYYk5ELUR2T1I5OFhPMmZKNTJMVXo0dGY0NkE4d1Zxel9jMmVTeGY5TFNzcHh6T2ZabzZESUozSWFuWGtDcjFnSU5uUU9BY2xXcUtEejUtSXkzWWJBN25aSFJHcVRFZlFuVWpNR3VWbWdiY1dQak5oVEpQU2tUQQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T23:33:39+00:00",
-   "summary": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained NBC News Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released CNN Judge says man arrested by ICE on airport jetway can't be detained again",
-   "body": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained NBC News Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released CNN Judge says man arrested by ICE on airport jetway can't be detained again ABC News - Breaking News, Latest News and Videos Federal judge orders WWU graduate’s release from ICE custody Bellingham Herald “The Facts of This Case Are Not Unusual,” Says Judge Who Released Woman Arrested by ICE at Seattle-Tacoma International Airport TheStranger.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "At Christmas, Pope Leo leans into pro-human message - National Catholic Reporter",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WTmNvRWYtZHFvSW5xNVFvRHJpdmNQZVFQTzVyUlY4WmtaZlEtMjNLYXRtdVA3QkN1clZpREFzSmtlcWViMTJhSmRPOGlYSU1wd0Z6UFZVTm1ONzR3dU44LVlmcklXc2Y3VWxWSFU3bm1ZVFpPNXE0?oc=5",
    "source": "Google News",
    "published": "2026-12-24T23:33:36+00:00",
-   "summary": "At Christmas, Pope Leo leans into pro-human message National Catholic Reporter Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters Pope Calls for Peace During Christmas Eve Mass The New York Times Pope: Christ’s birth answers the longing of men and women ",
-   "body": "At Christmas, Pope Leo leans into pro-human message National Catholic Reporter Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters Pope Calls for Peace During Christmas Eve Mass The New York Times Pope: Christ’s birth answers the longing of men and women in every age and place Vatican News How to Watch Christmas Eve Mass Services on NBC NBC TV",
+   "summary": "At Christmas, Pope Leo leans into pro-human message National Catholic Reporter Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds BBC With Jesus’ birth, no one is alone to face life’s ",
+   "body": "At Christmas, Pope Leo leans into pro-human message National Catholic Reporter Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds BBC With Jesus’ birth, no one is alone to face life’s struggles, pope says on Christmas Eve OSV News Pope Calls for Peace During Christmas Eve Mass The New York Times",
    "category": "Global",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1176,6 +1311,21 @@
    "lang": "en"
   },
   {
+   "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-24T23:24:00+00:00",
+   "summary": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads AP News More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Winter storm brings flooding. power outages to Northeast, disrupts thousands of ",
+   "body": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads AP News More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Winter storm brings flooding. power outages to Northeast, disrupts thousands of flights nationwide WBAL-TV Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel NBC New York Wettest. Christmas. Eve. Ever: NYC shatters rainfall record Gothamist",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
    "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "NYT World",
@@ -1209,7 +1359,7 @@
    "source": "Google News",
    "published": "2026-12-24T22:59:00+00:00",
    "summary": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. CBS News U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times Trump refuses to rule out US military action against Cuba amid escalating tensions DW.com The Guardian view on US threat",
-   "body": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. CBS News U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times Trump refuses to rule out US military action against Cuba amid escalating tensions DW.com The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial The Guardian Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’ The Hill",
+   "body": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. CBS News U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times Trump refuses to rule out US military action against Cuba amid escalating tensions DW.com The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial The Guardian Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba ABC News - Breaking News, Latest News and Videos",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
@@ -1246,23 +1396,6 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Opinion | From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison - Haaretz",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQnV5ZmdKb2JBT3FqQzIwcnNuZzZLZkZwWWJYa1RLeGZtcmZtU0ZlV1Z0SGt1S0RNM1kwQWd3TFY1VXRiTjBXOWlQZlRPQjRUVkFjWUh1alJ6YTI2endMV3FseElaS1FTWUFwRGRRTlRUamtwS0tEdkU1Z1ZHRm9acVNnSmdoQkE3LTV6OGVFZDdoSml0WkVNQzNVVXlLd01vWXpReExvOHp4b3VmYVZjT0p6QmpESDNLd2M2VXJNSGxWMVZxcGlHTjVPQ2F1VFEyY0s2R2NWSjRmT1BfMmFZVy1pZzVwQ2JNbFBzWWJuQnpLTjYtMzVPaDh2a2hhNlBQ?oc=5",
-   "source": "Google News · War",
-   "published": "2026-12-24T22:43:00+00:00",
-   "summary": "Opinion | From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison Haaretz",
-   "body": "Opinion | From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison Haaretz",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine",
-    "France"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1336,6 +1469,21 @@
    "lang": "en"
   },
   {
+   "title": "Israel Kills Two Parents in Khan Younis in Airstrike, Al Jazeera Reports: 5 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmtFbGQyUVIyYUcza0tXam1zZ2Zua3dtYkRiTFY0V3FxTk9jdThBelNhMGNMU01UY3BxSlJHdjA4cVlabUNwWWhUYXc2SzVXVHM3cVZRamNfNDA4b0o5UHRhY0VvbzU0M1p2S3VvYUplNU5taTBSQUY3Ny1ZOTcyVll0ekpqRWlybk1pY2pROFJ4ZDF4bFN4bkltdDl0MUY4VG02YktJSEtYLXJ3RmVqcFRTWG1JVWtLNy1DY3FFVGl3YWJrZC1WYzhEX2VFLVhtamZSekdoVm9JZ21zSkE?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-24T22:20:45+00:00",
+   "summary": "Israel Kills Two Parents in Khan Younis in Airstrike, Al Jazeera Reports: 5 outlets compared NewsCord",
+   "body": "Israel Kills Two Parents in Khan Younis in Airstrike, Al Jazeera Reports: 5 outlets compared NewsCord",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
    "title": "Airstrike in Iraq's Jurf al-Sakhar Leaves 5 Dead - وردنا",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3NobnNJSFlldmI0OTVCYUZRcjkwQUFLWkZrb1RDYTdPcGQzdEIzeURwMzBKeHNTWWZQWFl5Vm0zbVRRcldfWm8wdDFjYlJqUlVYZmYtUjBoMkpvQ0ZwZm9oU2MtX01qN2ZyS1g1eFluSTQxRjBsakpwem9FVjBiMGVMTGpXY3NOTUlSV0liRDUzTm9wQlE?oc=5",
    "source": "Google News · War",
@@ -1366,27 +1514,12 @@
    "lang": "en"
   },
   {
-   "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T21:56:13+00:00",
-   "summary": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide CNN More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel",
-   "body": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide CNN More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel NBC New York Christmas week storm threatens travel across the U.S.: What to expect day by day Yahoo Wettest. Christmas. Eve. Ever: NYC shatters rainfall record Gothamist",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKMzVBRk5yY0lrU1VmSFZzZ2xqYUhyTTJpTXF5NkZ3QU4tMmxzV3RXSkdWMENVQnBpalpjbWpLdTNJY016RHB2WHZQYUFaUTd3R3JkVXBVX08?oc=5",
    "source": "Google News",
    "published": "2026-12-24T21:34:42+00:00",
-   "summary": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair BBC Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station BBC Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Astr",
-   "body": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair BBC Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station BBC Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure CNN NASA Updates Spacewalk Dates to Replace Space Station Pump Module NASA (.gov)",
+   "summary": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair BBC Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure CNN NA",
+   "body": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair BBC Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure CNN NASA Updates Spacewalk Dates to Replace Space Station Pump Module NASA (.gov) Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line Space",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1452,8 +1585,8 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGczRVJ6dllRcXlvekJHbGJwNHZvUDFOSkIySDhLLVBoVHBpMjZjaWZRMll1YmpwS2xWT19nU2Jwam95NlFhMEJqQjJfZnhzZEJDRTY4OWRldWdldmgtRWNkYnU1bVhCalpEUjhRVDRzTkFVME80OTFHOG12SVpQQVRKeVpQZ2FWMVo3cS1hRzhyc1lhTl9DOEhZZk84S3Q3SW1FMllOZENIb1BGNGdDVlltX0Nvd1Y0LUlfaG5pbUota0gzcmMwN2dRNEstWGs?oc=5",
    "source": "Google News",
    "published": "2026-12-24T21:14:30+00:00",
-   "summary": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports PBS Hegseth approves Pentagon assistance to ICE for deportation flights The Hill US military will support immigration enforcement with planes and National Guard troops, memos say ",
-   "body": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports PBS Hegseth approves Pentagon assistance to ICE for deportation flights The Hill US military will support immigration enforcement with planes and National Guard troops, memos say AP News Hegseth reportedly approves Pentagon support for ICE deportation flights The Guardian Hegseth authorizes more military flights for ICE deportations Military Times",
+   "summary": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports PBS US military will support immigration enforcement with planes and National Guard troops, memos say AP News Hegseth approves Pentagon assistance to ICE for deportation flights T",
+   "body": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports PBS US military will support immigration enforcement with planes and National Guard troops, memos say AP News Hegseth approves Pentagon assistance to ICE for deportation flights The Hill Hegseth reportedly approves Pentagon support for ICE deportation flights The Guardian Hegseth authorizes more military flights for ICE deportations Military Times",
    "category": "USA / Americas",
    "is_war": true,
    "countries": [
@@ -1463,14 +1596,14 @@
    "lang": "en"
   },
   {
-   "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnRKemdXQ09LX0lXWDkxNE9lcnlBNFF5c2N6ejdjUjJ3bGxnWHhOaWp0NjVCUEh6OHdHNGlJWm91TjlIeExPV0RoUzZXNV9TeXVaOGg1S1UxcmhRZzRxQ2VhM3k1NXJka3VsVWttVDR6VmRmamhGSTZiUHBpRi1NenJOR0VUOWNlS2pTUWxjdWVvQXJ2Z004bm9ucUsyYWtNMlE?oc=5",
+   "title": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M, alleges she ignored warning signs",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHVUQllwZ1d1VE9MTHprbkswaDU5dC1VQ19HczY3SXFWR3RDWlFpdzIyRlhfTGIyWHMxd0hBV1N2ZlFrZlE2WnJuN0NLRzR1dnZkTXVFaWRWT0x0b0F0WncxWmVfS2U0bGhEU0ZCZVpqRkJ6cHU2cXdweVZTdk05eV9MV216MlM0OUdFNVJyRGpvSk1uSGRlaXMzVjhsUjNwYTdaTG1mUkw0cGkza1huYQ?oc=5",
    "source": "Google News",
-   "published": "2026-12-24T21:05:02+00:00",
-   "summary": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity Yahoo Finance Why SpaceX Is the Most Important Company for Industrials in 2027 Barron's SpaceX stands to be the biggest contributor to the A",
-   "body": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity Yahoo Finance Why SpaceX Is the Most Important Company for Industrials in 2027 Barron's SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit MarketWatch Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030 The Motley Fool SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So. Nasdaq",
+   "published": "2026-12-24T21:09:19+00:00",
+   "summary": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M, alleges she ignored warning signs NBC News $100 Million Lawsuit Filed Against Mother of Bend School Shooter The New York Times $100 million lawsuit for 7-year-old survivor alleges Bend school shoote",
+   "body": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M, alleges she ignored warning signs NBC News $100 Million Lawsuit Filed Against Mother of Bend School Shooter The New York Times $100 million lawsuit for 7-year-old survivor alleges Bend school shooter’s mom was negligent OregonLive.com Family of Silver Rail shooting survivor sues gunman’s mother, court documents KOIN.com Family of youngest survivor of Silver Rail shooting files $100 million lawsuit against shooter’s mother Oregon Public Broadcasting - OPB",
    "category": "Global",
-   "is_war": false,
+   "is_war": true,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1568,21 +1701,6 @@
    "lang": "en"
   },
   {
-   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T20:24:59+00:00",
-   "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-   "body": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "ComfortDelGro's Zig to increase platform fee from Jan 1",
    "link": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096",
    "source": "CNA World",
@@ -1597,32 +1715,15 @@
   },
   {
    "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T20:19:29+00:00",
-   "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
-   "body": "Zelenskyy and EU call for short pauses to become long-term peace.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZpbUZWS19OVHlIUnBYYURYTzJEVENaU1hvSXlLTXowZHRRLVcxNGhTdmREVzBKMlFVMjZEeEV5WVgtdGNoUHFJX1J1MXpldnNzdjR2VmVNQ0lObUFaR0V3dmNSdmt6Y3QwQzBxaWtmWFZFUWV4cXl2amJhZGF5OFNnMHh2dnktdmNXelRwX2QweEpNb3Q4NlhjN1ppcW9XN0RvZlBFeUZucWZ0WjZiMkhhTnVqQdIBuwFBVV95cUxOeFpiMFBieVZnZHRmWmVpWHBKWTVHUFE2enBkd3A2RzgyT25QelptOUU4NU1YM1NBWXdMYVhvLTl3THoxRmNTV0RrXzIzTHRaTjg2UVR2SEplQ3lGRHJYQm1WN1d1U0tYUzVITGZtOEVLWTU4SHNyc0Vocnl3dDNCRy1jeGdBNWxrS1dkX2FNRnA2T1BwRTJUcUtFQXhOQTJDNW55d3VLdnUtQ2hrVkhTN3RXRmNFcW50VUNZ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-24T20:19:59+00:00",
+   "summary": "Could temporary ceasefires lead to lasting peace in Ukraine? Al Jazeera",
+   "body": "Could temporary ceasefires lead to lasting peace in Ukraine? Al Jazeera",
    "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "Ukraine",
-    "European Union"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798139042.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "After Iran assassination, Avigdor Liberman warns Israel 'will do what needs to be done' - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb1lkUmpLaVplXzh2RDFjTzhhUFdVV2ZMcGJFcDlDbmhCSFFRdnN0ZE1iVXk1azQtVnQ5Nl91M3B5TXFQc21URnFFcTNreENZUDhyNTh1UUNaVzA0MG9wT2xqSk96YTZJUWU5SUVB?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-24T20:07:49+00:00",
-   "summary": "After Iran assassination, Avigdor Liberman warns Israel 'will do what needs to be done' The Jerusalem Post",
-   "body": "After Iran assassination, Avigdor Liberman warns Israel 'will do what needs to be done' The Jerusalem Post",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
+    "Ukraine"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1656,37 +1757,6 @@
    "lang": "en"
   },
   {
-   "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T19:52:23+00:00",
-   "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-   "body": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Palestine"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798141936.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T19:36:19+00:00",
-   "summary": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-   "body": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Lebanon",
-    "Iraq"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Why talk of US military action against Cuba is growing",
    "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1699,6 +1769,19 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns - PBS",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGhncU40RWtxUHV2RzNCOC0zdFd4VHBuengtUFNYMi12MnhNM3BuZkl1RF83eTZLMEN3UUxVUHNrTzA4RlhTXzhOVXREWHpoc0pSMkZyQ21MTERWNUhZQzhLYkNPeV8waTV2NlBZdFRRaWxfajBKUTRFUWpuYXYwQUxoRmNOaXpJdFc3MFB0YXIzSXJNOXNWdXcwT0VJTVVhbmJjODgydDdYeDhKU1lidFljV3hoTFBNNFJhOFpsWnRyYlhvTVdQVk0wZGM?oc=5",
+   "source": "Google News",
+   "published": "2026-12-24T19:21:07+00:00",
+   "summary": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns PBS Dutch court orders Meta to stop selling smart glasses over privacy infringement CNN Meta to Appeal Dutch Ban on Smartglasses Sale WSJ Why Meta’s Smart Glasses Sales Ban Is a Warn",
+   "body": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns PBS Dutch court orders Meta to stop selling smart glasses over privacy infringement CNN Meta to Appeal Dutch Ban on Smartglasses Sale WSJ Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock Barron's Factbox-Smart glasses face growing global privacy pushback Yahoo! Finance Canada",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1720,7 +1803,7 @@
    "source": "Google News",
    "published": "2026-12-24T19:04:39+00:00",
    "summary": "Abandonment of safe medical advice by large language models under patient resistance Science | AAAS Fear among doctors after AI found to abandon medical advice as patients push back The Guardian AI chatbots abandon safe medical advice when facing patient resistance Medical Xpress",
-   "body": "Abandonment of safe medical advice by large language models under patient resistance Science | AAAS Fear among doctors after AI found to abandon medical advice as patients push back The Guardian AI chatbots abandon safe medical advice when facing patient resistance Medical Xpress A.I. Models Gave Sound Health Advice, Until They Faced Pushback The New York Times AI chatbots quickly abandon safe medical advice when pushed, study finds NPR",
+   "body": "Abandonment of safe medical advice by large language models under patient resistance Science | AAAS Fear among doctors after AI found to abandon medical advice as patients push back The Guardian AI chatbots abandon safe medical advice when facing patient resistance Medical Xpress A.I. Models Gave Sound Health Advice, Until They Faced Pushback The New York Times Feeling sick at 3am? What AI can and can’t tell you The Conversation",
    "category": "Global",
    "is_war": false,
    "countries": [],
@@ -1757,21 +1840,6 @@
    "lang": "en"
   },
   {
-   "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRrQnFQOHowdjd4ZmRJVnc1VVYzMEhFR0M2Yl9FVGVrYjZKeklDQW13dWdPOEQ1R04tcmRldWpMYjl3X21UQk42ZzBrZThSUnNKYzFSZzFmelRnd0Jsd1QtSDNibnZEODczS3RIcnJaWUVGaVM0NHNXb3NmRGVVdEh5czBmVDgxYzRjT1l5SDNyU25FbjBhZXhOaDY5QQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T18:56:29+00:00",
-   "summary": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks CBS Sports NFL Christmas slate: Two must-know storylines for each holiday game NFL.com NFL Christmas week games: Ranking the 4 weekday games by what's on the line Yahoo Sports The best w",
-   "body": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks CBS Sports NFL Christmas slate: Two must-know storylines for each holiday game NFL.com NFL Christmas week games: Ranking the 4 weekday games by what's on the line Yahoo Sports The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear The New York Times NFL Holiday TV Schedule: Where To Watch All The Christmas Day Games Deadline",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
    "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
    "source": "The Guardian",
@@ -1784,83 +1852,6 @@
     "United Kingdom"
    ],
    "image": "https://i.guim.co.uk/img/media/05bdb36b95db08fdd3881ae59d140c4e45da4e97/0_513_1079_861/master/1079.jpg?width=140&quality=85&auto=format&fit=max&s=d23252e70ea2d06b219a73340ae4e95a",
-   "lang": "en"
-  },
-  {
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "source": "The Guardian",
-   "published": "2026-12-24T18:55:21+00:00",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technolo",
-   "body": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=140&quality=85&auto=format&fit=max&s=bafec26f905950efb42efc42973285e6",
-   "lang": "en"
-  },
-  {
-   "title": "Where's Santa? Follow his route on the NORAD tracker as he travels around the world - WLWT",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSGRLbjQ5WVl3WS1WNlhObTVuSmFLeDdxRDdmc3pIRmFsWWE2Q0JZTDFYN2tYblkxTzVUaWNtZzloaHdYVnBLZVgtQzBpMFFHeENiRzRvSHowZ2swV25SVmV5LVhRMVVjTVBMcnJVOWpEX2VmWUpXM3I3QQ?oc=5",
-   "source": "Google News",
-   "published": "2026-12-24T18:53:47+00:00",
-   "summary": "Where's Santa? Follow his route on the NORAD tracker as he travels around the world WLWT NORAD Santa Tracker 2026: How to follow Santa Claus's sleigh around the world on his Christmas Eve flight Yahoo NORAD Live Santa Tracker as US Border Protection Clears His Christmas Entry New",
-   "body": "Where's Santa? Follow his route on the NORAD tracker as he travels around the world WLWT NORAD Santa Tracker 2026: How to follow Santa Claus's sleigh around the world on his Christmas Eve flight Yahoo NORAD Live Santa Tracker as US Border Protection Clears His Christmas Entry Newsweek Santa Claus is on his way: Here’s how to track his sleigh live on Christmas Eve KTLA Why the US military tracks Santa Vox",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94enMweEpqSWF0R2JzQmZkTVhZNW5hUDgxaUQ1SklQc0pLNER6NWVUMUZqRVVDbU5jYnAxZl8zcExhb0tHYWd5Q3Z2TGlPVmJhUmdRYWdhd0hVUQ?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2026-12-24T18:39:31+00:00",
-   "summary": "How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT BBC",
-   "body": "How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT BBC",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "source": "The Guardian",
-   "published": "2026-12-24T18:29:53+00:00",
-   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria ",
-   "body": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=140&quality=85&auto=format&fit=max&s=6d0a2c301c245bf8280a16626dd1dc03",
-   "lang": "en"
-  },
-  {
-   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-   "source": "NYT World",
-   "published": "2026-12-24T18:10:23+00:00",
-   "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-   "body": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
