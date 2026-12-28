@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T11:38:56.073121+00:00",
- "updated_yangon": "2026-12-28 18:08",
+ "updated": "2026-12-28T12:39:03.316048+00:00",
+ "updated_yangon": "2026-12-28 19:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,6 +8,10 @@
   "BBC News",
   "CNA World",
   "DW",
+  "Google News",
+  "Google News · China Taiwan",
+  "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
   "Myanmar Now Burmese",
@@ -18,54 +22,50 @@
  "countries": [
   [
    "United States",
-   40
+   54
+  ],
+  [
+   "Russia",
+   17
+  ],
+  [
+   "Ukraine",
+   15
   ],
   [
    "China",
-   8
+   12
   ],
   [
-   "India",
-   7
-  ],
-  [
-   "Israel",
+   "Taiwan",
    7
   ],
   [
    "Myanmar",
-   6
-  ],
-  [
-   "Russia",
-   6
-  ],
-  [
-   "Japan",
-   6
-  ],
-  [
-   "Lebanon",
    5
   ],
   [
-   "France",
-   3
-  ],
-  [
-   "Ukraine",
-   3
-  ],
-  [
    "Iran",
-   2
+   3
+  ],
+  [
+   "Israel",
+   3
+  ],
+  [
+   "India",
+   3
+  ],
+  [
+   "Japan",
+   3
   ],
   [
    "Australia",
    2
   ],
   [
-   "Taiwan",
+   "NATO",
    2
   ],
   [
@@ -73,8 +73,12 @@
    2
   ],
   [
-   "United Kingdom",
-   2
+   "Palestine",
+   1
+  ],
+  [
+   "Poland",
+   1
   ],
   [
    "Yemen",
@@ -97,7 +101,11 @@
    1
   ],
   [
-   "Palestine",
+   "Lebanon",
+   1
+  ],
+  [
+   "France",
    1
   ]
  ],
@@ -108,14 +116,13 @@
   "Global",
   "Middle East",
   "Myanmar",
-  "South Asia",
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 24,
+ "war_count": 39,
  "languages": {
-  "my": 29,
-  "en": 111
+  "my": 27,
+  "en": 113
  },
  "items": [
   {
@@ -212,6 +219,145 @@
    "lang": "en"
   },
   {
+   "title": "ကျူးကျော်တိုက်ခိုက်ဖို့ အမေရိကန် မဟုတ်မမှန်စွပ်စွဲခဲ့ - ကျူးဘားသမ္မတ",
+   "link": "https://www.bbc.co.uk/burmese/live/c6x22k5dlp8et?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-28T12:39:59+00:00",
+   "summary": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါ",
+   "body": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "China",
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e731/live/f7ca6af0-02b9-11f2-83aa-1be806eb3ef7.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "source": "NYT World",
+   "published": "2026-12-28T12:36:03+00:00",
+   "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+   "body": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "source": "NYT World",
+   "published": "2026-12-28T12:35:24+00:00",
+   "summary": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
+   "body": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-western-hemisphere-01-pvfl/28int-cuba-live-western-hemisphere-01-pvfl-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
+   "source": "NYT World",
+   "published": "2026-12-28T12:33:38+00:00",
+   "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+   "body": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-congress-reax-01-vzgj/28int-cuba-live-congress-reax-01-vzgj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkNnJ2RXNTWDJUWWRJOUs5eEt5ZldsYU9UamIzbVY5YjIwY1hxSEZPU0pwSFRfSVowQTI1WE1lbmxzdjZPQTFNWjlEMjNuSUlLblRhRllYSWlLMEhpdWtpWUlleV91SC1FOXJzUnRnTUtYQXRfQjliVllWLTZuSno2Njl1RFpwT1gtVG9JLTk4dWZ6OHRj?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T12:33:00+00:00",
+   "summary": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan WSJ",
+   "body": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan WSJ",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+   "source": "NYT World",
+   "published": "2026-12-28T12:29:08+00:00",
+   "summary": "",
+   "body": "",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-diaz-canel-01-jfht/28int-cuba-live-diaz-canel-01-jfht-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-28T12:28:29+00:00",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "body": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "US strikes Cuban military targets in long-threatened operation",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T12:27:38+00:00",
+   "summary": "US strikes Cuban military targets in long-threatened operation Reuters",
+   "body": "US strikes Cuban military targets in long-threatened operation Reuters",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "What to Know About the U.S. Military Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "source": "NYT World",
+   "published": "2026-12-28T12:26:41+00:00",
+   "summary": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "body": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
    "title": "Over 1.2 tonnes of cannabis seized across 3 countries in Singapore-led operation",
    "link": "https://www.channelnewsasia.com/singapore/12-tonnes-cannabis-seized-singapore-uk-thailand-6739061",
    "source": "CNA World",
@@ -222,6 +368,158 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--KpvYbKyp--/c_crop,h_567,w_1009,x_1,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/04/27/screenshot_2026-04-27_113608.png?itok=wm9Z-e9H",
+   "lang": "en"
+  },
+  {
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+   "source": "NYT World",
+   "published": "2026-12-28T12:22:44+00:00",
+   "summary": "",
+   "body": "",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Latest news on the war in Ukraine. Russians bomb Kiev, Zaporizhzhia, Mykolaiv and a bridge in Kharkiv - Il Sole 24 ORE",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0laVFp4N2h3V1NuTDc3VURBVHJtcG51WXJFc1Fkb2pHLTFGN0h6NWxGVENMcUJ6WHFzRDQ4OUtrc05SamY3MkpwTmlEazdKV0oydWtOSmx4RlA4NUhPbnFxbVM5c3d1RjZQTUdxNUFNN3ZMREpRek5ScWYxc3FycHZYWEU5M2NJY1VHVnc5RFZJZnZDcHpTSllaMkpHZzFZSUVFVGVYSlN1RmN5UjZyLUczOA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T12:21:37+00:00",
+   "summary": "Latest news on the war in Ukraine. Russians bomb Kiev, Zaporizhzhia, Mykolaiv and a bridge in Kharkiv Il Sole 24 ORE",
+   "body": "Latest news on the war in Ukraine. Russians bomb Kiev, Zaporizhzhia, Mykolaiv and a bridge in Kharkiv Il Sole 24 ORE",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Missile War Monitor: Smolensk cruise missile plant burns a day after Ukraine's all-home-made strike on Karachev - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdWJJdFo2aml6dzZtVFR2czh6a19Yamh5UFJzVmFTLU5EQmdoQVhMTGpCcmFfVDUxSXIwTFZqTFFHdTBZWmxIUHdiOXprcjlWX0hfOVk1V0xzbi1tTEs1RkN4ck42Qnl3bXRoWWZmMml2U25LRFdsakF4WlRMTVJFSFczV2lYQmVZQm1vb3dLRFhyVjJEZ0xB?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T12:21:30+00:00",
+   "summary": "Missile War Monitor: Smolensk cruise missile plant burns a day after Ukraine's all-home-made strike on Karachev Yahoo",
+   "body": "Missile War Monitor: Smolensk cruise missile plant burns a day after Ukraine's all-home-made strike on Karachev Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:18:18+00:00",
+   "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump cel",
+   "body": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "Australia"
+   ],
+   "image": "https://i.guim.co.uk/img/media/6d11671ecd87f4852f94051f0d8b063d1e84039f/134_0_526_421/master/526.jpg?width=140&quality=85&auto=format&fit=max&s=4b22ed55b4fc35aebb3d566769839012",
+   "lang": "en"
+  },
+  {
+   "title": "Why has the US attacked Cuba, and what might happen next?",
+   "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:15:53+00:00",
+   "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration • US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and H",
+   "body": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration • US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what might come next. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ec07b0852fe6360c042fc61bbd9008345b0ddc11/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0f0d35b187edc8538ef9865871a015bd",
+   "lang": "en"
+  },
+  {
+   "title": "Ukrainian Naval Drone Penetrates Russian-Occupied Crimean Port, Slams Into Pier - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHd0VjZMY1dVQmpCOVpZYUFkN09aQkFfSGppci04T2NTcjgtdmJHWVp2OUpDdHNESTFjekxnOFV4VjMwMmIySkdLNldkUEh6aEhUM01qSVpiUUxFcTNoXzdlMWxwc2pGS1NGdGprY2ktclNWNVAyUGVXM0N2c0p1cHJmMVNsZ2pmZ1dVQV9IMWZyajloTDZFLVFSdjVhdnlfeUlfakRPOTFDZGdyTGd6NENhYkZBZmxfQW9FU0ZxeGNHRVE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T12:10:07+00:00",
+   "summary": "Ukrainian Naval Drone Penetrates Russian-Occupied Crimean Port, Slams Into Pier UNITED24 Media",
+   "body": "Ukrainian Naval Drone Penetrates Russian-Occupied Crimean Port, Slams Into Pier UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:07:33+00:00",
+   "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbour",
+   "body": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920",
+   "lang": "en"
+  },
+  {
+   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+   "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-28T12:07:00+00:00",
+   "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+   "body": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+   "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:06:48+00:00",
+   "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Irania",
+   "body": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ec6aebae78cfca0c1ea5a8ad549e07c54c6ba8db/403_0_5765_4615/master/5765.jpg?width=140&quality=85&auto=format&fit=max&s=186dc643820ce1a73834fa9be4cf482c",
+   "lang": "en"
+  },
+  {
+   "title": "One Every 10 Minutes—Ukraine’s “Magyar’s Birds” Reports Hitting 50,000 Russian Troops in 2026 - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX0RUMFBnSVM1MGhxTE5kZVpOa212LVhrU1YxbVNKcWV2Rm9iNDVJbkswNko3endza05LMDlGOG9XYThGQXN4Zlc1N1lpWjdUQ0ZDaHhkXzFoakVQN3pZa1FhUnJ0VGhJWGE1WlNoSWpobEwwQ3NHUFVOeThqM0tkZEpmaGlNaER0QU5PUW9OUW1nTUp4M2haNjljbFhpQ2psWUtkSFFFc3NsU3pHRTNfeUFvek1ncUZPSGVOQUQ4UTh2Rk5lT1VRUzEtWkE3anh3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T12:04:17+00:00",
+   "summary": "One Every 10 Minutes—Ukraine’s “Magyar’s Birds” Reports Hitting 50,000 Russian Troops in 2026 UNITED24 Media",
+   "body": "One Every 10 Minutes—Ukraine’s “Magyar’s Birds” Reports Hitting 50,000 Russian Troops in 2026 UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "",
    "lang": "en"
   },
   {
@@ -238,20 +536,150 @@
    "lang": "en"
   },
   {
-   "title": "ကျူးဘားကိုတိုက်ခိုက်ခဲ့တယ်လို့ ထရမ့်ပြော",
-   "link": "https://www.bbc.co.uk/burmese/live/c6x22k5dlp8et?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-28T11:41:06+00:00",
-   "summary": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါ",
-   "body": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Global",
+   "title": "A UNHCR Spokesperson Reflects on Nearly Five Years of Full-scale War in Ukraine - USA for UNHCR",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWJSeGdfMFU1VkZWUlpVUXROcC1JSzRGTWNoZlZONmFJSXEtVGJ3bFhON1JMajhOZWVlMmNhQ2xmYm9SSGt5VTZFTkZEWVk1WUo5QzZuS0tQSzBEbnl4T09DZ2Q2VmRLd09MSzV2bDczeFpIY2thbzFxa2ZSalhrZkJ3eHNXOGV1SUZCQVMwMm4wd2hKOHE4aWJvQ1Rodmc1U0pJTnVKanJ2Y0tnMjEzZ2xLMVhtWldVUWJTaw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T12:01:48+00:00",
+   "summary": "A UNHCR Spokesperson Reflects on Nearly Five Years of Full-scale War in Ukraine USA for UNHCR",
+   "body": "A UNHCR Spokesperson Reflects on Nearly Five Years of Full-scale War in Ukraine USA for UNHCR",
+   "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "China",
-    "Myanmar"
+    "Ukraine"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c006/live/f2a26aa0-02a0-11f2-857b-116d6e26972c.jpg",
-   "lang": "my"
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+   "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:00:20+00:00",
+   "summary": "Ministers urged to back scheme which would tackle climate crisis and provide jobs that can’t be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was ",
+   "body": "Ministers urged to back scheme which would tackle climate crisis and provide jobs that can’t be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out. “It was quite a difficult time,” says Stubbington, now 24. Living at home in Bournemouth, she was one of almost 1 million young people in the UK not in education, employment or training (Neets). Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/453f45d47000bd7405cdc734bf801ca2de58d76e/168_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=48c23e86d306852e16ad2152cd7806a6",
+   "lang": "en"
+  },
+  {
+   "title": "Bakers bemoan impossible cake designs inspired by AI",
+   "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:00:19+00:00",
+   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wi",
+   "body": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=cdf8e952fa69635ec39ecd5215644878",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Zelensky hails Ukrainian strike inside Russia using homegrown missiles",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPei04d2M1clZkVmVhUUo2bmRaM3RxaG50RXY3YkJ0TmdDRnpqYVJLRmczeWd4VWFVWmZLOWNHcHRaRDJYNVZ5emxTOTBsMXctSzRQLThuWFFuUDRvTktVWUVVNFI3N0dUVVNfWWt2clctdFl4U2N3b3Utc011anFUX3BCVUpGbFhiZFUxNWVRUGgwMkhyQ2t3dFlmQjR6Nm1zelM5TExhQ0JVNUVfd2ZVS3JnOHUySk1oZy1waWd4OHJGV0FHbkt1bDhB?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:54:00+00:00",
+   "summary": "Ukraine-Russia war latest: Zelensky hails Ukrainian strike inside Russia using homegrown missiles The Independent",
+   "body": "Ukraine-Russia war latest: Zelensky hails Ukrainian strike inside Russia using homegrown missiles The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+   "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T11:53:44+00:00",
+   "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+   "body": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+   "source": "NYT World",
+   "published": "2026-12-28T11:50:04+00:00",
+   "summary": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+   "body": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-whos-next-0001/28int-cuba-live-whos-next-0001-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "MPs urge Andy Burnham to condemn US strike on Cuba",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+   "source": "The Guardian",
+   "published": "2026-12-28T11:45:15+00:00",
+   "summary": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack US attacks Cuba – latest updates MPs have urged Andy Burnham to condemn the US strike on Cuba , calling it a breach of international law. The Labour chair o",
+   "body": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack US attacks Cuba – latest updates MPs have urged Andy Burnham to condemn the US strike on Cuba , calling it a breach of international law. The Labour chair of the foreign affairs select committee, Emily Thornberry, and the Liberal Democrat leader, Ed Davey, said the UK must not shirk from calling out the actions of Donald Trump. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=21d8e82a5cdb8fac5f1174e75a739bc6",
+   "lang": "en"
+  },
+  {
+   "title": "World reacts to US military attack on Cuba",
+   "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T11:43:04+00:00",
+   "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+   "body": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T094628Z_886674171_RC2RGPA7MHS1_RTRMADP_3_CUBA-CRISIS-USA-1798452177.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Who is Radomir Saicic, Serbia’s new president?",
+   "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T11:40:55+00:00",
+   "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+   "body": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361704309820-1798455242.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months - AP News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T11:39:00+00:00",
+   "summary": "US launches airstrikes on Cuba, a major escalation after threatening the island for months AP News",
+   "body": "US launches airstrikes on Cuba, a major escalation after threatening the island for months AP News",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "တိုင်းနှင့် ပြည်နယ်ငြိမ်းချမ်းရေးညီလာခံ စသော်လည်း စစ်ကြောင်းထိုး ဗုံးကြဲမှု မပြတ်လုပ်နေ",
@@ -282,33 +710,99 @@
    "lang": "my"
   },
   {
-   "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "source": "NYT World",
-   "published": "2026-12-28T11:29:50+00:00",
-   "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
-   "body": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+   "title": "Cuba vows to defend sovereignty after US airstrike, warns of war - samaa tv",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmtVdTM3LUFuVHhNODJYVGwxdjk0dC13ZERDdVI4QUdlV2wzZG9CQWo1RUVXaDRocnFoXzh0WmNPS2JzVWhtSWdLdnFVY0ZvMXFMeXdlbEIwQkhGa0lJck1vaUhyUEpPTTlBZW1MOUdZTEtRbmNzOXhoUDNrWU02cWlEZnBfTkJmNEdGVjJfSU5oMnZydUpIYVo3aw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T11:30:51+00:00",
+   "summary": "Cuba vows to defend sovereignty after US airstrike, warns of war samaa tv",
+   "body": "Cuba vows to defend sovereignty after US airstrike, warns of war samaa tv",
    "category": "USA / Americas",
-   "is_war": false,
+   "is_war": true,
    "countries": [
     "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "What to Know About the U.S. Military Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "source": "NYT World",
-   "published": "2026-12-28T11:16:44+00:00",
-   "summary": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
-   "body": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "title": "Ukraine’s Military Broke Records in 2026. Russia Felt It From the Arctic Circle to the Shores of Libya - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYllJTXdCSG1TTjVKM01wUzhDTVk2RExhWFh5X0R3aUtrX0xpY3UzR2JuNzZqb1NxazFYSXN3OHhHcVlpNng2Qkk4X2FmOFVmODhoQlBIektDTE02dG0wOHJhbFhKNDhaTFpOVUJ3UFBCNDBWR25FSm51Wmlfd210SEFILTMyQTdzWHRnU2hxR3JBbmRjbDl0SUZDNURZSm42VER3U3dfN2g0TGpDV2E5bjg4bDRxLW1VbDRLdlNid1pCaVlqenBwUS1rMmZjcUdBcF9tVy1nUEN1ckxRdC1qUA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:24:35+00:00",
+   "summary": "Ukraine’s Military Broke Records in 2026. Russia Felt It From the Arctic Circle to the Shores of Libya UNITED24 Media",
+   "body": "Ukraine’s Military Broke Records in 2026. Russia Felt It From the Arctic Circle to the Shores of Libya UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbHpuY1I0RGwxRS1SWENjRTE2dGlTOERpY0NEaV95b0tuYXdkZ3JpaGJ5OGhtNUQ5aWJIU05yVHJVZk9kOThUZHEydjR4enRMSDVzWTFoOXdpNGJydVNBX3JxNmJmWDllRXZiQ2pmbGhDQmlEY21mM2kxa2l1RVBkcmZQeWZINGNJYkdEQV84RWt2c1B5a2VYQWkxbkI0WjJscS1MQ0RndURNMmgyVEdxVXZDVjdZQnhLcDN4aHZsdTlhdWFkQzNSVFVEZ1h2dw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:24:34+00:00",
+   "summary": "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO UNITED24 Media",
+   "body": "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia",
+    "Poland",
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Bernie Sanders calls for urgent guardrails on AI",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T11:24:12+00:00",
+   "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+   "body": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "NATO"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Taiwan rejects reported remarks from Trump on an 'inevitable' Chinese invasion - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE9IT290SkhnZU1DN3RjLUktX3hyMjdLRm1sMTIycENZRVZwc2VHVV9pOURqZk14dk1fbVBqZkZWMl8xWU5HM3dyZjlFb3A0bzVsOHRvVW9BQkRDUjVwd0VDNDhhYklCM3NxZUV6anQwV0ZZZXMzRGNhTWozRmdjZGZUOUd1UjBQNTBfTnl0MmhEaGtiZkdZOVQ1YWYyZzBLelY2LUFzZmNBT29ZQV9mellMaUJtd3Y1cjVaTGNoWTdiWFdHRkIzMTNGWHdQcG5OdnFpY3lWXzA3U3FuWENNM3RJWXM?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T11:18:57+00:00",
+   "summary": "Taiwan rejects reported remarks from Trump on an 'inevitable' Chinese invasion Le Monde.fr",
+   "body": "Taiwan rejects reported remarks from Trump on an 'inevitable' Chinese invasion Le Monde.fr",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump seeks to ban remittances from US to Somalia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T11:16:36+00:00",
+   "summary": "Trump seeks to ban remittances from US to Somalia Reuters Trump says he plans to ban money transfers to Somalia CNN Trump targets Somali remittances in new national security move PBS Somalis in America face fresh restrictions as Trump threatens $215 million remittance lifeline Bu",
+   "body": "Trump seeks to ban remittances from US to Somalia Reuters Trump says he plans to ban money transfers to Somalia CNN Trump targets Somali remittances in new national security move PBS Somalis in America face fresh restrictions as Trump threatens $215 million remittance lifeline Business Insider Africa Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud The Hill",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -331,8 +825,8 @@
    "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
    "source": "The Guardian",
    "published": "2026-12-28T11:09:04+00:00",
-   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana that marked the most di",
-   "body": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administration’s attack signalled that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term in the Oval Office. Continue reading...",
+   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most di",
+   "body": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite US voters’ anger over the war in Iran and ensuing economic fallout, the attack signalled that Trump will double down on his aggressive foreign policy as he enters the lame-duck era of his final term in the Oval Office. Continue reading...",
    "category": "USA / Americas",
    "is_war": true,
    "countries": [
@@ -356,20 +850,18 @@
    "lang": "my"
   },
   {
-   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-   "source": "The Guardian",
-   "published": "2026-12-28T11:06:54+00:00",
-   "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump cel",
-   "body": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
-   "category": "Asia-Pacific",
+   "title": "Russians prepare for 'modest' New Year as war drives up costs - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWl6T3hRZzdRdGo3R3NRREdsemhjZzEzeGNpODZLTlM4Q1JwMUVtQWhJMVY3QmRXTGd6Y19rQXlkcUJDWWpzekVQWE1XMlBIZkVHSmRLVF8wRGJqYzZzX1pVSXVyQnR2MGJDQUw2ZkRFWHJ6bWhmdHN3MmM2eTJUNWNYMTl3MkprRjhOQkhndElkNThpMEE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:07:48+00:00",
+   "summary": "Russians prepare for 'modest' New Year as war drives up costs Yahoo",
+   "body": "Russians prepare for 'modest' New Year as war drives up costs Yahoo",
+   "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "United States",
-    "Iran",
-    "Australia"
+    "Russia"
    ],
-   "image": "https://i.guim.co.uk/img/media/6d11671ecd87f4852f94051f0d8b063d1e84039f/134_0_526_421/master/526.jpg?width=140&quality=85&auto=format&fit=max&s=4b22ed55b4fc35aebb3d566769839012",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -415,6 +907,48 @@
    "lang": "en"
   },
   {
+   "title": "How the Russia-Ukraine War Has Shifted - Foreign Policy",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU9kNldHTG9jaFI4c1kyWkhXUjNTS3YtVmlKd2dqQnVkS0xoYmdfS2FHc2MtNTBxWEttUC1IMEhxbi1DQ01XQkZaUzdLNkRyTDR1Y1NlczlfMkNUUHUzaUZPMGlnQzJwc2JLZ0tOVk5ROU1uanl4TnAySE9mWFpQbHprYU1HSkR6QTJxVGt3ZUh0UEpGdnc?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:02:31+00:00",
+   "summary": "How the Russia-Ukraine War Has Shifted Foreign Policy",
+   "body": "How the Russia-Ukraine War Has Shifted Foreign Policy",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Stop the War Statement on Cuba - Stop the War",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PajA0eXE0MncycGVRY09GM01sNEVBcmEyOW40eVFyS1Z4OV9UUm1ramxDZ1lXWGVrZFNjc05pX2ltaFhqbDR3dEhnRUxqc0tib2dJMnYyeDBOXzU5VGJubHhIRHdIQkxheHVmTWdaQW4tN0dj?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T11:01:38+00:00",
+   "summary": "Stop the War Statement on Cuba Stop the War",
+   "body": "Stop the War Statement on Cuba Stop the War",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Got sick over the holidays? Here’s what you should do",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcF9nV0NKRTZ2d1FsUWF5Zkd1Y3ptWjFyc3poVDBZMXlMaVVkd0ZlczZqcXhEcm9SbXo5NURCRFJLaFgxT01Wa3RRRzJrc1R4ZWtLMGNNZ2ctQUljU3k2bmNRTmJLWUxpVDRSNmxKUi1oZDRXWEc3MDhpRFY1LWU0Q3NsX3pMajU1THpWTQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T11:00:21+00:00",
+   "summary": "Got sick over the holidays? Here’s what you should do CNN Helpful Healthy Tips to Stay Safe While Traveling this Season KABB How to stay healthy, protect vulnerable loved ones during the holiday season Yahoo Health Not feeling well? Doctors say staying home may be the best gift t",
+   "body": "Got sick over the holidays? Here’s what you should do CNN Helpful Healthy Tips to Stay Safe While Traveling this Season KABB How to stay healthy, protect vulnerable loved ones during the holiday season Yahoo Health Not feeling well? Doctors say staying home may be the best gift this season Hamilton Health Sciences Ways to Handle Post-Holiday Sickness and Stay Healthy Erie News Now",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Weight-loss drugs could slow ageing process, say scientists",
    "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
    "source": "The Guardian",
@@ -444,6 +978,53 @@
    "lang": "en"
   },
   {
+   "title": "Taiwan adds less-lethal weapons to counter Beijing’s maritime militia - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjctcEpnVjdaZVNvNG45Y280NlhQVDI3NWQ5YVE3Y2RWTjhlb1ZXaUxTNWJTZWRGVGFtTDhfaGZYUko5eE9rbl9ndERaT2ZiSklHNlNaN3lwSXVlY1lHMks0a3lITmhhNHhDMDkwczJ2eHFqcE1oallUSjFjU1VDVGhPTzJhaVNHSmR4ZXA2akZGWEtmUS1jaC1oczRZQy1MamYxNWhVOC01M0hPcllsZW5PTTNILVcxQl9tdXdfUDBaanJIS2RKSW1ya2RHQdIBzgFBVV95cUxQMGNEdDVZWnVkbkUzaWYxaU1KRFIwWE9HTFZqb2NrelM0Rzd4NEdxZEMxd1R3eVhBSlQ4em9JazdxMWdpUlBJLUwxTjdzTHN5Q29TSXJXOVhFeVh4cmV1Q2VkUnZLNjBzcElxakxVU09SVzJxYTJvZEJ4VnEyQ2Q3U1V3Y18zTGJyMFhzcjB6Y3g3eWhLeFRVNW85M1FiNnkyYzg2T1hFSWtfcnd4QnBoTzNYbFJuWGMzVWttVXZTMTh3LWctUXA5WVhsRUw0QQ?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T11:00:09+00:00",
+   "summary": "Taiwan adds less-lethal weapons to counter Beijing’s maritime militia South China Morning Post",
+   "body": "Taiwan adds less-lethal weapons to counter Beijing’s maritime militia South China Morning Post",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Taiwan"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "In Putin’s world, a child’s drawing is tantamount to insurrection - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmNNWVN6VlB3QTZTOGZVNWc3Y0J1WFhJdGs4N3dIYUlfMVVKbmxTR1FoVUpfc2RDZkg0VDY4N2pvVWVzMGZVaUFmbU9uRFdsZnhpWmptQlhLbTRoQUFDbmlWY3dMbUYtQms0VXhRalptNUFrLW5WZEFDaXE4dzZkUUFTNkhCOEJhaENGbWRsSGZSY0s5N1ZXdXEyLTlzc1hONUxZUlR3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T11:00:00+00:00",
+   "summary": "In Putin’s world, a child’s drawing is tantamount to insurrection The Globe and Mail",
+   "body": "In Putin’s world, a child’s drawing is tantamount to insurrection The Globe and Mail",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Wild US plan to end Ukraine bloodbath - News.com.au",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPU193bGFlLVMtOGMxMVJnazJHX05VbzlqT3NmZmlWUnpLVUR5ZDZLN20zZHF2dWJuVzdaZ2dpd1dqTTlaTldHeDNDdmJjdmhlalNGRi1RX2phS1dfSWZOR2hpSFRvdVdXWWRLX1RwX2pVZzdJMzRrU21zc25nMFlyNFI3UHE0UjFWNTRNYkNNWEI2MEY1aEN0bkgzRXdHT1BXbS1NYWtxUC1DbFZIMml2VF9WSGJMQllqamdUWkI4QVg5WHdLcVg2UllFYjFKeDdmVXBBMXd3UUdORk5HbndDSzZQQUNEeEZQUFhMRWctSmxwbWR5dkF5T25OQ1VPQ3lTTktGRm9hSmFOZnZHb1B4Y1d3cDRDX2tDWnJpeFBR0gGjAkFVX3lxTE1DeU1iTnJhT2ZTWnphTWhxclMtSlNLVFBxYUpuZVp2dWhDaGhZRG5zNU9pRVpmb2d0OVZlaEtFd0U4Qzh3YVN4bkFjWjJpS2JKbDJqcTRBSER3TWUyXzIyUFBuaklrRDlxV2hxT1c0Q0REbDJESjBqR0FXZm9zS0owdVhlZGFEYUhGOXVKS0F5RF9GWFB0V2dDcHNHZ2NYV215aEtSSFBrbTh6QXdxM3N6TlA3SDh6TGxxWUgzMkdESzc5NU5kaWNwMUlaQVJpNE43empBN3FyNUZpWHExMEtUUl9iN3NyMXdXeWtMQ0ktTnVJUHRBdno3TUN0dU9POGpnTTdTN1U4UVo0RThsV3VLUXlaR205U3Y3U2YxeFFJamZQQQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T10:59:41+00:00",
+   "summary": "Wild US plan to end Ukraine bloodbath News.com.au",
+   "body": "Wild US plan to end Ukraine bloodbath News.com.au",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -454,6 +1035,19 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:50:00+00:00",
+   "summary": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts AP News Sheikh Hasina vows to try again after failed attempt to return to Bangladesh BBC EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son ",
+   "body": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts AP News Sheikh Hasina vows to try again after failed attempt to return to Bangladesh BBC EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says Reuters Ousted prime minister Sheikh Hasina denied entry into Bangladesh The Guardian Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -487,16 +1081,18 @@
    "lang": "my"
   },
   {
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-   "source": "NYT World",
-   "published": "2026-12-28T10:47:14+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "",
+   "title": "U.S. launches airstrikes on Cuba, a major escalation after threatening the island for months - The Tribune-Democrat",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTi1tZUxRcnpvdEtGcDZVVUlkbW84ZFZlWUJFN0NPeHdPWHc1ZldLNElBLUxnc0ZmdWpVQ0hMbmRIa2Y3RVFIZUpWMURWOFZ0SEJJVEVnSzlGZVhwOG5sN0pxWXcyNTBCLUNVSnNIX2tJTE1XXzZDVnlPNFJnc1hjQVowQUFNNHo5MzdOdW4yYUJSVEZFcVFlbXpFQVQzcTQ3Qk9tOXN4VmU4d3hraEVUejBQdnVkYk9pQm9kR3dMVXA0OGNOdk5DcmRHdkN1OTdwY2ZaMXFGRlB6YXU3SDZWY25FV2VvWjd0anJZWmExZEc5ZkZrV0dRSk4yaUUwUQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T10:45:00+00:00",
+   "summary": "U.S. launches airstrikes on Cuba, a major escalation after threatening the island for months The Tribune-Democrat",
+   "body": "U.S. launches airstrikes on Cuba, a major escalation after threatening the island for months The Tribune-Democrat",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -513,6 +1109,22 @@
    "lang": "en"
   },
   {
+   "title": "7,383 Violations in 48 Hours. How Russia Tried to Exploit the Christmas Ceasefire in Ukraine - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0E2cTNWWmVJWjN3ZkgyN1gwUFE1T2RacDJfaVZkeTNabG0zZm1Kc0lrMGNQR2xNTXJlMS12Nm04ckF3S2tWRERreTZKZ29Sbk5pblZnekJ4WWJVVXZPOUdfN3Zrejl4RGtKRGVlZ2Nqc0p6NXBhWnl4dERrd1MwZVhhbi1qakVPYzNpLXk3RjdvQmx6aVkzOVNXSTFJMjllYl9FVUU5cVBtUGc0Tzg5cEdSa3dIZkRxc0JDZUVOSEJZQTNXSXRfTmlvR3hKUVU3NHEw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T10:43:01+00:00",
+   "summary": "7,383 Violations in 48 Hours. How Russia Tried to Exploit the Christmas Ceasefire in Ukraine UNITED24 Media",
+   "body": "7,383 Violations in 48 Hours. How Russia Tried to Exploit the Christmas Ceasefire in Ukraine UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "စစ်တပ်ခန့်အစိုးရဲ့ ငြိမ်းချမ်းရေးညီလာခံမှာ စစ်ဖြစ်နေတဲ့အဖွဲ့တွေ မပါဝင်",
    "link": "https://rfa.org/burmese/news/2026/12/28/peace-conference-military-appointed-government-eaos-kia-knpp-knu-cnf-aa-2027-union-peace-conference/",
    "source": "RFA Burmese",
@@ -524,6 +1136,36 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/AUNV55JCYNGVVJQJDL4NBVZFOI.jpg?auth=1ce812bb7e278f3c178fcf99793542510d211d72a0843316f1f52635682740b6&smart=true&width=1500",
    "lang": "my"
+  },
+  {
+   "title": "European politicians slam Trump's attack on Cuba as 'state terrorism'",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHlXdGpHMl9DVGlqMXpzcFhBMzVLV1dUbkFNckJyRVhkVDEwem91TDhCQnRvLXRDcGppN05hMzh4Yzc2TFI2emhBNVpGVHNWTzhvaUtTTDRmNDV0RmxzaW9KLWN1Y05FWUFmSzdOTXByNGMyaFVFVzZTUnhXWkU1STM0MWJEbzdBeDFjREVlbFBWMUtaeGhYa2R3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:32:00+00:00",
+   "summary": "European politicians slam Trump's attack on Cuba as 'state terrorism' Politico Here’s what to know about the US military strikes on Cuba AP News China, Russia condemn U.S. strikes on Cuba, pledge support for Havana Axios In Interview, Trump Says U.S. Struck at ‘Large Accumulation",
+   "body": "European politicians slam Trump's attack on Cuba as 'state terrorism' Politico Here’s what to know about the US military strikes on Cuba AP News China, Russia condemn U.S. strikes on Cuba, pledge support for Havana Axios In Interview, Trump Says U.S. Struck at ‘Large Accumulation’ of Cuban Weapons The New York Times Miami’s Cuban exiles react as Trump escalates confrontation with Cuba Miami Herald",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGpfekpQR1NYN21FZTlDc2VnQmRtMWU1YjF0VThocElSZXM4U3BadzZFOUxYLUhERjNqbFh4NVBlMklZNHhNb09wSjJ6eWVFMUprSWxFRDFUYnd6aVFBQnNfNGVyVThubzZuajA0MGxCWE96MllELTlZOGtZQ04yWjk2cHFjMk9QWnRqb3NQVXBmQWc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:30:21+00:00",
+   "summary": "NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues The New York Times 2026 NFL season, Week 16: What We Learned from Sunday's games NFL.com NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas CBS Sports",
+   "body": "NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues The New York Times 2026 NFL season, Week 16: What We Learned from Sunday's games NFL.com NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas CBS Sports NFL Week 16 Sunday takeaways: Shedeur Sanders got lucky twice and Fernando Mendoza outplayed Cam Ward Fox News Did the Chiefs expose the 49ers? Who is the REAL MVP this season? 6 INSTANT takeaways from NFL Week 16 Yahoo Sports",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
@@ -551,21 +1193,6 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T10:28:26+00:00",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "body": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
    "lang": "en"
   },
   {
@@ -645,6 +1272,34 @@
    "lang": "en"
   },
   {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:11:59+00:00",
+   "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case The New York Times Law professor discusses Singapore's indictment against Megaspeed NPR Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips WSJ Singapore charges Megaspeed in case linked to Nvidia AI ",
+   "body": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case The New York Times Law professor discusses Singapore's indictment against Megaspeed NPR Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips WSJ Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling The Guardian Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips Dallas News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Top Miami Republican: More Cuba strikes possible ‘if there isn't a real change’",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVpDZXBaZEloQmlrSlltWElkMHNHN3c1czRtdlM4MVZqSERwdkJZWTNxb0h5bFNjZWYzZnlmdC1CVGt4YmZzclB5ZVd4ekEwRUVlaVZGNXlnTjRvbEZCS2hIWlNkOXdjY0JIUnZNTTQ2XzRQVmItSmZmX19ZOHdxNTJ0aklzM1k?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:07:00+00:00",
+   "summary": "Top Miami Republican: More Cuba strikes possible ‘if there isn't a real change’ Politico Cuban-Born Congressman Backs Trump’s Strike WSJ Rep Carlos Gimenez: We could be on the precipice of change in Cuba Yahoo South Florida Republicans find little support for Cuba invasion from o",
+   "body": "Top Miami Republican: More Cuba strikes possible ‘if there isn't a real change’ Politico Cuban-Born Congressman Backs Trump’s Strike WSJ Rep Carlos Gimenez: We could be on the precipice of change in Cuba Yahoo South Florida Republicans find little support for Cuba invasion from other GOP members Key Biscayne Independent GOP US Rep. Gimenez hopes for regime change in Cuba amid US military buildup. Democrats decry risk WUSF",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Mada Masr case puts press freedom on trial in Egypt",
    "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -672,6 +1327,22 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/02/19/multimedia/00xp-animals-punch2/00xp-punch2-qwlg-mediumSquareAt3X-v2.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Israel strikes Hezbollah weapons sites in eastern Lebanon - Daijiworld",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NQjdZczNvSEJRVENzMERQbnNRTGl5eTI1XzBLWGlrUlM0RlZwUjhheHB2VURZdFlWRnZIQnNFTS1ZWWFEWXpCYTJoWk56ajF5V05wLWZ1MURLUktlVlFiRkVCdVkyRGU4WGFNNlJJa3MwNWQ3Wlhj?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T10:02:11+00:00",
+   "summary": "Israel strikes Hezbollah weapons sites in eastern Lebanon Daijiworld",
+   "body": "Israel strikes Hezbollah weapons sites in eastern Lebanon Daijiworld",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -704,6 +1375,19 @@
    "lang": "en"
   },
   {
+   "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHNkb1dTTDZULVg5cjlNZlNrbFB6ajg0UnJIQnQxZWFiUGN3bzRUbUs3YS02ajVqOUNBbVAtMnlKT2d0a1lKRFZPOVMwVGEwb0ZEVGdUUG5COFRQTk9LUG5KcGRBSUdZT01DVkFmZk1FcTBDTkptcVVEQ0xDZUl3WUZaUkw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T10:00:00+00:00",
+   "summary": "Could GLP-1s be a longevity drug — or is the hype ahead of the science? NPR Weight-loss drugs could slow ageing process, say scientists The Guardian GLP-1 Drugs’ Potential to Slow Human Aging Remains Unproven: 14 outlets compared NewsCord",
+   "body": "Could GLP-1s be a longevity drug — or is the hype ahead of the science? NPR Weight-loss drugs could slow ageing process, say scientists The Guardian GLP-1 Drugs’ Potential to Slow Human Aging Remains Unproven: 14 outlets compared NewsCord",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
    "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
    "source": "The Guardian",
@@ -731,6 +1415,52 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-CUBA-AT-A-GLANCE-COVER-1798444137.png?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUZKN0o1ckY2TEIwNVV2V2FUZFBFWHVWZnd3SG1Ob2NGQXNzWFVEZ2NnRG5zWXFXR2p6a3VGSmQ2UllucHdYNGFyNHZnMGNpVWdCMnVOMTBjTzF0VTFSQjFoSUYxQnl0a0o5aEI3TDdOVmVmY2tkbERXZnlNMmx1VWZZRTRYQXVJd2hHd0laLThDX1A4RF9iMUtCOEFmTW5lV3hlMXVCc1ROZTNGaUdsaHo0bzN3VlowWUlaQmhaUi1Gdw?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T09:49:18+00:00",
+   "summary": "Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped NPR",
+   "body": "Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped NPR",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine helped topple Assad: Inside Zelensky’s secret war against Putin - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZWtTdk5vWC1OYm43MkpEYjV0SEs1WGlmMTUzZmxoa0Z5MjVDUTdrcFZiWGY2MlZDZms1Mk5nWE1RNzVxdURoYTRYYVdYMDZDbXNsNkt3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T09:43:38+00:00",
+   "summary": "Ukraine helped topple Assad: Inside Zelensky’s secret war against Putin Ynetnews",
+   "body": "Ukraine helped topple Assad: Inside Zelensky’s secret war against Putin Ynetnews",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T09:38:59+00:00",
+   "summary": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache CBS News East Coast storm to become bomb cyclone with winds, flooding The Weather Channel Potent nor’easter to snarl holiday travel with heavy rain, snow and high winds CNN Town-by-town snowfal",
+   "body": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache CBS News East Coast storm to become bomb cyclone with winds, flooding The Weather Channel Potent nor’easter to snarl holiday travel with heavy rain, snow and high winds CNN Town-by-town snowfall forecast with a bullseye over the Adirondacks for Monday into Tuesday’s nor’easter WCAX Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -765,19 +1495,6 @@
    "lang": "en"
   },
   {
-   "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-   "source": "The Guardian",
-   "published": "2026-12-28T09:32:08+00:00",
-   "summary": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne",
-   "body": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920",
-   "lang": "en"
-  },
-  {
    "title": "Mukbang: The psychology of watching strangers eat",
    "link": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -788,6 +1505,22 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/80256167_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine Disrupts Russian Drone Communications Network With Strikes on Towers 100 Km Behind Front Line - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSDA0UXdHbXR1S0RSck83OFk0UFJYbXNHTmFCTF9OSUl2bm91QkhxRnA4VWdqTnZkejVRNUsyX3FMNGVKWWZMZ1J6SVFEaXdxWVdoSC10dkF1YUgweHNQV01XLWlHTEY1NERlWHI5U2g1TWxoYUxUNnJBTm9SSVkyR0FpektWY1dWQnFqMzNBM2RHWi1aSm1pVWJ3Mlh4MW5rN2I5OTJtYnBiSXV4SFozTGhRcmdqVWhrNFg0WXhNUDNjQVdKQ1FuVDByQXgtT3Z4TDExa3NFNU9xOXRSbGFUYklR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T09:17:17+00:00",
+   "summary": "Ukraine Disrupts Russian Drone Communications Network With Strikes on Towers 100 Km Behind Front Line UNITED24 Media",
+   "body": "Ukraine Disrupts Russian Drone Communications Network With Strikes on Towers 100 Km Behind Front Line UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -823,6 +1556,21 @@
    "lang": "en"
   },
   {
+   "title": "U.S. F-35 Jets Strike Cuban Naval Shipyard in Precision Airstrike - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNME5LTEJZWkpmVEVZVWVTcy1iRG9hU1o3VkpyZ25RVzBGOXZFempqY0VSYkVPX2lNQk1zTnIybmZvbUhZbDNPMW9qUFduMXhablVTcGt2cDVRY25rV0gycWs0SENDOWo3S0FYeGxVU0ttSkhSUkNfbHZ6VWVPM2RSM2ZGZ1I?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T09:03:35+00:00",
+   "summary": "U.S. F-35 Jets Strike Cuban Naval Shipyard in Precision Airstrike 조선일보",
+   "body": "U.S. F-35 Jets Strike Cuban Naval Shipyard in Precision Airstrike 조선일보",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "CNA Now: Trump warns of 'more powerful' attack if Cuba retaliates against US strike, plus other news as it happens",
    "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331",
    "source": "CNA World",
@@ -835,6 +1583,35 @@
     "United States"
    ],
    "image": "https://dam.mediacorp.sg/image/upload/s--OxQ2C8gF--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-01-14t205553z_3_lynxmpel0d0vi_rtroptp_3_usa-cuba.jpg?itok=ZFJnHfng",
+   "lang": "en"
+  },
+  {
+   "title": "Slash's Ex-Wife Perla's CPA Claims His Financial Records Are Incomplete - TMZ",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZVkzUTBMaXVRSl9xcXQ0OUtjRG1kWm5oX0pFQ1NNYTJkZmUyaEUzbDFGSWE0Vy1qYjhFS1pka0F4RnQxUzV1NkdGYkd0Rkl4WGcwRWUxV3ltUHB1WTNCekh5Q0dwTFlsNVhDN21yREg1ak5HTk8xdHRSWjhxMkJ3UmJLd2I1Zw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T09:00:22+00:00",
+   "summary": "Slash's Ex-Wife Perla's CPA Claims His Financial Records Are Incomplete TMZ",
+   "body": "Slash's Ex-Wife Perla's CPA Claims His Financial Records Are Incomplete TMZ",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Terrifying Live TV Moment; Israeli Airstrike Sends Smoke Billowing Behind Journalist - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcXMzUGRsVk1VY2hvcTQxX3AteTNURzRXX3BpbmFMYlJiRDg0MkdqeGVCTU5Pa3JDV2VDMjdzdU9IeWNoeE0wWm1NYjd5Z2tmNmhLTEtINW8xY1ZHTUhkNUtZY19PNDNybjFFMTdjU2l2dTYwUHZHVFpJMWN5Mkdtd1VhMEt4a0doX3NCVWE1Rm1WWVFCZmFLamZMeGNfVEh3RU9fcF9CdVNVdkFFbmhCbmNFM2lhMWZsNFlXYjBfd2pfOGRxLVk3Zl96LUpVY190dk5aZVlycDNqUFVfdkRuaDkzOXpZXzBqUTkzaVZJaWszSmZBTG5R0gH8AUFVX3lxTFBLSkx4cWZHcC1yTHNyeVNsTGdva2F2Y2pKRFl3UWlBZU84WXRRZzB6N0dCRm80dU1lRFhoSFQ1am1PWTZXazRSLTdwWVNIWmM0WGtzaW9YMVNnUlFiemtYZFlseDREaVNCdTFsUWQ0ZXRmalJvMmtGMmRHX2xOMW5jSS1KVkFmalc3X1hHZlQyMHNIQlRYLThsdTEteWwyU3dxanF5LWlRczBNOHZOZE1iNmE0TkJRZzBsNkZVYzVDbmI0ZHdOS19vMHNzaGJVelBta1BXZHBLWXhYNXFNN1lXUFpGb2M1VnhndFUtWXFjV0lmd0NKZjlScmNfUw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T08:57:04+00:00",
+   "summary": "Terrifying Live TV Moment; Israeli Airstrike Sends Smoke Billowing Behind Journalist The Times of India",
+   "body": "Terrifying Live TV Moment; Israeli Airstrike Sends Smoke Billowing Behind Journalist The Times of India",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "India"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -851,8 +1628,8 @@
    "lang": "en"
   },
   {
-   "title": "Germany: One dead, several missing after apartment building collapses",
-   "link": "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-top-1022-xml-mrss",
+   "title": "Germany: 1 dead, several missing after apartment building collapses",
+   "link": "https://www.dw.com/en/germany-1-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-28T08:53:00+00:00",
    "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.",
@@ -863,6 +1640,22 @@
     "Germany"
    ],
    "image": "https://static.dw.com/image/80303546_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine Neutralizes Nearly 6,500 Russian Attack Drones in One Week, Including 872 Jet-Powered Shaheds - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmJrYWdacjRaMkNrbDk4Nl9zZXo4dU13NFRSa3c5SmR4eUFpaTUydjlOa2xaSlVvOUdJSHcyc1RWQjB5X25Pcl9BTXRxdWl0MTMyLTZqU1I1Ynp2S2F1blRkdTFjV1ZnS01Ub1NIRmhpZWJkXy1DR2RJNTVHVGNSOHg3R0x4SVRoVkV0YzBadC00Z3FSMmloTXFmaHROYmp3NU5lOVRIY0dzNnV5am1zcUtBM0lfdVBYcHRBdmNaQ3JOb3NmNnpVRHhUOTAzcF9TT3Rud0pjb2pWb2RPZVJF?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T08:49:37+00:00",
+   "summary": "Ukraine Neutralizes Nearly 6,500 Russian Attack Drones in One Week, Including 872 Jet-Powered Shaheds UNITED24 Media",
+   "body": "Ukraine Neutralizes Nearly 6,500 Russian Attack Drones in One Week, Including 872 Jet-Powered Shaheds UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -885,14 +1678,30 @@
    "link": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
    "published": "2026-12-28T08:42:00+00:00",
-   "summary": "The US president said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
-   "body": "The US president said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
+   "summary": "Donald Trump said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
+   "body": "Donald Trump said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
    "category": "USA / Americas",
    "is_war": true,
    "countries": [
     "United States"
    ],
    "image": "https://static.dw.com/image/80305589_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine’s SBU Took Out a Russian Ka-52 Deep Inside Russia—and Kept It Quiet for Months - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWlcxQlFfdmRMT2lYZWVGcjE0bUxBdDEyWFFKbU5keVY1VTM3YUdicG9wVTE2Y3VISERfeVF4UTB3ejNDRy1HU3owbU9mTUpNQW4zOVpjbG5LRk45dDhBVmQ1R0tOZS12c1F2VkUwNVB3OWFjSHN5WTcwQzliNThmbFE2ZUlsWG5XVERwangzTWZFbC1ZVVJqQVhYSDR4M0JYUVhxZXJfV2tSaWZCNU96SVI2NDBNaG9KUzJmOVZyQ3V4elI2WGhsYXJOUHY?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T08:41:18+00:00",
+   "summary": "Ukraine’s SBU Took Out a Russian Ka-52 Deep Inside Russia—and Kept It Quiet for Months UNITED24 Media",
+   "body": "Ukraine’s SBU Took Out a Russian Ka-52 Deep Inside Russia—and Kept It Quiet for Months UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -911,6 +1720,22 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action - War on the Rocks",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFAzeDltZ0VhdTE3VDExancxTWVxeENfcTItZWh5eWhGcDZVRkNhU3c2bTBlbXZienVZUW9GdUxsMGtlOVl4ODkwU1dPTmJsYzRabzh2Mi1ESDQ2WTVrRHllamFZd21KWnAzNnFwVF9pazZBM1FRMGR5cW0ydmdPT1VYX3FMcU41T3BIaEMtVWZmRXJXQmppRTVvVUh4QUZEYjMya2NncmNiYTBCMS1iSHVoamZLSzI0ZlpxdDRWS3piMDg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T08:32:10+00:00",
+   "summary": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action War on the Rocks",
+   "body": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action War on the Rocks",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
    "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
    "source": "NYT World",
@@ -925,6 +1750,23 @@
     "Taiwan"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump calls Taiwan part of China in social media post",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T08:30:34+00:00",
+   "summary": "Trump calls Taiwan part of China in social media post Reuters Trump says he will not veto chip restrictions bill Yahoo Taiwan Rejects Trump’s Claim That Island Is Part of China The New York Times Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China Al Jazeera Tru",
+   "body": "Trump calls Taiwan part of China in social media post Reuters Trump says he will not veto chip restrictions bill Yahoo Taiwan Rejects Trump’s Claim That Island Is Part of China The New York Times Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China Al Jazeera Trump warns: The chip war with China could ignite World War III Ynetnews",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -971,6 +1813,34 @@
     "India"
    ],
    "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e",
+   "lang": "en"
+  },
+  {
+   "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained - KCRA",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3B0MzdwVFdIUndRaGVHeklIakhqZVNrbjdrZEliazRsU2tzTFFEY0RvV0JKaWh1dzIxY3lETFBCYVpFY212TXJkcXREalhfZGhxb0F4UEZPM082ckduLWR1d1UzcTJQVUI0LWVyWkx2MThPMFpXU0RSbEt4Y05mcHdCTQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T08:10:33+00:00",
+   "summary": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained KCRA Six people injured in targeted shooting at California Sikh temple, authorities say CNN 6 shot in targeted attack at California Sikh temple, authorities say NBC News Multiple hospitalized in",
+   "body": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained KCRA Six people injured in targeted shooting at California Sikh temple, authorities say CNN 6 shot in targeted attack at California Sikh temple, authorities say NBC News Multiple hospitalized in California Sikh temple shooting; 1 detained Yahoo Shooting at northern California Sikh temple leaves 6 hospitalized TribLIVE.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump Announces Airstrikes on Cuba: 'Drones, Missiles and Shipyard Successfully Destroyed' - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaZ040eVROdFRqUUJqTE9MTWFzYnVnRVh1VldnV0dKRkRTeFNxRXowdXRXbk4tYXRnVHgzME5zaWRmUXRpTmZucFB4OWFaaTY2MEE?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T08:06:19+00:00",
+   "summary": "Trump Announces Airstrikes on Cuba: 'Drones, Missiles and Shipyard Successfully Destroyed' 뉴스1",
+   "body": "Trump Announces Airstrikes on Cuba: 'Drones, Missiles and Shipyard Successfully Destroyed' 뉴스1",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1033,285 +1903,6 @@
    "lang": "en"
   },
   {
-   "title": "Trump says US military launched strike on Cuba",
-   "link": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T07:36:00+00:00",
-   "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
-   "body": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static.dw.com/image/60539306_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Why Netanyahu needs chaos",
-   "link": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:21:08+00:00",
-   "summary": "The goal is to bring down the new government but not hold new elections.",
-   "body": "The goal is to bring down the new government but not hold new elections.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T012811Z_508327381_RC2WFPALNHRW_RTRMADP_3_ISRAEL-PROTESTS-1798442346.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:20:59+00:00",
-   "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-   "body": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798442430.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "US strikes Cuba live: Trump announces Havana port attacks",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:15:58+00:00",
-   "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
-   "body": "US President Donald Trump has said the United States launched a strike against Cuba.",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T07:15:27+00:00",
-   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-   "body": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "Japan"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US launches strike against Cuba, Trump says",
-   "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:14:26+00:00",
-   "summary": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
-   "body": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798442344.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Israeli air strike interrupts live report in eastern Lebanon",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:12:14+00:00",
-   "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
-   "body": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Lebanon"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798441888.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:11:29+00:00",
-   "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-   "body": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/hasina-1798441868.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Glimmer of hope for Manchester United amid fan protests",
-   "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T07:10:07+00:00",
-   "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
-   "body": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T160931Z_1777957150_UP1EMCR17QD3U_RTRMADP_3_SOCCER-ENGLAND-MUN-NFO-1798438411.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Popularity of Japanese anime and manga surges among British teenagers",
-   "link": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
-   "source": "The Guardian",
-   "published": "2026-12-28T07:00:14+00:00",
-   "summary": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and",
-   "body": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a third of young Britons being fans of the Japanese entertainment forms. Video platforms are reporting growing numbers of anime fans among young people. Crunchyroll, a specialist anime streaming service, says 41% of UK teenagers are anime fans, compared with 32% of millennials and 13% of gen Xers. Continue reading...",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United Kingdom",
-    "Japan"
-   ],
-   "image": "https://i.guim.co.uk/img/media/d079a06ad9f497137112b6b895a563455d53ba97/105_0_1058_846/master/1058.jpg?width=140&quality=85&auto=format&fit=max&s=013bf6f58baf103046304d06d903037c",
-   "lang": "en"
-  },
-  {
-   "title": "2026 was the year of protest; 2027 can be the year of solutions",
-   "link": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T06:52:20+00:00",
-   "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
-   "body": "Governments can and must go beyond taxing the rich and investing in social services.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T140634Z_672500573_RC22BPAJP87M_RTRMADP_3_FRANCE-PROTEST-1798440500.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-   "link": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-   "source": "The Guardian",
-   "published": "2026-12-28T06:40:12+00:00",
-   "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-th",
-   "body": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the Gaza Strip as a “toxic wasteland” . The quantity of rubble that covers much of the territory is estimated by the UN Development Programme to be 20 times that produced by all wars globally over the last 18 years. Images on Google Maps show rows and rows of tents, in which much of Gaza’s displaced population now live. Seham Tantesh , a 26-year-old journalist, is one such person. She’s worked on a number of pieces for the Guardian this year, including the series Gaza: a week in the life , which followed the daily routines of five people. For this morning’s newsletter, I’m stepping aside, and Seham is going to tell us what her life looks like right now, and what the winter holds. That’s after the headlines. Continue reading...",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=3bc215949afc4960481b878735aa2fae",
-   "lang": "en"
-  },
-  {
-   "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-   "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-   "source": "NYT World",
-   "published": "2026-12-28T06:39:55+00:00",
-   "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.",
-   "body": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T06:31:39+00:00",
-   "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
-   "body": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798439475.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-   "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-   "source": "The Guardian",
-   "published": "2026-12-28T06:27:01+00:00",
-   "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a pla",
-   "body": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading...",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=140&quality=85&auto=format&fit=max&s=9d03bab7c5d6c5bf6ba0cd9780d0e0fe",
-   "lang": "en"
-  },
-  {
-   "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-   "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-   "source": "The Guardian",
-   "published": "2026-12-28T06:00:13+00:00",
-   "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 ",
-   "body": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=140&quality=85&auto=format&fit=max&s=bdf1d2d82d0289b24297b92745837c71",
-   "lang": "en"
-  },
-  {
-   "title": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
-   "link": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
-   "source": "CNA World",
-   "published": "2026-12-28T06:00:00+08:00",
-   "summary": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
-   "body": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--I-zFyVkH--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/09/elderly_looking_at_phone_istock.jpg?itok=mbkEt-87",
-   "lang": "en"
-  },
-  {
-   "title": "New initiatives or sustained cooperation? What success could look like for Singapore as ADMM chair",
-   "link": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271",
-   "source": "CNA World",
-   "published": "2026-12-28T06:00:00+08:00",
-   "summary": "When Singapore last chaired the ASEAN Defence Ministers' Meeting (ADMM) in 2018, it helped achieve several \"firsts\". But it will take over the chairmanship next year under a markedly different geopolitical landscape, say analysts.",
-   "body": "When Singapore last chaired the ASEAN Defence Ministers' Meeting (ADMM) in 2018, it helped achieve several \"firsts\". But it will take over the chairmanship next year under a markedly different geopolitical landscape, say analysts.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--D7QAfZu8--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/admm_2027_chairmanship_handover_0.png?itok=-bgfvsCV",
-   "lang": "en"
-  },
-  {
-   "title": "A Quest to Undo Extinction",
-   "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-   "source": "NYT World",
-   "published": "2026-12-28T05:48:55+00:00",
-   "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
-   "body": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
    "title": "စောချစ်သူ၏ KNA ၁ နှစ်ပြည့် စစ်ရေးပြအခမ်းအနား စစ်တပ် အပြင်းအထန် ကန့်ကွက်",
    "link": "https://burma.irrawaddy.com/news/short-news/2026/12/28/418709.html",
    "source": "Irrawaddy Burmese",
@@ -1325,106 +1916,6 @@
    "lang": "my"
   },
   {
-   "title": "Red rebellion: Fans protest as United climb off bottom of table",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T05:19:36+00:00",
-   "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
-   "body": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798435108.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-   "source": "The Guardian",
-   "published": "2026-12-28T05:03:56+00:00",
-   "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorol",
-   "body": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
-   "lang": "en"
-  },
-  {
-   "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-   "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T05:02:00+00:00",
-   "summary": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
-   "body": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static.dw.com/image/79733752_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-   "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-   "source": "NYT World",
-   "published": "2026-12-28T05:01:08+00:00",
-   "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
-   "body": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
-   "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-   "source": "The Guardian",
-   "published": "2026-12-28T05:00:13+00:00",
-   "summary": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirati",
-   "body": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer. Matilda Davis, 36, killed herself minutes after a “crisis” meeting with social workers when she felt “completely exhausted” and failed by the social care system. She was caring for two young children, one of whom has disabilities. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/2a2e54652dda7d4e76b8d285578969051c5430f4/1082_843_2865_2292/master/2865.png?width=140&quality=85&auto=format&fit=max&s=d44d81f82944d8fa601b278007ebfe63",
-   "lang": "en"
-  },
-  {
-   "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-   "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-   "source": "The Guardian",
-   "published": "2026-12-28T05:00:10+00:00",
-   "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver ",
-   "body": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights. Continue reading...",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae",
-   "lang": "en"
-  },
-  {
-   "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-   "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T04:52:00+00:00",
-   "summary": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
-   "body": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://static.dw.com/image/80293765_6.jpg",
-   "lang": "en"
-  },
-  {
    "title": "၂၀၂၆ ခုနှစ် ကချင်စစ်မျက်နှာ သုံးသပ်ချက် (၁)",
    "link": "https://burma.irrawaddy.com/article/2026/12/28/418706.html",
    "source": "Irrawaddy Burmese",
@@ -1436,421 +1927,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Kachinfontlinewar28Dec26feat-900x476.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T03:55:21+00:00",
-   "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
-   "body": "The US president resumes attacks on the central bank, demanding lower interest rates.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States",
-    "China"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26096607026275-1798418324_f37681-1798420574.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Japan executes two death-row inmates",
-   "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T03:41:31+00:00",
-   "summary": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-   "body": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "Japan"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T03:37:58+00:00",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T03:36:30+00:00",
-   "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
-   "body": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3CD7ZQ__v1__MidRes__FilesSingaporeUsNvidiaProbeEspionage-1798427770_d7a9e5-1798427875.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-   "link": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
-   "source": "The Guardian",
-   "published": "2026-12-28T03:20:17+00:00",
-   "summary": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the La",
-   "body": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’s watchdog has found it should have shown the speech of the now-opposition leader, Ellen Sandell. The ABC ombudsman’s report on the election night coverage was released last week after it initially received 88 complaints about the 28 November broadcast. Following media reports, the ombudsman received another 207 complaints. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440",
-   "lang": "en"
-  },
-  {
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T03:10:33+00:00",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
-   "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T02:53:00+00:00",
-   "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
-   "body": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80302805_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Three explosions in Beirut’s southern suburbs",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T02:16:37+00:00",
-   "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-   "body": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798424150.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "source": "NYT World",
-   "published": "2026-12-28T01:58:20+00:00",
-   "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "body": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T01:13:42+00:00",
-   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
-   "link": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381",
-   "source": "CNA World",
-   "published": "2026-12-28T00:29:00+08:00",
-   "summary": "The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.",
-   "body": "The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--OhrWHty5--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/939741997_2257614275166044_834381222913900864_n.png?itok=vvLsHjey",
-   "lang": "en"
-  },
-  {
-   "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-   "source": "The Guardian",
-   "published": "2026-12-28T00:01:05+00:00",
-   "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (",
-   "body": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=140&quality=85&auto=format&fit=max&s=0049adec220518a8947ca0030066155f",
-   "lang": "en"
-  },
-  {
-   "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
-   "link": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
-   "source": "CNA World",
-   "published": "2026-12-27T23:17:00+08:00",
-   "summary": "Around 1,160 customers were affected by the cybersecurity incident, with 138 experiencing unauthorised fund transfers, the bank said.",
-   "body": "Around 1,160 customers were affected by the cybersecurity incident, with 138 experiencing unauthorised fund transfers, the bank said.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--AS9Krw59--/c_crop,h_1012,w_1800,x_0,y_187/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/afp-20250314-372a9vc-v1-midres-singaporebankingmaybank.jpg?itok=vvBGVJmS",
-   "lang": "en"
-  },
-  {
-   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-27T23:05:52+00:00",
-   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US family killed in crash while driving wrongfully accused son home from jail",
-   "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-   "source": "The Guardian",
-   "published": "2026-12-27T22:50:23+00:00",
-   "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rap",
-   "body": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. Jordy Lopez, 26, had been arrested by US marshals at his Brooklyn home last week on allegations he had raped an underage girl in Lewis county, New York, which is about 300 miles (480km) north of his home. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f",
-   "lang": "en"
-  },
-  {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-27T22:37:54+00:00",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "body": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-   "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-   "source": "The Guardian",
-   "published": "2026-12-27T22:33:48+00:00",
-   "summary": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s hi",
-   "body": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The state election commission ⁠said Saičić won 84.75% of the vote after nearly 98% of polling stations were counted. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
-   "lang": "en"
-  },
-  {
-   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "source": "The Guardian",
-   "published": "2026-12-27T21:47:29+00:00",
-   "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during whic",
-   "body": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
-   "lang": "en"
-  },
-  {
-   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-   "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-   "source": "NYT World",
-   "published": "2026-12-27T21:06:46+00:00",
-   "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-   "body": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-   "link": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-   "source": "The Guardian",
-   "published": "2026-12-27T20:55:45+00:00",
-   "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another",
-   "body": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters. The nor’easter, named for its powerful winds that blow from the north-east, was projected on Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington DC, stretching from North Carolina to Maine. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/6b04885fa3fa12ad7768625ee270d80d43a3429f/692_0_6892_5517/master/6892.jpg?width=140&quality=85&auto=format&fit=max&s=2bea810af9012a0fd0400068d4f891fd",
-   "lang": "en"
-  },
-  {
-   "title": "Serbia's student movement declares victory in presidential election",
-   "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-27T20:31:00+00:00",
-   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-   "body": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80302217_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-   "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-   "source": "NYT World",
-   "published": "2026-12-27T19:34:21+00:00",
-   "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
-   "body": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-sudan-ethiopia-0-kqfp/27int-sudan-ethiopia-0-kqfp-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Are plastic-free coffee pods better for the planet or just marketing?",
-   "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-27T19:25:00+00:00",
-   "summary": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.",
-   "body": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/79148502_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-27T19:07:14+00:00",
-   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-   "body": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-   "source": "The Guardian",
-   "published": "2026-12-27T18:18:58+00:00",
-   "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon s",
-   "body": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Lebanon"
-   ],
-   "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=140&quality=85&auto=format&fit=max&s=1ced50839046bbba749dfb0c6ab07c7b",
-   "lang": "en"
-  },
-  {
-   "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-   "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "source": "The Guardian",
-   "published": "2026-12-27T18:09:21+00:00",
-   "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated",
-   "body": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=140&quality=85&auto=format&fit=max&s=bcd53e7fc2a0de93879e35a976b8090a",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-   "source": "NYT World",
-   "published": "2026-12-27T18:07:13+00:00",
-   "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-   "body": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-27T17:51:10+00:00",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Lebanon"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-   "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-27T17:38:00+00:00",
-   "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
-   "body": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://static.dw.com/image/80279921_6.jpg",
-   "lang": "en"
   },
   {
    "title": "မြန်မာနဲ့ ကမ္ဘာကျော်တဲ့ကိုရီးယားစာ ပြည်တွင်းမှာ ရုန်းကန်နေရ",
@@ -2006,13 +2082,11 @@
    "link": "https://rfa.org/burmese/news/2026/12/26/podcast-ep-47-dee-ram-putao/",
    "source": "RFA Burmese",
    "published": "2026-12-26T01:30:00+00:00",
-   "summary": "စိန်ခေါ်ချက်များနဲ့မြန်မာလူငယ်-အပိုင်း(၄၇)",
+   "summary": "ပူတာအိုဒေသက ရေခဲတောင်တွေပေါ်မှာ ဆေးမြစ်တွေရှာဖွေရင်း အသက်မွေးဝမ်းကြောင်းပြုနေတဲ့ ကိုဒီးရမ်နဲ့ RFAကစကားပြောထားပါတယ်။",
    "body": "ဒီတစ်ပတ်အစီအစဉ်မှာတော့ ကချင်ပြည်နယ် ပူတာအိုဒေသက ရေခဲတောင်တွေပေါ်မှာ ဆယ်စုနှစ် တစ်ခုကျော်ကြာအောင် ဆေးမြစ်တွေရှာဖွေရင်း အသက်မွေးဝမ်းကြောင်းပြုနေတဲ့ ကိုဒီးရမ်နဲ့ စကားပြောထားပါတယ်။\n\nကိုဒီးရမ်ဟာ အသက် ၁၆ နှစ်အရွယ်ကတည်းက ရေခဲတောင်ပေါ်ကျင်လည်ခဲ့ရင်း သဘာ၀ ဘေးအန္တရာယ်တွေကြားကနေ အကြိမ်ကြိမ် အသက်ရှင်လွတ်မြောက်ခဲ့သူဖြစ်ပါတယ်။\n\nစစ်အာဏာသိမ်းမှုနောက်ဆက်တွဲ ဒုက္ခသုက္ခတွေထဲ ခက်ခဲကြမ်းတမ်းစွာ ကြိုးစားရုန်းကန်နေရတဲ့ မြန်မာလူငယ်တွေရဲ့ ဘ၀တွေအကြောင်း ပြောပြနေတဲ့ “စိန်ခေါ်ချက်များနဲ့ မြန်မာလူငယ်” ပေါ့ကတ်ကို အပတ်စဉ် စနေနေ့တိုင်း ထုတ်လွှင့်နေပါပြီ။\n\nဒီအစီအစဉ်ကို RFA Burmese ရဲ့ Website, Facebook နဲ့ YouTube တွေကနေလည်း မြန်မာစံတော်ချိန် စနေနေ့မနက် တိုင်းမှာ ကြည့်ရှု နားဆင်နိုင်ပါတယ်။",
    "category": "Global",
    "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
+   "countries": [],
    "image": "https://www.rfa.org/resizer/v2/IUQK3WPM55ANTKM77OJCUUC4NE.jpg?auth=93036fc4a99036f3eabb3f49ab11c2bf94e574ba279b4643ca4165c35045b6d5&smart=true&width=1500",
    "lang": "my"
   },
@@ -2094,32 +2168,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Kyindwe-map-design-03-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "ထိုင်းအစိုးရ၏ မင်းအောင်လှိုင်နှင့် ချိန်ညှိဆက်ဆံရေး အလုပ်မဖြစ်",
-   "link": "https://myanmar-now.org/mm/news/83351/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-25T06:51:48+00:00",
-   "summary": "မင်းအောင်လှိုင်ကို အာဆီယံထဲ ပြန်ဆွဲသွင်းရန်ကြိုးစားသည့် ထိုင်းအစိုးရသည် နယ်စပ်မြစ်ရေ အဆိပ်သင့်၊ ထိုင်းနိုင်ငံသား ၈၀၀ ကျော်ကို ဓားစာခံလုပ်ထားမှု၊ သံတမန်ရေး နှိမ်ချဆက်ဆံမှုတို့ကို ရင်ဆိုင်နေရသည်။",
-   "body": "မင်းအောင်လှိုင်ကို အာဆီယံထဲ ပြန်ဆွဲသွင်းရန်ကြိုးစားသည့် ထိုင်းအစိုးရသည် နယ်စပ်မြစ်ရေ အဆိပ်သင့်၊ ထိုင်းနိုင်ငံသား ၈၀၀ ကျော်ကို ဓားစာခံလုပ်ထားမှု၊ သံတမန်ရေး နှိမ်ချဆက်ဆံမှုတို့ကို ရင်ဆိုင်နေရသည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/14197494-scaled-1-1024x729.webp",
-   "lang": "my"
-  },
-  {
-   "title": "စစ်တပ် နိုင်နေပြီတဲ့လား",
-   "link": "https://myanmar-now.org/mm/news/83348/",
-   "source": "Myanmar Now Burmese",
-   "published": "2026-12-25T06:20:27+00:00",
-   "summary": "အာဏာသိမ်းပြီး ခြောက်နှစ်နီးပါးအကြာမှာ စစ်တပ်က တန်ပြန်ထိုးစစ်တွေ အရှိန်မြှင့်လာပြီး မြို့တချို့ ပြန်သိမ်းနိုင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ထိုးစစ်ဆင်နိုင်စွမ်း ပြန်ကောင်းလာတာနဲ့ စစ်ပွဲမှာ အနိုင်ရနေတာနဲ့က မတူပါဘူး။",
-   "body": "အာဏာသိမ်းပြီး ခြောက်နှစ်နီးပါးအကြာမှာ စစ်တပ်က တန်ပြန်ထိုးစစ်တွေ အရှိန်မြှင့်လာပြီး မြို့တချို့ ပြန်သိမ်းနိုင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ထိုးစစ်ဆင်နိုင်စွမ်း ပြန်ကောင်းလာတာနဲ့ စစ်ပွဲမှာ အနိုင်ရနေတာနဲ့က မတူပါဘူး။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/480734224_1027476102748468_3605844786686705746_n-1024x683.jpg",
    "lang": "my"
   }
  ]
