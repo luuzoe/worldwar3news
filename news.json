@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T21:38:56.611390+00:00",
- "updated_yangon": "2026-12-29 04:08",
+ "updated": "2026-12-28T22:38:53.626000+00:00",
+ "updated_yangon": "2026-12-29 05:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,7 +8,13 @@
   "BBC News",
   "CNA World",
   "DW",
+  "Google News",
+  "Google News · China Taiwan",
+  "Google News · Middle East",
+  "Google News · Ukraine",
+  "Google News · War",
   "Irrawaddy Burmese",
+  "Myanmar Now Burmese",
   "NYT World",
   "RFA Burmese",
   "The Guardian"
@@ -16,70 +22,62 @@
  "countries": [
   [
    "United States",
-   65
+   58
   ],
   [
-   "China",
-   6
-  ],
-  [
-   "India",
-   5
+   "Ukraine",
+   13
   ],
   [
    "Russia",
-   4
+   12
+  ],
+  [
+   "China",
+   11
+  ],
+  [
+   "Taiwan",
+   6
   ],
   [
    "Myanmar",
-   3
+   4
+  ],
+  [
+   "Israel",
+   4
+  ],
+  [
+   "Palestine",
+   4
   ],
   [
    "France",
    3
   ],
   [
-   "Israel",
+   "Yemen",
    3
-  ],
-  [
-   "Japan",
-   3
-  ],
-  [
-   "Taiwan",
-   2
   ],
   [
    "Iran",
    2
   ],
   [
-   "Australia",
+   "NATO",
    2
+  ],
+  [
+   "India",
+   1
+  ],
+  [
+   "Australia",
+   1
   ],
   [
    "United Kingdom",
-   2
-  ],
-  [
-   "Ukraine",
-   2
-  ],
-  [
-   "Palestine",
-   2
-  ],
-  [
-   "Egypt",
-   2
-  ],
-  [
-   "Germany",
-   2
-  ],
-  [
-   "Yemen",
    1
   ],
   [
@@ -87,23 +85,11 @@
    1
   ],
   [
-   "NATO",
-   1
-  ],
-  [
    "South Korea",
    1
   ],
   [
-   "Syria",
-   1
-  ],
-  [
-   "Turkey",
-   1
-  ],
-  [
-   "Iraq",
+   "Japan",
    1
   ]
  ],
@@ -118,30 +104,43 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 23,
+ "war_count": 41,
  "languages": {
-  "my": 26,
-  "en": 114
+  "my": 21,
+  "en": 119
  },
  "items": [
   {
-   "title": "Longer waiting times, worried customers at some Maybank branches after cyberattack",
-   "link": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-customers-long-waiting-times-bank-balance-6739741",
+   "title": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young?",
+   "link": "https://www.channelnewsasia.com/singapore/ai-enrichment-class-children-popularity-young-age-6730316",
    "source": "CNA World",
-   "published": "2026-12-28T21:54:00+08:00",
-   "summary": "More than 1,100 Maybank customers were affected by the breach, with unauthorised fund transfers totalling S$227,000.",
-   "body": "More than 1,100 Maybank customers were affected by the breach, with unauthorised fund transfers totalling S$227,000.",
+   "published": "2026-12-29T06:00:00+08:00",
+   "summary": "More parents in Singapore are turning to enrichment classes to prepare their children for an increasingly AI-driven world. But experts stress the need for safeguards to ensure safe and responsible learning.",
+   "body": "More parents in Singapore are turning to enrichment classes to prepare their children for an increasingly AI-driven world. But experts stress the need for safeguards to ensure safe and responsible learning.",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--pr1u25kZ--/c_crop,h_1123,w_1997,x_1,y_81/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/maybank-clementi-1.jpg?itok=SLeY7wjs",
+   "image": "https://dam.mediacorp.sg/image/upload/s--OdpCDdm7--/c_crop,h_1125,w_2000,x_0,y_5/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/22/istock-2254315995.jpg?itok=gyP602Yn",
+   "lang": "en"
+  },
+  {
+   "title": "The three generations of women behind Singapore’s iconic snack brand Tai Sun",
+   "link": "https://www.channelnewsasia.com/luxury/people/tai-sun-singapore-snack-brand-family-business-6737446",
+   "source": "CNA World",
+   "published": "2026-12-29T05:54:10+08:00",
+   "summary": "What began with Han Yew Lang and her husband roasting peanuts at home has grown into an international snack business. Six decades later, she still goes to work alongside her daughter and granddaughter.",
+   "body": "What began with Han Yew Lang and her husband roasting peanuts at home has grown into an international snack business. Six decades later, she still goes to work alongside her daughter and granddaughter.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--mDbQbsSm--/c_crop,h_1125,w_2000,x_0,y_49/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/sandy-lim-han-yew-lang-and-esther-loo-tai-sun.jpg?itok=jUoMxK7a",
    "lang": "en"
   },
   {
    "title": "‘‘တိုက်ခိုက်ဖို့ အမေရိကန် မဟုတ်မမှန်စွပ်စွဲ’’- ကျူးဘားသမ္မတ",
    "link": "https://www.bbc.co.uk/burmese/live/c6x22k5dlp8et?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-28T21:41:12+00:00",
+   "published": "2026-12-28T22:39:14+00:00",
    "summary": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါ",
    "body": "တရုတ်မှာလုပ်တဲ့ မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှုအစည်းအဝေးကို ဦးမင်းအောင်လှိုင်တက်ရောက်နေချိန် နိုင်ငံတွင်းမှာ တိုင်နဲ့ပြည်နယ် ၉ ခုမှာ ငြိမ်းချမ်းရေး အကြိုဆွေးနွေးပွဲတွေနေပြည်တော်လုပ်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၈ ရက်မြန်မာနဲ့ ကမ္ဘာထူးခြားသတင်းတွေကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
    "category": "USA / Americas",
@@ -158,7 +157,7 @@
    "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "source": "NYT World",
-   "published": "2026-12-28T21:36:09+00:00",
+   "published": "2026-12-28T22:31:58+00:00",
    "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
    "body": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
    "category": "USA / Americas",
@@ -167,6 +166,260 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo330p-fmgt/28int-cuba-live-promo330p-fmgt-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "See How China’s Navy Is Advancing in the Pacific - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T22:31:17+00:00",
+   "summary": "See How China’s Navy Is Advancing in the Pacific WSJ",
+   "body": "See How China’s Navy Is Advancing in the Pacific WSJ",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+   "source": "NYT World",
+   "published": "2026-12-28T22:30:18+00:00",
+   "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+   "body": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+   "source": "NYT World",
+   "published": "2026-12-28T22:24:22+00:00",
+   "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
+   "body": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war live: Kyiv hits missile factory in Russia amid ‘massive attack’ warning",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPei04d2M1clZkVmVhUUo2bmRaM3RxaG50RXY3YkJ0TmdDRnpqYVJLRmczeWd4VWFVWmZLOWNHcHRaRDJYNVZ5emxTOTBsMXctSzRQLThuWFFuUDRvTktVWUVVNFI3N0dUVVNfWWt2clctdFl4U2N3b3Utc011anFUX3BCVUpGbFhiZFUxNWVRUGgwMkhyQ2t3dFlmQjR6Nm1zelM5TExhQ0JVNUVfd2ZVS3JnOHUySk1oZy1waWd4OHJGV0FHbkt1bDhB?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T22:24:00+00:00",
+   "summary": "Ukraine war live: Kyiv hits missile factory in Russia amid ‘massive attack’ warning The Independent",
+   "body": "Ukraine war live: Kyiv hits missile factory in Russia amid ‘massive attack’ warning The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "source": "NYT World",
+   "published": "2026-12-28T22:17:34+00:00",
+   "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "body": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "source": "NYT World",
+   "published": "2026-12-28T22:15:01+00:00",
+   "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "body": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+   "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+   "source": "NYT World",
+   "published": "2026-12-28T22:09:52+00:00",
+   "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+   "body": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+   "source": "NYT World",
+   "published": "2026-12-28T22:06:50+00:00",
+   "summary": "",
+   "body": "",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw-alert/10dc-cuba-intel-qmbw-alert-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmZHSjJwR3JwcGpSQTJLMXJkemNvb013Q2VVdHM5dGZTSnFlWmlmV2xtRTVESHFQUFloVHlVVVVTeGJMczhRbXI2MXF6Ul8ycjVMc0h1M2ZRY1FqVi1rTFlWNWpjU3FhRzJza0dTQzdPMTJzZkZBdXY4NFF5LXF4aTFTRUZwcVlzOTVxbS1OeFdtVDluSUoycF9ZYTFGQzRtcWFISFZUc2lnZnhQd0RJcHloTDJUeVhOaGNBZ0RMZmZtdw?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T22:04:33+00:00",
+   "summary": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says PBS",
+   "body": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says PBS",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T21:59:32+00:00",
+   "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+   "body": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+   "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T21:57:04+00:00",
+   "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+   "body": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3279959a31-1798470037.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "What Trump Wants in Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+   "source": "NYT World",
+   "published": "2026-12-28T21:56:40+00:00",
+   "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
+   "body": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-theworld-nl-top-clvh/29int-theworld-nl-top-clvh-mediumSquareAt3X-v2.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "World reacts to US strikes on Cuba",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T21:54:37+00:00",
+   "summary": "Protests have erupted around the world following US strikes on Cuba.",
+   "body": "Protests have erupted around the world following US strikes on Cuba.",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Longer waiting times, worried customers at some Maybank branches after cyberattack",
+   "link": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-customers-long-waiting-times-bank-balance-6739741",
+   "source": "CNA World",
+   "published": "2026-12-28T21:54:00+08:00",
+   "summary": "More than 1,100 Maybank customers were affected by the breach, with unauthorised fund transfers totalling S$227,000.",
+   "body": "More than 1,100 Maybank customers were affected by the breach, with unauthorised fund transfers totalling S$227,000.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--pr1u25kZ--/c_crop,h_1123,w_1997,x_1,y_81/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/maybank-clementi-1.jpg?itok=SLeY7wjs",
+   "lang": "en"
+  },
+  {
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+   "source": "NYT World",
+   "published": "2026-12-28T21:48:25+00:00",
+   "summary": "",
+   "body": "",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "source": "The Guardian",
+   "published": "2026-12-28T21:47:30+00:00",
+   "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and",
+   "body": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. The man killed was Jordy Lopez, 26 – and he died in the crash alongside his parents and older brother. It later emerged that the late older brother, Roberto Lopez, was the suspect in the reported rape preceding the crash, authorities later said. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f",
+   "lang": "en"
+  },
+  {
+   "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T21:46:00+00:00",
+   "summary": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick CBS Sports Dolphins, on cusp of clinching No. 1 pick, express urgency to win ESPN In Week 16, the NFL’s biggest loser came out a winner NBC News Why the Chargers-Dolphins ‘Tank Bowl’ becam",
+   "body": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick CBS Sports Dolphins, on cusp of clinching No. 1 pick, express urgency to win ESPN In Week 16, the NFL’s biggest loser came out a winner NBC News Why the Chargers-Dolphins ‘Tank Bowl’ became about more than draft position - The Athletic The New York Times 2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers Yahoo Sports",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -182,6 +435,34 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-retaliation-0001/28int-cuba-live-retaliation-0001-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2g1MWtYQi1wdlk4WFhuZ3phZ3JjS3JRSF9Ja2tZRGkxdDB6NlVhd0JuV1NOX0FOMk90TGNybHZkbGVWN1dSM3BsS1NobFk4RXRFam5WVzh2ZTZ5WU1fcmc1TWNvNEkwQUdKRFAyQmkwRk9VaVVoZHhjS2tKSF84T2VIRjV4RGxzMllIM05qeU5tWDZyZmFjSVVUU3I5dw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T21:32:00+00:00",
+   "summary": "Multiple dead as bomb cyclone nor’easter hammers East Coast CNN Powerful storms bring heavy rain and snow to the East and West coasts WBUR Bomb cyclone slams East Coast, bringing high winds, flooding and heavy snowfall Yahoo Nor'easter live updates: Trees down across Tri-State as",
+   "body": "Multiple dead as bomb cyclone nor’easter hammers East Coast CNN Powerful storms bring heavy rain and snow to the East and West coasts WBUR Bomb cyclone slams East Coast, bringing high winds, flooding and heavy snowfall Yahoo Nor'easter live updates: Trees down across Tri-State as wind gusts top 50 mph in NYC ABC7 New York Nor’easter Batters the East Coast With Rain, Snow and High Winds The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6UHc1X053MTRYNWVfclAzR1I0M2k1YmZ6ZDBYOXpJSkxONFVsS1ZTZnE2bEZFS2ZtczFjel9FRzlaMUg3MkdHMEJ6OVRaMWtONklnMDN3?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2026-12-28T21:31:16+00:00",
+   "summary": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen Ynetnews",
+   "body": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen Ynetnews",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -202,16 +483,16 @@
    "lang": "en"
   },
   {
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-   "source": "NYT World",
-   "published": "2026-12-28T21:28:08+00:00",
-   "summary": "",
-   "body": "",
+   "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-28T21:19:55+00:00",
+   "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found i",
+   "body": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
    "category": "Global",
    "is_war": false,
    "countries": [],
-   "image": "",
+   "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7184d171b1466168c1effee31f3f14c2",
    "lang": "en"
   },
   {
@@ -245,19 +526,6 @@
    "lang": "en"
   },
   {
-   "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-   "source": "The Guardian",
-   "published": "2026-12-28T20:59:25+00:00",
-   "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found i",
-   "body": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7184d171b1466168c1effee31f3f14c2",
-   "lang": "en"
-  },
-  {
    "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
    "source": "NYT World",
@@ -270,21 +538,6 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-protests-vid-cover-qplv/28int-cuba-live-global-protests-vid-cover-qplv-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "What Trump Wants in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "source": "NYT World",
-   "published": "2026-12-28T20:52:13+00:00",
-   "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "body": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-theworld-nl-top-clvh/29int-theworld-nl-top-clvh-mediumSquareAt3X-v2.jpg",
    "lang": "en"
   },
   {
@@ -376,7 +629,65 @@
    "lang": "en"
   },
   {
-   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+   "title": "Zac Brown and Kendra Scott split 7 months after wedding",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTdvdDJaM0o4bXBieHlyODd5QjBfaU1tY3NTVThVNWF4SkhpNWI1cTJIdEdONkEyQnlBN0d2YUpqTV81YW1abHdOdTJDYjM1LWtKOWZoMmN2dWdENXhyWV9DR3JzUTZyc0NEQ2N6U0dQX1BpVDZxdjZ2UllzOG5MVmtLV01uSUJ2MW8zTjQxSTA3aEs5OTg4OGdNc0FjbnRlX3lOOEpqX1gwd0F6SzByQUJPZGZoOEtRN0k2ZHBUMA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T20:20:00+00:00",
+   "summary": "Zac Brown and Kendra Scott split 7 months after wedding USA Today Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony People.com Exclusive | Inside Zac Brown and Kendra Scott’s shocking split after just 6 months of marriage Page Six Zac Brown and Kendra Scott S",
+   "body": "Zac Brown and Kendra Scott split 7 months after wedding USA Today Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony People.com Exclusive | Inside Zac Brown and Kendra Scott’s shocking split after just 6 months of marriage Page Six Zac Brown and Kendra Scott Split, Months After Greece Ceremony TMZ Zac Brown and Kendra Scott split after 7 months of marriage Yahoo News UK",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days - Deadline",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHdFdkUzVi1kbzhzYUs1UERsQVlndjdFMlE1Ykp4Y0VSdkdCcU1oOU02LWprbGZ6WnIwYXVnVHN5dUdEQXlaOFRQWm5iMlE1U2hicVdRT2I0ZzdyMVpLcnkwVlJaMVVVYTJGM1Q0SnVheTlUWFBGV3I0c3VXaUhYWGMtSU9OWnZDQ3FqWnVsQ3Q?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T20:13:00+00:00",
+   "summary": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days Deadline Fans weigh in on the new 'Harry Potter' TV series and the early verdict is overwhelmingly positive Fox News ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days V",
+   "body": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days Deadline Fans weigh in on the new 'Harry Potter' TV series and the early verdict is overwhelmingly positive Fox News ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days Variety HBO’s Harry Potter Surprised Me Completely Slate Who Is HBO’s “Harry Potter” Reboot For? The New Yorker",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFJJZWI1b09uOV9FNHhQc3R1UThRbjFXLWQ2TC1uaGN5ZmI5YXNWZDUxTGctOXV0d0tQcC16Umw2S2JWa1gxM3VqbHJzOEdCWFVGa1RxaDFjR3IyWjhmQlNUY2hiQXl6SXZCX0hsckVCczI1OXBPQ3h4WHBic1Q3ek1NMjc1eFRGZzZJNF9oUm5NdnBqMmlHamxYZGZZY3NWNUw2d2xwbTJlYndoQUdR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T20:12:58+00:00",
+   "summary": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say The Kyiv Independent",
+   "body": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Wild US plan to end Ukraine bloodbath - News.com.au",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPU193bGFlLVMtOGMxMVJnazJHX05VbzlqT3NmZmlWUnpLVUR5ZDZLN20zZHF2dWJuVzdaZ2dpd1dqTTlaTldHeDNDdmJjdmhlalNGRi1RX2phS1dfSWZOR2hpSFRvdVdXWWRLX1RwX2pVZzdJMzRrU21zc25nMFlyNFI3UHE0UjFWNTRNYkNNWEI2MEY1aEN0bkgzRXdHT1BXbS1NYWtxUC1DbFZIMml2VF9WSGJMQllqamdUWkI4QVg5WHdLcVg2UllFYjFKeDdmVXBBMXd3UUdORk5HbndDSzZQQUNEeEZQUFhMRWctSmxwbWR5dkF5T25OQ1VPQ3lTTktGRm9hSmFOZnZHb1B4Y1d3cDRDX2tDWnJpeFBR0gGjAkFVX3lxTE1DeU1iTnJhT2ZTWnphTWhxclMtSlNLVFBxYUpuZVp2dWhDaGhZRG5zNU9pRVpmb2d0OVZlaEtFd0U4Qzh3YVN4bkFjWjJpS2JKbDJqcTRBSER3TWUyXzIyUFBuaklrRDlxV2hxT1c0Q0REbDJESjBqR0FXZm9zS0owdVhlZGFEYUhGOXVKS0F5RF9GWFB0V2dDcHNHZ2NYV215aEtSSFBrbTh6QXdxM3N6TlA3SDh6TGxxWUgzMkdESzc5NU5kaWNwMUlaQVJpNE43empBN3FyNUZpWHExMEtUUl9iN3NyMXdXeWtMQ0ktTnVJUHRBdno3TUN0dU9POGpnTTdTN1U4UVo0RThsV3VLUXlaR205U3Y3U2YxeFFJamZQQQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T20:04:17+00:00",
+   "summary": "Wild US plan to end Ukraine bloodbath News.com.au",
+   "body": "Wild US plan to end Ukraine bloodbath News.com.au",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Pro-Cuba rallies planned across Australia and calls to end Aukus after US strikes on Havana",
    "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
    "source": "The Guardian",
    "published": "2026-12-28T20:02:43+00:00",
@@ -421,33 +732,31 @@
    "lang": "en"
   },
   {
-   "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "source": "NYT World",
-   "published": "2026-12-28T19:55:38+00:00",
-   "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "body": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "category": "USA / Americas",
+   "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:55:41+00:00",
+   "summary": "Nasdaq Sent Lower By Cuba Strike, Chip Bill WSJ Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba WSJ Stocks dip to start last week of 2026 The Hill US strikes against Cuba, pushing stocks lower at market open Yahoo Finance Missiles Hit Havana, and the Stock Market Barely",
+   "body": "Nasdaq Sent Lower By Cuba Strike, Chip Bill WSJ Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba WSJ Stocks dip to start last week of 2026 The Hill US strikes against Cuba, pushing stocks lower at market open Yahoo Finance Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. Barron's",
+   "category": "Global",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
+   "image": "",
    "lang": "en"
   },
   {
-   "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-   "source": "NYT World",
-   "published": "2026-12-28T19:55:18+00:00",
-   "summary": "In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.",
-   "body": "In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
+   "title": "Weight-loss drugs could slow ageing process, say scientists",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:51:00+00:00",
+   "summary": "Weight-loss drugs could slow ageing process, say scientists The Guardian See more headlines & perspectives on Google News",
+   "body": "Weight-loss drugs could slow ageing process, say scientists The Guardian See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -463,6 +772,21 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=826fc2c91026f09e29ef14eed11b008c",
+   "lang": "en"
+  },
+  {
+   "title": "Pat Forde: The 11 Dumbest Things That Happened in College Sports in 2026 - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmIzUVAwS3p2eXNkbVE4d0VOd1hkaGUxQnNEcWh0SG1CVFplUWtLVFh4Q0hPSEU3V3BBbWlkUUNrZDRiVUlaSG1iZXhFMTEyeG1RSnh6QkQxZGt0czBhT1Y1MGZEa3UzRXJYRHNjVnQ2cTFUUlFjd0VrWGx2dDVGUTd5VVJZS2NNVkFRSGpERS1SRDNYQV9zZTItTWM5NjQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:48:52+00:00",
+   "summary": "Pat Forde: The 11 Dumbest Things That Happened in College Sports in 2026 Sports Illustrated This part of the Protect College Sports Act is a discriminatory mistake The Seattle Times Couch: As college sports changes again, MSU AD Dan Bartholomae says the Spartans are ready Lansing",
+   "body": "Pat Forde: The 11 Dumbest Things That Happened in College Sports in 2026 Sports Illustrated This part of the Protect College Sports Act is a discriminatory mistake The Seattle Times Couch: As college sports changes again, MSU AD Dan Bartholomae says the Spartans are ready Lansing State Journal The Protect College Sports Act is Political Theater Aaron Sorkin Would Be Proud Of Wide Left Alex Golesh reacts to the passing of the Protect College Sports Act AL.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "NATO"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -498,6 +822,36 @@
    "lang": "en"
   },
   {
+   "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEJYRFp6VS15YVVJTG9jUGFibGZhX0lFV3ZwMXkwNzkwS0xSUTFrM2ktY1VrdC1pZjN5QnBaOUxPVHItQWMweS1hRkI0aE96b1hXUUUwZDJwaXd1ZUVnRDYzQnMwYVZWc2RlRmlwM0RzWHVWRkJDZnhFQ1VZU0U0QXNBWVZyTldraUJ0MG5ON2ctOWl1ZzlOR2NqZDJmcEdpLTdV?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:36:12+00:00",
+   "summary": "Flight disruptions ripple across Americas after U.S. attack on Cuba PBS FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted CNBC Cruise, Airline Stocks Fall After U.S. Strike Against Cuba WSJ Flight disruptions ripple across the Americas after US a",
+   "body": "Flight disruptions ripple across Americas after U.S. attack on Cuba PBS FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted CNBC Cruise, Airline Stocks Fall After U.S. Strike Against Cuba WSJ Flight disruptions ripple across the Americas after US attack on Cuba ABC News - Breaking News, Latest News and Videos FAA bans US aircraft from Cuban airspace; airlines cancel flights Fox Business",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:34:09+00:00",
+   "summary": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history NPR Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes AP News Trump’s One Moment of Inadvertent Candor The Atlantic Trump administration’s purported Cuba drone photos fu",
+   "body": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history NPR Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes AP News Trump’s One Moment of Inadvertent Candor The Atlantic Trump administration’s purported Cuba drone photos fuel skepticism ABC News - Breaking News, Latest News and Videos Attack Bolsters Rubio’s Long-Held Goal of Remaking Cuba The New York Times",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
    "source": "NYT World",
@@ -526,6 +880,19 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=8c7ea3dd2c0c0a8484bf6a0d594a9154",
+   "lang": "en"
+  },
+  {
+   "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:30:00+00:00",
+   "summary": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade? The New York Times New Texas laws for 2027: What to know KSAT Five things to watch as Texas politics enters a new era in 2027 Dallas News Thousands of bills pre-filed ahead of legislative session: what we'",
+   "body": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade? The New York Times New Texas laws for 2027: What to know KSAT Five things to watch as Texas politics enters a new era in 2027 Dallas News Thousands of bills pre-filed ahead of legislative session: what we're watching NBC 5 Dallas-Fort Worth What laws are changing in Texas in January? Here's the short list Chron",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -575,6 +942,55 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3kwUUFpX0F2bHRQWEc0azh6U1RaODVMbGxDMUZqUVpheHM2cnF3OFdWaGQwRGl5OXdpNmsyQUNvZVVrVzdqM0xBNWwtYlVjSUQyVHRmLVJmYmZWSlhUdUpqd3d0d1M2eWMxd29NUGxNaWtRczF6NVloU25YWXVWRTJpR2xFRU1SVjdiUDF4TmhlUDl2UTlIZUdNWlBEaEZ4VzdnXzBQdDVYdXRkbVNhS2lYUTh6QQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T19:17:30+00:00",
+   "summary": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president The Kyiv Independent",
+   "body": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGx6bE5TZ3RWdWd1NkUzLXdvZnpDeTM5MmdhNlpHTkZrUDhISE9lM2t6T3lOaHlCX0NSclg3dWV4QzROZ1NXWGh3UDVtYTVKc1A2M3MzNzR0eWZIWnZlSVpMc3QwYXNZS0NoQm0zQlpzNlRTSmJOQU1fSjNteEdaUTZCeVYtTTFEV0c2b0FvMU5jSnliZFE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T19:17:30+00:00",
+   "summary": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president Yahoo",
+   "body": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president Yahoo",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia Relies on Chinese Parts to Jam Starlink on Ukrainian Drones, Zelenskyy's Adviser Says - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTXlzVHJ4ZHZGdi1NRE5wVmJIZ18xWk8zNmsyZTFMVm5NNjlQOFFaUGFQY1FmRzJDMnE2RndpNHdUOFdOc2FfR3lpMElKYjRzWDJXcGNVUlJnSS1NMmhmUEJtU3dhV2pWWDRybUQ3ZFBjV1EwV19QaHZZVTRRNmZteDJBXzdXQkRzSlo2YVdsU3FpVlFvWWUzTndGTjAwQkNaM3J0Q1pjS1BET2xhUmxDZ2FLSkFTYThyNkM5Q2c5eHVuTWcwX054Nk1Ca2ZVaW9SalRN?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T19:16:44+00:00",
+   "summary": "Russia Relies on Chinese Parts to Jam Starlink on Ukrainian Drones, Zelenskyy's Adviser Says UNITED24 Media",
+   "body": "Russia Relies on Chinese Parts to Jam Starlink on Ukrainian Drones, Zelenskyy's Adviser Says UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "What to Know About the U.S. Military Strikes on Cuba",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
    "source": "NYT World",
@@ -587,6 +1003,32 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTRiMk5qeDBrZ2JUek5VMm5qZXVISXhiRGE3eV9WUkRhcW8tNHRwYWQ4UmhIb181cTNSYWR6YjZ3WnFScHlzV181ajBVV3paZEcyX2VJMGJMVVRBQWY0cmVRZXlvM294bERYbWJCb0Q5YjNmR254NWpRWUdOc0NKdENYcEpTSldSeGkyZjdmNVJNbW5LanBxZ1A4MTdRNFpPVmxjaw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:06:00+00:00",
+   "summary": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men AP News See more headlines & perspectives on Google News",
+   "body": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men AP News See more headlines & perspectives on Google News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T19:03:00+00:00",
+   "summary": "6 shot in targeted attack at California Sikh temple, authorities say NBC News Six injured in ‘targeted’ attack at a Sikh temple in California Al Jazeera 6 hurt, 1 arrested after shooting at Sikh temple in San Joaquin County NBC Bay Area 6 Wounded In Mass Shooting At NorCal Sikh T",
+   "body": "6 shot in targeted attack at California Sikh temple, authorities say NBC News Six injured in ‘targeted’ attack at a Sikh temple in California Al Jazeera 6 hurt, 1 arrested after shooting at Sikh temple in San Joaquin County NBC Bay Area 6 Wounded In Mass Shooting At NorCal Sikh Temple Patch 1 dead after Stockton-area Sikh temple shooting that also injured 5 men KCRA",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
    "lang": "en"
   },
   {
@@ -616,6 +1058,35 @@
    "lang": "en"
   },
   {
+   "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0o4Ym5BbEJHLWtnbzhGanZsMHZMMXA1SHN1UHlGMm1takl5MHlMNXRWMTV5REhYTHplOXVTdS1HZTBfcHRGVE1GTTJ0bDJkajZhTTRQZzhXWHN6VV9jRUpkeXdWSTBTTWRyMzBFZjVuTE13RWR3VjlrTmNZYkhJRFZSblo0MnBWRXd1cEh0bw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T18:56:40+00:00",
+   "summary": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" CBS News Suspect impersonated brother in rape case before Brooklyn family’s fatal crash, DA says Gothamist Brother of wrongfully arrested Brooklyn man was the real ra",
+   "body": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" CBS News Suspect impersonated brother in rape case before Brooklyn family’s fatal crash, DA says Gothamist Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA New York Daily News 4 in Brooklyn family killed in Thruway crash ABC7 New York Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says NBC News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Analysis: The year Russia's war hit a dead end on the battlefield - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T18:56:27+00:00",
+   "summary": "Analysis: The year Russia's war hit a dead end on the battlefield The Kyiv Independent",
+   "body": "Analysis: The year Russia's war hit a dead end on the battlefield The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
    "source": "NYT World",
@@ -628,6 +1099,19 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-foreign-ministry-response-jhkm/28int-cuba-live-foreign-ministry-response-jhkm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Codex Cloud lets you preview iPhone apps without a Mac - 9to5Mac",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01NlhpTU9GNC1hMXBuZHgyWjI1cWM2c19rdlJFd01PZ0pGbEF6dG1ONncyZ2tsNGtCMXUzdjFOZU1YejdDRUlWUTg3ZGx6Z0NSUVNFSUVwaXdkMjZHRHlsSWEtNzBMbEFqWTJlWGt0QVQ5OV9xMTJF?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T18:52:00+00:00",
+   "summary": "Codex Cloud lets you preview iPhone apps without a Mac 9to5Mac OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed The Next Web ChatGPT now lets you build iPhone apps right on your trusty phone Digital Trends OpenAI Codex Lets You Build iPhone Apps Without Se",
+   "body": "Codex Cloud lets you preview iPhone apps without a Mac 9to5Mac OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed The Next Web ChatGPT now lets you build iPhone apps right on your trusty phone Digital Trends OpenAI Codex Lets You Build iPhone Apps Without Setting Up Xcode The Mac Observer ChatGPT Codex Can Now Preview iPhone Apps Without Xcode iPhone in Canada",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -658,6 +1142,48 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798483195.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "‘You gotta fire Mike McCarthy’: NFL pundits slam Steelers’ coach - TribLIVE.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVW5hRS1fNjhFVXJwU3NQdWM3R0tQdjJDYVQ0eHpqd0VneURLb2hSZU11cGJyRW9IUTByNzUtLU5YX0ZTc1kwN0pZNEFERXBxTmg2aHZJM3VtRU1FLWNRZEhnYk1abzZFX1Z6WGRRUHd5NVR2UVl0SVpibGZzeTFNSHZ2dF9uOTBzRUlCY1Q1NXBCblE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T18:29:44+00:00",
+   "summary": "‘You gotta fire Mike McCarthy’: NFL pundits slam Steelers’ coach TribLIVE.com Steelers players sound off — again — after another inept offensive performance Pittsburgh Post-Gazette ‘Decimated It in Less Than a Year’ — Ex-NFL CB Puts Mike McCarthy on Blast for Wrecking Steelers’ ‘",
+   "body": "‘You gotta fire Mike McCarthy’: NFL pundits slam Steelers’ coach TribLIVE.com Steelers players sound off — again — after another inept offensive performance Pittsburgh Post-Gazette ‘Decimated It in Less Than a Year’ — Ex-NFL CB Puts Mike McCarthy on Blast for Wrecking Steelers’ ‘Admired and Respected’ Culture Yahoo Sports DK Metcalf echoes Jaylen Warren’s concerns about “culture” of Pittsburgh offense NBC Sports Angry TJ Watt Goes Off After Steelers’ Rough Loss to Panthers: ‘No Hiding the Frustration’ People.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "The moon and sun team up for another banner year of space spectaculars in 2027 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNhaFh3X2ZIR2IzNl9VSWVmcGZrUEdfakdkYWNrUUxCREJtT09SYTBJX1JSbDNCQllfUzFlcHVzaDJKSmRhU25memJ0endFMjNrcXdNOUJHWWdHTlF0ZmNmelIwOVNVcjdxOGdtSmFJNmJSX0NmcW84M2kzNWhFaDllRGNiZmI1YkYzTFRYSXZ4V0hEb3Br?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T18:28:00+00:00",
+   "summary": "The moon and sun team up for another banner year of space spectaculars in 2027 AP News Your 2027 Guide To Astrotourism: ‘Eclipse Of The Century’ And Beyond Forbes Top Skywatching Events for 2027 Universe Today NASA Artemis III and 2027 high-profile launch plans top Florida space ",
+   "body": "The moon and sun team up for another banner year of space spectaculars in 2027 AP News Your 2027 Guide To Astrotourism: ‘Eclipse Of The Century’ And Beyond Forbes Top Skywatching Events for 2027 Universe Today NASA Artemis III and 2027 high-profile launch plans top Florida space news Florida Today What’s next in space for 2027 MIT Technology Review",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T18:28:00+00:00",
+   "summary": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire AP News",
+   "body": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire AP News",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -720,6 +1246,23 @@
    "lang": "en"
   },
   {
+   "title": "Trump Shocks By Calling Taiwan Part Of China: ‘Diplomatic Malpractice’ - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFFIVGhyQi1KQjBlN2J3a1loZHRpeHREZXo0T3pqVjQySGJLU0RWV1I2dkJDaDMxc0FoQ3hCa0FsMUNZUGRNSmtiT2F1LVM5Y05wM2ZyclBpUUREVE02a1o3akVqYU9sTkxXRVNkNWRnZnl3aTBCYWNJZ1BYMzBXeF9hN0pZeFdIMnZNOHlXMzlfc0FVY0dER3p5Z1U4UGlCeDhBZzFPUU5iN1ZCVnJFMHlzZ0p6NDNvWkFYWg?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T18:11:15+00:00",
+   "summary": "Trump Shocks By Calling Taiwan Part Of China: ‘Diplomatic Malpractice’ Forbes",
+   "body": "Trump Shocks By Calling Taiwan Part Of China: ‘Diplomatic Malpractice’ Forbes",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
    "source": "NYT World",
@@ -735,18 +1278,36 @@
    "lang": "en"
   },
   {
-   "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-   "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-   "source": "The Guardian",
-   "published": "2026-12-28T18:00:26+00:00",
-   "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba , with t",
-   "body": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba , with the region’s largest democracy, Brazil, denouncing what it called “a flagrant violation of international law”. “The Brazilian government condemns in the strongest terms the military attacks perpetrated by the United States against the Republic of Cuba,” the country’s foreign ministry said on Monday, as Latin America woke up to reports of the US president’s latest intervention in a region he hopes to dominate through his controversial “Donroe doctrine” . Continue reading...",
-   "category": "USA / Americas",
+   "title": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEg3T0lQbFkzV2stZEpIRlI0NjgtNjlUYldtWVc2NncyYklwX2ZTR1JLVEIwUUVhUGNQenBFQ0gtSDZVZFJaYUlGbjNIa3BkLXZNUEFGY2V5UEM1Y05NaEE4LXVQbVY0Rm42YUlKMWkwNGJaSlJ3a3phLVVyWHZqc2VjR0TSAYoBQVVfeXFMTzZaTGk5Y0JVTlRuRFVTeFVqQ2JxM1VGdDhUNnZIMk5SY1BYTlV3SlJYd1VSSE9Vd3FOY1NKXzd5RUpjZTBQUDY1VTR0WnByeF9UZXdxaURkemFtWWgzRkNLdHBTZmNBQVVWSlc1RjdFWUtEenQyMHNCODRHVWllUlZpOVJ5dnMtV0h3?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T18:02:00+00:00",
+   "summary": "Taiwan asserts autonomy after Trump refers to island as ‘China’ The Hill",
+   "body": "Taiwan asserts autonomy after Trump refers to island as ‘China’ The Hill",
+   "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "China",
+    "Taiwan"
    ],
-   "image": "https://i.guim.co.uk/img/media/b70ed80ff01c466724a861db1982ff5c013fd225/444_0_3709_2967/master/3709.jpg?width=140&quality=85&auto=format&fit=max&s=70430e916404339c803ec79e87c3454f",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T18:01:52+00:00",
+   "summary": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident ABC News - Breaking News, Latest News and Videos Finland Says Russia Has Violated Its Airspace a Second Time T",
+   "body": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident ABC News - Breaking News, Latest News and Videos Finland Says Russia Has Violated Its Airspace a Second Time This Week WSJ Finnish president says downed object was likely a Russian cruise missile AP News Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -778,6 +1339,19 @@
    "lang": "en"
   },
   {
+   "title": "Ousted Bangladesh PM Hasina says she was blocked from returning home - Courthouse News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlhSU45enhKc196Ql84RHpTUktZWkRfcV9QV2w3WFVJUzNYdFdRb0diS2x2X1RuTWUzbjREc3dYSDEyOEhqLUh0bGowY2hDT3FRcEFKUEJvWl9FQkFGdHFfVGRLTEFEclhKMDZuSXExd1BnQ0pFcWF3UDU3SEhYdkNWXzZybUJIMzQzdy1fempqZEZyTmp0eXJBM3o0RWZoSVE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T17:47:38+00:00",
+   "summary": "Ousted Bangladesh PM Hasina says she was blocked from returning home Courthouse News Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh BBC EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son ",
+   "body": "Ousted Bangladesh PM Hasina says she was blocked from returning home Courthouse News Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh BBC EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says Reuters Ousted prime minister Sheikh Hasina denied entry into Bangladesh The Guardian Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says The New York Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
    "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
    "source": "The Guardian",
@@ -790,6 +1364,23 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=4aa17544849c93cee46c81c8f2289e6f",
+   "lang": "en"
+  },
+  {
+   "title": "Trump says Fed a bigger enemy to US than China, Russia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T17:42:00+00:00",
+   "summary": "Trump says Fed a bigger enemy to US than China, Russia The Hill The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates CNBC Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most ",
+   "body": "Trump says Fed a bigger enemy to US than China, Russia The Hill The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates CNBC Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’ Fortune Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. Barron's President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With The Motley Fool",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -847,6 +1438,21 @@
     "Iran"
    ],
    "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=140&quality=85&auto=format&fit=max&s=8d09e4824b4baf41cbcc198f139392ae",
+   "lang": "en"
+  },
+  {
+   "title": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHdXZXAtNjhqcDhIVkg3WXdPN20zVzNOSnkyTE5mUEFuNHloOTFqRjdlakhNaUFINTZleVpQbFBvcUJYREF0emNURGtSbmFDNnAtXzRjbk10eTdEYkw4VktwVTlyamt6T2lJSGlSRU1JNmczZ3B2ZV9FczREdXZxdGludmhCNXRTeG11M1ZRX01Zelh6NklHdWdVb3U4YUdTUk9F?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T17:16:22+00:00",
+   "summary": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says The Kyiv Independent",
+   "body": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says The Kyiv Independent",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -960,6 +1566,23 @@
    "lang": "en"
   },
   {
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T16:41:14+00:00",
+   "summary": "Trump will not sign China AI chip bill but will let it become law Reuters Trump’s Remarks on Taiwan Hint at Major Policy Change The New York Times How new U.S. chip export curbs would impact China and the world Fast Company Exclusive: Trump warns chip bill could lead to World War",
+   "body": "Trump will not sign China AI chip bill but will let it become law Reuters Trump’s Remarks on Taiwan Hint at Major Policy Change The New York Times How new U.S. chip export curbs would impact China and the world Fast Company Exclusive: Trump warns chip bill could lead to World War III Axios Trump says he won’t sign chips export control bill but it will become law without him AP News",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Lao Huo Tang founder and daughter win S$100,000 in lawsuit against former business associates",
    "link": "https://www.channelnewsasia.com/singapore/lao-huo-tang-founder-win-suit-bu-shen-xi-6739316",
    "source": "CNA World",
@@ -1018,6 +1641,21 @@
    "lang": "en"
   },
   {
+   "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ - Variety",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmFpRTk0d3hVQ3BLVW1tQ2lfV2ZVRlJLei1XMFB6cG10MFAtYjRoMFFJdlpNdXVHeFpFeGNjNDF2UXpkdExvaGZjNUtpdk0xcUhraUZDRmNnYTh1ZS1fTV9IYTRJc0RsV3ZfRXhrMnZkdGlnRS10SkRYcHhCRmNhemYzSG44VU04UGhwREUxd04yN2NLd204YQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T16:34:00+00:00",
+   "summary": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ Variety Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy” Deadline ‘No More Russos’: Why MCU Fans Hate A",
+   "body": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’ Variety Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy” Deadline ‘No More Russos’: Why MCU Fans Hate Avengers: Doomsday’s New Post-Credits Scene Yahoo 'Avengers: Doomsday' mid-credits and post-credits scenes explained Space Joe Russo, here to help, walks us through Doomsday's very short post-credits scene A.V. Club",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Why Cuba's economy is collapsing",
    "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1048,6 +1686,23 @@
    "lang": "en"
   },
   {
+   "title": "Taiwan admonishes Trump for reference to island as part of China - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmNfSzBzbHM4TnB1WHdpdHFyYkFqSzNlRFVRdy1UdWpfdVdjVFgxVXdHeE9OMmxXYVktUnQwT0kyQ0dlcWJ5RWx1NFpnOHBQQ0pUOVlXejhQOHh6b3NzWlJ2ZDlxVlNwQXlIYk5DZlJXYllWMm5qWm5MVXZZWnZuNVBVTS00czZwV1lYaWVNOHgwRUVUWkpNckNiT0Fqbm1Fb0I1M0twUWd3QmlsR2RJOHFhVUE?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-28T16:31:27+00:00",
+   "summary": "Taiwan admonishes Trump for reference to island as part of China The Washington Post",
+   "body": "Taiwan admonishes Trump for reference to island as part of China The Washington Post",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
    "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
    "source": "The Guardian",
@@ -1058,6 +1713,22 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=b6bf7db2d2ed7b60b568c69b60c61920",
+   "lang": "en"
+  },
+  {
+   "title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1Z0UDFxdk81NmdHMUZ1V3I5Y2U3NzdQM2RrZ3V3WTRtQUpnOEk5a0hRMTRqRG9FLWZRMWdoOFRxUGgzMW1LaDZray1QVDV5S2xWaWY4dU1EZzhCNDIzRXFoa0pxaGIwYUlqa0hfdHR3M0ZCMGVXUU9fU2JQd2FNenBGSWVQZ2tGZEtrQ2RYY29kNWlFS0p1b0xsV1BUU1ctSmFSeHZn?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T16:16:00+00:00",
+   "summary": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. Business Insider China's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S. CBS News Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 tim",
+   "body": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. Business Insider China's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S. CBS News Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents Fortune ‘Have you seen their car?’: Tesla falls behind a Chinese company Elon Musk once mocked Yahoo Finance All I want for Christmas is a BYD Politico",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1119,18 +1790,49 @@
    "lang": "en"
   },
   {
-   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "source": "NYT World",
-   "published": "2026-12-28T15:58:43+00:00",
-   "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-   "body": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "title": "12 killed in airstrike at Yemeni market, and other Mideast news - WTOP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTy1KQmxWYXhnUFB6OFp5M0FCX1gyVE1lclJLYkV1VlhJa0ZzNzJNZUFuUzQxeWdjY3I5QmlOVWhBd1M1akFIUUg2TVpDTTlydlE0VURXVV9lZHhMN19ucmowekRCZDhCWE42ZTZ1OUpNQm43MWJnVVJqS1lEWnZBdnZtSDV3ODVyd1J1WTVwZzlKV1NRVTNIc0JQN2VaUQ?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T16:05:08+00:00",
+   "summary": "12 killed in airstrike at Yemeni market, and other Mideast news WTOP News",
+   "body": "12 killed in airstrike at Yemeni market, and other Mideast news WTOP News",
    "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Yemen"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "12 killed in airstrike at Yemeni market, and other Mideast news - The Tribune-Democrat",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMllOMGZKUEdzbjl1YmJmZHJxWEhtZ2l3RFg3WDhyOGVlU2NNdjBadGxyaWhoeWIxSlY2RWpCbjllUVlnMEVTYk01VDJLZWlEQ2NyNGJXU3pQMTFVeTczUzNPY3BOVXZpRDRNc180b3VTeV9BT25nMGJkUVZ4SFdrWnlZS3dqcnd1cDRGWDN0bHhHc0c2amMzcGdCRzl5Ni16NlkwMVByaWxFblE2OWVtRUttdWpwd0lKeUQ5M0t6UERrSmRrZTM0Q3Fodk9uYzFHcE9sd283U25CNmRFU3N4MHBFQklfSEp3?oc=5",
+   "source": "Google News · War",
+   "published": "2026-12-28T16:05:00+00:00",
+   "summary": "12 killed in airstrike at Yemeni market, and other Mideast news The Tribune-Democrat",
+   "body": "12 killed in airstrike at Yemeni market, and other Mideast news The Tribune-Democrat",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Yemen"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmxGUmZrM29fbVhpcHl5RG9MMXBZWVZtTVcwRElCalpURFRqNk5NcUlTVV96ajVYZlpDRTdxLUdaemlyZDBTQ0d0SlBjLUNMR1NkSW5BbjVtUExlZEZJS2N4cWlqcDBUVlpScFZvb0RXT25DMEw4WE1CYWhZb0wzRHlycDRyUEhxSDVoR3c1M0EzV0oxN09oNXdLMU1Uc0U4WVZZOUZFQzZxQmloeHBTV0c0d3U5VmdoYk1YdlY3NnBQQ3Fl0gHKAUFVX3lxTFB1eVFQRUs3MTBTMmtMOS1GNHA5R2RLVmRKZW1PS2NpVkZWV2NrWTZSQnFSS0RKb1FSUTBDVzhEelVmTklEaU1tUDhienJhNjEwQTRXN3FQV295OXBPbThZWjZnY1JSRzhkWEh5aS16OUFDRUJobldMUGplZnk0di1VOFVjcGJ0NnZha1cxdjJfMVRNcGhfNnptVjFlemRuNjAzbzFlZmdtSV9jeWtIRm5hTU5Ycjl1dzdHcW9rcFpBcVJMeF85SHlPamc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T16:00:45+00:00",
+   "summary": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder' Fox News American Socialists Respond to Donald Trump’s Cuba Strikes Newsweek Cubans told us Trump should act. But they saw danger, too | Opinion Yahoo US-Cuba relations grou",
+   "body": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder' Fox News American Socialists Respond to Donald Trump’s Cuba Strikes Newsweek Cubans told us Trump should act. But they saw danger, too | Opinion Yahoo US-Cuba relations group with DC members expresses worry for Cuban civilians, calls for end to strikes WTOP News Palestine WUCP: Trade Union Coalition Condemns the Attack on Cuba WFTU",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "Israel"
+    "United States",
+    "Palestine"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1147,270 +1849,32 @@
    "lang": "en"
   },
   {
-   "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T15:34:24+00:00",
-   "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-   "body": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-   "category": "USA / Americas",
-   "is_war": false,
+   "title": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say - Meduza",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVNmdHRjUGxpMTJXTTRfZXhmTHRaV3dXNy1ONzZHUEpWYkhGZzZlM093eE1wNW92UVJjSHhTQXBuSlJFYzFNRWNfd0NDNW81b19NV3pqYmt5cjRyOEozUWt2N2VvQ091UnZXMHFXRS1jcEdYXzI0cmpReVN5RENOT2pwRkZuQ2FlRkNQZm5QdzBQNVVBWWFOQWpXSHNwQW9JQVNuUFNNSkxQRjYzSy1KSGN1bzE0S1lET2Z3RDNjbVBPZWpVMnhBVFpPaWJhbVVocUp0azA4UmRmZnU3UDQ00gHkAUFVX3lxTFBPbG9FRWhrLXBGMVFlc2txMlljblJqNTNUN3ZqNENzMDFaYVZ0c3NjZnJxTE1BLWJRTTU5VTNxRmZValBrV0hBTS16R3UyZlNqd3RIT3A3cVQzZlZjV0E2cVY1NVpJMnR3cTNfYmFNTnZWbGJRdGFabHR3bWlQNEF4b1J2R2V4Q0NYMXFHcnhJYnBGNmgwdnJOVzNvckc2ZGRDOUZJdlFoUWtpOGNsZThaWWsyaGNROTFTQUU1REF5alZIRV9IRV9vdUVqOEZ3VHl2Q0NSbzlPcDd4ZnJVLUxxd2doVQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-28T15:42:00+00:00",
+   "summary": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say Meduza",
+   "body": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say Meduza",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "United States"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T105000Z_1059004119_RC2XGPABF73V_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1798455798.jpg?resize=800%2C600",
+   "image": "",
    "lang": "en"
   },
   {
-   "title": "Four Hills Tournament: Women jump for the first time",
-   "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T15:25:00+00:00",
-   "summary": "​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.",
-   "body": "​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.",
+   "title": "AirPods Pro 3 firmware bug drains iPhone storage - Cybernews",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVJOc3Y5eXl1RXdHazF0dzBmQ0FKdGtEYWVydk10VWdaTFJnRkpkc1hzZVQ3dHZZQUhtVzNoWGRwWG9LUHZjb1NtcC04UjZzVWpzQ2JFVWk3ZTZ4UUptWW9JeEpFVXZHcXNISA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-28T15:34:48+00:00",
+   "summary": "AirPods Pro 3 firmware bug drains iPhone storage Cybernews",
+   "body": "AirPods Pro 3 firmware bug drains iPhone storage Cybernews",
    "category": "Global",
-   "is_war": false,
+   "is_war": true,
    "countries": [],
-   "image": "https://static.dw.com/image/80308331_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US launches strike on Cuba: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T15:22:57+00:00",
-   "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-   "body": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3H88KE__v2__HighRes__TopshotCubaUsPoliticsAttack-1798446218.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "New Year's Eve countdown in Singapore: What to know about road closures, MRT changes and crowd control measures",
-   "link": "https://www.channelnewsasia.com/singapore/new-year-eve-countdown-road-closures-mrt-marina-bay-kallang-6739221",
-   "source": "CNA World",
-   "published": "2026-12-28T15:17:00+08:00",
-   "summary": "The police are expecting large crowds at Marina Bay and The Kallang.",
-   "body": "The police are expecting large crowds at Marina Bay and The Kallang.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--j5AYgKKh--/c_crop,h_900,w_1600,x_0,y_126/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2025/12/31/jem_0104.jpg?itok=FkzeDKZZ",
-   "lang": "en"
-  },
-  {
-   "title": "Indian students detained during protest against US strike on Cuba",
-   "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T15:04:43+00:00",
-   "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-   "body": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798470239.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-   "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
-   "source": "The Guardian",
-   "published": "2026-12-28T15:00:23+00:00",
-   "summary": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire. ",
-   "body": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire. The National Centre for Teaching Black History will open in Liverpool in 2029, with ambitions to influence the national curriculum – coinciding with phases of the government’s national curriculum overhaul . Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United Kingdom",
-    "Egypt"
-   ],
-   "image": "https://i.guim.co.uk/img/media/06982bf6f25d1ba21f4ecd313880ac8c9edc83ee/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=265c952ad822f59eec916f1eeab34bff",
-   "lang": "en"
-  },
-  {
-   "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-28T14:55:28+00:00",
-   "summary": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-   "body": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798469678.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-   "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T14:47:15+00:00",
-   "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-   "body": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-   "source": "NYT World",
-   "published": "2026-12-28T14:40:06+00:00",
-   "summary": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
-   "body": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-sanger-wfzh/28int-cuba-live-sanger-wfzh-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
-   "source": "NYT World",
-   "published": "2026-12-28T14:27:45+00:00",
-   "summary": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
-   "body": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-whos-next-0001/28int-cuba-live-whos-next-0001-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Why has the US launched an attack on Cuba?",
-   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T14:19:07+00:00",
-   "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-   "body": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Can Africa build its own humanoid robots?",
-   "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T14:09:00+00:00",
-   "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
-   "body": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80307721_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "First Thing: Trump says US has attacked Cuba",
-   "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
-   "source": "The Guardian",
-   "published": "2026-12-28T14:01:21+00:00",
-   "summary": "President claims strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast • Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has said the ⁠US ​military launched a “p",
-   "body": "President claims strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast • Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has said the ⁠US ​military launched a “precision strike” on Cuba to “eliminate” the country’s drone and missile program. What has Trump said about the strikes? “Our strike on Cuba was completely successful, and all offensive weapons, of which ⁠there were many, have been eliminated and destroyed,” Trump posted on Truth Social , adding that a military facility and a naval shipyard were ​hit. How did we get here? Speculation had mounted in recent weeks about a possible US military intervention in Cuba, as the Trump administration reportedly urged Cuban leaders to accept exile in Turkey or face a military intervention similar to the operation that ousted President Nicolás Maduro in Venezuela. How are international leaders reacting? Emmanuel Macron, the French president, condemned the strikes, posting on X that they had been “carried out in violation of international law”. The attack was also condemned by countries including China, Russia, Brazil and Mexico. This is a rapidly developing story. Follow our live coverage here . What is the legislation designed to do? Restrict the export of advanced AI chips to China and other countries of concern, install location-tracking in AI chips, and synchronize US export control laws with allies to prevent chip diversion. It passed the House of Representatives and Senate this month. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States",
-    "China"
-   ],
-   "image": "https://i.guim.co.uk/img/media/0fcb3f7cbb9c03b8a9aab7e2fa2e5eb35a23f9c7/853_0_6467_5174/master/6467.jpg?width=140&quality=85&auto=format&fit=max&s=7023ea3866f0e29ca1b4397978f74e1a",
-   "lang": "en"
-  },
-  {
-   "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
-   "source": "The Guardian",
-   "published": "2026-12-28T14:00:21+00:00",
-   "summary": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election Get our breaking news email , free app or daily news podcast The head of Queensland’s powerful Council of Unions has called for “renewal” of the st",
-   "body": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election Get our breaking news email , free app or daily news podcast The head of Queensland’s powerful Council of Unions has called for “renewal” of the state Labor party in a move expected to inflame party leadership tensions and heap further pressure on former premier Steven Miles to stand aside. Amid a widening rift between elements of the union movement and the opposition leader, the Queensland Council of Unions general secretary, Jacqueline King, told Guardian Australia it was time for “a renewed team” to run the party, following Labor’s crushing defeat in Victoria’s state election last month. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Australia"
-   ],
-   "image": "https://i.guim.co.uk/img/media/dbab5620dc05efb994bb8cdc88ce98be429b2e79/503_30_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=7dd0fa2ef64ddeb25b2b1b18bcd27447",
-   "lang": "en"
-  },
-  {
-   "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-   "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-   "source": "NYT World",
-   "published": "2026-12-28T13:12:47+00:00",
-   "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.",
-   "body": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-   "source": "The Guardian",
-   "published": "2026-12-28T13:06:30+00:00",
-   "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two",
-   "body": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e",
-   "lang": "en"
-  },
-  {
-   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-   "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-   "source": "The Guardian",
-   "published": "2026-12-28T13:02:52+00:00",
-   "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him ",
-   "body": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions. The arrest last month of Tounsi, on suspicion of a connection to a terrorist act, triggered protests from civil society groups who said his detention was part of a nationwide anti-Arab crackdown. Continue reading...",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "image": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5529f3baff7226a81a82a9593949536a",
-   "lang": "en"
-  },
-  {
-   "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-   "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-   "source": "The Guardian",
-   "published": "2026-12-28T13:00:20+00:00",
-   "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powe",
-   "body": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1425,90 +1889,6 @@
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Daily-Dec-28-Cover-900x506.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Fresh date fixed in March for Amos Yee to plead guilty",
-   "link": "https://www.channelnewsasia.com/singapore/fresh-date-amos-yee-plead-guilty-march-6739071",
-   "source": "CNA World",
-   "published": "2026-12-28T12:48:00+08:00",
-   "summary": "The 28-year-old faces a mix of charges, including dodging NS obligations, making indecent communications and promoting feelings of disharmony between racial and religious groups.",
-   "body": "The 28-year-old faces a mix of charges, including dodging NS obligations, making indecent communications and promoting feelings of disharmony between racial and religious groups.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--Q71zLJi0--/c_crop,h_1125,w_2000,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/26/ayt_8008.jpg?itok=SEcXfNsn",
-   "lang": "en"
-  },
-  {
-   "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-   "source": "NYT World",
-   "published": "2026-12-28T12:29:08+00:00",
-   "summary": "",
-   "body": "",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-diaz-canel-01-jfht/28int-cuba-live-diaz-canel-01-jfht-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Over 1.2 tonnes of cannabis seized across 3 countries in Singapore-led operation",
-   "link": "https://www.channelnewsasia.com/singapore/12-tonnes-cannabis-seized-singapore-uk-thailand-6739061",
-   "source": "CNA World",
-   "published": "2026-12-28T12:23:52+08:00",
-   "summary": "Seven people were arrested, including a key member of the network who was sentenced to nine years’ imprisonment in the UK.",
-   "body": "Seven people were arrested, including a key member of the network who was sentenced to nine years’ imprisonment in the UK.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--KpvYbKyp--/c_crop,h_567,w_1009,x_1,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/04/27/screenshot_2026-04-27_113608.png?itok=wm9Z-e9H",
-   "lang": "en"
-  },
-  {
-   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T12:07:00+00:00",
-   "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-   "body": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "CNA Explains: Sharing AI-doctored images as a joke? Here’s when it could be illegal",
-   "link": "https://www.channelnewsasia.com/singapore/cna-explains-ai-doctor-photos-court-6731771",
-   "source": "CNA World",
-   "published": "2026-12-28T12:03:00+08:00",
-   "summary": "After a man was jailed over an AI-generated photo of a crocodile, CNA speaks to lawyers about when such images can land you in legal trouble and whether intent matters.",
-   "body": "After a man was jailed over an AI-generated photo of a crocodile, CNA speaks to lawyers about when such images can land you in legal trouble and whether intent matters.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--1rXDVzhn--/c_crop,h_1077,w_1915,x_1,y_143/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/22/ai-generated-images-sharing-legal-risks-singapore-gfx-cna-explains.png?itok=52TXmeT_",
-   "lang": "en"
-  },
-  {
-   "title": "Bakers bemoan impossible cake designs inspired by AI",
-   "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-   "source": "The Guardian",
-   "published": "2026-12-28T12:00:19+00:00",
-   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wi",
-   "body": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=cdf8e952fa69635ec39ecd5215644878",
-   "lang": "en"
   },
   {
    "title": "တိုင်းနှင့် ပြည်နယ်ငြိမ်းချမ်းရေးညီလာခံ စသော်လည်း စစ်ကြောင်းထိုး ဗုံးကြဲမှု မပြတ်လုပ်နေ",
@@ -1539,6 +1919,19 @@
    "lang": "my"
   },
   {
+   "title": "စစ်တပ်ထိုးစစ်ကြောင့် ရွှေဘိုပေါ်ဆန်းတောင်သူများ စပါးမရိတ်နိုင်ဘဲ ထွက်ပြေးနေရ",
+   "link": "https://myanmar-now.org/mm/news/83375/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-28T11:08:05+00:00",
+   "summary": "ကမ္ဘာ့အကောင်းဆုံးဆန်အဖြစ် ရွေးချယ်ခံထားရသည့် ပေါ်ဆန်းမွှေးဆန်ကို အဓိက စိုက်ပျိုးထုတ်လုပ်ရာ ရွှေဘိုခရိုင် ဝက်လက်မြို့နယ်ကို စစ်ကြောင်းဝင်လာခြင်းကြောင့် ဒေသခံများသည် ရိတ်သိမ်းခါနီး စပါးခင်းများကို ပစ်ထား၍ ထွက်ပြေးတိမ်းရှောင်နေရသည်။",
+   "body": "ကမ္ဘာ့အကောင်းဆုံးဆန်အဖြစ် ရွေးချယ်ခံထားရသည့် ပေါ်ဆန်းမွှေးဆန်ကို အဓိက စိုက်ပျိုးထုတ်လုပ်ရာ ရွှေဘိုခရိုင် ဝက်လက်မြို့နယ်ကို စစ်ကြောင်းဝင်လာခြင်းကြောင့် ဒေသခံများသည် ရိတ်သိမ်းခါနီး စပါးခင်းများကို ပစ်ထား၍ ထွက်ပြေးတိမ်းရှောင်နေရသည်။",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/IMG_7461-scaled-1-1024x683.jpg",
+   "lang": "my"
+  },
+  {
    "title": "ကျားဖြန့်တိုက်ဖျက်ရေး မဲခေါင်ဒေသတွင်းနိုင်ငံတွေ ပူးပေါင်းဖို့ ဦးမင်းအောင်လှိုင်ပြော",
    "link": "https://rfa.org/burmese/news/2026/12/28/online-scams-cyber-scam-syndicates-mekong-lancang-cooperation-lmc-min-aung-hlaing-cross-border-crime/",
    "source": "RFA Burmese",
@@ -1552,30 +1945,19 @@
    "lang": "my"
   },
   {
-   "title": "Beau Greaves: History-making darts player aiming for world title",
-   "link": "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T11:04:00+00:00",
-   "summary": "Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?",
-   "body": "Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?",
-   "category": "Global",
+   "title": "ကျားဖြန့်နှင့် နယ်စပ်ဖြတ်ကျော် ရာဇဝတ်မှုများအပြင်းထန်ဆုံး အရေးယူမည်ဟုမြန်မာအပါအဝင် မဲခေါင် ၆ နိုင်ငံကြေညာ",
+   "link": "https://myanmar-now.org/mm/news/83372/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-28T10:49:23+00:00",
+   "summary": "ယနေ့ထုတ်ပြန်သည့် ကွေ့လင်ကြေညာစာတမ်းတွင် ရေအရည်အသွေးဆိုင်ရာ ပြဿနာများသည် လန်ချန်း - မဲခေါင် ပူးပေါင်းဆောင်ရွက်ရေး မူဘောင်အောက်၌ ဖြေရှင်းရမည့် အရေးပါသော ကိစ္စရပ်ဖြစ်သည်ဟု ဖော်ပြထားသည်။",
+   "body": "ယနေ့ထုတ်ပြန်သည့် ကွေ့လင်ကြေညာစာတမ်းတွင် ရေအရည်အသွေးဆိုင်ရာ ပြဿနာများသည် လန်ချန်း - မဲခေါင် ပူးပေါင်းဆောင်ရွက်ရေး မူဘောင်အောက်၌ ဖြေရှင်းရမည့် အရေးပါသော ကိစ္စရပ်ဖြစ်သည်ဟု ဖော်ပြထားသည်။",
+   "category": "Myanmar",
    "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80304724_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T10:58:53+00:00",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "body": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-   "lang": "en"
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/mekong.avif",
+   "lang": "my"
   },
   {
    "title": "စစ်တပ်ခန့်အစိုးရဲ့ ငြိမ်းချမ်းရေးညီလာခံမှာ စစ်ဖြစ်နေတဲ့အဖွဲ့တွေ မပါဝင်",
@@ -1589,296 +1971,6 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/AUNV55JCYNGVVJQJDL4NBVZFOI.jpg?auth=1ce812bb7e278f3c178fcf99793542510d211d72a0843316f1f52635682740b6&smart=true&width=1500",
    "lang": "my"
-  },
-  {
-   "title": "Singapore Motorshow 2027 to feature new brands, model debuts and Mediacorp celebs",
-   "link": "https://www.channelnewsasia.com/lifestyle/living/singapore-motorshow-2027-6737011",
-   "source": "CNA World",
-   "published": "2026-12-28T10:27:36+08:00",
-   "summary": "Singapore Motorshow 2027 will be held from Jan 7 to 10 at Suntec Singapore Convention & Exhibition Centre.",
-   "body": "Singapore Motorshow 2027 will be held from Jan 7 to 10 at Suntec Singapore Convention & Exhibition Centre.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--zk0gj6RX--/c_crop,h_1125,w_2000,x_0,y_210/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/25/singapore-motorshow-2027.jpg?itok=iHbTvgmK",
-   "lang": "en"
-  },
-  {
-   "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-   "source": "NYT World",
-   "published": "2026-12-28T10:27:35+00:00",
-   "summary": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
-   "body": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-trump-interview-1-fvcw/28int-cuba-live-trump-interview-1-fvcw-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Are Kurdish gains unraveling across the Middle East?",
-   "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T10:14:00+00:00",
-   "summary": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-   "body": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Syria",
-    "Turkey",
-    "Iraq"
-   ],
-   "image": "https://static.dw.com/image/76665723_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Will Serbia’s New Government Take On Russia?",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "source": "NYT World",
-   "published": "2026-12-28T10:13:06+00:00",
-   "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-   "body": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Egypt: Mada Masr case highlights press freedom crackdown",
-   "link": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T10:07:00+00:00",
-   "summary": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.",
-   "body": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Egypt"
-   ],
-   "image": "https://static.dw.com/image/79736768_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "The Animals That Took the Spotlight in 2026",
-   "link": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
-   "source": "NYT World",
-   "published": "2026-12-28T10:03:41+00:00",
-   "summary": "Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.",
-   "body": "Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/02/19/multimedia/00xp-animals-punch2/00xp-punch2-qwlg-mediumSquareAt3X-v2.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Megaspeed charged with conspiring to transfer US$161.8 million worth of servers containing Nvidia chips",
-   "link": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
-   "source": "CNA World",
-   "published": "2026-12-28T10:02:00+08:00",
-   "summary": "Megaspeed, whose former chief executive officer was Chinese businesswoman Alice Huang, has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of US export controls.",
-   "body": "Megaspeed, whose former chief executive officer was Chinese businesswoman Alice Huang, has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of US export controls.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--dftpsKUu--/c_crop,h_575,w_1022,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/10/000_d6zd2ke.jpg?itok=C0CRe_gh",
-   "lang": "en"
-  },
-  {
-   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-   "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-   "source": "The Guardian",
-   "published": "2026-12-28T09:56:40+00:00",
-   "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. T",
-   "body": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=140&quality=85&auto=format&fit=max&s=32a2aa31dd6ea4bdbb54046bfd1d6540",
-   "lang": "en"
-  },
-  {
-   "title": "Extreme snowfall kills at least nine in Kashmir region",
-   "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-   "source": "The Guardian",
-   "published": "2026-12-28T09:36:50+00:00",
-   "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of dea",
-   "body": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India",
-    "Japan"
-   ],
-   "image": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=140&quality=85&auto=format&fit=max&s=faee702b32f437ca311de86d63738d52",
-   "lang": "en"
-  },
-  {
-   "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-   "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T09:35:35+00:00",
-   "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-   "body": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Mukbang: The psychology of watching strangers eat",
-   "link": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T09:24:00+00:00",
-   "summary": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.",
-   "body": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://static.dw.com/image/80256167_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "CNA Now: Trump said Cuba posed 'direct threat' to US homeland, plus other news as it happened",
-   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331",
-   "source": "CNA World",
-   "published": "2026-12-28T09:02:00+08:00",
-   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-   "body": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--OxQ2C8gF--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-01-14t205553z_3_lynxmpel0d0vi_rtroptp_3_usa-cuba.jpg?itok=ZFJnHfng",
-   "lang": "en"
-  },
-  {
-   "title": "Germany: 2 dead, several missing after apartment building collapses",
-   "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T08:53:00+00:00",
-   "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.",
-   "body": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80303546_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Key Moments Leading to the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
-   "source": "NYT World",
-   "published": "2026-12-28T08:47:34+00:00",
-   "summary": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
-   "body": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-timeline-us-pressure-kqbg/22int-cuba-live-timeline-us-pressure-kqbg-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump threatens Cuba with 'crippling' attack if it retaliates",
-   "link": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T08:42:00+00:00",
-   "summary": "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.",
-   "body": "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static.dw.com/image/80308758_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-   "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-   "source": "NYT World",
-   "published": "2026-12-28T08:31:14+00:00",
-   "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-   "body": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China",
-    "Taiwan"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-28T08:29:23+00:00",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
-   "source": "NYT World",
-   "published": "2026-12-28T07:54:18+00:00",
-   "summary": "",
-   "body": "",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw-alert/10dc-cuba-intel-qmbw-alert-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Germany news: Arms exports hit record high in 2026",
-   "link": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-28T07:41:00+00:00",
-   "summary": "Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.",
-   "body": "Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Germany"
-   ],
-   "image": "https://static.dw.com/image/80228176_6.jpg",
-   "lang": "en"
   },
   {
    "title": "စောချစ်သူ၏ KNA ၁ နှစ်ပြည့် စစ်ရေးပြအခမ်းအနား စစ်တပ် အပြင်းအထန် ကန့်ကွက်",
@@ -2053,99 +2145,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/EDT-Dec25.psd-900x506.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "ရေခဲတောင်ပေါ်က ဆေးမြစ်မုဆိုး",
-   "link": "https://rfa.org/burmese/news/2026/12/26/podcast-ep-47-dee-ram-putao/",
-   "source": "RFA Burmese",
-   "published": "2026-12-26T01:30:00+00:00",
-   "summary": "ပူတာအိုဒေသက ရေခဲတောင်တွေပေါ်မှာ ဆေးမြစ်တွေရှာဖွေရင်း အသက်မွေးဝမ်းကြောင်းပြုနေတဲ့ ကိုဒီးရမ်နဲ့ RFAကစကားပြောထားပါတယ်။",
-   "body": "ဒီတစ်ပတ်အစီအစဉ်မှာတော့ ကချင်ပြည်နယ် ပူတာအိုဒေသက ရေခဲတောင်တွေပေါ်မှာ ဆယ်စုနှစ် တစ်ခုကျော်ကြာအောင် ဆေးမြစ်တွေရှာဖွေရင်း အသက်မွေးဝမ်းကြောင်းပြုနေတဲ့ ကိုဒီးရမ်နဲ့ စကားပြောထားပါတယ်။\n\nကိုဒီးရမ်ဟာ အသက် ၁၆ နှစ်အရွယ်ကတည်းက ရေခဲတောင်ပေါ်ကျင်လည်ခဲ့ရင်း သဘာ၀ ဘေးအန္တရာယ်တွေကြားကနေ အကြိမ်ကြိမ် အသက်ရှင်လွတ်မြောက်ခဲ့သူဖြစ်ပါတယ်။\n\nစစ်အာဏာသိမ်းမှုနောက်ဆက်တွဲ ဒုက္ခသုက္ခတွေထဲ ခက်ခဲကြမ်းတမ်းစွာ ကြိုးစားရုန်းကန်နေရတဲ့ မြန်မာလူငယ်တွေရဲ့ ဘ၀တွေအကြောင်း ပြောပြနေတဲ့ “စိန်ခေါ်ချက်များနဲ့ မြန်မာလူငယ်” ပေါ့ကတ်ကို အပတ်စဉ် စနေနေ့တိုင်း ထုတ်လွှင့်နေပါပြီ။\n\nဒီအစီအစဉ်ကို RFA Burmese ရဲ့ Website, Facebook နဲ့ YouTube တွေကနေလည်း မြန်မာစံတော်ချိန် စနေနေ့မနက် တိုင်းမှာ ကြည့်ရှု နားဆင်နိုင်ပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/IUQK3WPM55ANTKM77OJCUUC4NE.jpg?auth=93036fc4a99036f3eabb3f49ab11c2bf94e574ba279b4643ca4165c35045b6d5&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "ခရစ်စမတ်စ်",
-   "link": "https://burma.irrawaddy.com/article/2026/12/26/418646.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-26T01:00:35+00:00",
-   "summary": "ဂျပန်က နိုင်ငံခြားဓလေ့ကို ယူတယ်ဆိုတာ တကယ်ကတော့ ဂျပန်ပုံ ပြောင်းပစ်တာပဲ… သူတို့ယူချင်သမျှပဲ ယူမယ်… နိုင်ငံခြား ဩဇာကို မပယ်သော်လည်း အကုန် မလိုက်နာ…",
-   "body": "ခရစ်စမတ်စ်\n\nကိုရိစုမစု (KURISUMASU)\n\nတိုကျို (Tokyo) မှာ တခါက ဒီဇင်ဘာ ညနေ အတော်စောင်းမှ လမ်းလျှောက်ပြီး အိမ်ကို ပြန်ခဲ့တဲ့အခါ မီးမှိန်မှိန် ထွန်းထားတဲ့ စာသင်ကျောင်းထဲက “သာယာ ဆိတ်ငြိမ်တဲ့ ည” (Silent Night) သီချင်းသံ ပေါ်ထွက်လာတာကို ကြားမိတယ်။\n\nရင်ထဲမှာ ထိခိုက်သွားတဲ့ ပျော်ရွှင်မှုလို့ ဆိုရမယ်။\n\nအဲဒါ အကောင်းဆုံး ကာရို (Carol) မဟုတ်လား။\n\nဥရောပမှာလိုပဲ ဂျပန်တွေ ခရစ်တော် မွေးနေ့ (Christmas) ကျင်းပနေကြပြီလို့ သိပါတယ်။\n\nအထဲမှာ ဘယ်လို အခမ်းအနား လုပ်မလဲ သိချင်လို့ ပြတင်းပေါက်က ချောင်းကြည့်ပါတယ်။ အသက်ငယ်ငယ် စုံတွဲတွေ ဒီသီချင်းနဲ့ ဝေါ့လ်စ် (Waltz) ကနေကြတာကို တအံ့တဩ တွေ့ရပါတယ်။\n\nဂျပန်တိုင်း ကုရိစုမစု (KURISUMASU) (ခရစ်စမတ်စ် Christmas) ကို သိပါတယ်။ အနောက်တိုင်းမှာ ကျမတို့ ဒီပွဲကို သဘောထားသလို သူတို့မထားပါ။\n\nကျမ မွေးဖွား ကြီးပြင်းခဲ့တဲ့ ဆွစ်ဇာလန် (Switzerland) မှာ ခရစ်တော် မွေးနေ့ကို အိမ်တွင်းမှာပဲ အေးအေးသက်သာ ကျင်းပတယ်။\n\nဂျပန်မှာ သိပ်ပျော်စရာ ဖြစ်နေတယ်။\n\nမိသားစု ဆုံစည်းပြီး ဘုရားမှာ ဆုတောင်း၊ လက်ဆောင် အပြန်အလှန်ပေး ဆိုတာတွေ မပါဘဲ ဟိုတယ် (Hotel) တွေမှာ အရက်သောက် အစားစားပြီး ကကြတယ်။\n\nဒီဇင်ဘာ (December) လဆန်း စပြီဆိုရင် သတင်းစာတွေမှာရော၊ လမ်းမက ကြော်ငြာ သင်ပုန်းကြီးတွေမှာရော ခရစ်စမတ်စ် (Christmas) နေ့မှာ ဘယ်မှာ ကပွဲကြီး၊ စားသောက်ပွဲကြီး၊ အဆိုကျော်ပေါင်းစုံ ပြပွဲဆိုပွဲ၊ ပါတီ (Party) ကပွဲ၊ ကလေးငယ်တွေ အတွက် စန်တာ (Santa) နဲ့ တွေ့ပေးမယ်။ ဝင်ကြေး ဘယ်လောက် ဆိုပြီး ကြော်ငြာတွေ တွေ့မှာပါ။\n\nကုန်လိုက်မယ့် ပိုက်ဆံ၊ တနှစ်မှ တကြိမ်ပေလို့ပဲ တော်တော့တယ်။\n\nကုန်သည်တွေ ဝင်ပြီး လုပ်ငန်းသဘော ဈေးကွက်ဖွင့်ကြတော့ ခရစ်စမတ်စ် သစ်ပင် (Christmas Tree) အစစ် နေရာမှာ ပလတ်စတစ် (Plastic) သစ်ပင် အတု၊ အိမ်လုပ် သင်းနေအောင် မွှေးတဲ့ ကွတ်ကီ (Cookie) အစား ကိတ်မုန့် (Cake) ကြီးကြီးတွေ တွေ့ရတယ်။\n\nဂျပန်က နိုင်ငံခြားဓလေ့ကို ယူတယ်ဆိုတာ တကယ်ကတော့ ဂျပန်ပုံ ပြောင်းပစ်တာပဲ ဖြစ်တယ်။\n\nဂျပန်က ဂျီစပ်စ် (Jesus) ကို ဗုဒ္ဓလို၊ ကွန်ဖူစီရပ် (Confucius) လို ထင်မယ်။ နွေဦးမှာ ဗုဒ္ဓမွေးနေ့၊ ဆောင်းလယ်မှာ ခရစ် (C hrist) မွေးနေ့ ဒါပဲကွာတယ်။\n\nကျမ အနေနဲ့ မကျေနပ်စရာ မရှိပါ။\n\nဂျပန်တွေ နိုင်ငံခြားဓလေ့ကို ယူတယ်။ ဒါပေမယ့် သူတို့ယူချင်သမျှပဲ ယူမယ်။\n\nနိုင်ငံခြား ဩဇာကို မပယ်သော်လည်း အကုန် မလိုက်နာဘူး။\n\nခရစ်စမတ် ကာရို (Christmas Carol) နဲ့ စုံတွဲ ကတယ် ဆိုတာကို ချင့်ပြီး ကျမ ပြောတာ သိလောက်တယ် ထင်ပါတယ်။ ။\n\nအယ်လီဇဗီတ စုဇုကီး (Elezabeta Suzuki)\n\n(သမိုင်းပညာရှင် ဆရာကြီး ဒေါက်တာ သန်းထွန်း မြန်မာပြန် ရေးသားသည့် ဤဆောင်းပါးကို စိတ်ကူးချိုချို စာအုပ်တိုက် က ၂၀၁၉ ခုနှစ် ဒီဇင်ဘာလတွင် ထုတ်ဝေသော “ဂျပန်မှုတစ်ရာ” ဒုတိယ အကြိမ် စာအုပ်မှ ကူးယူဖော်ပြခြင်း ဖြစ်ပါသည်။ မူရင်းမှာ A Hundred Things Japanese, Japan Culture Institute စာအုပ်ဟု သိရပြီး ဆောင်းပါး အပုဒ်ရေ ၁၀၀ ရှိပါသည်။ ဆရာကြီး မြန်မာပြန်ထားသည့် ထိုဆောင်းပါးများထဲက မူရင်းရေးသူ အယ်လီဇဗီတ စုဇုကီး (Elezabeta Suzuki) ၏ ယခု တပုဒ်ကို ထုတ်နုတ် ဖော်ပြခြင်း ဖြစ်ပါသည်။ ဆရာကြီး ဒေါက်တာ သန်းထွန်းသည် ၂၀၀၅ ခုနှစ် နိုဝင်ဘာလ ၃၀ ရက် အသက် ၈၂ နှစ် အရွယ်တွင် ကွယ်လွန်သွားခဲ့ပါသည်။)",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Japan"
-   ],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Christmas26Dec26feat-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "အလုပ်ရှင်ထွက်ပြေးလို့ အလုပ်သမားလစာမရတဲ့အကြောင်းနဲ့ ဒီဇင်ဘာ ၂၄ RFA အထူးအစီအစဥ်",
-   "link": "https://rfa.org/burmese/news/2026/12/26/myanmar-burmese-radio-show-december-26-2026/",
-   "source": "RFA Burmese",
-   "published": "2026-12-26T00:30:00+00:00",
-   "summary": "RFA ရေဒီယိုနဲ့ရုပ်သံ အထူးအစီအစဉ် - ၂ဝ၂၆ ဒီဇင်ဘာ ၂၆ ရက်၊ စနေနေ့",
-   "body": "ရန်ကုန်မြို့က ရွှေပြည်သာစက်မှုဇုန်အထည်ချုပ်လုပ်ငန်းတစ်ခုမှာ အလုပ်သမား ၃၅၀ ကျော်အတွက် လစာမပေးဘဲ နိုင်ငံခြားသားလုပ်ငန်းရှင်ထွက်ပြေးသွားတဲ့အကြောင်း သတင်းပေးပို့ချက်နဲ့ ထူးခြားတဲ့ သတင်းတွေကို တင်ပြထားပါတယ်။\n\nRFA ရေဒီယိုနဲ့ရုပ်သံ အထူး အစီအစဉ်ကို RFA Burmese YouTube နဲ့ Facebook စာမျက်နှာတွေက တဆင့် အင်္ဂါ၊ ကြာသပတေးနဲ့ စနေနေ့မနက်ခင်းမှာ အသစ်လွှင့်တင်ထမှာဖြစ်ပြီး ညစဥ် ညနေ ၇ နာရီကနေ ၇ နာရီ ၃၀ မိနစ်အထိ ရေဒီယို လှိုင်းတိုမီတာ ၁၉၊ ကီလိုဟတ်စ် ၁၅၂၄၅ ကနေ ထုတ်လွှင့်နေပါတယ်။ ။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/BB6SL77UL5CMDDE47XUCPOPXSI.jpg?auth=44a725088bdfedd2300553bb786f245d712dd5d6fcac10607d2af1e163a1d30a&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "သမ္မတအိမ်တော်ရောက် မိုးကျရွှေကိုယ်တွေ",
-   "link": "https://www.bbc.com/burmese/articles/cxm2272q94n1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-25T10:21:05+00:00",
-   "summary": "ဘီဘီစီက သီးသန့်ပြုစုထားတဲ့ စာရင်းနဲ့ ဖတ်ရှုခဲ့ရတဲ့အမိန့်ကြေညာစာတွေအရ ၂၀၂၆ ဧပြီလကစလို့ စစ်ရုံးကနေ သမ္မတအိမ်တော်/ သမ္မတရုံးတော်ရောက်လာတဲ့ အငြိမ်းစားတပ်အရာရှိ ၅၀ ကျော်အထိ ရှိနေပြီး တခြားဝန်ကြီးဌာနတွေကိုတော့ တပ်အရာရှိအယောက်နှစ်ရာ ကျော်ရောက်လာပါတယ်။",
-   "body": "ဘီဘီစီက သီးသန့်ပြုစုထားတဲ့ စာရင်းနဲ့ ဖတ်ရှုခဲ့ရတဲ့အမိန့်ကြေညာစာတွေအရ ၂၀၂၆ ဧပြီလကစလို့ စစ်ရုံးကနေ သမ္မတအိမ်တော်/ သမ္မတရုံးတော်ရောက်လာတဲ့ အငြိမ်းစားတပ်အရာရှိ ၅၀ ကျော်အထိ ရှိနေပြီး တခြားဝန်ကြီးဌာနတွေကိုတော့ တပ်အရာရှိအယောက်နှစ်ရာ ကျော်ရောက်လာပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7da/live/cb12ad20-004c-11f2-8fd1-29c2de33a09d.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "မိသားစု လွှဲပို့ငွေ ၂၈ လစာ ပြခိုင်းနေမှု အလုပ်သမားများ အခက်ကြုံ",
-   "link": "https://burma.irrawaddy.com/news/2026/12/25/418643.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-25T10:06:08+00:00",
-   "summary": "အလုပ်သမားများ၏ ပြောဆိုချက်အရ ယခုလို သတ်မှတ်ချက် ပြောင်းလဲမှုကို ကြိုတင် အသိပေး ကြေညာခြင်း မရှိဘဲ ရုတ်တရက် စတင်တောင်းခံခဲ့ခြင်းဖြစ်ပြီး ၂၈ လစာ ပြန်လွှဲငွေ အထောက်အထား မပြည့်စုံသူများကို OWIC ကတ် ပြုလုပ်ပေးခြင်း မရှိကြောင်း",
-   "body": "ပြည်ပရောက် အလုပ်သမားများ သက်သေခံကတ်ပြား (OWIC) ကတ်အသစ်လုပ်ခြင်း၊ သက်တမ်းတိုးခြင်းလုပ်ပါက ယခင် ၂၅ ရာခိုင်နှုန်း အိမ်ပြန်လွှဲငွေကို ၃ လစာပြရန် သတ်မှတ်ထားရာမှ ဒီဇင်ဘာ ၂၂ ရက်မှ စ၍ ၂၈ လစာပြရမည် ဟု အလုပ်သမား ညွှန်ကြားမှုဦးစီးဌာနမှ တောင်းသဖြင့် အလုပ်သမားများ အခက်အခဲဖြစ်နေသည်။\n\nထို ၂၈လစာကို ၂၀၂၄ ခုနှစ် အောက်တိုဘာလမှ စတင်၍ လွှဲထားကြောင်း နောက်ကြောင်းပြန် ရက်စွဲတပ်ကာ ကြိုတင်အသိပေးခြင်းမရှိဘဲ တောင်းလာခြင်းဖြစ်ပြီး အထောက်အထား မပြည့်စုံသူများကို OWIC ကတ် ပြုလုပ်ပေးခြင်း မရှိကြောင်း သိရသည်။\n\nရုတ်တရက် တိုးမြှင့် တောင်းခံလာခြင်းကြောင့် အလုပ်သမားများအနေဖြင့် ငွေလွှဲ မှတ်တမ်းများ ပြန်လည်စုဆောင်းရန် အခက်အခဲရှိလာသည့်အပြင် ယခင်က ပြသရန် မလိုအပ်ခဲ့သည့် လများအတွက်ပါ သက်သေ အထောက်အထား ပြန်လည် ရှာဖွေရမည့်အခြေအနေ ဖြစ်လာကြောင်း အလုပ်သမားများက ပြောဆိုသည်။\n\nဂျပန်မှ ခွင့်ပြန်လာသူတဦးက “Passport PJ တွေ OWIC လုပ်ရင် ၂၅ ရာခိုင်နှုန်းကို ၃ လစာ ပြတာကနေ ၂၈ လစာ ပြမှ ရမယ်ဆိုတဲ့ သတင်းက တရားဝင်စာမထွက်ပေမယ့် ဖြစ်စဉ်က အမှန်ပါ၊ ဘယ်သူတွေတိုင်ပတ်လဲဆို မြန်မာကို အလည်ပြန်ပြီး ပတ်စ်စပို့သက်တမ်းတိုးရင်း OWIC သက်တမ်းတိုး၊ ဒါမှမဟုတ် အသစ်လုပ်တဲ့ သူတွေပါ။ OWIC တနှစ်အထက် ရှိတဲ့သူတွေ၊ OWIC ကတ်လုပ်ထားတုန်းက ကုမ္ပဏီမှာပဲ လုပ်နေတဲ့သူတွေကတော့ အလည်ပြန် passport သက်တမ်းတိုးဖို့ ပြေကောင်း ပြေနိုင်ပါလိမ့်မယ်။ ဒီတော့ ပြည်ပ မြန်မာ သံရုံးမှာ သက်တမ်း တိုးဖို့ မပြေတဲ့ သူတွေက မြန်မာပြည်ပြန်တိုးနေကြတဲ့ အစီအစဉ်ကလည်း ရင်လေးစရာ ဖြစ်လာပါပြီ။ OWIC ထပ်လုပ် ရမယ်ဆိုရင် တော့ အလည်ပြန်ဖို့ မလွယ်တဲ့အခြေအနေ ဖြစ်သွားပြီ။ အပြီးပြန်မှသာ ပြေမယ့် သဘောပါပဲ” ဟု ပြောသည်။\n\nစင်ကာပူ၌ Work Permit ဖြင့် လုပ်ကိုင်နေသူများမှာ လစဉ် ၁၂၅ စင်ကာပူ ဒေါ်လာနှုန်းဖြင့် ၂၈ လစာ အတွက် စုစုပေါင်း ၃၅၀၀ စင်ကာပူဒေါ်လာ ပြသရမည်ဖြစ်ကာ တရားဝင်ဘဏ်ငွေလဲနှုန်းမှာ အမေရိကန်တဒေါ်လာလျှင် ၄၆၀၀ ကျပ်ခန့်သာရှိပြီး ပြင်ပဈေးကွက်တွင် ၅၅၅၀ ကျပ်ခန့် ရှိနေသဖြင့် ငွေလဲနှုန်းများ ကွာဟချက်ကြောင့်လည်း နစ်နာမှု ရှိနေကြောင်း သိရသည်။\n\nထိုင်းနိုင်ငံမှ အလုပ်သမားများအနေဖြင့် အခြေခံလုပ်ခလစာ ၁၂၀၀၀ ဖြင့် တွက်ချက်ကာ လစာ၏ ၂၅ ရာခိုင်နှုန်း တလလျှင် ဘတ် ၂၀၀၀ နှုန်းဖြင့် ဘတ် ၅၆၀၀၀ ခန့် ပြသရမည် ဖြစ်သည်။\n\nထိုလွှဲငွေနှင့် ပတ်သက်၍ အာဏာသိမ်းအစိုးရ အလုပ်သမားဝန်ကြီး ဦးမောင်မြင့်က “နိုင်ငံခြားမှာ ရောက်နေတဲ့သူ တွေထဲက အေဂျင်စီတွေရဲ့ ကွပ်ကဲမှုနဲ့ သွားတဲ့သူတွေကို အေဂျင်စီတွေကတဆင့် ကွပ်ကဲရတာပေါ့။ ကျနော်တို့ လုပ်လို့မရတာက တဦးချင်း သွားတဲ့လူတွေကို စီမံလို့မရဘူး။ အဲဒီတော့ သူတို့ဆီက လွှဲငွေတွေ ပြန်ရမရ မသိရဘူး။ အများသောအားဖြင့် မပို့ကြဘူး။ ခွင့်ပြန်လာတဲ့သူတွေကို များသောအားဖြင့် နောက်ဆုံး ၃ လ ပို့ထားရင် လက်ခံဖို့၊ အခွန်တနှစ်စာ လွှဲထားရင် လက်ခံဖို့ ပြောထားတာ ရှိပါတယ်။ Individual (တဦးချင်း) သွားတဲ့သူတွေ အတွက်ဆို ခွင့်ပြန်လာတဲ့အခါ ငွေလွှဲအပ်မှု အနည်းဆုံးတနှစ်စာ လွှဲပေးပါဆိုပြီး ညွှန်ကြားလိုက်ပါတယ်။ တကယ်လွှဲပို့ရမှာတော့ ၂၈ လစာ အမှန်အကန်ပဲ။ ဒါပေမယ့် ဖြေလျှော့တဲ့အနေနဲ့ တနှစ်စာတော့ မဖြစ်မနေ လွှဲပါ။ သူတို့အတွက် မနာပါဘူး” ဟု ပြောဆို ထားသည်။\n\nပြည်ပရောက် မြန်မာအလုပ်သမားများအနေဖြင့် လစာ ၂၅ ရာခိုင်နှုန်း ငွေလွှဲပို့ထားသည့် အထောက်အထား မပြနိုင်ပါ က နိုင်ငံကူးလက်မှတ်နှင့် အလုပ်သမားကတ် (OWIC) သက်တမ်းတိုးခွင့် ပိတ်ခံရခြင်း အပါအဝင် ပြည်ပ ပြန်လည် ထွက်ခွာခွင့် ကန့်သတ်ခံရခြင်းများ ရှိသည်။\n\n“ဒီဝန်ကြီးဌာနရှိနေတာက တနှစ် စာ ၃ မျိုးလောက် ထုတ်ပြီး ဒုက္ခပေးတယ်။ ကောင်းကျိုးပေးတာ ဘာတခုမှ မရှိဘူး။ အလုပ်သမားတွေရဲ့ အခက်အခဲကို ဘာတခုမှ မကူညီတဲ့အပြင် တနှစ်ကို ၃ ကြိမ် ၃ ခါ စိတ်သောက ပေးတယ်။ ပြည်ပရောက် အလုပ်သမားတွေ စကားကို ဘာတခုမှ နားမထောင်ဘဲ လုပ်ချင်ရာ လုပ်နေတဲ့ ဝန်ကြီးဌာန။ ကိုယ့်ပိုက် ဆံနဲ့ကိုယ် နိုင်ငံတော်ကို အခွန် ဆောင်ပြီး ဒုက္ခတွေ သောကတွေ ပေးဝယ်နေရသလိုပဲ” ဟု ပြည်ပရောက် အလုပ်သမားတဦးက ပြောသည်။\n\nလက်ရှိ ပြည်ပရောက် မြန်မာ လုပ်သားများကမူ လစာ၏ ၂၅ ရာခိုင်နှုန်းကို တရားဝင် လမ်းကြောင်းမှ ပြန်လွှဲဖို့ ဆိုသည် က ၎င်းတို့ သတ်မှတ်သည့် ငွေဈေးနှုန်းနှင့် ပြင်ပ ငွေလဲလှယ်နှုန်းထား ကွာဟမှုများကြောင့် လွှဲရန် အခက်အခဲ ရှိနေ သည့် ကြားမှ ယခု ၂၈ လစာ လွှဲထားငွေ ပြရမည် ဆိုလာသည့်အခါတွင် ပိုမို အခက်အခဲ ကြုံလာရပြီ ဖြစ်ကြောင်း ဆိုသည်။\n\nပြည်ပသို့ ထွက်ခွာ၍ အလုပ် လုပ်ကိုင်နေကြသည့် မြန်မာ အလုပ်သမားများအနေဖြင့် မိသားစု လွှဲပို့ငွေ ၂၅ ရာခိုင်နှုန်း လွှဲပြောင်းထားသည့် အထောက်အထားနှင့် ဝင်ငွေခွန် ၂ ရာခိုင်နှုန်း ထမ်းဆောင်ထားသည့် အထောက်အထားများကို တင်ပြကြရန် သတ်မှတ်ထားခြင်း ဖြစ်သည်။\n\nအဆိုပါ အထောက်အထားများကို နိုင်ငံကူးလက်မှတ် သက်တမ်း တိုးချိန်၊ မည်သူမည်ဝါ ဖြစ်ကြောင်း သက်သေခံ လက်မှတ် (CI) လုပ်ချိန်နှင့် ခွင့်ပြန်မှ ပြန်လည် ထွက်ခွာချိန်များတွင် တင်ပြရန် သတ်မှတ်ထားခြင်းလည်း ဖြစ်သည်။\n\nဒီဇင်ဘာ ၁၈ ရက်က ပြည်ပ နိုင်ငံများသို့ မိမိ ကိုယ်ပိုင် အစီအစဉ်ဖြင့် အလုပ် သွားရောက် လုပ်ကိုင်မှုများ အားလုံးကို အာဏာသိမ်း အစိုးရ လက်အောက်ခံ အလုပ်သမား ဝန်ကြီးဌာနက ဒီဇင်ဘာလ ၂၁ ရက်မှ စတင်၍ ပိတ်ပင်လိုက်ပြီး ပြည်ပ အလုပ်အကိုင် အကျိုးဆောင် လိုင်စင်ရ အေဂျင်စီများဖြင့်သာ ပြည်ပသို့ အလုပ် လုပ်ကိုင်ခွင့် ပြုမည် ဖြစ်ကြောင်း ထုတ်ပြန် ကြေညာထားသည်။\n\nအဆိုပါ ညွှန်ကြားချက်တွင် ပြည်ပနိုင်ငံများသို့ ကိုယ်ပိုင်အစီအစဉ်ဖြင့် ကျွမ်းကျင် လုပ်သားသစ်အဖြစ် သွားရောက် လိုသူများအနေဖြင့် ပြည်ပအလုပ်အကိုင် လမ်းညွှန် သင်တန်း တက်ရောက်ခွင့်၊ ပြည်ပ အလုပ်အကိုင် အလုပ်သမား သက်သေခံကတ် (OWIC) ပြုလုပ်ခွင့်နှင့် ပြည်ပ ထွက်ခွာခွင့် ဆိုင်ရာ လျှောက်ထားမှုများကို လိုင်စင်ရ အေဂျင်စီများမှ တဆင့်သာ ဆောင်ရွက်ရမည် ဖြစ်သည်။\n\nထို့ကြောင့် ကိုယ်ပိုင် အစီအစဉ်ဖြင့် ပြည်ပသို့ သွားရောက် အလုပ် လုပ်ကိုင်ခွင့် ပိတ်ပင်ခံလိုက်ရခြင်း ဖြစ်ပြီး ပြည်ပသို့ အလုပ် သွားလုပ်လိုသူများ အနေဖြင့် အေဂျင်စီများနှင့် ချိတ်ဆက် ဆောင်ရွက်ရတော့မည် ဖြစ်သည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/OWICcard11Mar25feat-900x476.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "အထည်ချုပ်ပိုင်ရှင်ထွက်ပြေးလို့ အလုပ်သမား ၃၅၀ ကျော် လစာအခက်အခဲဖြစ်နေ",
-   "link": "https://rfa.org/burmese/news/2026/12/25/workers-get-hardship-after-garment-factory-owner-fled/",
-   "source": "RFA Burmese",
-   "published": "2026-12-25T00:26:49+00:00",
-   "summary": "“သူသွားနိုင်တဲ့နေရာတွေမှာ လဝကကို ပြောပြီးတော့၊ လေဆိပ်တွေကို ပြောပြီး တားထားရမှာ။ ဒါမှ လုပ်ငန်းရှင်ရှိမှာ”",
-   "body": "ရန်ကုန်တိုင်း၊ ရွှေပြည်သာမြို့နယ်၊ စက်မှုဇုန် (၃) မှာရှိတဲ့ မြန်မာဟိုင်ရှိန်း (Myanmar Haisheng Fashion Clothes Company Limited) အထည်ချုပ်စက်ရုံမှာ အလုပ်သမား ၃၅၂ ယောက်အတွက် လုပ်ခလစာကျန်ငွေ သိန်း ၅၀၀ နီးပါး (ကာလပေါက်ဈေး အမေရိကန်ဒေါ်လာ တစ်သောင်းနီးပါး) ကိုမပေးဘဲ စက်ရုံပိုင်ရှင်ထွက်ပြေးသွားတဲ့အတွက် စားဝတ်နေရေးခက်ခဲနေတယ်လို့ အလုပ်သမားတွေက RFA ကို ပြောပါတယ်။\n\nအဲဒီစက်ရုံပိုင်ရှင်ဟာ ကိုရီးယားနိုင်ငံသူဖြစ်ပြီး ဂျပန်နိုင်ငံက တော့ဗာလူ (TOPVALU)၊ တီဂိုရာ (TIGORA)၊ အီတလီနိုင်ငံက တာရာနိုဗာ (TERRANOVA) နဲ့ မက်ခရွန် (MACRON) စတဲ့ နာမည်ကြီးတံဆိပ်တွေအတွက် ချုပ်လုပ်ပေးနေတာလို့ သွေးစည်းညီညွတ်သောသမဂ္ဂများအဖွဲ့ချုပ် - မြန်မာ (STUM) က ပြောပါတယ်။\n\nစက်ရုံကို ၂၀၁၇ ခုနှစ် အောက်တိုဘာလမှာ မှတ်ပုံတင်ခဲ့တာလို့ ရင်းနှီးမြှုပ်နှံမှုနှင့် ကုမ္ပဏီများညွှန်ကြားမှုဦးစီးဌာန DICA ရဲ့ မှတ်တမ်းမှာတွေ့ရပါတယ်။ လစာမရတဲ့အတွက် တချို့အလုပ်သမားတွေ အဆောင်ခမပေးနိုင်တော့လို့ အိမ်ပိုင်ရှင်နှင်ထုတ်တာခံရတယ်လို့ အလုပ်သမား ကိုသက်လွင်က RFA ကို ပြောပါတယ်။\n\n“တချို့ဆိုရင် အဆောင်ခမပေးနိုင်ဘူး။ အဆောင်ပိုင်ရှင်က ဆက်မထားတော့လို့ အဆောင်ပေါ်ကနေ ဆင်းပေးရတဲ့သူတွေလည်းရှိတယ်။ သူများစက်ရုံမှာ စားဝတ်နေရေးဖြေရှင်းဖို့အတွက် နေ့စားနဲ့သွားလုပ်ကြတဲ့သူတွေလည်းရှိပါတယ်။ တော်တော်ခက်ခဲကြပါတယ်။ တချို့ကျတော့လည်း အကြွေးပေးစရာရှိတဲ့သူတွေက အကြွေးရှင်တွေကို တောင်းပန်ရတာပေါ့”\n\nအခုဆိုရင် လစာမရလို့ မဖြစ်မနေလိုအပ်တဲ့ အသုံးစရိတ်တွေအတွက် အကြွေးယူနေရတယ်လို့ အလုပ်သမား ကိုကျော်ကျော်ကလည်း RFA ကို ပြောပါတယ်။\n\n“ကြားကာလမှာ ကျွန်တော်တို့ နစ်နာနေရတာတွေကတော့ အသုံးစရိတ်၊ စားဝတ်နေရေး၊ မဖြစ်မနေသုံးစွဲရမယ့် မိသားစုထောက်ပံ့ငွေ၊ အကြွေးတွေ၊ အဆောင်စရိတ်တွေ၊ ဆေးဝါးစရိတ်အားလုံးကို လောလောဆယ်အကြွေးနဲ့ ထပ်ပြီးဖြေရှင်းနေရတယ်”\n\nအဲဒီစက်ရုံကို အောက်တိုဘာ ၁၄ ရက်နေ့ကစလို့ ယာယီပိတ်ထားခဲ့တာပါ။ အလုပ်သမားတွေက နိုဝင်ဘာ ၁၆ ရက်နေ့မှာ သက်ဆိုင်ရာဌာနတွေကို တိုင်ခဲ့ကြပါတယ်။ ဒါကြောင့် အောက်တိုဘာလ ၁ ရက်နေ့ကနေ ၁၃ ရက်နေ့အထိ အလုပ်သမားတစ်ယောက်အတွက် တစ်ရက်ကို ၁၂၀၀၀ ကျပ်နှုန်း၊ အောက်တိုဘာ ၁၄ ရက်နေ့ကနေ ၃၁ ရက်နေ့အထိ တစ်ရက်ကို ၇၈၀၀ ကျပ်နှုန်းနဲ့ ပေးရမယ်လို့ အလုပ်ရှင်-အလုပ်သမား သဘောတူခဲ့တယ်လို့ STUM အဖွဲ့က ပြောပါတယ်။\n\nနိုဝင်ဘာ ၅ ရက်နေ့မှာ အလုပ်သမားတစ်ယောက်ကို ၆၀၀၀၀ ကျပ်စီပဲပေးပြီး ကျန်တဲ့ငွေကို နိုဝင်ဘာ ၁၅ ရက်နေ့မှာပေးမယ်လို့ဆိုပေမဲ့ အလုပ်ရှင်ရောက်မလာတော့ဘူးလို့ STUM အဖွဲ့က ပြောပါတယ်။\n\nဒီပမာဏကို တွက်ကြည့်ရင် အလုပ်သမားတစ်ယောက်ကို ၂ သိန်းကျော်နဲ့ အလုပ်သမား ၃၅၀ ကျော်အတွက် သိန်း ၇၀၀ ကျော်ပေးရမှာကို သိန်း ၂၀၀ ကျော်ပဲပေးသွားတာပါ။ ဒါကြောင့် သိန်း ၅၀၀ နီးပါးထပ်ရဖို့ ရှိနေ ပါတယ်။ ဒီငွေကို ဒီဇင်ဘာ ၁၇ ရက်နေ့ နောက်ဆုံးထားပေးချေဖို့ အလုပ်ရုံနဲ့ အလုပ်သမားဥပဒေစစ်ဆေးရေး ဦးစီးဌာန (အလရ) အင်းစိန်ခရိုင်ရုံးက အမိန့်ချခဲ့ပေမဲ့ စက်ရုံပိုင်ရှင် ထွက်ပြေးတိမ်းရှောင်နေတဲ့အတွက် လစာရဖို့ မသေချာသေးဘူးလို့ အလုပ်သမားတွေက ပြောပါတယ်။\n\nအခုကိစ္စနဲ့ပတ်သက်လို့ မြန်မာဟိုင်ရှိန်းစက်ရုံတာဝန်ရှိသူတွေကို စုံစမ်းမေးမြန်းဖို့ RFA ကဆက်သွယ်ခဲ့ပေမယ့် မရခဲ့ပါဘူး။\n\nအဲဒီစက်ရုံဟာ ပြည်ပက နာမည်ကြီးအထည်ကုမ္ပဏီတွေအတွက် တိုက်ရိုက်လုပ်ပေးတာမဟုတ်ဘဲ ကြားခံ အထည်ချုပ်လုပ်ငန်းဖြစ်နိုင်သလို အခုလိုပြဿနာတွေကို ကြိုတင်ကာကွယ်နိုင်ဖို့ မူရင်းကုမ္ပဏီတွေအနေနဲ့ အလုပ်လက်ခံချုပ်ပေးတဲ့စက်ရုံတွေကို ပုံမှန်စစ်ဆေးကြပ်မတ်ဖို့ လိုအပ်တယ်လို့ သွေးစည်းညီညွတ်သော သမဂ္ဂများအဖွဲ့ချုပ် - မြန်မာ (STUM) အဖွဲ့တာဝန်ရှိသူ ဒေါ်မျိုးမျိုးအေးက ထောက်ပြပါတယ်။\n\nအခုကိစ္စမှာလည်း လုပ်ငန်းရှင်ထွက်မပြေးခင်ကတည်းက သက်ဆိုင်ရာအာဏာပိုင်တွေက ကြိုတင်ဆောင်ရွက်သင့်ခဲ့တယ်လို့ RFA ကို ပြောပါတယ်။\n\n“လက်တွေ့ကျတာပြောရမယ်ဆိုလို့ရှိရင် ပိုင်ရှင်က ထွက်မပြေးခင်မှာ လစာမပေးနိုင်ဘူးလို့ ပြောကတည်းက ပိုင်ရှင်ရှောင်လို့မရအောင်၊ ထွက်ပြေးလို့မရအောင်တားရမှာ။ လေဆိပ်တွေ၊ သူသွားနိုင်တဲ့နေရာတွေမှာကို လဝကကိုပြောပြီးတော့ လေဆိပ်တွေကိုပြောပြီး တားထားရမှာ။ ဒါမှ လုပ်ငန်းရှင်ရှိမှာ။ အခုတော့ အလုပ်သမား ဒုက္ခရောက်ရတယ်။ အလုပ်ရှင်ကို ထွက်ပြေးခွင့်ပေးလိုက်တာလို့ ကျွန်မတော့ မြင်တယ်”\n\nဒီကိစ္စနဲ့ပတ်သက်လို့ စစ်တပ်ခန့်အစိုးရရဲ့ အလုပ်သမားဝန်ကြီးဌာန ပြောရေးဆိုခွင့်ရှိသူ ညွှန်ကြားရေးမှူးချုပ် ဦးကျော်ကျော်လွင်ကို RFA က တယ်လီဖုန်းနဲ့ ဆက်သွယ်မေးမြန်းခဲ့ပေမဲ့ လက်ခံဖြေဆိုတာ မရှိပါဘူး။\n\nလက်ရှိမှာ စက်ရုံကို ချိတ်ပိတ်ထားပြီး စက်ပစ္စည်းတွေကို လေလံတင်ရောင်းချလို့ ရလာမဲ့ငွေထဲက အလုပ်သမား တွေရဲ့ နစ်နာကြေးတွေကို ပေးချေသွားမယ်လို့ အလုပ်ရုံနဲ့ အလုပ်သမားဥပဒေစစ်ဆေးရေးဦးစီးဌာန (အလရ) က တာဝန်ရှိသူတွေက ပြောထားတယ်လို့ သိရပါတယ်။ ဒီလုပ်ငန်းစဉ်အတွက် အနည်းဆုံး သုံးလလောက် ကြာနိုင် တယ်လို့ သိရပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/MIJBGDF32VBDPPPYMJ2KRWTM7A.jpg?auth=42f9320a2274214d67a2fae031647303dbf36cf30b166ff384fded7c61212bf2&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "မြင်းခြံမှာ စစ်ကြောင်းထိုးနေလို့ ဒေသခံ လေးထောင်ကျော် ထွက်ပြေးနေရ",
-   "link": "https://rfa.org/burmese/news/2026/12/24/mandalay-region-military-column-idps-light-infantry-battalion-15/",
-   "source": "RFA Burmese",
-   "published": "2026-12-24T13:43:02+00:00",
-   "summary": "အင်အား သုံးရာခန့်ပါတဲ့ စစ်ကြောင်းနဲ့ ရဲကွန်မန်ဒိုတပ်ဖွဲ့တွေက အင်အားခွဲပြီး ရွာတွေကို စစ်ကြောင်းထိုးနေပါတယ်။",
-   "body": "မန္တလေးတိုင်း၊ မြင်းခြံမြို့နယ်မှာ စစ်တပ်က စစ်ကြောင်းတွေခွဲပြီး နယ်မြေရှင်းလင်းရေး လုပ်ဆောင်နေတာကြောင့် ဒီဇင်ဘာ ၂၄ ရက်နေ့အထိ ဒေသခံ လေးထောင်ကျော် ဘေးလွတ်ရာကို ထွက်ပြေးတိမ်းရှောင်နေရတယ်လို့ ဒေသခံတွေက RFA ကို ပြောပါတယ်။\n\nမြင်းခြံမြို့အခြေစိုက် ခြေမြန်တပ်ရင်း ခမရ-၁၅ က အင်အား သုံးရာခန့်ပါတဲ့ စစ်ကြောင်းတစ်ကြောင်းအပြင် ရဲကွန်မန်ဒိုတပ်ရင်းတစ်ခုကလည်း အင်အားတွေခွဲပြီး ရွာတွေကို လှည့်လည်စစ်ကြောင်းထိုးနေတာလို့ ဆိုပါတယ်။\n\nစစ်ကြောင်းတွေကြောင့် အိုင်းမ၊ ပတ္တာ၊ တောင်ကျွန်း၊ မကျီးစု၊ သဲကုန်း၊ နယ်ခြား၊ နဘူးအိုင်နဲ့ ရသာပြင်ရွာတွေက ဒေသခံတွေ ထွက်ပြေးတိမ်းရှောင်နေရတယ်လို့ ဒေသခံတွေက ပြောပါတယ်။\n\nဆောင်းတွင်းကာလဖြစ်တာကြောင့်လည်း တောထဲမှာ ခိုလှုံနေရသူတွေဟာ စားဝတ်နေရေးအပြင် အရေးပေါ်အကူအညီတွေလည်း လိုအပ်နေတယ်လို့ ဒေသခံတစ်ဦးက RFA ကို ပြောပါတယ်။\n\n“အခုအတိုင်းဆို လူဦးရေ လေးထောင်ကျော်လောက် ရှောင်နေရတယ်။ အဓိကကတော့ စားဝတ်နေရေး အဆင်မပြေကြဘူးပေါ့ဗျာ။ ဆောင်းတွင်းကာလဆိုတော့ ပြေးရလွှားရတာ မလွယ်ကူဘူး။ အခုက တောထဲက သစ်ပင်တွေအောက်မှာ နေကြရသလို ဖြစ်နေတာပေါ့။ အကူအညီတွေ လိုအပ်နေတာပေါ့ဗျာ”\n\nမြင်းခြံမြို့နယ် အရှေ့တောင်ဘက်ခြမ်းက ရွာတွေကို စစ်ကြောင်းထိုးနေတဲ့ စစ်ကြောင်းတစ်ကြောင်းဟာ ဒီဇင်ဘာ ၂၄ ရက် ဒီနေ့မှာ မြို့ထဲကို ပြန်ဝင်သွားပေမဲ့ တခြားစစ်ကြောင်းတွေကတော့ ဆက်ရှိနေသေးတယ်လို့ ဆိုပါတယ်။\n\nအဲဒီစစ်ကြောင်းတွေဟာ ဒီဇင်ဘာ ၁၈ ရက်နေ့ကတည်းက မြင်းခြံမြို့နယ်တစ်ဝန်း လှည့်လည်စစ်ကြောင်းထိုးနေတာလို့လည်း ဒေသခံတစ်ဦးက ပြောပါတယ်။\n\n“မြင်းခြံမြောက်ခြမ်းရော အနောက်ခြမ်းတွေရော စစ်ဘေးတွေ ရှောင်နေရတာ။ သူတို့က မြင်းခြံတစ်မြို့နယ်လုံးကို ပတ်ချာလည် စစ်ကြောင်းတွေ ခွဲပြီး ထိုးနေတာ တစ်ပတ်လောက် ရှိနေပြီဗျ”\n\nဒီဇင်ဘာ ၁၈ ရက်နေ့ကလည်း မြင်းခြံမြို့နယ် မြောက်ဘက်ခြမ်း၊ မြင်းခြံ-နဘူးအိုင် ကားလမ်းဘေးက ကုက္ကဲရွာ နယ်မြေရဲစခန်းနဲ့ ကျောက်ကုန်းရွာ ပြည်သူ့စစ်စခန်းတွေကို ကာကွယ်ရေးပူးပေါင်းတပ်တွေက ဝင်ရောက်စီးနင်းတိုက်ခိုက်ခဲ့တယ်လို့ ဒေသခံတွေက ပြောပါတယ်။\n\nဒီအခြေအနေတွေနဲ့ ပတ်သက်လို့ စစ်တပ်ရဲ့ သတင်းမှန်ပြန်ကြားရေးအဖွဲ့ ပြောခွင့်ရသူ ဗိုလ်မှူးချုပ် စံညိုဝင်းကို RFA က တယ်လီဖုန်းနဲ့ ဆက်သွယ်မေးမြန်းခဲ့ပေမဲ့ လက်ခံဖြေဆိုတာ မရှိသေးပါဘူး။\n\nကုလသမဂ္ဂ ဒုက္ခသည်များဆိုင်ရာ မဟာမင်းကြီးရုံး (UNHCR) ရဲ့ ဒီဇင်ဘာ ၁၀ ရက် ထုတ်ပြန်ချက်အရ လက်နက်ကိုင်ပဋိပက္ခနဲ့ မလုံခြုံမှုတွေကြောင့် မြန်မာနိုင်ငံတစ်ဝန်းမှာ နေရပ်စွန့်ခွာထွက်ပြေးနေရသူ လေးသန်းကျော်ရှိနေပြီး အဲဒီထဲမှာ မန္တလေးတိုင်းက တစ်သိန်းတစ်သောင်းကျော် ပါဝင်တယ်လို့ ဖော်ပြထားပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/B662MQ2JQBADRESJU5IODFCBRE.jpg?auth=618c9d8f2ae081930421f114b6331a47e8693062aa3c172fc19724d93090f1fc&smart=true&width=1500",
    "lang": "my"
   }
  ]
