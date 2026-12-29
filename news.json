@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T18:38:54.813926+00:00",
- "updated_yangon": "2026-12-30 01:08",
+ "updated": "2026-12-29T19:39:03.698102+00:00",
+ "updated_yangon": "2026-12-30 02:09",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -9,7 +9,7 @@
   "CNA World",
   "DW",
   "Irrawaddy Burmese",
-  "Myanmar Now",
+  "Myanmar Now Burmese",
   "NYT World",
   "RFA Burmese",
   "The Guardian"
@@ -17,22 +17,22 @@
  "countries": [
   [
    "United States",
-   47
+   48
+  ],
+  [
+   "Russia",
+   10
   ],
   [
    "Myanmar",
    9
   ],
   [
-   "Russia",
+   "China",
    9
   ],
   [
-   "China",
-   8
-  ],
-  [
-   "Lebanon",
+   "Iran",
    5
   ],
   [
@@ -40,7 +40,7 @@
    5
   ],
   [
-   "Iran",
+   "Israel",
    4
   ],
   [
@@ -48,11 +48,11 @@
    4
   ],
   [
-   "Germany",
-   3
+   "Lebanon",
+   4
   ],
   [
-   "Israel",
+   "Germany",
    3
   ],
   [
@@ -62,6 +62,10 @@
   [
    "Australia",
    3
+  ],
+  [
+   "Yemen",
+   2
   ],
   [
    "Iraq",
@@ -85,10 +89,6 @@
   ],
   [
    "Turkey",
-   1
-  ],
-  [
-   "Yemen",
    1
   ],
   [
@@ -119,10 +119,10 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 26,
+ "war_count": 27,
  "languages": {
-  "my": 28,
-  "en": 112
+  "my": 30,
+  "en": 110
  },
  "items": [
   {
@@ -165,6 +165,21 @@
    "lang": "en"
   },
   {
+   "title": "မြန်မာတွေအပါအ၀င် တမီလ်လူငယ် ၁၀၀ ကို ပြည်နယ်၀န်ကြီးချုပ် ဗီဂျေး တွေ့ဆုံ",
+   "link": "https://www.bbc.co.uk/burmese/live/c6d992n9k1w5t?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2026-12-29T19:41:02+00:00",
+   "summary": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d4/live/9035df10-0385-11f2-9b86-01c10af872fa.jpg",
+   "lang": "my"
+  },
+  {
    "title": "Song Fish recalls prawn and cucumber dumplings over undeclared allergens",
    "link": "https://www.channelnewsasia.com/singapore/sfa-song-fish-recall-prawn-cucumber-dumplings-milk-fish-6741341",
    "source": "CNA World",
@@ -175,6 +190,113 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--JTc5XSq---/c_crop,h_520,w_925,x_1,y_7/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/29/imgonline-com-ua-frameblurred-tjedk1sn3bxw.jpg?itok=6e4Jfg8h",
+   "lang": "en"
+  },
+  {
+   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "source": "NYT World",
+   "published": "2026-12-29T19:31:38+00:00",
+   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+   "body": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-29T19:26:38+00:00",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "body": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "source": "NYT World",
+   "published": "2026-12-29T19:24:07+00:00",
+   "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+   "body": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-activists-qlpv/29int-cuba-live-activists-qlpv-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "source": "The Guardian",
+   "published": "2026-12-29T19:23:24+00:00",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’",
+   "body": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f",
+   "lang": "en"
+  },
+  {
+   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "source": "NYT World",
+   "published": "2026-12-29T19:19:58+00:00",
+   "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+   "body": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+   "category": "Global",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T19:15:05+00:00",
+   "summary": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
+   "body": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "Russia",
+    "United States",
+    "China"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T19:13:28+00:00",
+   "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
+   "body": "The Israeli military remains on the UN blacklist for grave violations against children.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33bfea3b08-1798553578.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -191,33 +313,139 @@
    "lang": "en"
   },
   {
-   "title": "မြန်မာတွေအပါအ၀င် တမီလ်လူငယ် ၁၀၀ ကို ပြည်နယ်၀န်ကြီးချုပ် ဗီဂျေး တွေ့ဆုံ",
-   "link": "https://www.bbc.co.uk/burmese/live/c6d992n9k1w5t?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2026-12-29T18:41:00+00:00",
-   "summary": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d4/live/9035df10-0385-11f2-9b86-01c10af872fa.jpg",
-   "lang": "my"
-  },
-  {
-   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "source": "NYT World",
-   "published": "2026-12-29T18:36:36+00:00",
-   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
-   "body": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "source": "The Guardian",
+   "published": "2026-12-29T19:06:27+00:00",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded ",
+   "body": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
    "category": "USA / Americas",
    "is_war": false,
    "countries": [
     "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
+   "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+   "lang": "en"
+  },
+  {
+   "title": "တရုတ်စီမံကိန်းတွေ လုံခြုံရေးပိုပေးဖို့ မြန်မာကို တရုတ်ဝန်ကြီးချုပ် တိုက်တွန်း",
+   "link": "https://rfa.org/burmese/news/2026/12/29/myanmar-military-china-cooperation-belts-and-road-li-qiang/",
+   "source": "RFA Burmese",
+   "published": "2026-12-29T19:04:26+00:00",
+   "summary": "နိုင်ငံတကာမှာ မမျှတမှုတွေ မညီမျှမှုတွေ ရှိနေ၊ နှစ်နိုင်ငံအကျိုးစီးပွား ကာကွယ်စောင့်ရှောက်ဖို့ အဆင်သင့်ဟု တရုတ်ပြော။",
+   "body": "မြန်မာနိုင်ငံနဲ့ နိုင်ငံရေးအရ အပြန်အလှန်ယုံကြည်မှု ပိုခိုင်မာလာအောင်၊ လက်တွေ့ကျတဲ့ ပူးပေါင်းဆောင်ရွက်မှုတွေ တိုးချဲ့ပြီး အနာဂတ်မှာ တည်ငြိမ်ပြီး အနှစ်သာရရှိတဲ့ “တရုတ်-မြန်မာ လူမှုအသိုက်အဝန်း” တစ်ခု တည်ဆောက်သွားဖို့ အဆင်သင့်ရှိတယ်လို့ တရုတ်ဝန်ကြီးချုပ် လီချန်း (Li Qiang) က ဒီဇင်ဘာ ၂၉ ရက်နေ့က ပြောကြားလိုက်ပါတယ်။\n\nတရုတ်နိုင်ငံတောင်ပိုင်း ကွမ်ရှီးကျွမ့် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသမှာ ရှိတဲ့ ကွေ့လင်မြို့မှာ ကျင်းပတဲ့ ပဉ္စမအကြိမ်မြောက် မဲခေါင်-လန်ချန်း ပူးပေါင်းဆောင်ရွက်မှု (LMC) ထိပ်သီးအစည်းအဝေး တက်ဖို့ ရောက်ရှိနေတဲ့ မြန်မာစစ်တပ်ခန့်အစိုးရခေါင်းဆောင် ဦးမင်းအောင်လှိုင်နဲ့ တွေ့ဆုံစဥ်မှာ အခုလို ပြောလိုက်တာလို့ တရုတ်အစိုးရ ဆင်ဟွာသတင်းဌာနက ထုတ်ပြန်ပါတယ်။\n\nတရုတ်နဲ့ မြန်မာဟာ တောင်တန်းတွေ၊ မြစ်ချောင်းတွေနဲ့ ဆက်စပ်နေတဲ့ ချစ်ကြည်ရင်းနှီးတဲ့ အိမ်နီးချင်းတွေဖြစ်ပြီး မြန်မာနိုင်ငံနဲ့ ဆက်ဆံရေး တိုးတက်ဖို့ အလေးထားကြောင်း၊ မြန်မာအနေနဲ့ ကိုယ့်နိုင်ငံအခြေအနေနဲ့ ကိုက်ညီတဲ့ ဖွံ့ဖြိုးတိုးတက်မှုလမ်းကြောင်းကို ရွေးချယ်လျှောက်လှမ်းနေတာ၊ အချုပ်အခြာအာဏာ၊ လုံခြုံရေး၊ ဖွံ့ဖြိုးတိုးတက်မှုဆိုင်ရာ အကျိုးစီးပွား ကာကွယ်စောင့်ရှောက်တာတွေအပေါ် တရုတ်နိုင်ငံက ထောက်ခံအားပေးကြောင်းလည်း တရုတ်ဝန်ကြီးချုပ်က ပြောခဲ့တယ်လို့ သတင်းမှာ ဖော်ပြပါတယ်။\n\nနှစ်နိုင်ငံ ဖွံ့ဖြိုးတိုးတက်မှုအတွက် အထောက်အကူဖြစ်စေဖို့ အဆင့်မြင့် “ခါးပတ်လမ်း” (Belt and Road) ပူးပေါင်းဆောင်ရွက်မှု ပိုအကောင်အထည်ဖော်ရေး၊ “တရုတ်-မြန်မာ စီးပွားရေးစင်္ကြံ” (China-Myanmar Economic Corridor) ပူးတွဲကော်မတီရဲ့ အခန်းကဏ္ဍကို ပံ့ပိုးပြီး အဓိက စီမံကိန်းတွေ တည်ဆောက်ရေးကို အကောင်အထည်ဖော်ဖို့လည်း အသင့်ရှိပါတယ်လို့လည်း တရုတ်ဝန်ကြီးချုပ်က ပြောပါတယ်။\n\nနှစ်နိုင်ငံကြား ကုန်သွယ်မှု အလားအလာတွေ ဖော်ထုတ်ဖို့နဲ့ စွမ်းအင်၊ လျှပ်စစ်ကားကဏ္ဍ အပါအဝင် ကဏ္ဍအသီးသီးမှာ ပူးပေါင်းဆောင်ရွက်မှုတွေ တိုးချဲ့ပြီး ပိုပြီးလက်တွေ့ကျတဲ့ ရလဒ်တွေ ထွက်ပေါ်လာအောင် လုပ်ဆောင်သင့်တဲ့အကြောင်း၊ မြန်မာနိုင်ငံအနေနဲ့ တရုတ်နိုင်ငံသားတွေ၊ အဖွဲ့အစည်းတွေနဲ့ စီမံကိန်းတွေအတွက် လုံခြုံရေးအာမခံချက် ပိုပေးဖို့၊ အွန်လိုင်းလောင်းကစားမှုနဲ့ ကျားဖြန့် အွန်လိုင်းငွေကြေးလိမ်လည်မှုတွေကို တိုးမြှင့်တိုက်ဖျက်ဖို့ မျှော်လင့်တယ်လို့လည်း တရုတ်ဝန်ကြီးချုပ်က ပြောကြားခဲ့တယ်လို့ သတင်းမှာ ဖော်ပြထားပါတယ်။\n\nနိုင်ငံတကာ ဆက်ဆံရေးမှာ မမျှတမှုတွေနဲ့ မညီမျှမှုတွေ ရှိနေကြောင်း၊ ဒါပေမဲ့ တရုတ်နိုင်ငံအနေနဲ့ ဒေသတွင်းမှာရော နိုင်ငံတကာမှာပါ နှစ်နိုင်ငံအကျိုးစီးပွားကို ကာကွယ်စောင့်ရှောက်ဖို့အတွက် မြန်မာဘက်က အဆင်သင့်ရပ်တည်နေပြီး ပူးပေါင်းဆောင်ရွက်ရေးနဲ့ ဆက်သွယ်ရေး ခိုင်မာအားကောင်းအောင် လုပ်ဆောင်ဖို့ ရှိကြောင်းလည်း တရုတ်ဝန်ကြီးချုပ်က ပြောတယ်လို့ ဆိုပါတယ်။\n\nမြန်မာစစ်အာဏာသိမ်းခေါင်းဆောင် ဦးမင်းအောင်လှိုင်က ငြိမ်းချမ်းစွာ အတူတကွ ယှဥ်တွဲရပ်တည်ရေး မူငါးချက်အရ ဆွေမျိုးပေါက်ဖော် ရင်းနှီးချစ်ကြည်ရေး ထားရှိကြောင်းနဲ့ တရုတ်တစ်နိုင်ငံတည်း မူဝါဒကို ကိုင်စွဲထားကြောင်း၊ မြန်မာ-တရုတ် စီးပွားရေးစင်္ကြံ ဖွံ့ဖြိုးတိုးတက်ရေး၊ ကုန်သွယ်ရေး၊ ရင်းနှီးမြှုပ်နှံမှု၊ လျှပ်စစ်စွမ်းအင်နဲ့ သဘာဝဘေးအန္တရာယ် လျှော့ချရေးကဏ္ဍတွေမှာ ပိုပူးပေါင်းဖို့၊ အွန်လိုင်းလိမ်လည်တဲ့လုပ်ငန်းတွေ တိုက်ဖျက်ဖို့တွေမှာ ပူးပေါင်းဖို့ အဆင်သင့်ရှိပါတယ်လို့ ပြောကြားခဲ့တယ်လို့ ဆိုပါတယ်။\n\nဒါ့အပြင် “မြန်မာနိုင်ငံရဲ့ ငြိမ်းချမ်းရေးလုပ်ငန်းစဉ်မှာ တရုတ်နိုင်ငံ ပါဝင်ဆောင်ရွက်ခဲ့တဲ့ အရေးပါပြီး အပြုသဘောဆောင်တဲ့ အခန်းကဏ္ဍကို မြန်မာနိုင်ငံက အသိအမှတ်ပြု တန်ဖိုးထားကြောင်းနဲ့ ကုလသမဂ္ဂနဲ့ LMC (လန်ချန်း-မဲခေါင် ပူးပေါင်းဆောင်ရွက်မှု) လို အဖွဲ့အစည်းတွေအောက်ကနေ ဘက်ပေါင်းစုံ ပူးပေါင်းဆောင်ရွက်မှု ပိုအားကောင်းလာဖို့ မျှော်လင့်ကြောင်း”လည်း ပြောခဲ့တယ်လို့ စစ်တပ်ခန့်အစိုးရ ထုတ်ပြန်ချက်မှာ ဖော်ပြထားပါတယ်။\n\nစစ်တပ်ခန့်အစိုးရ အကြီးအကဲနဲ့ အာဏာသိမ်းစစ်ခေါင်းဆောင်‌ဟောင်း ဦးမင်းအောင်လှိုင်ဟာ ၂၀၂၁ ခုနှစ် စစ်တပ်အာဏာသိမ်းပြီးနောက် တရုတ်နိုင်ငံကို လေးကြိမ်မြောက် ရောက်ရှိနေတာဖြစ်ပါတယ်။ ဒီခရီးစဉ်ဟာ သမ္မတရာထူး ရယူပြီးနောက် ၂၀၂၆ ခုနှစ်အတွင်းမှာ ဒုတိယအကြိမ်မြောက် ဖြစ်ပြီး ဒီဇင်ဘာ ၂၉ ရက်နေ့မှာ ဟူပေပြည်နယ် ဝူဟန်မြို့ကတစ်ဆင့် ဟောင်ကောင်ကို ခရီးရောက်ရှိတယ်လို့ စစ်တပ်ခန့်အစိုးရ သတင်းတွေမှာ ဖော်ပြထားပါတယ်။",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "China",
+    "Myanmar"
+   ],
+   "image": "https://www.rfa.org/resizer/v2/J4V3DDZRKNF7XJMFMKTUWBEEUA.JPG?auth=006d47229e279e289b1a572452bb4030cdc1e123e48a8916fdf8b951cb77bde2&smart=true&width=1500",
+   "lang": "my"
+  },
+  {
+   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "source": "The Guardian",
+   "published": "2026-12-29T18:57:39+00:00",
+   "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has sai",
+   "body": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
+   "lang": "en"
+  },
+  {
+   "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+   "source": "The Guardian",
+   "published": "2026-12-29T18:57:36+00:00",
+   "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, and people in multiple states without power States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power ",
+   "body": "Fallen trees cause deaths in storm-hit Virginia and New York, and people in multiple states without power States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England after rapidly intensifying off the mid-Atlantic coast. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=5f378b0781f97b2bb8364d6ce57ec181",
+   "lang": "en"
+  },
+  {
+   "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+   "source": "The Guardian",
+   "published": "2026-12-29T18:55:49+00:00",
+   "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted skeptically throughout Monday",
+   "body": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted skeptically throughout Monday to the Trump administration’s limited strikes on military and naval targets in Cuba, with hosts such as Ben Shapiro questioning the rationale for the attacks. The range of opinions and skepticism reflected the wider schism among Republicans over US foreign policy, in which the isolationalist ‘America First’ philosophy clashes with hawkish interventions abroad. Continue reading...",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ca621967c7f979bffc0b6ad0846e363e",
+   "lang": "en"
+  },
+  {
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T18:52:52+00:00",
+   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "body": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Yemen"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T18:51:11+00:00",
+   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "body": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "category": "South Asia",
+   "is_war": false,
+   "countries": [
+    "India"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+   "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T18:48:27+00:00",
+   "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+   "body": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d49b-1798558875.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T18:43:30+00:00",
+   "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+   "body": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b216d5a8b5fb-1797352794.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -232,22 +460,7 @@
    "countries": [
     "United States"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "source": "The Guardian",
-   "published": "2026-12-29T18:24:37+00:00",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’",
-   "body": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
    "lang": "en"
   },
   {
@@ -709,7 +922,7 @@
    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
    "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
    "source": "NYT World",
-   "published": "2026-12-29T15:53:48+00:00",
+   "published": "2026-12-29T15:53:49+00:00",
    "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
    "body": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
    "category": "USA / Americas",
@@ -717,7 +930,7 @@
    "countries": [
     "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
    "lang": "en"
   },
   {
@@ -914,36 +1127,6 @@
    "lang": "en"
   },
   {
-   "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "source": "The Guardian",
-   "published": "2026-12-29T14:57:07+00:00",
-   "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear br",
-   "body": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law. The prime minister gave his first statement on Cuba 24 hours after the US launched missile attacks on Havana , saying the UK had seen no evidence to justify the American president’s actions. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
-   "lang": "en"
-  },
-  {
-   "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-   "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-   "source": "The Guardian",
-   "published": "2026-12-29T14:57:05+00:00",
-   "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting a",
-   "body": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of the budget retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators after failing to find a buyer. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/79a5b436a11dd9349f79121c1edb154a53f7779d/57_321_3868_3094/master/3868.jpg?width=140&quality=85&auto=format&fit=max&s=49de215ef2dae1a54ab054cfa5a354c3",
-   "lang": "en"
-  },
-  {
    "title": "He’s spent 26 years rescuing Singapore’s stray dogs. Finding them homes is getting harder",
    "link": "https://www.channelnewsasia.com/singapore/action-singapore-dogs-ricky-yeo-6740751",
    "source": "CNA World",
@@ -1008,19 +1191,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2024/07/AFP__20240709__363D4ZL__v1__HighRes__SudanEthiopiaDiplomacy-1720591691.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
-   "source": "The Guardian",
-   "published": "2026-12-29T14:19:13+00:00",
-   "summary": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer A woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending further questions to the circumstan",
-   "body": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer A woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending further questions to the circumstances surrounding the shooting. Katie Timmerman, 26, was traveling to see her family in Utah on 15 December when she was killed in the parking lot of Reid’s Country Store after a confrontation with Burns county police officer Dustin Beers. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/36465f632ba721332e1836113a4e2d0f70e94a8c/532_0_5293_4237/master/5293.jpg?width=140&quality=85&auto=format&fit=max&s=649da75e28ec351c795d34f0de7f7945",
    "lang": "en"
   },
   {
@@ -1222,21 +1392,6 @@
    "lang": "en"
   },
   {
-   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-   "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T13:01:13+00:00",
-   "summary": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
-   "body": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361327739455-1798534491.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
    "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
    "source": "The Guardian",
@@ -1249,53 +1404,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
-   "lang": "en"
-  },
-  {
-   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-   "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-   "source": "The Guardian",
-   "published": "2026-12-29T13:00:54+00:00",
-   "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questionin",
-   "body": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next. Trump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for how to achieve a new and free future for the Cuban people”. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=140&quality=85&auto=format&fit=max&s=0083997e75925666acbcbdd0556d6289",
-   "lang": "en"
-  },
-  {
-   "title": "Lebanon’s second airport brings optimism over potential economic boost",
-   "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T13:00:27+00:00",
-   "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
-   "body": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T082631Z_522532612_RC2KDPA5A7CN_RTRMADP_3_LEBANON-AIRPORT-NORTH-FLIGHT-1798021469.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "What ties does Cuba have to Russia and China, and could they act?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T12:46:45+00:00",
-   "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
-   "body": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia",
-    "United States",
-    "China"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3JY774__v2__HighRes__CubaUsConflictAttackProtest-1798523200.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -1388,32 +1496,6 @@
    "lang": "en"
   },
   {
-   "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T12:07:57+00:00",
-   "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-   "body": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055408Z_834392359_RC2TGPA5XNA4_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439091.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T11:55:12+00:00",
-   "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-   "body": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-   "category": "Africa",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcf06bba9-1798295302.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
    "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1439,21 +1521,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://static.dw.com/image/70262145_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "In Miami, US strikes on Cuba draw mixed emotions",
-   "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T11:36:38+00:00",
-   "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
-   "body": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T104612Z_1328569379_RC2XGPAOR6YU_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1798455789.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -1496,19 +1563,20 @@
    "lang": "en"
   },
   {
-   "title": "After retaking Mindat, Myanmar junta sets its sights on the rest of southern Chin State",
-   "link": "https://myanmar-now.org/en/news/after-retaking-mindat-myanmar-junta-sets-its-sights-on-the-rest-of-southern-chin-state/",
-   "source": "Myanmar Now",
-   "published": "2026-12-29T11:18:44+00:00",
-   "summary": "If the resistance-held towns of Matupi and Paletwa become the next to fall, neighbouring Rakhine State will also face growing pressure",
-   "body": "If the resistance-held towns of Matupi and Paletwa become the next to fall, neighbouring Rakhine State will also face growing pressure",
-   "category": "Myanmar",
+   "title": "တရုတ်စီမံကိန်းများ လုံခြုံရေးအာမခံပေးရန် စစ်ခေါင်းဆောင်ကိုတရုတ်ဝန်ကြီးချုပ် ပြော",
+   "link": "https://myanmar-now.org/mm/news/83386/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-29T11:14:01+00:00",
+   "summary": "မစ္စတာလီချန်က စွမ်းအင်၊ လျှပ်စစ်ကား (EV)၊ ကုန်သွယ်ရေးကဏ္ဍများတွင် ပိုမိုပူးပေါင်းဆောင်ရွက်ရန် ဆန္ဒရှိနေသည်ဟု ဆိုပြီး မြန်မာနိုင်ငံရှိ တရုတ်နိုင်ငံသားများနှင့် တရုတ်စီမံကိန်းများလုံခြုံရေး အာမခံပေးရန်လည်း ဦးမင်းအောင်လှိုင်ကို တောင်းဆိုသည်။",
+   "body": "မစ္စတာလီချန်က စွမ်းအင်၊ လျှပ်စစ်ကား (EV)၊ ကုန်သွယ်ရေးကဏ္ဍများတွင် ပိုမိုပူးပေါင်းဆောင်ရွက်ရန် ဆန္ဒရှိနေသည်ဟု ဆိုပြီး မြန်မာနိုင်ငံရှိ တရုတ်နိုင်ငံသားများနှင့် တရုတ်စီမံကိန်းများလုံခြုံရေး အာမခံပေးရန်လည်း ဦးမင်းအောင်လှိုင်ကို တောင်းဆိုသည်။",
+   "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
+    "China",
     "Myanmar"
    ],
-   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/Mindat-2024-1-1024x576.jpg",
-   "lang": "en"
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/987206821_1715776103542408_3794691751943066366_n-1024x682.jpg",
+   "lang": "my"
   },
   {
    "title": "Endowus customer data downloaded without authorisation in third-party security breach",
@@ -1523,21 +1591,6 @@
     "United States"
    ],
    "image": "https://dam.mediacorp.sg/image/upload/s--K-D3-qam--/c_crop,h_1125,w_2000,x_0,y_39/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/29/endowus.jpg?itok=23quTwDE",
-   "lang": "en"
-  },
-  {
-   "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-   "source": "The Guardian",
-   "published": "2026-12-29T11:00:51+00:00",
-   "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $15",
-   "body": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry. The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=95a63d6cce224f8d3c7dc91b22add87d",
    "lang": "en"
   },
   {
@@ -1742,22 +1795,6 @@
    "lang": "en"
   },
   {
-   "title": "Myanmar leader to visit Hong Kong",
-   "link": "https://myanmar-now.org/en/news/myanmar-leader-to-visit-hong-kong/",
-   "source": "Myanmar Now",
-   "published": "2026-12-29T06:46:23+00:00",
-   "summary": "The two-day official visit follows a trip to Guilin, China, for a regional meeting hosted by Chinese Premier Li Qiang",
-   "body": "The two-day official visit follows a trip to Guilin, China, for a regional meeting hosted by Chinese Premier Li Qiang",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "China",
-    "Myanmar"
-   ],
-   "image": "https://myanmar-now.org/en/wp-content/uploads/sites/5/2026/12/MAH-Li-Qiang.avif",
-   "lang": "en"
-  },
-  {
    "title": "India news: Seven Naga men shot dead in Manipur",
    "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-top-1022-xml-mrss",
    "source": "DW",
@@ -1846,34 +1883,17 @@
    "lang": "en"
   },
   {
-   "title": "What Trump Wants in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "source": "NYT World",
-   "published": "2026-12-29T05:51:54+00:00",
-   "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "body": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "category": "USA / Americas",
+   "title": "AA မပါသည့် ငြိမ်းချမ်းရေးဆွေးနွေးပွဲ စစ်တွေတွင် ပြုလုပ်နေ",
+   "link": "https://myanmar-now.org/mm/news/83381/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-29T05:10:56+00:00",
+   "summary": "နိုင်ငံအနှံ့တိုက်ပွဲများ ရှိနေချိန်တွင် စစ်တပ်က ဧည့်သည်များကို ဖိတ်ခေါ်ပြီး ကျင်းပသည့် ငြိမ်းချမ်းရေးဆိုင်ရာ ဆွေးနွေးပွဲများတွင် အဓိကလက်နက်ကိုင်အဖွဲ့များ မပါဝင်ကြောင်း တွေ့ရသည်။",
+   "body": "နိုင်ငံအနှံ့တိုက်ပွဲများ ရှိနေချိန်တွင် စစ်တပ်က ဧည့်သည်များကို ဖိတ်ခေါ်ပြီး ကျင်းပသည့် ငြိမ်းချမ်းရေးဆိုင်ရာ ဆွေးနွေးပွဲများတွင် အဓိကလက်နက်ကိုင်အဖွဲ့များ မပါဝင်ကြောင်း တွေ့ရသည်။",
+   "category": "Global",
    "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-theworld-nl-top-clvh/29int-theworld-nl-top-clvh-mediumSquareAt3X-v2.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "source": "NYT World",
-   "published": "2026-12-29T05:47:03+00:00",
-   "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-   "body": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg",
-   "lang": "en"
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/682336806_1377675727728502_6735075981935175159_n-1024x576.jpg",
+   "lang": "my"
   },
   {
    "title": "ပစ္စည်းရှားပါးပြတ်လပ်နေတာကို ဖော်ပြလိုက်တဲ့ တရုတ်-မြန်မာကုန်စည်ပြပွဲ",
@@ -1910,7 +1930,7 @@
    "source": "RFA Burmese",
    "published": "2026-12-28T23:37:42+00:00",
    "summary": "နိုင်ငံခြားဧည့်သည်တွေ နည်းပါးနေတာကြောင့် မြန်မာ့ခရီးသွားလုပ်ငန်းတွေဟာ ပြည်တွင်းခရီးသွားတွေကိုသာ အားကိုးနေရပါတယ်။",
-   "body": "ကိုဗစ်ကပ်ရောဂါမတိုင်ခင် ၂ဝ၁၉ ခုနှစ်က မြန်မာနိုင်ငံကို တစ်နှစ်မှာ နိုင်ငံခြားခရီးသွားဧည့်သည် လေးသန်းကျော်အထိ ဝင်ရောက်ခဲ့ပေမဲ့ စစ်တပ်အာဏာသိမ်းပြီး ငါးနှစ်ကျော်အကြာမှာတော့ အဲဒီအခြေအနေကို ပြန်ရောက်ဖို့ အလှမ်းဝေးနေဆဲပါ။\n\nအရင်က ခရီးသွားရာသီဖြစ်တဲ့ နိုဝင်ဘာလကနေ ဖေဖော်ဝါရီလအထိဟာ ကမ္ဘာလှည့်ခရီးသွားတွေနဲ့ ပြည့်နေပေမဲ့ အခုတော့ ပြည်တွင်းခရီးသွားတွေကိုပဲ အားကိုးနေရတယ်လို့ လုံခြုံရေးအရ အမည်မဖော်လိုတဲ့ ပုဂံညောင်ဦးက ခရီးသွားလုပ်ငန်းရှင်တစ်ဦးက RFA ကို ပြောပါတယ်။\n\n“အရင် Tourism ရှိတုန်းက ဒီလိုအချိန်မျိုးမှာ အခန်းတွေလည်း မရတော့ဘူး။ ကားတွေဆိုလည်း အပြည့်ပဲ၊ ဂိုက်တွေလည်း အပြည့်ပဲ။ အခုကတော့ Tourism မလာတဲ့အတွက် မြန်မာဘုရားဖူးတွေကိုပဲ အထူးမျှော်လင့်ပြီး လုပ်ကိုင်ဆောင်ရွက်နေရတာပဲ ရှိတယ်။”\n\nဒီနှစ်အတွင်း နိုင်ငံခြားခရီးသွား တစ်သန်းကျော် ဝင်ရောက်ခဲ့တယ်လို့ စစ်တပ်ခန့်အစိုးရလက်အောက်ခံ ယဉ်ကျေးမှု၊ ဟိုတယ်နှင့် ခရီးသွားလာရေးဝန်ကြီးဌာနကို ကိုးကားပြီး ဒီဇင်ဘာလ ၂၂ ရက်နေ့ထုတ် နိုင်ငံပိုင်သတင်းစာမှာ ဖော်ပြထားပါတယ်။\n\nဒါပေမဲ့ အဲဒီထုတ်ပြန်ချက်မှာ အလည်အပတ်လာရောက်သူတွေ၊ စီးပွားရေးကိစ္စနဲ့ လာရောက်သူတွေ၊ နယ်စပ်ဖြတ်သန်းခွင့်လက်မှတ်နဲ့ ဝင်ရောက်သူတွေကို ခွဲခြားဖော်ပြထားတာ မရှိတဲ့အတွက် အပန်းဖြေခရီးသွားဧည့်သည် အရေအတွက် အတိအကျကို အတည်ပြုဖို့ ခက်ခဲနေပါတယ်။\n\nရန်ကုန်မြို့၊ ရွှေတိဂုံစေတီတော် စောင်းတန်းရှိ ဈေးဆိုင်များနှင့် ဘုရားဖူးလာရောက်သူများကို ၂၀၂၆ ခုနှစ်၊ အောက်တိုဘာလ ၂၆ ရက်နေ့က တွေ့ရစဉ်။ (RFA) အိမ်နီးချင်း ထိုင်းနိုင်ငံမှာတော့ ဒီနှစ် ဇန်နဝါရီလ ၁ ရက်ကနေ ဒီဇင်ဘာလ ၁၉ ရက်နေ့အထိ နိုင်ငံခြားခရီးသွား သန်း ၃၀ ကျော် ဝင်ရောက်ခဲ့ပြီး ဘတ် ၁ ဒသမ ၄၈ ထရီလီယံခန့် ဝင်ငွေရရှိခဲ့တယ်လို့ ထိုင်းခရီးသွားရေးဝန်ကြီးဌာနက ဒီဇင်ဘာလ ၂၁ ရက်နေ့မှာ ထုတ်ပြန်ထားပါတယ်။\n\nမြန်မာနိုင်ငံမှာတော့ နိုင်ငံခြားဧည့်သည်တွေ နည်းပါးနေတာကြောင့် ဟိုတယ်၊ ခရီးသွားကုမ္ပဏီ၊ ကားဝန်ဆောင်မှုနဲ့ ဧည့်လမ်းညွှန်လုပ်ငန်းတွေ အရင်လို အလုပ်အကိုင်နဲ့ ဝင်ငွေမကောင်းတော့ဘူးလို့ ခရီးသွားလုပ်ငန်းလုပ်ကိုင်သူတွေက ပြောပါတယ်။\n\nကိုဗစ်ကပ်ရောဂါကြောင့် ထိခိုက်ခဲ့တဲ့ မြန်မာ့ခရီးသွားလုပ်ငန်းဟာ ၂၀၂၁ ခုနှစ် စစ်တပ်အာဏာသိမ်းပြီးနောက်ပိုင်း နိုင်ငံရေးမတည်ငြိမ်မှုနဲ့ လက်နက်ကိုင်ပဋိပက္ခတွေကြောင့် ပြန်ပြီးနာလန်ထူဖို့ ပိုခက်ခဲနေတာပါ။\n\nနိုင်ငံခြားဧည့်သည်တွေ ပြန်လာဖို့ဆိုရင် နိုင်ငံတည်ငြိမ်ဖို့ လိုအပ်တယ်လို့ ရန်ကုန်အခြေစိုက် ခရီးသွားကုမ္ပဏီတစ်ခုရဲ့ တာဝန်ရှိသူ ကိုမင်းအောင်က RFA ကို ပြောပါတယ်။\n\n“နိုင်ငံတကာခရီးသွားဧည့်သည်တွေ ဝင်ဖို့ဆိုရင် အဲဒီတိုင်းပြည် ဘယ်လောက်အထိ လုံခြုံစိတ်ချရလဲဆိုတဲ့အပေါ် မူတည်ပြီး သွားကြတာများတယ်။ ၂၀၂၁ ခုနှစ် အာဏာသိမ်းပြီးတဲ့နောက်ပိုင်းမှာ ဒီနိုင်ငံက မလုံခြုံဘူး၊ စိတ်မချရတော့ဘူးလို့ ယူဆလာကြတယ်။ လက်နက်ကိုင်ပဋိပက္ခတွေလည်း ဖြစ်လာတယ်။ ပြည်တွင်းမှာရှိတဲ့ ခရီးသွားလုပ်ငန်းတွေကလည်း နိုင်ငံခြားက ဧည့်သည်တွေ မလာကြတော့တဲ့အတွက် လုပ်ငန်းတွေ ရပ်စဲလိုက်ရတာတွေ အများကြီးရှိတယ်။ လုပ်ငန်းတွေ လျှော့ချလိုက်ရတာတွေလည်းရှိတယ်”\n\nအမေရိကန်၊ ဗြိတိန်၊ ကနေဒါနဲ့ ဩစတြေးလျအပါအဝင် နိုင်ငံတချို့ရဲ့ မြန်မာနိုင်ငံဆိုင်ရာ ခရီးသွားသတိပေးချက်တွေဟာလည်း နိုင်ငံခြားဧည့်သည်တွေ လာရောက်ဖို့ အဟန့်အတားဖြစ်နေတယ်လို့ ခရီးသွားလုပ်ငန်းလုပ်ကိုင်သူတွေက ပြောပါတယ်။\n\nနိုင်ငံခြားဧည့်သည်တွေကို ဆွဲဆောင်ဖို့ ခက်ခဲနေချိန်မှာ ပြည်တွင်းခရီးသွားလာရေးမှာလည်း အရင်ကထက် အခက်အခဲတွေ ပိုများလာပါတယ်။\n\nအထူးသဖြင့် စစ်ဆေးရေးဂိတ်တွေ ပိုများလာတာကြောင့် ခရီးစဉ်တစ်ခုအတွက် အရင်ကထက် အချိန်ပိုပေးလာရတယ်လို့ လုံခြုံရေးအရ အမည်မဖော်လိုတဲ့ ခရီးသွားဝန်ဆောင်မှုပေးသူတစ်ဦးက ပြောပါတယ်။\n\n“ကားနဲ့သွားမယ်ဆိုရင် လမ်းမှာ စစ်ဆေးရေးဂိတ်၊ Checkpoint Checkpoint တွေက အရမ်းများတဲ့အတွက် အချိန်တအားပေးရတယ်။ လည်ရမယ့်အချိန်တွေထဲက လမ်းသွားရတဲ့အချိန်တွေ အများကြီးကုန်ခဲ့ရတယ်”\n\nခရီးသွားဧည့်သည်တွေ နည်းပါးလာတာဟာ ဟိုတယ်နဲ့ ခရီးသွားကုမ္ပဏီတွေတင်မကဘဲ စားသောက်ဆိုင်၊ လက်ဆောင်ပစ္စည်းအရောင်းဆိုင်နဲ့ သယ်ယူပို့ဆောင်ရေး လုပ်ငန်းတွေရဲ့ဝင်ငွေကိုပါ ထိခိုက်စေပါတယ်။\n\nရှမ်းပြည်နယ်တောင်ပိုင်း၊ ညောင်ရွှေမြို့နယ် အင်းလေးကန်အတွင်း လှေများဖြင့် သွားလာနေကြသည့် ဒေသခံများကို ၂၀၂၆ ခုနှစ်၊ စက်တင်ဘာလ ၃၀ ရက်နေ့က တွေ့ရစဉ်။ (RFA) ခရီးသွားလုပ်ငန်းရှင်တွေက နိုင်ငံခြားဧည့်သည်တွေ ပြန်လာဖို့ မျှော်လင့်နေကြပေမဲ့ အဲဒီလုပ်ငန်းတွေကို မှီခိုအသက်မွေးခဲ့ကြတဲ့ ဝန်ထမ်းတွေကတော့ တခြားအလုပ်အကိုင်တွေ ပြောင်းလဲလုပ်ကိုင်လာကြပါတယ်။\n\nခရီးသွားလုပ်ငန်းတွေ အရင်လို ပြန်ပြီးမလည်ပတ်နိုင်တာက ဝန်ထမ်းတွေရဲ့ အသက်မွေးဝမ်းကျောင်းလမ်းကြောင်းကိုပါ ပြောင်းလဲသွားစေတယ်လို့ တောင်ကြီးမြို့က ခရီးသွားလုပ်ငန်းရှင်တစ်ဦးက ပြောပါတယ်။\n\n“ဟိုတယ်လုပ်ငန်းကနေ အွန်လိုင်းရှော့ပင်ရောင်းတာ၊ ကားမောင်းတာ၊ တက္ကစီမောင်းတာ၊ ကုန်သွယ်ရေးနဲ့ ဆောက်လုပ်ရေးကုမ္ပဏီတွေမှာ ဝန်ထမ်းဝင်လုပ်တာတွေ များလာပါတယ်။ နိုင်ငံရပ်ခြားကို ထွက်သွားသူတွေလည်း များလာပါတယ်”\n\nအလုပ်အကိုင်နဲ့ ဝင်ငွေအခွင့်အလမ်း နည်းပါးလာတာအပြင် စစ်မှုထမ်းဥပဒေကြောင့် လူငယ်တွေ ပြည်ပထွက်ခွာလာတာကလည်း ခရီးသွားလုပ်ငန်းရဲ့ လုပ်သားအင်အားကို ထိခိုက်စေပါတယ်။\n\nစစ်မှုထမ်းဥပဒေရဲ့ သက်ရောက်မှုကိုလည်း ဟိုတယ်နဲ့ ခရီးသွားလုပ်ငန်းတွေမှာ သိသိသာသာ တွေ့လာရတယ်လို့ တောင်ကြီးက ခရီးသွားလုပ်ငန်းရှင်က ဆက်ပြောပါတယ်။\n\n“စစ်မှုထမ်းဘေးအန္တရာယ်ကို ကြောက်တဲ့အခါကျတော့ အသက် ၃၅ နှစ်အောက် လူငယ်ပိုင်းတွေက Hotel Life မှာ မတွေ့ရသလောက် ရှားပါးသွားတာကို အခုလက်ရှိမှာ တွေ့နေရပါတယ်။ Tourism မှာရှိတဲ့ ဧည့်လမ်းညွှန်တွေလည်း ကောင်းကောင်းမရှိတော့ပါဘူး”\n\nနိုင်ငံခြားဧည့်သည်တွေ ပြန်လာခဲ့ရင်တောင် ကျွမ်းကျင်လုပ်သားတွေ ဆုံးရှုံးထားတာကြောင့် အရင်လို ဝန်ဆောင်မှုပေးနိုင်ဖို့က နောက်ထပ် စိန်ခေါ်မှုတစ်ခု ဖြစ်နေတယ်လို့ အင်းလေးဒေသခံ ခရီးသွားဝန်ဆောင်မှုပေးသူတစ်ဦးက ပြောပါတယ်။\n\n“ဧည့်သည်တွေ များများ ပြန်လာဖို့ဆိုရင် နိုင်ငံရဲ့ပုံရိပ်က နိုင်ငံတကာမှာ နာမည်ကောင်းပြန်ရဖို့ လိုတယ်။ မငြိမ်သက်မှုတွေ ပြေပျောက်ဖို့လိုတယ်။ ဧည့်သည်တွေအတွက် စိတ်ကျေနပ်မှုရစေတဲ့ ဝန်ဆောင်မှုကောင်းတွေ ပေးနိုင်ဖို့လည်း လိုတယ်။ အခုအခက်အခဲတစ်ခုက ကျွမ်းကျင်လုပ်သား ရှားပါးမှုက ပြဿနာပါ။ ပြည်တွင်းမှာ စစ်မှုထမ်းဥပဒေကြောင့် လုံခြုံမှုမရှိလို့ လူငယ်တွေအများကြီး ယောက်ျားလေး မိန်းကလေး အကုန်ထွက်ကြတယ်။ ခရီးသွားလုပ်ငန်းက ဝင်ငွေမရတော့တဲ့အတွက် အမျိုးသမီးအလုပ်သမားတွေလည်း အလုပ်လက်မဲ့ဖြစ်လာကြတယ်”\n\nဒီအခြေအနေတွေနဲ့ပတ်သက်ပြီး စစ်တပ်ခန့်အစိုးရလက်အောက်ခံ ယဉ်ကျေးမှု၊ ဟိုတယ်နှင့် ခရီးသွားလာရေးဝန်ကြီးဌာနရဲ့ အမြဲတမ်းအတွင်းဝန် ဦးမောင်မောင်ကျော်ကို RFA က တယ်လီဖုန်းနဲ့ ဆက်သွယ်မေးမြန်းခဲ့ပေမဲ့ ဖုန်းလက်ခံဖြေကြားတာ မရှိပါဘူး။\n\nကမ္ဘာလှည့်ခရီးသွားတွေကို မျှော်လင့်ရင်း နောက်ထပ်တစ်နှစ် ကုန်ဆုံးခဲ့တဲ့ မြန်မာ့ခရီးသွားလုပ်ငန်းအတွက် ၂၀၂၇ ခုနှစ်မှာလည်း မသေချာမှုတွေ ရှိနေဆဲပါ။\n\nလာမယ့်နှစ်မှာ ခရီးသွားဧည့်သည်တွေကို မျှော်နေရသလို ပြန်လာတဲ့ဧည့်သည်တွေကို ဝန်ဆောင်မှုပေးနိုင်ဖို့ ဆုံးရှုံးသွားတဲ့ ကျွမ်းကျင်လုပ်သားအင်အားကို ပြန်လည်ဖြည့်တင်းရမယ့် စိန်ခေါ်မှုလည်း ရှိနေပါတယ်။",
+   "body": "ကိုဗစ်ကပ်ရောဂါမတိုင်ခင် ၂ဝ၁၉ ခုနှစ်က မြန်မာနိုင်ငံကို တစ်နှစ်မှာ နိုင်ငံခြားခရီးသွားဧည့်သည် လေးသန်းကျော်အထိ ဝင်ရောက်ခဲ့ပေမဲ့ စစ်တပ်အာဏာသိမ်းပြီး ငါးနှစ်ကျော်အကြာမှာတော့ အဲဒီအခြေအနေကို ပြန်ရောက်ဖို့ အလှမ်းဝေးနေဆဲပါ။\n\nအရင်က ခရီးသွားရာသီဖြစ်တဲ့ နိုဝင်ဘာလကနေ ဖေဖော်ဝါရီလအထိဟာ ကမ္ဘာလှည့်ခရီးသွားတွေနဲ့ ပြည့်နေပေမဲ့ အခုတော့ ပြည်တွင်းခရီးသွားတွေကိုပဲ အားကိုးနေရတယ်လို့ လုံခြုံရေးအရ အမည်မဖော်လိုတဲ့ ပုဂံညောင်ဦးက ခရီးသွားလုပ်ငန်းရှင်တစ်ဦးက RFA ကို ပြောပါတယ်။\n\n“အရင် Tourism ရှိတုန်းက ဒီလိုအချိန်မျိုးမှာ အခန်းတွေလည်း မရတော့ဘူး။ ကားတွေဆိုလည်း အပြည့်ပဲ၊ ဂိုက်တွေလည်း အပြည့်ပဲ။ အခုကတော့ Tourism မလာတဲ့အတွက် မြန်မာဘုရားဖူးတွေကိုပဲ အထူးမျှော်လင့်ပြီး လုပ်ကိုင်ဆောင်ရွက်နေရတာပဲ ရှိတယ်”\n\nဒီနှစ်အတွင်း နိုင်ငံခြားခရီးသွား တစ်သန်းကျော် ဝင်ရောက်ခဲ့တယ်လို့ စစ်တပ်ခန့်အစိုးရလက်အောက်ခံ ယဉ်ကျေးမှု၊ ဟိုတယ် ခရီးသွားလာရေးဝန်ကြီးဌာနကို ကိုးကားပြီး ဒီဇင်ဘာလ ၂၂ ရက်နေ့ထုတ် နိုင်ငံပိုင်သတင်းစာမှာ ဖော်ပြထားပါတယ်။\n\nဒါပေမဲ့ အဲဒီထုတ်ပြန်ချက်မှာ အလည်အပတ်လာရောက်သူတွေ၊ စီးပွားရေးကိစ္စနဲ့ လာရောက်သူတွေ၊ နယ်စပ်ဖြတ်သန်းခွင့်လက်မှတ်နဲ့ ဝင်ရောက်သူတွေကို ခွဲခြားဖော်ပြထားတာ မရှိတဲ့အတွက် အပန်းဖြေခရီးသွားဧည့်သည် အရေအတွက် အတိအကျကို အတည်ပြုဖို့ ခက်ခဲနေပါတယ်။\n\nရန်ကုန်မြို့၊ ရွှေတိဂုံစေတီတော် စောင်းတန်းရှိ ဈေးဆိုင်များနှင့် ဘုရားဖူးလာရောက်သူများကို ၂၀၂၆ ခုနှစ်၊ အောက်တိုဘာလ ၂၆ ရက်နေ့က တွေ့ရစဉ်။ (RFA) အိမ်နီးချင်း ထိုင်းနိုင်ငံမှာ ၂၀၂၆ နှစ် ဇန်နဝါရီလ ၁ ရက်ကနေ ဒီဇင်ဘာလ ၁၉ ရက်နေ့အထိ နိုင်ငံခြားခရီးသွား သန်း ၃၀ ကျော် ဝင်ရောက်ခဲ့ပြီး ဘတ် ၁ ဒသမ ၄၈ ထရီလီယံခန့် ဝင်ငွေရရှိခဲ့တယ်လို့ ထိုင်းခရီးသွားရေးဝန်ကြီးဌာနက ဒီဇင်ဘာလ ၂၁ ရက်နေ့မှာ ထုတ်ပြန်ထားပါတယ်။\n\nမြန်မာနိုင်ငံမှာတော့ နိုင်ငံခြားဧည့်သည်တွေ နည်းပါးနေတာကြောင့် ဟိုတယ်၊ ခရီးသွားကုမ္ပဏီ၊ ကားဝန်ဆောင်မှုနဲ့ ဧည့်လမ်းညွှန်လုပ်ငန်းတွေ အရင်လို အလုပ်အကိုင်နဲ့ ဝင်ငွေမကောင်းတော့ဘူးလို့ ခရီးသွားလုပ်ငန်းလုပ်ကိုင်သူတွေက ပြောပါတယ်။\n\nကိုဗစ်ကပ်ရောဂါကြောင့် ထိခိုက်ခဲ့တဲ့ မြန်မာ့ခရီးသွားလုပ်ငန်းဟာ ၂၀၂၁ ခုနှစ် စစ်တပ်အာဏာသိမ်းပြီးနောက်ပိုင်း နိုင်ငံရေးမတည်ငြိမ်မှုနဲ့ လက်နက်ကိုင်ပဋိပက္ခတွေကြောင့် ပြန်ပြီးနာလန်ထူဖို့ ပိုခက်ခဲနေတာပါ။\n\nနိုင်ငံခြားဧည့်သည်တွေ ပြန်လာဖို့ဆိုရင် နိုင်ငံတည်ငြိမ်ဖို့ လိုအပ်တယ်လို့ ရန်ကုန်အခြေစိုက် ခရီးသွားကုမ္ပဏီတစ်ခုရဲ့ တာဝန်ရှိသူ ကိုမင်းအောင်က RFA ကို ပြောပါတယ်။\n\n“နိုင်ငံတကာခရီးသွားဧည့်သည်တွေ ဝင်ဖို့ဆိုရင် အဲဒီတိုင်းပြည် ဘယ်လောက်အထိ လုံခြုံစိတ်ချရလဲဆိုတဲ့အပေါ် မူတည်ပြီး သွားကြတာများတယ်။ ၂၀၂၁ ခုနှစ် အာဏာသိမ်းပြီးတဲ့နောက်ပိုင်းမှာ ဒီနိုင်ငံက မလုံခြုံဘူး၊ စိတ်မချရတော့ဘူးလို့ ယူဆလာကြတယ်။ လက်နက်ကိုင်ပဋိပက္ခတွေလည်း ဖြစ်လာတယ်။ ပြည်တွင်းမှာရှိတဲ့ ခရီးသွားလုပ်ငန်းတွေကလည်း နိုင်ငံခြားက ဧည့်သည်တွေ မလာကြတော့တဲ့အတွက် လုပ်ငန်းတွေ ရပ်စဲလိုက်ရတာတွေ အများကြီးရှိတယ်။ လုပ်ငန်းတွေ လျှော့ချလိုက်ရတာတွေလည်းရှိတယ်”\n\nအမေရိကန်၊ ဗြိတိန်၊ ကနေဒါနဲ့ ဩစတြေးလျအပါအဝင် နိုင်ငံတချို့ရဲ့ မြန်မာနိုင်ငံဆိုင်ရာ ခရီးသွားသတိပေးချက်တွေဟာလည်း နိုင်ငံခြားဧည့်သည်တွေ လာရောက်ဖို့ အဟန့်အတားဖြစ်နေတယ်လို့ ခရီးသွားလုပ်ငန်းလုပ်ကိုင်သူတွေက ပြောပါတယ်။\n\nနိုင်ငံခြားဧည့်သည်တွေကို ဆွဲဆောင်ဖို့ ခက်ခဲနေချိန်မှာ ပြည်တွင်းခရီးသွားလာရေးမှာလည်း အရင်ကထက် အခက်အခဲတွေ ပိုများလာပါတယ်။\n\nအထူးသဖြင့် စစ်ဆေးရေးဂိတ်တွေ ပိုများလာတာကြောင့် ခရီးစဉ်တစ်ခုအတွက် အရင်ကထက် အချိန်ပိုပေးလာရတယ်လို့ လုံခြုံရေးအရ အမည်မဖော်လိုတဲ့ ခရီးသွားဝန်ဆောင်မှုပေးသူတစ်ဦးက ပြောပါတယ်။\n\n“ကားနဲ့သွားမယ်ဆိုရင် လမ်းမှာ စစ်ဆေးရေးဂိတ်၊ Checkpoint Checkpoint တွေက အရမ်းများတဲ့အတွက် အချိန်တအားပေးရတယ်။ လည်ရမယ့်အချိန်တွေထဲက လမ်းသွားရတဲ့အချိန်တွေ အများကြီးကုန်ခဲ့ရတယ်”\n\nခရီးသွားဧည့်သည်တွေ နည်းပါးလာတာဟာ ဟိုတယ်နဲ့ ခရီးသွားကုမ္ပဏီတွေတင်မကဘဲ စားသောက်ဆိုင်၊ လက်ဆောင်ပစ္စည်းအရောင်းဆိုင်နဲ့ သယ်ယူပို့ဆောင်ရေး လုပ်ငန်းတွေရဲ့ဝင်ငွေကိုပါ ထိခိုက်စေပါတယ်။\n\nရှမ်းပြည်နယ်တောင်ပိုင်း၊ ညောင်ရွှေမြို့နယ် အင်းလေးကန်အတွင်း လှေများဖြင့် သွားလာနေကြသည့် ဒေသခံများကို ၂၀၂၆ ခုနှစ်၊ စက်တင်ဘာလ ၃၀ ရက်နေ့က တွေ့ရစဉ်။ (RFA) ခရီးသွားလုပ်ငန်းရှင်တွေက နိုင်ငံခြားဧည့်သည်တွေ ပြန်လာဖို့ မျှော်လင့်နေကြပေမဲ့ အဲဒီလုပ်ငန်းတွေကို မှီခိုအသက်မွေးခဲ့ကြတဲ့ ဝန်ထမ်းတွေကတော့ တခြားအလုပ်အကိုင်တွေ ပြောင်းလဲလုပ်ကိုင်လာကြပါတယ်။\n\nခရီးသွားလုပ်ငန်းတွေ အရင်လို ပြန်ပြီးမလည်ပတ်နိုင်တာက ဝန်ထမ်းတွေရဲ့ အသက်မွေးဝမ်းကျောင်း လမ်းကြောင်းကိုပါ ပြောင်းလဲသွားစေတယ်လို့ တောင်ကြီးမြို့က ခရီးသွားလုပ်ငန်းရှင်တစ်ဦးက ပြောပါတယ်။\n\n“ဟိုတယ်လုပ်ငန်းကနေ အွန်လိုင်းရှော့ပင်ရောင်းတာ၊ ကားမောင်းတာ၊ တက္ကစီမောင်းတာ၊ ကုန်သွယ်ရေးနဲ့ ဆောက်လုပ်ရေးကုမ္ပဏီတွေမှာ ဝန်ထမ်းဝင်လုပ်တာတွေ များလာပါတယ်။ နိုင်ငံရပ်ခြားကို ထွက်သွားသူတွေလည်း များလာပါတယ်”\n\nအလုပ်အကိုင်နဲ့ ဝင်ငွေအခွင့်အလမ်း နည်းပါးလာတာအပြင် စစ်မှုထမ်းဥပဒေကြောင့် လူငယ်တွေ ပြည်ပထွက်ခွာလာတာကလည်း ခရီးသွားလုပ်ငန်းရဲ့ လုပ်သားအင်အားကို ထိခိုက်စေပါတယ်။\n\nစစ်မှုထမ်းဥပဒေရဲ့ သက်ရောက်မှုကိုလည်း ဟိုတယ်နဲ့ ခရီးသွားလုပ်ငန်းတွေမှာ သိသိသာသာ တွေ့လာရတယ်လို့ တောင်ကြီးက ခရီးသွားလုပ်ငန်းရှင်က ဆက်ပြောပါတယ်။\n\n“စစ်မှုထမ်းဘေးအန္တရာယ်ကို ကြောက်တဲ့အခါကျတော့ အသက် ၃၅ နှစ်အောက် လူငယ်ပိုင်းတွေက Hotel Life မှာ မတွေ့ရသလောက် ရှားပါးသွားတာကို အခုလက်ရှိမှာ တွေ့နေရပါတယ်။ Tourism မှာရှိတဲ့ ဧည့်လမ်းညွှန်တွေလည်း ကောင်းကောင်းမရှိတော့ပါဘူး”\n\nနိုင်ငံခြားဧည့်သည်တွေ ပြန်လာခဲ့ရင်တောင် ကျွမ်းကျင်လုပ်သားတွေ ဆုံးရှုံးထားတာကြောင့် အရင်လို ဝန်ဆောင်မှုပေးနိုင်ဖို့က နောက်ထပ် စိန်ခေါ်မှုတစ်ခု ဖြစ်နေတယ်လို့ အင်းလေးဒေသခံ ခရီးသွားဝန်ဆောင်မှုပေးသူတစ်ဦးက ပြောပါတယ်။\n\n“ဧည့်သည်တွေ များများ ပြန်လာဖို့ဆိုရင် နိုင်ငံရဲ့ပုံရိပ်က နိုင်ငံတကာမှာ နာမည်ကောင်းပြန်ရဖို့ လိုတယ်။ မငြိမ်သက်မှုတွေ ပြေပျောက်ဖို့လိုတယ်။ ဧည့်သည်တွေအတွက် စိတ်ကျေနပ်မှုရစေတဲ့ ဝန်ဆောင်မှုကောင်းတွေ ပေးနိုင်ဖို့လည်း လိုတယ်။ အခုအခက်အခဲတစ်ခုက ကျွမ်းကျင်လုပ်သား ရှားပါးမှုက ပြဿနာပါ။ ပြည်တွင်းမှာ စစ်မှုထမ်းဥပဒေကြောင့် လုံခြုံမှုမရှိလို့ လူငယ်တွေအများကြီး ယောက်ျားလေး မိန်းကလေး အကုန်ထွက်ကြတယ်။ ခရီးသွားလုပ်ငန်းက ဝင်ငွေမရတော့တဲ့အတွက် အမျိုးသမီးအလုပ်သမားတွေလည်း အလုပ်လက်မဲ့ဖြစ်လာကြတယ်”\n\nဒီအခြေအနေတွေနဲ့ပတ်သက်ပြီး စစ်တပ်ခန့်အစိုးရလက်အောက်ခံ ယဉ်ကျေးမှု၊ ဟိုတယ်နှင့် ခရီးသွားလာရေးဝန်ကြီးဌာနရဲ့ အမြဲတမ်းအတွင်းဝန် ဦးမောင်မောင်ကျော်ကို RFA က တယ်လီဖုန်းနဲ့ ဆက်သွယ်မေးမြန်းခဲ့ပေမဲ့ ဖုန်းလက်ခံဖြေကြားတာ မရှိပါဘူး။\n\nကမ္ဘာလှည့်ခရီးသွားတွေကို မျှော်လင့်ရင်း နောက်ထပ်တစ်နှစ် ကုန်ဆုံးခဲ့တဲ့ မြန်မာ့ခရီးသွားလုပ်ငန်းအတွက် ၂၀၂၇ ခုနှစ်မှာလည်း မသေချာမှုတွေ ရှိနေဆဲပါ။\n\nလာမယ့်နှစ်မှာ ခရီးသွားဧည့်သည်တွေကို မျှော်နေရသလို ပြန်လာတဲ့ဧည့်သည်တွေကို ဝန်ဆောင်မှုပေးနိုင်ဖို့ ဆုံးရှုံးသွားတဲ့ ကျွမ်းကျင်လုပ်သားအင်အားကို ပြန်လည်ဖြည့်တင်းရမယ့် စိန်ခေါ်မှုလည်း ရှိနေပါတယ်။",
    "category": "Global",
    "is_war": false,
    "countries": [
@@ -1974,6 +1994,19 @@
    "lang": "my"
   },
   {
+   "title": "စစ်တပ်ထိုးစစ်ကြောင့် ရွှေဘိုပေါ်ဆန်းတောင်သူများ စပါးမရိတ်နိုင်ဘဲ ထွက်ပြေးနေရ",
+   "link": "https://myanmar-now.org/mm/news/83375/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-28T11:08:05+00:00",
+   "summary": "ကမ္ဘာ့အကောင်းဆုံးဆန်အဖြစ် ရွေးချယ်ခံထားရသည့် ပေါ်ဆန်းမွှေးဆန်ကို အဓိက စိုက်ပျိုးထုတ်လုပ်ရာ ရွှေဘိုခရိုင် ဝက်လက်မြို့နယ်ကို စစ်ကြောင်းဝင်လာခြင်းကြောင့် ဒေသခံများသည် ရိတ်သိမ်းခါနီး စပါးခင်းများကို ပစ်ထား၍ ထွက်ပြေးတိမ်းရှောင်နေရသည်။",
+   "body": "ကမ္ဘာ့အကောင်းဆုံးဆန်အဖြစ် ရွေးချယ်ခံထားရသည့် ပေါ်ဆန်းမွှေးဆန်ကို အဓိက စိုက်ပျိုးထုတ်လုပ်ရာ ရွှေဘိုခရိုင် ဝက်လက်မြို့နယ်ကို စစ်ကြောင်းဝင်လာခြင်းကြောင့် ဒေသခံများသည် ရိတ်သိမ်းခါနီး စပါးခင်းများကို ပစ်ထား၍ ထွက်ပြေးတိမ်းရှောင်နေရသည်။",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/IMG_7461-scaled-1-1024x683.jpg",
+   "lang": "my"
+  },
+  {
    "title": "ကျားဖြန့်တိုက်ဖျက်ရေး မဲခေါင်ဒေသတွင်းနိုင်ငံတွေ ပူးပေါင်းဖို့ ဦးမင်းအောင်လှိုင်ပြော",
    "link": "https://rfa.org/burmese/news/2026/12/28/online-scams-cyber-scam-syndicates-mekong-lancang-cooperation-lmc-min-aung-hlaing-cross-border-crime/",
    "source": "RFA Burmese",
@@ -1984,6 +2017,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/RROH2SHHSRELXGNDBQDIKH6H4E.jpg?auth=eff004ad9c2a5cf2e04ec7c851f876e21cae94f77f65d27d75668d9657a16dd2&smart=true&width=1500",
+   "lang": "my"
+  },
+  {
+   "title": "ကျားဖြန့်နှင့် နယ်စပ်ဖြတ်ကျော် ရာဇဝတ်မှုများအပြင်းထန်ဆုံး အရေးယူမည်ဟုမြန်မာအပါအဝင် မဲခေါင် ၆ နိုင်ငံကြေညာ",
+   "link": "https://myanmar-now.org/mm/news/83372/",
+   "source": "Myanmar Now Burmese",
+   "published": "2026-12-28T10:49:23+00:00",
+   "summary": "ယနေ့ထုတ်ပြန်သည့် ကွေ့လင်ကြေညာစာတမ်းတွင် ရေအရည်အသွေးဆိုင်ရာ ပြဿနာများသည် လန်ချန်း - မဲခေါင် ပူးပေါင်းဆောင်ရွက်ရေး မူဘောင်အောက်၌ ဖြေရှင်းရမည့် အရေးပါသော ကိစ္စရပ်ဖြစ်သည်ဟု ဖော်ပြထားသည်။",
+   "body": "ယနေ့ထုတ်ပြန်သည့် ကွေ့လင်ကြေညာစာတမ်းတွင် ရေအရည်အသွေးဆိုင်ရာ ပြဿနာများသည် လန်ချန်း - မဲခေါင် ပူးပေါင်းဆောင်ရွက်ရေး မူဘောင်အောက်၌ ဖြေရှင်းရမည့် အရေးပါသော ကိစ္စရပ်ဖြစ်သည်ဟု ဖော်ပြထားသည်။",
+   "category": "Myanmar",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/mekong.avif",
    "lang": "my"
   },
   {
@@ -2103,47 +2151,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/rlg26def-900x476.png",
-   "lang": "my"
-  },
-  {
-   "title": "ရွှေပြည်သာ JIE SEN အထည်ချုပ်မှ လုပ်သားတို့ ညအချိန်ပို ဖိအားပေးခိုင်းခံနေရ",
-   "link": "https://burma.irrawaddy.com/news/2026/12/26/418669.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-26T05:17:25+00:00",
-   "summary": "ည ၁၂နာရီတိုင် အလုပ်ဆင်းရသော်လည်း ခေတ္တနားနေအိပ်စက်ရန် သင့်တင့်သော နေရာထိုင်ခင်း စီစဉ် ပေးထားခြင်း မရှိသည့်အပြင် အလုပ်သမားစစ်ဆေးရေးအဖွဲ့များ ဝင်စစ်ပါက စက်ရုံတာဝန်ရှိသူများက အလုပ်သမားများကို ပုန်းခိုင်းလေ့ရှိ ကြောင်း",
-   "body": "ဥရောပဈေးကွက် ပြင်သစ်၊ ဘယ်လ်ဂျီယံသို့ပို့သည့် “Vulgris” တံဆိပ် အမျိုးသားဝတ်အင်္ကျီ၊ ဘောင်းဘီများ အဓိကချုပ် သည့် ရန်ကုန် ရွှေပြည်သာ စက်မှုဇုန် ၃ မှ တရုတ်ပိုင် JIE SEN Garment Myanmar Co., Ltd စက်ရုံ သည် လုပ်သားများ အား ည ၁၂နာရီအထိ ဖိအားပေးအချိန်ပိုဆင်းခိုင်းသဖြင့် ကျန်းမာရေးထိခိုက်လာကြောင်း အလုပ်သမားများက ဆိုသည်။\n\nအလုပ်သမား ၁ ထောင်ကျော်ရှိ ထိုစက်ရုံသည် အချိန်ပိုကို ည ၁၂နာရီအထိ တရက်ခြား မဖြစ်မနေဆင်းနေရပြီး မဆင်းက အလုပ်သမားလုပ်ခလစာနှင့် သက်ဆိုင်သည့်အဆင့် (Grade) များကို လျှော့ချပစ်မည်ဟု ဖိအားပေးခံနေရ ကြောင်း စက်ရုံ အလုပ်သမားတဦးက ပြောသည်။\n\n“တနင်္လာက သောကြာအထိ တရက်ခြား ညဆယ့်နှစ်နာရီအထိ အချိန်ပိုဆင်းရတယ် မဆင်းနိုင်တဲ့ အလုပ်သမားတွေကို လုပ်ငန်းခွင်ကြီးကြပ်ရေးမှူးတွေက ဖိအားပေးခြိမ်းခြောက်တယ်။ ဆဲဆိုလစာထဲကနေ ဂရိတ်ကြေး ဖြတ်တာတွေ လည်း လုပ်တယ်။ တန်ဆောင်တိုင်အလုပ်ပိတ်ရက်တွေမှာလည်း အတင်းအကျပ်ဆင်းခိုင်းလို့ ဆင်းခဲ့ရတယ်” ဟု ပြော သည်။\n\nထိုသို့ တန်ဆောင်တိုင်ပိတ်ရက်များပါ မကျန် အတင်းအကျပ် အလုပ်ဆင်းခိုင်းသည့်အတွက် နေရပ်ပြန်လိုသည့် အလုပ်သမားများ မပြန်ခဲ့ရကြောင်းလည်း ဆိုသည်။\n\nည ၁၂နာရီတိုင် အလုပ်ဆင်းရသော်လည်း ခေတ္တနားနေအိပ်စက်ရန် သင့်တင့်သော နေရာထိုင်ခင်း စီစဉ်ပေးထားခြင်း မရှိ သည့်အပြင် အလုပ်သမားစစ်ဆေးရေးအဖွဲ့များ ဝင်စစ်ပါက စက်ရုံတာဝန်ရှိသူများက အလုပ်သမားများကို ပုန်းခိုင်းလေ့ရှိ ကြောင်းလည်း သိရသည်။\n\nထိုသို့ ရက်ဆက်နီးပါး ညလုံးပေါက် အလုပ်ဆင်းနေရခြင်းနှင့် အိပ်ရေးပျက်ခြင်းတို့ကြောင့် အလုပ်သမားအများစုမှာ ပင်ပန်းနွမ်းနယ်ပြီး ဖျားနာခြင်း၊ ကျန်းမာရေး ချို့ယွင်းခြင်းများ ဆိုးရွားစွာ ဖြစ်ပေါ်လာကြသည်။\n\n“နေ့တိုင်းညလုံးပေါက်ဆင်းနေရတာ ကူညီကြပါဦး။ ပိတ်ရက်ဆိုလည်း အိုတီ၊ မဆင်းဘူးပြောရင် အလုပ်ထွက်တဲ့”ဟု အလုပ်သမားတဦးက ဧရာဝတီသို့ ပြောသည်။\n\nထိုသို့ အချိန်ပိုတရက်ခြားဆင်းရန် အတင်းအကျပ်ဖိအားပေးနေခြင်းက အလုပ်သမားရှားပါးလာခြင်းကြောင့် ဖြစ်ပြီး လုပ်အားနှင့် ဝန်မမျှခြင်းများကို ရင်ဆိုင်နေရကြောင်း အလုပ်သမားရေးဆောင်ရွက်သူများက ဆိုသည်။\n\nပြည်တွင်းမှ အမည်မဖော်လိုသည့် အလုပ်သမားအရေးဆောက်ရွက်နေသူတဦးက “မည်သည့်အကြောင်းကြောင့် လုပ်အား မလုံလောက်လို့ဖြစ်စေ မြန်မာနိုင်ငံရဲ့ အလုပ်သမားဥပဒေအရ အလုပ်ရှင်နှင့် အလုပ်သမားကြားမှာ အချိန်ပို (OT) ခေါ်ရင် အလုပ်သမားရဲ့ သဘောဆန္ဒပါဝင်ရမှာဖြစ်ပြီး အတင်းအကျပ် ဖိအားပေးခိုင်းစေခွင့် မရှိပါဘူး။ စက်ရုံများ အက်ဥပဒေအရ ပုံမှန်အားဖြင့် တပတ်ကို အချိန်ပိုနာရီ ၂၀ ထက် မပိုစေဖို့ သတ်မှတ်ထားတာလည်းရှိပါတယ်” ဟုပြောသည်။\n\nအလုပ်သမားတို့ ဆန္ဒမပါဘဲ အချိန်ပိုလုပ်စေခြင်းများအပြင် တဦးချင်း၏ လက်တွေ့ချုပ်လုပ်နိုင်စွမ်းထက် ကျော်ကာ တနာရီလျှင် အထည် စံချိန်နှုန်း (၅၀) အထိပြီးရန် ဖိအားပေးနေပြီး ဘောင်ဘီရှည်များချုပ်ရသည်မှာ အချိန်ယူရပြီး လက်ဝင်သဖြင့် သတ်မှတ် စံချိန်မမီသည့်အခါ ဆဲဆိုအော်ဟစ်ခြင်းများ လုပ်သည်ဟု သိရသည်။\n\nထို့အတွက် အလုပ်သမားများ လက်တွေ့ချုပ်လုပ်နိုင်သည့် ကျိုးကြောင်းဆီလျော်သော စံချိန်နှုန်းများကိုသာ သတ်မှတ် တောင်းခံရန်နှင့် ကြီးကြပ်သူများက အလုပ်သမားများကို ဂုဏ်သိက္ခာကျစေရန် ဆဲဆိုအော်ဟစ်ခြင်း၊ လူ့အခွင့်အရေးနှင့် အညီ မဆက်ဆံခြင်းတို့ လုံးဝမလုပ်ဖို့ အလုပ်သမားက တောင်းဆိုသည်။\n\nထိုသို့ အလုပ်သမားရှားပါးလားခြင်းက လူငယ်များမှာ စစ်မှုထမ်းရန် အတင်းအကျပ်စုဆောင်းခံနေရသလို အလုပ်အကိုင် အခွင့်အလမ်းရှိရာ ပြည်ပသို့ ရရာနည်းဖြင့် ထွက်ခွာနေ၍ ဖြစ်ပြီး အာဏာသိမ်းသမ္မတ မင်းအောင်လှိုင်ကိုယ်တိုင် နိုင်ငံတွင် လုပ်နိုင်ကိုင်နိုင်သည့် အသက်အပိုင်းအခြားရှိ လူဦးရေ လျော့လာကြောင်း၊ တိုင်းနှင့် ပြည်နယ်များတွင် လုပ်သားရှားပါးမှု ကြုံနေရကြောင်း ယခုနှစ် မေဒေးတွင် ဝန်ခံပြောဆိုထားသည်။\n\nမြန်မာနိုင်ငံကုန်သည်များနှင့် စက်မှုလက်မှုလုပ်ငန်းရှင်များအသင်း (UMFCCI) အတွင်းရေးမှူးချုပ် ဒေါ်ခိုင်ခိုင်နွယ်က အထည်ချုပ်စက်ရုံပေါင်း ၅၀ဝ ကျော်ကျန် ရှိနေသေးပြီး လုပ်သားလိုအပ်ချက် များရှိနေကြောင်း စက်တင်ဘာလ (၂၆)ရက်က ရန်ကုန်တိုင်းအတွင်း စက်ရုံများ ပုံမှန်လည်ပတ်၍ လုပ်ငန်းခွင် အေးချမ်းသာယာရေး၊ ကုန်ထုတ်လုပ်မှုနှင့် အလုပ်အကိုင် အခွင့် အလမ်းများ စဉ်ဆက်မပြတ်ရရှိစေရေးတို့နှင့် ပတ်သက်သော ညှိနှိုင်းဆွေးနွေးပွဲတွင် ပြောဆိုထားသည်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/JIE-SEN26def-900x476.png",
-   "lang": "my"
-  },
-  {
-   "title": "ဘန်ကောက်မှာ New Year ည အတွက် အဓိကနေရာ ၁၂ ခု စီစဉ်၊ ခရီးသွား ၄ သန်းကျော် မျှော်မှန်း",
-   "link": "https://burma.irrawaddy.com/news/2026/12/26/418666.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-26T05:12:28+00:00",
-   "summary": "နာမည်ကျော် ICONSIAM နဲ့ Central World တို့လည်း ပါဝင်ပြီး အများစုကို ညနေ ၅ နာရီကနေ ည ၁၂ နာရီခွဲအထိ ကျင်းပသွားမယ်…",
-   "body": "ထိုင်းနိုင်ငံ မြို့တော် ဘန်ကောက်မှာ ၂၀၂၇ နှစ်သစ်ကို ကြိုဆိုဖို့ New Year Countdown ရေတွက်ပွဲ အတွက် အဓိက နေရာ ၁၂ ခု ပြင်ဆင်ထားပါတယ်။\n\nပွဲစီစဉ်ထားတဲ့ နေရာတွေထဲမှာ နာမည်ကျော် ICONSIAM နဲ့ Central World တို့လည်း ပါဝင်ပြီး အများစုကို ညနေ ၅ နာရီကနေ ည ၁၂ နာရီခွဲအထိ ကျင်းပသွားမယ်လို့ သိရပါတယ်။\n\nထိုင်းနိုင်ငံဟာ နှစ်သစ်ကူး (New Year) ရုံးပိတ်ရက် ၄ ရက်အတွင်း ခရီးသွား လုပ်ငန်းကနေ ၂၀ ဒသမ ၄၄ ဘီလီယံ ဘတ် အထိ ဝင်ငွေ ရလာဖို့ မျှော်မှန်းထားပါတယ်။\n\nထိုင်းနိုင်ငံ ခရီးသွား အာဏာပိုင်အဖွဲ့ (TAT) က ၂၀၂၆ ဒီဇင်ဘာ ၃၁ မှ ၂၀၂၇ ဇန်နဝါရီ ၃ ရက်အထိ ၄ ရက် အတွင်း ထိုင်းခရီးသွား ၄ ဒသမ ၁ သန်းနဲ့ နိုင်ငံတကာ ခရီးသွား ၄ သိန်း ၁ သောင်း (၄၁၀,၀၀၀) အထိ ရှိဖို့ မျှော်မှန်းထားတယ် လို့လည်း ဆိုပါတယ်။\n\nနိုင်ငံတဝန်း New Year Countdown ဆင်နွှဲမှု တခုတည်းကနေ ဒေသတွင်း သုံးစွဲမှု အနည်းဆုံး ဘတ် သန်း ၅၀၀ အထိ ရရှိဖို့လည်း မျှော်မှန်းကြောင်း သိရပါတယ်။\n\nဘန်ကောက်မြို့မှာ ကျင်းပမယ့် New Year Countdown Event အဓိကနေရာ ၁၂ ခုနဲ့ အချိနစာရင်းတွေကို ဖော်ပြပေးလိုက်ပါတယ်။\n\n1. Amazing Thailand Countdown 2027\n\n– ICONSIAM\n\n– December 27-31\n\n– 5 pm – 12:30 am\n\n2. CentralwOrld Bangkok Countdown 2027 – The Original\n\n– CentralwOrld\n\n– December 21-31\n\n– 5:30 pm – 12:30 am\n\n3. One Bangkok Countdown Celebration 2027\n\n– One Bangkok\n\n– December 31\n\n– 5 pm – 12:30 am\n\n4. Seacon Countdown 2027\n\n– Seacon Square Srinakarin\n\n– December 30-31\n\n– 5 pm – 12:30 am\n\n5. Siam Paragon The Magical Celebration 2027\n\n– Siam Paragon, featuring A Magical Countdown Celebration 2027\n\n– December 28–31\n\n– 5 pm – 12.30 am\n\n6. Road to EM District Bangkok Extravaganza Countdown 2027\n\n– EmQuartier\n\n– November 27–December 31\n\n– 5 pm – 12.30 am\n\n7. ASIATIQUE’s Thailand Countdown 2027: The Next Wave of Celebration\n\n– ASIATIQUE The Riverfront\n\n– December 31\n\n– 5 pm – 12.30 am\n\n8. ChangChui FEST: Countdown 2027\n\n– ChangChui Creative Park, Pinklao\n\n– December 31–January 2\n\n– 5 pm – 12.30 am\n\n9. Siam Square Countdown Party 2027 presented by AIS SIAM\n\n– Siam Square\n\n– December 24 – January 3\n\n– from 5 pm\n\n10. Samyan Mitrtown Celebrate Life New Year 2027\n\n– Samyan Mitrtown\n\n– December 27–31\n\n– 4 pm – 1 am\n\n11. A River of Dreams: Countdown to 2027\n\n– River City Bangkok\n\n– December 31\n\n– 9 pm – 1 am\n\n12. The Magic of Rattanakosin’s Waters and the Splendour of Chud Thai – Celebrating the Arrival of 2027\n\n– Santi Chai Prakan Park\n\n– December 29–31\n\n– 5 pm – 12.30 am\n\nRef : The Nation",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/bkkny26def-900x476.png",
-   "lang": "my"
-  },
-  {
-   "title": "အပျက်အစီးများကြား သူတို့ သီချင်းဆိုကြသည်",
-   "link": "https://burma.irrawaddy.com/opinion/viewpoint/2026/12/26/418661.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-26T04:32:17+00:00",
-   "summary": "\"ဘုရားသခင်ဆိုတာ တကယ်ရှိရဲ့လား။ တကယ်လို့ ရှိတယ်ဆိုရင် မြန်မာနိုင်ငံနဲ့ ပြည်သူတွေအပေါ် ဒီလိုအရာတွေ ဖြစ်ပျက်ဖို့ သူ ဘယ်လိုလုပ် ခွင့်ပြုနိုင်တာလဲ\"",
-   "body": "စစ်မီးလောင်နေဆဲကြားမှ မြန်မာနိုင်ငံသည် ခရစ္စမတ်ပွဲတော်ကို ဖြတ်သန်းရပြီး မရေရာသည့် နောက်ထပ်နှစ်တနှစ်ကို ရင်ဆိုင်နေရချိန်တွင်၊ ပင်ပန်းနွမ်းနယ်နေသော မျက်မြင်သက်သေတဦးသည် မြန်မာပြည်သူများ၏ ယုံကြည်ချက်၌ မျှော်လင့်ချက်ကို ရှာဖွေတွေ့ရှိခဲ့သည်။\n\nမီးလောင်ကျွမ်းထားသည့် မည်းနက်နေသော နံရံများနှင့် ဟောင်းလောင်းဖြစ်နေသော ပြတင်းပေါက်ဘောင်များသာ ကျန်ရှိတော့သည့် ဘုရားကျောင်းအတွင်း၌ အမျိုးသားနှင့် အမျိုးသမီးများ မတ်တပ်ရပ်နေကြသည်။ တဦးက ကလေးငယ်တဦးကို ပွေ့ချီထားသည်။ သူတို့သည် ဘုရားသခင်အား ချီးမွမ်းတေးများ သီဆိုနေကြသည်။ မီးလျှံများက ဖျက်ဆီး၍မရနိုင်ခဲ့သည့် တခုတည်းသောအရာဖြစ်သည့် သူတို့၏ ယုံကြည်ခြင်းကို မြဲမြဲဆုပ်ကိုင်ထားကြသည်။\n\nထိုဗီဒီယိုဖိုင်ကို ကျမ တိတ်ဆိတ်စွာ ကြည့်နေမိသည်။\n\nထို့နောက် ကျမ ငိုကြွေးမိတော့သည်။\n\nအဆုံးမရှိပုံရသည့် စစ်ပွဲတခုအကြောင်း သတင်းလိုက်ယူရသည့်အခါ ထူးခြားဆန်းကြယ်သော ပင်ပန်းနွမ်းနယ်မှုမျိုး ခံစားရတတ်သည်။ လူတွေ့မေးမြန်းမှုတိုင်း၊ အသက်ဆုံးရှုံးသွားရမှုတိုင်းနှင့် အိမ်ရာစွန့်ခွာ ထွက်ပြေးခဲ့ရသည့် မိသားစုတိုင်း၏ ဇာတ်လမ်းများနှင့်အတူ ထိုပင်ပန်းမှုက တစတစ စုပုံလာသည်။\n\nကျမတို့ နားထောင်သည်၊ မှတ်တမ်းတင်သည်၊ အတည်ပြုသည်၊ ထို့နောက် ထုတ်ဝေဖော်ပြသည်။ သို့သော် နောက်တကြိမ် ပြန်သွားကြည့်သည့်အခါတွင်မူ ဆင်းရဲဒုက္ခများက ဆက်လက်တည်ရှိနေဆဲဖြစ်ပြီး၊ တခါတရံတွင် ကျမတို့ ရေးသားဖော်ပြခဲ့ပြီးသား လူများ၏ ဘဝထဲမှာပင် ဆက်လက်ဖြစ်ပွားနေဆဲ ဖြစ်သည်။\n\nနောက်ထပ် သတင်းတပုဒ် ရေးလိုက်ရုံဖြင့် တစုံတရာ ပြောင်းလဲသွားပါ့မလားဟု ကျမ တွေးတောမိသည့် နေ့ရက်များ ရှိခဲ့သည်။ နားထောင်နေသူများ ရှိသေးရဲ့လား။ ကျမမှာ ပေးဆပ်စရာ တခုခု ကျန်နေသေးလား။\n\nထို့နောက်တွင်မူ၊ တွေးတော၍ပင်မရနိုင်သော ခက်ခဲကြမ်းတမ်းမှုများကြားမှ ဘုရားကျောင်းအပျက်အစီးများထဲရှိ လူအနည်းစု၏ သီဆိုသံက ကျမကို စိတ်ပျက်အားငယ်မှုထဲမှ ဆွဲထုတ်ပေးခဲ့သည်။\n\nစစ်ကိုင်းတိုင်းဒေသကြီး၊ ကလေးမြို့နယ်ရှိ ချင်းလူမျိုးအများစု နေထိုင်ရာ ပျဉ်းခုံကြီးကျေးရွာမှ ဤဘုရားကျောင်းသည် ၂၀၂၄ ခုနှစ် ဧပြီလအတွင်းက မီးလောင်ဖျက်ဆီးခံခဲ့ရသည်။ တရွာလုံး ထွက်ပြေးတိမ်းရှောင်ခဲ့ကြရသည်။\n\n၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလ ၁ ရက်နေ့တွင် နှစ်နှစ်ကျော်ကြာ ပုန်းရှောင်နေခဲ့ရပြီး ဘုရားကျောင်းနှင့် ဝေးကွာနေခဲ့ကြသော ရွာသားတစုသည် အပျက်အစီးများကို ရှင်းလင်းရန် ပြန်လာခဲ့ကြသည်။ အဆိုပါဒေသတွင် စစ်တပ်နှင့် တော်လှန်ရေးတပ်ဖွဲ့များကြား တိုက်ပွဲများ ဆက်လက်ဖြစ်ပွားနေဆဲဖြစ်သော်လည်း၊ သူတို့သည် ဘုရားသခင်ရှေ့မှောက်၌ မတ်တပ်ရပ်ပြီး ချီးမွမ်းတေးသီဆိုနိုင်ရုံမျှအတွက် အသက်ကို ပဓာနမထားဘဲ စွန့်စားခဲ့ကြခြင်း ဖြစ်သည်။ ဝတ်ပြုဆုတောင်းပွဲ ပြီးဆုံးသည့်အခါ ဘေးလွတ်ရာနေရာများသို့ တဖန် ပြန်လည်ဆုတ်ခွာသွားကြသည်။\n\nသူတို့၏ ဘုရားကျောင်းသည် သူတို့ကို နားခိုရာ အမိုးအကာ မပေးနိုင်တော့သော်လည်း၊ စိတ်သက်သာရာကိုမူ ပေးစွမ်းနိုင်ဆဲ ဖြစ်သည်။\n\nဒီဇင်ဘာလ ၂၃ ရက်နေ့တွင် အာဏာသိမ်းခေါင်းဆောင်မှ သမ္မတဖြစ်လာသူ မင်းအောင်လှိုင်သည် မြန်မာနိုင်ငံရှိ ခရစ်ယာန်ဘာသာဝင်များအတွက် သေချာချိန်ဆထားသည့် ခရစ္စမတ်လက်ဆောင်တစ်ခု ပေးခဲ့သည်။ ယင်းမှာ ၃၆ နာရီကြာ တဖက်သတ် စစ်ရေးလှုပ်ရှားမှု ရပ်ဆိုင်းခြင်း ဖြစ်သည်။ သူက “အေးချမ်းပျော်ရွှင်ဖွယ်ရာ ခရစ္စမတ်ပွဲတော်” ဖြစ်ပါစေကြောင်း ဆုမွန်ကောင်းတောင်းခဲ့သည်။ သို့သော် ကတိပြုထားသည့် အပစ်အခတ်ရပ်စဲရေး အသက်မဝင်မီ ခရစ္စမတ်အကြိုနေ့၌ပင် ချင်းပြည်နယ်တောင်ပိုင်းတွင် လေကြောင်းတိုက်ခိုက်မှုအသစ်များ ဖြစ်ပွားခဲ့ကြောင်း DVB သတင်းဌာနက ဖော်ပြခဲ့သည်။\n\nဤဆောင်းပါးကို သင်ဖတ်ရှုနေချိန်တွင် ထို ၃၆ နာရီသည် ကုန်ဆုံးသွားပြီ ဖြစ်လိမ့်မည်။\n\nမြန်မာနိုင်ငံတွင် ငြိမ်းချမ်းရေးကတိကဝတ်သည်ပင်လျှင် သက်တမ်းကုန်ဆုံးရက် ပါလာတတ်သည်။\n\nပျဉ်းခုံကြီးရွာတွင် ဖြစ်ပွားခဲ့သည်မှာ တခုတည်းသော ဝမ်းနည်းဖွယ်ရာဖြစ်ရပ် မဟုတ်ပေ။ “ချင်းပြည်နယ်တဝှမ်းလုံးမှာ ရာနဲ့ချီတဲ့ ကျေးရွာတွေနဲ့ ဘုရားကျောင်းအတော်များများကို မြန်မာစစ်တပ်က မီးရှို့ဖျက်ဆီးခဲ့ပြီး အရပ်သားတွေလည်း အသတ်ခံခဲ့ရတယ်” ဟု ချင်းဘာသာရေးခေါင်းဆောင်တဦးက ကျမကို ပြောပြခဲ့သည်။\n\nခရစ်ယာန်အသိုင်းအဝိုင်းများအတွက် ဘုရားကျောင်းတကျောင်းသည် ဝတ်ပြုကိုးကွယ်ရာ နေရာတခုထက် များစွာပိုပါသည်။ ၎င်းသည် လူမှုဘဝ၊ လူမှုရေးထောက်ပံ့မှုနှင့် ယဉ်ကျေးမှုဆိုင်ရာ ဝိသေသလက္ခဏာတို့၏ ဗဟိုချက်လည်း ဖြစ်သည်။\n\n၂၀၂၅ ခုနှစ် ဖေဖော်ဝါရီလအတွင်း အမေရိကန် နိုင်ငံတကာဘာသာရေးလွတ်လပ်ခွင့်ကော်မရှင် (US Commission on International Religious Freedom) ရှေ့မှောက်၌ ထွက်ဆိုရာတွင် ချင်းလူ့အခွင့်အရေးအဖွဲ့ (CHRO) ၏ အမှုဆောင်ဒါရိုက်တာ ဆလိုင်းဇာအုပ်လင်းက ခရစ်ယာန်ဘာသာကို “ချင်းလူမျိုးတို့၏ ဝိသေသလက္ခဏာအတွက် အခြေခံအုတ်မြစ်” ဟု ဖော်ပြခဲ့သည်။\n\nထိုအချိန်အထိ သူ၏အဖွဲ့အစည်းသည် မြန်မာစစ်တပ်၏ ဘာသာရေးအဆောက်အအုံများအပေါ် ရည်ရွယ်ချက်ရှိရှိ တိုက်ခိုက်မှုဖြစ်စဉ်ပေါင်း ၁၂၄ ခုကို မှတ်တမ်းတင်ထားပြီး ဖြစ်သည်။\n\nမြန်မာနိုင်ငံ၊ ကရင်ပြည်နယ်မြောက်ပိုင်းရှိ ဂူထဲတွင် မွေးဖွားခဲ့သည့် ကလေးငယ်တဦးနှင့် စာရေးသူ ရွာသားများ ဘုရားကျောင်းသို့ ခေတ္တပြန်လာခဲ့ကြခြင်းက မြန်မာနိုင်ငံ၏ အခြားနေရာများတွင် ကျမကြုံတွေ့ခဲ့ရသည့် နာကျင်ဖွယ် အမှန်တရားတခုကို ပြန်လည်သတိရစေခဲ့သည် – ဘေးကင်းရာသို့ ယာယီထွက်ပြေးခြင်းအဖြစ် စတင်ခဲ့သောအရာသည် တသက်တာ အိမ်နှင့်ဝေးကွာရသည့် ဘဝမျိုး ဖြစ်သွားနိုင်သည်ဆိုသော အချက်ပင်။\n\nကရင်ပြည်နယ်တွင် လွန်ခဲ့သည့် နှစ်ပေါင်း ၃၀ ကျော်ကတည်းက နေရပ်စွန့်ခွာ ထွက်ပြေးခဲ့ရပြီး ယနေ့တိုင် ပြန်လည်နေထိုင်နိုင်ရန် မျှော်လင့်ချက်နည်းပါးနေသေးသည့် လူများနှင့် ကျမ တွေ့ဆုံခဲ့ဖူးသည်။ မိဘများ နှစ်ပေါင်းများစွာ ခိုလှုံခဲ့ကြသည့် ဂူထဲတွင် မွေးဖွားလာသည့် ကလေးငယ်များကိုပင် ကျမ တွေ့ခဲ့ဖူးသည်။\n\nတိုက်ပွဲများ အဆုံးသတ်မည့် အရိပ်အယောင် မမြင်ရသည့်အတွက်၊ ထိုဝတ်ပြုဆုတောင်းနေသူအချို့၊ အမျိုးသမီး၏ လက်ထဲမှ ကလေးငယ်ပင်လျှင် “အိမ်ပြန်ရခြင်း” ဆိုသည်မှာ မည်သို့မျှ မသိရှိဘဲ ကြီးပြင်းသွားနိုင်သည်ဆိုသော အတွေးက ကျမကို ခြောက်လှန့်နေခဲ့သည်။\n\nဤအသင်းတော်မှ အဖွဲ့ဝင်များနှင့် စကားပြောရန် ကျမ ကြိုးစားခဲ့သော်လည်း၊ လက်တုံ့ပြန်ခံရမည်ကို စိုးရိမ်သဖြင့် သူတို့ ငြင်းဆိုခဲ့ကြသည်။\n\nသူတို့၏ အခက်အခဲများကို ကျမ ထပ်မတိုးသင့်ပေ။ ထိုနေရာတွင် ရှိနေရုံမျှဖြင့်ပင် သူတို့သည် အလုံအလောက် စွန့်စားခဲ့ကြပြီး ဖြစ်သည်။\n\nမြန်မာနိုင်ငံတွင် ကျမမျက်မြင်ကြုံတွေ့ခဲ့ရသည့် ဆင်းရဲဒုက္ခများကို နားလည်နိုင်ရန် နှစ်ပေါင်းများစွာ ကြိုးစားရုန်းကန်ပြီးနောက်၊ တချိန်က မေးရလိမ့်မည်ဟု မထင်ထားခဲ့သည့် မေးခွန်းတခုကို ကျမကိုယ်တိုင် မေးမိလာသည်။\n\nစက်တင်ဘာလအတွင်းက ကျမ ထိုမေးခွန်းကို ထုတ်ခဲ့မိသည် – မြန်မာနိုင်ငံမှာ ဘုရားသခင် ရှိသေးရဲ့လား။\n\nထိုမေးခွန်းသည် Free Burma Rangers အဖွဲ့ကို တည်ထောင်သူ ဒေးဗစ် ယူဘန့်ခ် နှင့် စကားပြောဆိုနေစဉ် ပေါ်ထွက်လာခဲ့ခြင်း ဖြစ်သည်။ ခရစ်ယာန်သင်းအုပ်ဆရာတဦးဖြစ်သူ ယူဘန့်ခ်သည် စစ်ပွဲကြောင့် ဘဝပျက်ခဲ့ရသူများကြားတွင် ဆယ်စုနှစ်သုံးခုကျော်ကြာ လုပ်ကိုင်ခဲ့သူ ဖြစ်သည်။\n\n“ဘုရားသခင်ဆိုတာ တကယ်ရှိရဲ့လား။ တကယ်လို့ ရှိတယ်ဆိုရင် မြန်မာနိုင်ငံနဲ့ ပြည်သူတွေအပေါ် ဒီလိုအရာတွေ ဖြစ်ပျက်ဖို့ သူ ဘယ်လိုလုပ် ခွင့်ပြုနိုင်တာလဲ” ဟု ကျမက သူ့ကို မေးခဲ့သည်။\n\nသူသည် အဖြေရှာရန် အခက်တွေ့နေပြီး မျက်လုံးထဲတွင် မျက်ရည်များ ပြည့်လျှံလာခဲ့သည်။ ထိုလူများကို ကူညီရန် မိမိဘဝ၏ အချိန်အတော်များများကို မြှုပ်နှံထားသူတဦးအား ထိုသို့သော မေးခွန်းမျိုး မေးခြင်းသည် တရားမျှတပါရဲ့လားဟု ကျမ ပြန်တွေးမိသည်။\n\nလအနည်းငယ်အကြာ ဘုရားကျောင်းအပျက်အစီးများထဲတွင် ရွာသားများ သီဆိုနေသည်ကို မြင်တွေ့ရသည့်အခါ ထိုစကားဝိုင်းကို ကျမ ပြန်သတိရမိသည်။\n\nယူဘန့်ခ် သည် ကျမ ထိုမေးခွန်းကို ပထမဆုံး မေးဖူးသူ မဟုတ်ပေ။ ကချင်စစ်ဘေးရှောင်များ နှစ်ပေါင်းများစွာ နေထိုင်ခဲ့ကြသည့် စခန်းတခုတွင်လည်း ကျမ ယခင်က မေးခဲ့ဖူးသည်။ ဘုရားသခင်က သူတို့အပေါ် ဤမျှလောက် ကြီးမားသည့် ဒုက္ခများ ကျရောက်ဖို့ အဘယ်ကြောင့် ခွင့်ပြုခဲ့သနည်းဟု ဖြစ်သည်။\n\nအမျိုးသမီးတဦးက တိုးတိုးလေး ပြန်ဖြေခဲ့သည် – “ကျမတို့ အပြစ်တွေ အများကြီး ကျူးလွန်ခဲ့မိလို့ ထင်ပါတယ်” ဟူ၍။\n\nမည်သို့သော အပြစ်မျိုးက ဤမျှလောက် ကြီးမားသည့် ဆင်းရဲဒုက္ခကို ထိုက်တန်စေနိုင်မည်နည်းဟု ကျမ တွေးတောမိသည်။\n\n၂၀၂၇ ခုနှစ်တွင် မြန်မာနိုင်ငံသည် နှစ် ၈၀ ပြည့် ပြည်ထောင်စုနေ့ကို ကျရောက်တော့မည် ဖြစ်သည်။ သို့သော် ပြည်ထောင်စုတခု တည်ထောင်မည်ဟူသော ကတိကဝတ်ပြုခဲ့ပြီး ဆယ်စုနှစ်ရှစ်ခုအကြာတွင် နိုင်ငံသည် အလွန်အမင်း အစိတ်စိတ်အမြွှာမြွှာ ကွဲပြားနေဆဲ ဖြစ်သည်။\n\nအမေရိကန်၏ ပြန်လည်ထိတွေ့ဆက်ဆံမှုနှင့် တရုတ်၏ အမြစ်တွယ်နေသော ဩဇာလွှမ်းမိုးမှုတို့ကြောင့် မြန်မာနိုင်ငံ၏ အနာဂတ်သည် ပိုမိုရှုပ်ထွေးလာသည်။ အင်အားကြီးနှစ်နိုင်ငံစလုံးသည် မိမိတို့၏ မဟာဗျူဟာမြောက်နှင့် စီးပွားရေးအကျိုးစီးပွားများကို အကောင်အထည်ဖော်နေကြရာ၊ မြန်မာနိုင်ငံသည် မည်သူမျှ မခန့်မှန်းနိုင်သော ဦးတည်ရာများဆီသို့ ဆွဲခေါ်ခံရနိုင်သည်။\n\nသို့သော် ကျမကို အစိုးရိမ်ဆုံးဖြစ်စေသည့်အရာမှာ မည်သည့်အင်အားကြီးနိုင်ငံက နောက်ဆုံးတွင် အနိုင်ရသွားမည်နည်းဆိုသည်ထက်၊ ဤစစ်ပွဲ၏ အကြီးမားဆုံး တန်ဖိုးကို ပေးဆပ်ခဲ့ကြရသည့် ပြည်သူများမှာ မိမိတို့၏ အနာဂတ်ကို ဆုံးဖြတ်ရာတွင် ပြောဆိုပိုင်ခွင့် မည်မျှ နည်းပါးနေသနည်းဆိုသည့် အချက်ပင် ဖြစ်သည်။\n\nမြန်မာနိုင်ငံ၏ နိုင်ငံရေးပုံသဏ္ဌာန် မည်သို့ပင် ပြောင်းလဲစေကာမူ၊ ၂၀၂၇ ခုနှစ်တွင် ပြည်သူများ ရင်ဆိုင်ရမည့် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အခြေအနေကမူ နာကျင်ဖွယ် ရှင်းလင်းနေပြီးသား ဖြစ်သည်။\n\nလာမည့်နှစ်တွင် နိုင်ငံ့လူဦးရေ၏ လေးပုံတပုံကျော်ဖြစ်သော လူပေါင်း ၁၄.၈ သန်းသည် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကူအညီနှင့် အကာအကွယ်များ လိုအပ်လိမ့်မည်ဟု ကုလသမဂ္ဂက ခန့်မှန်းထားသည်။\n\nထိုင်း-မြန်မာနယ်စပ် ကရင်ပြည်နယ်ရှိ ဤပြည်တွင်းရွှေ့ပြောင်းဒုက္ခသည် (IDP) စခန်းသည် တည်ရှိနေသည်မှာ နှစ်ပေါင်း ၃၀ ကျော်လာပြီ ဖြစ်သည်/ ကန်နီကာ ပက်ခ်ျကဲအို ဒီဇင်ဘာလ ၉ ရက်နေ့တွင် ကုလသမဂ္ဂနှင့် လူသားချင်းစာနာမှုဆိုင်ရာ မိတ်ဖက်အဖွဲ့အစည်းများသည် ၂၀၂၇ ခုနှစ် အကျပ်အတည်းကို တုံ့ပြန်ရန် အမေရိကန်ဒေါ်လာ ၂ ဘီလီယံ တောင်းခံခဲ့ကြသည်။ သို့သော် ၂၀၂၆ ခုနှစ်အတွက် လူသားချင်းစာနာမှုဆိုင်ရာ တုံ့ပြန်ရေးအစီအစဉ်၏ ထက်ဝက်ခန့်မျှသာ ရန်ပုံငွေ ရရှိခဲ့သည်။\n\n“သူတို့ရဲ့ ဆင်းရဲဒုက္ခတွေကို လျစ်လျူရှုထားလို့ မဖြစ်ပါဘူး” ဟု မြန်မာနိုင်ငံဆိုင်ရာ ကုလသမဂ္ဂ ဌာနေညှိနှိုင်းရေးမှူးနှင့် လူသားချင်းစာနာမှုဆိုင်ရာ ညှိနှိုင်းရေးမှူး ဂွင် လူးဝစ် (Gwyn Lewis) က ပြောကြားခဲ့သည်။\n\nမြန်မာနိုင်ငံအကြောင်း ဆယ်စုနှစ်နှစ်ခုကြာ သတင်းလိုက်ယူခဲ့ပြီးနောက်၊ ကမ္ဘာကြီးက မြန်မာပြည်သူများကို လျစ်လျူရှုထားခြင်းသည် ကျမကို အံ့ဩစေတုန်းပဲဟု ပြောလျှင် ကောင်းမည်။\n\nသို့သော် ထိုအပျက်အစီးဖြစ်နေသော ဘုရားကျောင်းထဲမှ ထွက်ပေါ်လာသည့် အသံများကို ပိုမိုဂရုတစိုက် နားထောင်နေခဲ့သင့်သည့်အချိန်တွင်၊ ကျမသည် မြန်မာနိုင်ငံ၏ အနာဂတ်ကို နိုင်ငံရေးကြေညာချက်များ၊ စစ်ရေးအောင်ပွဲများနှင့် သံတမန်ရေးရာ လုပ်ဆောင်ချက်များထဲ၌သာ အချိန်အများကြီးပေးပြီး ရှာဖွေနေခဲ့မိပုံရသည်။\n\nသူတို့သည် သီချင်းဆိုရန် ဘုရားကျောင်း ပြန်ဆောက်ပြီးသည်အထိ မစောင့်ခဲ့ကြပေ။ ကျမသည်လည်း သူတို့၏ ဇာတ်လမ်းများကို မပြောပြမီ ကမ္ဘာကြီးက စတင်ဂရုစိုက်လာသည်အထိ မစောင့်သင့်ပေ။\n\nပြိုင်ဘက် လက်နက်ကိုင်အဖွဲ့အစည်းများက အာဏာအတွက် ယှဉ်ပြိုင်နေကြပြီး ကွဲလွဲသော နိုင်ငံရေးအမြင်များကို ကျင့်သုံးနေကြသည့် အလွန်အမင်း ကွဲပြားနေသော ကရင်ပြည်နယ်တွင်၊ ကရင်အမျိုးသားအစည်းအရုံး (KNU) အတွင်းမှ ငြိမ်းချမ်းရေးတည်ဆောက်သူနှင့် ညှိနှိုင်းဆောင်ရွက်သူတဦးဖြစ်သည့် စောနင်မရော့ သည် ထိုကွဲပြားမှုများကို ပေါင်းကူးပေးရန် ကြိုးပမ်းလျက် ရှိသည်။\n\nသူ၏ အလုပ်မှ ရှုပ်ထွေးမှုများအားလုံးကြားတွင် လာမည့်နှစ်အတွက် သူ၏ ဆုတောင်းချက်မှာ ရိုးရှင်းလှသည့် ဆန္ဒတခုသာ ဖြစ်ကြောင်း ကျမကို ပြောပြခဲ့သည် – “ကော်သူးလေအတွက် ငြိမ်းချမ်းရေးနှင့် စည်းလုံးညီညွတ်ရေး” ဟူ၍။\n\nကျမ၏ ဆုတောင်းချက်သည်လည်း ထိုကဲ့သို့ပင် ရိုးရှင်းသင့်ပါသည်။\n\nနောက်နှစ် ခရစ္စမတ်အချိန်ရောက်လျှင် မြန်မာနိုင်ငံတွင် မည်သူမျှ ဘုရားသခင်ရှေ့မှောက်၌ မတ်တပ်ရပ်နိုင်ရုံမျှအတွက် မိမိတို့၏ အသက်ကို စွန့်စားနေစရာ မလိုပါစေနှင့်တော့။\n\n(ThaiPBS ပါ Kannikar Petchkaew ၏ In the ruins, they sang ကို ဘာသာပြန်ဆိုသည်။ ကန်နီကာ ပက်ခ်ျကဲအို (Kannikar Petchkaew) သည် နိုင်ငံရေး၊ လူ့အခွင့်အရေး၊ ပြည်တွင်းပဋိပက္ခများနှင့် သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ကိစ္စရပ်များကို ရေးသားနေသည့် ဆုရ စုံစမ်းဖော်ထုတ်ရေး သတင်းထောက်တဦး ဖြစ်ပါသည်။ )",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/chmx26def-900x476.png",
    "lang": "my"
   }
  ]
