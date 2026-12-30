@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T01:38:58.414804+00:00",
- "updated_yangon": "2026-12-30 08:08",
+ "updated": "2026-12-30T02:38:55.026490+00:00",
+ "updated_yangon": "2026-12-30 09:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,6 +8,7 @@
   "BBC News",
   "CNA World",
   "DW",
+  "Google News",
   "Google News · China Taiwan",
   "Google News · Ukraine",
   "Google News · War",
@@ -20,42 +21,46 @@
  "countries": [
   [
    "United States",
-   53
+   56
   ],
   [
    "Russia",
-   28
+   15
   ],
   [
    "Ukraine",
-   25
-  ],
-  [
-   "Myanmar",
-   11
+   14
   ],
   [
    "China",
-   11
+   12
+  ],
+  [
+   "Myanmar",
+   12
+  ],
+  [
+   "Israel",
+   5
+  ],
+  [
+   "Japan",
+   3
   ],
   [
    "Iran",
-   5
+   3
   ],
   [
    "United Kingdom",
    3
   ],
   [
+   "Taiwan",
+   2
+  ],
+  [
    "Yemen",
-   3
-  ],
-  [
-   "Israel",
-   3
-  ],
-  [
-   "Germany",
    2
   ],
   [
@@ -71,19 +76,11 @@
    2
   ],
   [
+   "Germany",
+   1
+  ],
+  [
    "Lebanon",
-   2
-  ],
-  [
-   "India",
-   2
-  ],
-  [
-   "Japan",
-   2
-  ],
-  [
-   "Taiwan",
    1
   ],
   [
@@ -91,15 +88,15 @@
    1
   ],
   [
+   "India",
+   1
+  ],
+  [
+   "France",
+   1
+  ],
+  [
    "Saudi Arabia",
-   1
-  ],
-  [
-   "Iraq",
-   1
-  ],
-  [
-   "Turkey",
    1
   ]
  ],
@@ -110,16 +107,56 @@
   "Global",
   "Middle East",
   "Myanmar",
-  "South Asia",
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 45,
+ "war_count": 35,
  "languages": {
-  "my": 26,
-  "en": 114
+  "my": 25,
+  "en": 115
  },
  "items": [
+  {
+   "title": "Roxy Square shoving incident: Man charged with hurting elderly man who patted girl's head",
+   "link": "https://www.channelnewsasia.com/singapore/roxy-square-man-charged-shoving-elderly-man-6741591",
+   "source": "CNA World",
+   "published": "2026-12-30T10:26:57+08:00",
+   "summary": "The alleged victim, a 73-year-old man, ran a wonton noodle stall in Roxy Square mall.",
+   "body": "The alleged victim, a 73-year-old man, ran a wonton noodle stall in Roxy Square mall.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--8eEPPx89--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/16/roxy_square_shove.jpg?itok=b8MODFjO",
+   "lang": "en"
+  },
+  {
+   "title": "Homegrown Japanese restaurant Tamago-En to close final outlet at Nex on Dec 31",
+   "link": "https://www.channelnewsasia.com/lifestyle/dining/tamago-en-nex-closure-6742241",
+   "source": "CNA World",
+   "published": "2026-12-30T10:08:08+08:00",
+   "summary": "The chain opened in 2019 and had 13 outlets at its peak.",
+   "body": "The chain opened in 2019 and had 13 outlets at its peak.",
+   "category": "Asia-Pacific",
+   "is_war": false,
+   "countries": [
+    "Japan"
+   ],
+   "image": "https://dam.mediacorp.sg/image/upload/s--fSMQYpt---/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/30/93385.jpg?itok=TXQ_6m-Z",
+   "lang": "en"
+  },
+  {
+   "title": "What makes a fish worth S$100,000? Inside Singapore’s changing ornamental fish industry",
+   "link": "https://www.channelnewsasia.com/singapore/ornamental-fish-arowana-industry-breed-variety-price-6741096",
+   "source": "CNA World",
+   "published": "2026-12-30T09:44:03+08:00",
+   "summary": "Rarity, breeding potential and years of care can command hefty premiums, but breeders are navigating changing consumer preferences and an oversupply of certain fish varieties.",
+   "body": "Rarity, breeding potential and years of care can command hefty premiums, but breeders are navigating changing consumer preferences and an oversupply of certain fish varieties.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--Udz21c6B--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/30/screenshot-2026-12-30-085114.png?itok=xtEVjdef",
+   "lang": "en"
+  },
   {
    "title": "CNA Now: US defends Cuba strikes as criticism mounts at UN, plus other news as it happens",
    "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-30-live-blog-6741126",
@@ -175,25 +212,26 @@
    "lang": "en"
   },
   {
-   "title": "မြန်မာတွေအပါအ၀င် တမီလ်လူငယ် ၁၀၀ ကို ပြည်နယ်၀န်ကြီးချုပ် ဗီဂျေး တွေ့ဆုံ",
-   "link": "https://www.bbc.co.uk/burmese/live/c6d992n9k1w5t?at_medium=RSS&at_campaign=rss",
+   "title": "ငြိမ်းချမ်းရေးညီလာခံကျင်းပမယ်လို့ ဦးမင်းအောင်လှိုင်က တရုတ်ကို ရှင်းပြ",
+   "link": "https://www.bbc.co.uk/burmese/live/cm9wwpeqw25kt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2026-12-30T01:39:09+00:00",
-   "summary": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "body": "နတ်ရေကန်စခန်းကို ထိုးဖောက်ဖို့ ကြိုးစားတဲ့ စစ်တပ်ရဲ့ တပ်ဖွဲ့ဝင် ၄၀ ကျော် သေဆုံးခဲ့တယ်လို့ အာရက္ခတပ်တော် (အေအေ)ထုတ်ပြန်တဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၂၉ ရက် မြန်မာနဲ့ ကမ္ဘာ ထူးခြားသတင်းများကိုတိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "category": "Myanmar",
+   "published": "2026-12-30T02:39:14+00:00",
+   "summary": "မြန်မာက တရုတ်စီးပွားရေးလုပ်ငန်းတွေနဲ့ စီမံကိန်းတွေကို လုံခြုံရေး အာမခံပေးဖို့ ဦးမင်းအောင်လှိုင်ကို တရုတ်ဝန်ကြီးချုပ်လီချန်း တိုက်တွန်းတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၃၀ ရက် မြန်မာနဲ့ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "body": "မြန်မာက တရုတ်စီးပွားရေးလုပ်ငန်းတွေနဲ့ စီမံကိန်းတွေကို လုံခြုံရေး အာမခံပေးဖို့ ဦးမင်းအောင်လှိုင်ကို တရုတ်ဝန်ကြီးချုပ်လီချန်း တိုက်တွန်းတဲ့သတင်းအပါအဝင် ၂၀၂၆ ဒီဇင်ဘာ ၃၀ ရက် မြန်မာနဲ့ကမ္ဘာထူးခြားသတင်းတွေကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
+   "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
+    "China",
     "Myanmar"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d4/live/9035df10-0385-11f2-9b86-01c10af872fa.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a34e/live/51762460-03f3-11f2-913a-133e8d240c91.jpg",
    "lang": "my"
   },
   {
    "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "source": "NYT World",
-   "published": "2026-12-30T01:34:47+00:00",
+   "published": "2026-12-30T02:35:28+00:00",
    "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
    "body": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
    "category": "USA / Americas",
@@ -202,6 +240,227 @@
     "United States"
    ],
    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-promo8p-qzlm/29int-cuba-live-promo8p-qzlm-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-30T02:31:56+00:00",
+   "summary": "Netanyahu won’t vacate state-owned apartment after losing Israeli election The Washington Post Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home CBS News Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive ",
+   "body": "Netanyahu won’t vacate state-owned apartment after losing Israeli election The Washington Post Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home CBS News Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive i24NEWS Netanyahu Refuses to Vacate Prime Minister's Residence Intended for Eisenkot Haaretz Netanyahu urges Eisenkot to maintain family security as Shin Bet weighs cuts Ynetnews",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T02:28:36+00:00",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "body": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T02:19:40+00:00",
+   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "body": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "category": "Africa",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3457ef-1798592495.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+   "source": "NYT World",
+   "published": "2026-12-30T02:12:43+00:00",
+   "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+   "body": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T02:07:18+00:00",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "body": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T02:07:07+00:00",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "body": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRGwwNXYzNTRsajRtX1VJa25mRndPV1o5RWtwcVdYVDF4aFNuTVRjcTByaFhoN2MydEhWT09qNjlQRzBXclZLX0VHcmp1eDNRUlBXNEUzVnFZZ3IyNURaTDdaZXFnbGVQeV9xN3ZoelB2ZlQ3NFJBbTN3aGJfUDVDYTFCTQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-30T02:01:00+00:00",
+   "summary": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting CBS News Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say NBC News Cubans shaken by U.S. strikes fear getting caught up in a wider war The Washington Post ",
+   "body": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting CBS News Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say NBC News Cubans shaken by U.S. strikes fear getting caught up in a wider war The Washington Post Man Injured in Cuba Attack Says He’s Feeling Better The New York Times U.S. allies and foes unite at UN against Trump's Cuba strikes Axios",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "၂၀၂၆ ခုနှစ် ကချင်စစ်မျက်နှာ သုံးသပ်ချက် (၂)",
+   "link": "https://burma.irrawaddy.com/article/2026/12/30/418734.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2026-12-30T02:00:51+00:00",
+   "summary": "၂၀၂၆ တွင် မြန်မာစစ်တပ်က ကချင်စစ်မြေပြင်တွင် လေကြောင်းတိုက်ခိုက်မှုအများအပြား ပြုလုပ်ခဲ့သော်လည်း ထူးခြားသည့် အောင်မြင်မှု မရရှိခဲ့ပေ။ တခုလုံးအရ KIA ပူးပေါင်းတပ်များက စစ်ရေးအရ အသာစီးရသည်",
+   "body": "၆။ ဗန်းမော် KIA ပူးပေါင်းတပ်ဖွဲ့သည် ဇန်နဝါရီ ၁၄ ရက်၌ ဗန်းမော်မြို့တွင် ထိုးစစ်ရှိန် ပြန်လည်မြှင့်တင်ခဲ့သဖြင့် ထပရ ၉၃၃ တပ်ရင်းအဝင် ခြေကုပ်စခန်းကို သိမ်းပိုက်ရရှိကာ မြန်မာစစ်တပ်မှ ၂၀ ခန့် လက်နက်ချခဲ့သည်ဟု သိရပြီး တိုက်ပွဲများ ပြန်လည်ပြင်းထန်ခဲ့သည်ကို တွေ့ရ၏။ ဇန်နဝါရီလ ၂၉ ရက်ကလည်း ဗန်းမော်မြို့အတွင်း ကျန်ရှိနေသည့် စစ်တပ်စခန်းများအနက် သုံးခုခန့်ကို KIA ပူးပေါင်းတပ်က တိုက်ခိုက်သိမ်းပိုက်ခဲ့ပြီး သံချပ်ကားတစီးကိုလည်း အသေခံဒရုန်းဖြင့် ပစ်ခတ်ဖျက်ဆီးခဲ့သည်ဟု သိရ၏။ ဖေဖော်ဝါရီ ၂၁ ရက်တွင် ဗန်းမော်မြို့အခြေစိုက် ခလရ ၂၃၆ တပ်ရင်း ကာကင်းစခန်းတခုကို KIA ပူးပေါင်းတပ်က သိမ်းပိုက်နိုင်ခဲ့သည်ကို တွေ့ရ၏။\n\nဖေဖော်ဝါရီ ၂၈ ရက်တွင် ဗန်းမော်မြို့၌ စစ်တပ်က အင်အားအလုံးအရင်းနှင့် ပြန်လည်ထိုးစစ်ဆင်လာပြီး တိုက်ပွဲဖြစ်ပွားရာကို လက်နက်ကြီး၊ လေယာဉ်၊ ဒရုန်းနှင့် ဗုံးကြဲတိုက်ခိုက်ခြင်းများ အပြင်းအထန် ပြုလုပ်ခဲ့သည်။\n\nမတ်လနောက်ပိုင်းမှစ၍ နှစ်ဖက်ထိုးစစ်အရှိန် ပြန်လျော့သွားသော်လည်း ဧပြီလ၊ မေ၊ ဇွန်၊ ဇူလိုင်လများတွင် ဗန်းမော်မြို့မှာ တိုက်ပွဲများ ဆက်လက်ဖြစ်ပွားနေပြီး စစ်တပ်က နေ့စဉ် လေယာဉ်နှင့် စားနပ်ရိက္ခာများ ချပေးနေရသည်။ ဩဂုတ်လအတွင်း ဗန်းမော်စစ်မျက်နှာတွင် နှစ်ဖက်တပ်များသည် နေရာတချို့ကို အပြန်အလှန် လက်လွှတ်လိုက်ရခြင်းများရှိသကဲ့သို့ ပြန်လည်ထိုးစစ်ဆင် သိမ်းပိုက်ခြင်းများလည်း ဆက်တိုက်ရှိနေသည်။\n\nစက်တင်ဘာ ၃ ရက် ဗန်းမော်မြို့သို့ ထောက်ပို့ရေယာဉ်များ ဝင်ရောက်နိုင်ခဲ့ပြီးနောက် စစ်တပ်မှ ထိုးစစ်များ ပြန်စလာခဲ့၏။ ဗန်းမော်တက္ကသိုလ်၊ တာမိုင်းလုံ၊ ဟန်တဲ၊ ညောင်ပင်သာ၊ သုံးမိုင် စသည့်ဒေသများဘက်သို့ စစ်တပ်များ စစ်ကြောင်းထိုးလာ၍ မြေပြင်တိုက်ပွဲဖြစ်ပွားခဲ့ပြီး စစ်တပ်နှင့် KIA အပြန်အလှန် ထိုးစစ်ဆင်ခြင်း၊ အပြန်အလှန်တပ်ဆုတ်ရခြင်းများ တွေ့ရ၏။ မြေပြင်တိုက်ပွဲမရှိပါကလည်း စစ်တပ်ဘက်က ဒရုန်းနှင့် တိုက်ခိုက်ခြင်း၊ လက်နက်ကြီးများနှင့် ပစ်ခတ်ခြင်း၊ လေယာဉ်ဗုံးကြဲခြင်းများ ပြုလုပ်ခဲ့၏။\n\nအပြန်အလှန်ထိုးစစ်ဆင်တိုက်ခိုက်နေသည့် တိုက်ပွဲများအနက် စက်တင်ဘာ ၁၂၊ ၁၃၊ ၁၄ ရက်များက ဖြစ်ပွားသည့် ကောင်ဂျာယန်ကျေးရွာအနီး တိုက်ပွဲ၊ စက်တင်ဘာ ၂၆ ရက် ဖြစ်ပွားသည့် နမ့်ဖားတပ်စခန်းသိမ်းတိုက်ပွဲများတွင် မြန်မာစစ်တပ် အထိနာ၍ သေဆုံး၊ ဖမ်းမိများခဲ့ပြီး လက်နက်အများအပြားကို KIA ပူးပေါင်းတပ်များက သိမ်းဆည်းရမိခဲ့၏။\n\nဗန်းမော်မြို့ကို စစ်အင်အားဖြည့်တင်းထားပြီးနောက် အောက်တိုဘာ၊ နိုဝင်ဘာ၊ ဒီဇင်ဘာလများတွင်လည်း တိုက်ပွဲများ ဆက်လက်ဖြစ်ပွားနေသည်ကို တွေ့ရ၏။ မြန်မာစစ်တပ်သည် ဗန်းမော်တက္ကသိုလ်ဘက်မှ တာမိုင်းလုံနှင့် မိုးမောက်သွားရာလမ်းဘက်သို့လည်းကောင်း၊ သင်္ချိုင်းကုန်းနှင့် ဆင်ကုန်းရပ်ကွက်ဘက်မှ ကုန်းမဟတ်ရပ်ကွက်ဘက်သို့လည်းကောင်း စစ်ကြောင်းများ ဖြန့်ခွဲပြီး ထိုးစစ်ဆင်ခဲ့၏။ KIA ပူးပေါင်းတပ်များကလည်း စကခ အမှတ် ၂၁ ၏ အနောက်ဘက်ရှိ မိုးစိန်းကျွန်းတွင် နေရာယူထားသော စစ်တပ်စခန်းကို ပြန်လည်ထိုးစစ်ဆင်တိုက်ခိုက်ရာ နှစ်ဖက်တိုက်ပွဲ ပြင်းထန်နေသည်။ မိုးမောက်နှင့် မန်စီဘက်သို့ ဦးတည်ပြီး မြန်မာစစ်တပ်က ထိုးစစ်ဆင်သကဲ့သို့ KIA ပူးပေါင်းတပ်များကလည်း စကခ ၂၁ နှင့် ခလရ ၄၇ သို့ ဦးတည်ပြီး စစ်ဆင်နေရာ ၂၀၂၆ တနှစ်လုံး ဗန်းမော်စစ်မြေပြင်တွင် ဘတပြန် ကျားတပြန်ဖြစ်နေသည်ဟု ဆိုရပါမည်။\n\nဗန်းမော်တိုက်ပွဲတွင် မြန်မာစစ်တပ်မှ စကခ ၂၁၊ တပ်မ ၈၈၊ အမြောက်တပ်၊ သံချပ်ကာတပ်နှင့် လက်ရုံးတပ်၊ ဝန်ထမ်းတပ်များ ပါဝင်ပြီး KIA ပူးပေါင်းတပ်များဘက်မှ ဗဟိုဌာနချုပ်မှ တပ်များ၊ တပ်မဟာ ၃၊ PDF နှင့် AA တပ်ဖွဲ့များ ပါဝင်တိုက်ခိုက်နေ၏။ တဖက်လျှင် စစ်အင်အား ထောင်ဂဏန်းအချို့ရှိပြီး ကချင်စစ်မျက်နှာတွင် အင်အားအများဆုံး၊ အပြင်းထန်ဆုံး၊ အချိန်အကြာဆုံး၊ အကြီးမားဆုံးတိုက်ပွဲလည်း ဖြစ်၏။ ဗန်းမော်တိုက်ပွဲ နှစ်နှစ်ပြည့်ခဲ့ပြီဖြစ်၏။\n\n၇။ ရွှေကူစစ်မျက်နှာ ဗန်းမော်တိုက်ပွဲစကတည်းက ဗန်းမော်နှင့် ရွှေကူမြို့ကြား KIA ပူးပေါင်းတပ်များက ဖြတ်တောက်ထားသည်။ ရွှေကူမြို့အနီး ၅ လမ်းဆုံကျေးရွာအထိ KIA ပူးပေါင်းတပ်များက ဝင်ရောက်နေရာယူထားသဖြင့် ထိုလမ်းဆုံတွင် မကြာခဏတိုက်ပွားဖြစ်ပွားပြီး အပြန်အလှန်သိမ်းပိုက်နေကြသည်။\n\n၂၀၂၆ မေလဆန်းမှစ၍ ရွှေကူမြို့နယ်တွင်း စစ်တပ်က အင်အား တထောင်ကျော်နှင့် စစ်ရေးလှုပ်ရှားလာ၍ ငါးအိုး၊ ရွှေကူ၊ စင်ခမ်းကြားတွင် KIA ပူးပေါင်းတပ်များနှင့် တောက်လျှောက်တိုက်ပွဲဖြစ်ပွားခဲ့၏။ မေလ ၂၁ ရက်တွင် မန္တလေးမှ အင်အား ၇၀၀ ခန့် ထပ်ဖြည့်ပြီး စစ်ကြောင်းတက်လာရာ ငါးအိုး၊ ရွှေကူလမ်းကြောင်းတလျှောက် တိုက်ပွဲဖြစ်ပွားပြီး ဇွန် ၉ ရက်တွင်မှ ရွှေကူမြို့အတွင်း ဝင်ရောက်လာနိုင်၏။\n\nထို့နောက် ရွှေကူမြို့ပြင်သို့ပါ စစ်ကြောင်းထိုးလာ၍ ဇွန် ၉ ရက်မှစ၍ ရွှေကူမြို့နှင့် ကသာကြား၊ ရွှေကူနှင့် ဗန်းမော်ကြား လမ်းကြောင်းတစ်လျှောက်တွင် ဆက်လက်တိုက်ပွဲဖြစ်ပွားခဲ့၏။ ရွှေကူနှင့် ဗန်းမော်မြို့သို့ ထောက်ပို့လမ်းကြောင်း ဖွင့်နိုင်ရန်အတွက် စစ်တပ်များသည် KIA ပူးပေါင်းတပ်များ ချုပ်ကိုင်ထားသည့် ရွှေကူ–ဗန်းမော်လမ်းနှင့် ရွှေကူ–ငါးအိုးလမ်းပိုင်းဘက်ကို စစ်အင်အားအများအပြားနှင့် ထိုးစစ်ဆင်ခဲ့ရာ ဇွန်လ၊ ဇူလိုင်လ၊ ဩဂုတ်လများ တိုက်ပွဲများ ဆက်တိုက်ဖြစ်ပွားနေခဲ့၏။ မြန်မာစစ်တပ် အောင်မြင်မှုမရပေ။\n\nဩဂုတ်လတွင် ဗန်းမော်သို့ စစ်ကူ၊ ရိက္ခာ၊ ခဲယမ်း ပို့ရန်တက်လာသည့် စစ်သင်္ဘောအုပ်စုကို လုံခြုံရေးယူပေးရန်အတွက် ရွှေကူနှင့် ဗန်းမော်ကြား ဧရာဝတီမြစ် အနောက်ဘက်တွင် စစ်ကြောင်းတခု၊ အရှေ့ဘက်တွင် စစ်ကြောင်း သုံးခု ပေါင်းလေးခုဖြင့် စင်းခန်းကို ဦးတည်ထိုးစစ်ဆင်လာသဖြင့် တိုက်ပွဲများ ပို၍ပြင်းထန်လာခဲ့သည်။\n\nဧရာဝတီမြစ်ဘေးတွင် လုံခြုံရေးယူရန် ကြိုးပမ်းခဲ့ကြသည့် စစ်ကြောင်းများကို တိုက်ခိုက်ခဲ့ရာ ဩဂုတ် ၂၄ ရက်နေ့က ဧရာဝတီမြစ်အနောက်ဘက်ကမ်း သင်္ဘောအင်းသို့ ကူးလာသည့် စစ်ကြောင်းကို တိုက်ခိုက်ခဲ့သကဲ့သို့ ဩဂုတ် ၃၀ ရက်တွင် ရွှေကူမှ ဗန်းမော်စစ်မျက်နှာသို့ တက်လာသည့် စစ်တပ်စစ်ကြောင်းကို ဇင်းဘုံရွာအနီးမှ တော်လှန်ရေးပူးပေါင်းတပ်များက ကြားဖြတ်တိုက်ခိုက်ရာ အသေအပျောက်များပြားပြီး ယာယီစခန်းကိုပါ သိမ်းပိုက်နိုင်ခဲ့သည်။ ဩဂုတ် ၃၁ ရက်တွင် မြန်မာစစ်တပ်က ပြန်လည်ထိုးစစ်ဆင်သဖြင့် ဇင်းဘုံတွင် ဆက်လက်တိုက်ပွဲဖြစ်ပွားပြီး စစ်တပ်က တပ်ရင်းမှူး အပါအဝင် သေဆုံးထိခိုက်သူများပြားပြီး စက်တင်ဘာလ ၁၁ ရက်တွင် ရွှေကူမြို့သို့ ဆုတ်ခွာသွား၏။\n\nစက်တင်ဘာ ၂ ရက်နေ့ကစ၍ ဧရာဝတီမြစ်အနောက်ခြမ်း စင်းခန်းအထက် ဘူးတောင်း၊ နမ့်ခုတ်၌ လုံခြုံရေးယူသည့် စစ်အင်အား ၅၀ ခန့်ကို စက်တင်ဘာလ ၇/၈ ရက် ဝန်းကျင်မှာ ရှင်းလင်းနိုင်ခဲ့၏။ စင်းခန်းအထက် ဧရာဝတီမြစ်အရှေ့ခြမ်း စင်းခန်းတံတားအထက်တွင် လုံခြုံရေးယူသည့် အင်အား ၁၀၀ ခန့်အား စက်တင်ဘာ ၉ ရက်နေ့မှစ၍ KIA ပူးပေါင်းတပ်များက ရှင်းလင်းရာ စက်တင်ဘာ ၁၆ ရက် အပြီးသတ်ရှင်းနိုင်ခဲ့၏။ အချို့ လွတ်မြောက်သွားခဲ့၏။\n\nမြေပြင်မှ လုံခြုံရေးယူသည့် စစ်ကြောင်းများအား KIA ပူးပေါင်းတပ်များက တောက်လျှောက်တိုက်ခိုက်နေသဖြင့် တရက်လျှင် လေယာဉ်အစီးနှစ်ဆယ်မှ သုံးဆယ်နီးပါး အသုံးပြုပြီး ရွှေကူနှင့် ဗန်းမော်ကြား ဧရာဝတီမြစ်ကမ်းဝဲယာအား ဗုံးကြဲပြီး သင်္ဘောများ ဆန်တက်ရန် ကြိုးပမ်းခဲ့၏။\n\nစစ်သင်္ဘော ၂ စင်း အပါအဝင် သင်္ဘော ၁၅ စင်းပါဝင်သည့် စစ်သင်္ဘောအုပ်စုသည် ဩဂုတ် ၂၈ မနက် ၄ နာရီဝန်းကျင် ရွှေကူမြို့သို့ စတင်ရောက်ရှိလာ၏။ ဩဂုတ် ၂၉ ရက်မှ စက်တင်ဘာလ ၁၆ ရက်ကြား ရွှေကူနှင့် ဗန်းမော်သို့ ဧရာဝတီမြစ်ကြောင်းအတိုင်း ဆန်တက်၊ စုန်ဆင်းနေသည့် ထောက်ပို့သင်္ဘော ၃၂ စင်းအနက် အစင်း ၂၀ ခန့်ကို KIA ပူးပေါင်းတပ် ပစ်ခတ်ဖျက်ဆီးနိုင်ခဲ့သည်။ စစ်သုံ့ပန်း ၁၆၀ ခန့်ကို ဖမ်းဆီးရမိခဲ့သည်ဟု KIA က ထုတ်ပြန်ခဲ့၏။ စင်းခန်းတံတားအနီး နစ်မြုပ်သင်္ဘောပေါ်မှ ၁၂၂ မမ ဟောင်ဝစ်ဇာအမြောက်အပါအဝင် လက်နက်ကြီးများကို KIA ပူးပေါင်းတပ်က ဆယ်ယူရရှိခဲ့၏။\n\nထောက်ပို့နောက်ဆုံးသင်္ဘော ဗန်းမော်မှ စုန်ဆင်းသွားပြီးနောက် စက်တင်ဘာ ၂၃ တွင် ရွှေကူနယ်၌ ထောက်ပို့သင်္ဘောလုံခြုံရေး လာယူကြသည့် စစ်တပ်စစ်ကြောင်းများ ပြန်ဆုတ်ခွာသွားကြ၍ တိုက်ပွဲများ ခေတ္တအရှိန်လျော့သွား၏။\n\nနိုဝင်ဘာ ၁၀ ရက်တွင် ရွှေကူမြို့အခြေစိုက် စစ်တပ်မှ ဇင်းဘုံဘက်သို့ စစ်ကြောင်း တကြောင်း၊ ခတ်ခုံနှင့် မန်နားလေးဘက် စစ်ကြောင်း တကြောင်း ထွက်လာသည်ကို KIA ပူးပေါင်းတပ်က အဆင်သင့်စောင့်ပြီး ကြားဖြတ်တိုက်ခိုက်ခဲ့သဖြင့် စစ်ကြောင်းနှစ်ခုစလုံး ရွှေကူသို့ ပြန်လည်ဆုတ်ခွာသွား၏။\n\nဒီဇင်ဘာလ ၇ ရက်နေ့ကစ၍ ရွှေကူ–ငါးအိုးကြားရှိ မြန်မာစစ်တပ်စခန်းများ သိမ်းရန် KIA နှင့် ပူးပေါင်းတပ်ဖွဲ့ ထိုးစစ်အရှိန်မြှင့်လိုက်ပြီး စကားကုန်းလမ်းခွဲစခန်းနှင့် ၁၀၉ မိုင်စခန်းကို ဒီဇင်ဘာလ ၈ ရက်နေ့တွင်လည်းကောင်း၊ ခတ်ခုံဗျူဟာကို ဒီဇင်ဘာ ၁၃ ရက်တွင်လည်းကောင်း၊ ဒီဇင်ဘာလ ၁၅ ရက်နေ့တွင် သုံးခွစခန်း၊ ငေါပင်ကြီးစခန်းနှင့် မဘိမ်းလမ်းခွဲစခန်းများကိုလည်းကောင်း သိမ်းယူလိုက်နိုင်၏။ ဒီဇင်ဘာ ၂၀ ရက်ကစပြီး ငါးအိုးအခြေစိုက် ခလရ ၁၂၁ အတွင်းမှ စစ်ကူလာသည့် စစ်ကြောင်းနှင့် ဆက်လက်ပြီး တိုက်ပွဲ ပြင်းထန်စွာ ဖြစ်ပွားသည်ကို တွေ့ရ၏။\n\nမိုးမိတ်၊ ငါးအိုး–ရွှေကူဘက်က ထိုးဝင်လာသည့် စစ်ကြောင်းများသည် မံစီအနီးရှိ ဟန်ထက်လမ်းခွဲသို့ ဦးတည်နေပြီး ဗန်းမော်မြို့ ခလရ-၄၇ ဘက်က ထိုးစစ်ဆင်လာသည့် စစ်ကြောင်းများကလည်း မံစီဘက်သို့ ထိုးဝင်ရန် ကြိုးစားပြီး ဟန်ထက်တွင် ဆုံနိုင်ရန် ကြိုးစားနေပုံရ၏ဟု သုံးသပ်ကြသည်။ KIA နှင့် ပူးပေါင်းတပ်ဖွဲ့များက ထိုလမ်းကြောင်းကို ဖြတ်တောက်နေခြင်း ဖြစ်၏။\n\n၈။ မိုးမိတ် မိုးမိတ်သည် ကချင်ပြည်နယ်တွင် မပါဝင်သော်လည်း ရှမ်းမြောက်တွင် လှုပ်ရှားသည့် KIA တပ်မဟာများ လှုပ်ရှားနယ်မြေ ဖြစ်၏။ ၂၀၂၆ ခုနှစ် အစောပိုင်းတွင် တိုက်ပွဲများ ငြိမ်သက်နေသော်လည်း မိုးမိတ်မြို့အနီးမှာ စက်တင်ဘာ ၂၈ ရက်ကတည်းက တိုက်ပွဲတွေ ပြန်လည်ပြင်းထန်လာခဲ့ပြီး KIA၊ ABSDF နှင့် PDF ပူးပေါင်းတပ်များက မိုးမိတ်မြို့နှင့် သုံးမိုင်အကွာက ညောင်နီကျေးရွာအထက် ရွှေမြင်တင်စေတီကုန်းမှာ တပ်စွဲထားသည့် စစ်တပ်စခန်းကို တိုက်ခိုက်သိမ်းပိုက်နိုင်ခဲ့၏။\n\nစစ်အုပ်စုက ပြန်လည်ထိုးစစ်ဆင် တိုက်ခိုက်ခဲ့ခြင်းကြောင့် စက်တင်ဘာ ၃၀ ရက်၌ တော်လှန်ရေးပူးပေါင်းတပ်များ ပြန်လည်ဆုတ်ခွာခဲ့ပြီး စစ်တပ်က ညောင်နီကျေးရွာနှင့် ရွှေမြင်တင်စေတီကုန်း စခန်းကို ပြန်လည်ထိန်းချုပ်သွားခဲ့သည်။\n\nအောက်တိုဘာ ၁ ရက်၌ မိုးမိတ်မြို့ကို မြန်မာစစ်တပ်က စစ်အင်အား ၇၀၀ ခန့် ထပ်မံဖြည့်တင်းခဲ့၏။ ရွှေကူ၊ ငါးအိုး၊ ဗန်းမော်လမ်းကြောင်း ထိုးစစ်နှင့် တပြိုင်တည်း မိုးမိတ်မှ မဘိမ်းကို ထိုးစစ်ဆင်ပြီး ငါးအိုးဒေသနှင့် ချိတ်ဆက်ရန် ကြိုးစားလာခြင်း ဖြစ်၏။\n\nအောက်တိုဘာလ ၂ ရက်တွင် မိုးမိတ် အုန်းကြောရွာတွင် စတင်တိုက်ပွဲဖြစ်ပွားပြီး မြန်မာစစ်တပ်သည် မိုးမိတ်မြို့မှ ၁၈ မိုင်ခန့် ကွာဝေးသည့် KIA ပူးပေါင်းတပ်များ စိုးမိုးထားသည့် မြစ်ဆုံရွာသို့ ဦးတည်ထိုးစစ်ဆင်လာခဲ့၏။ မြန်မာစစ်တပ် စစ်ကြောင်းများသည် မြစ်ဆုံရွာအနီး ၁၀ မိုင်/၁၁ မိုင်အထိ ရောက်ရှိခဲ့၏။\n\nအဆိုပါ စစ်ကြောင်းများသည် တလမ်းလုံး KIA ပူးပေါင်းတပ်များနှင့် တိုက်ပွဲဖြစ်ပွားခဲ့ပြီး အောက်တိုဘာ ၁၆/၃၀/၃၁ ရက်များတွင် တိုက်ပွဲများ ပြင်းထန်ပြီး မြန်မာစစ်တပ် အထိနာခဲ့၏။ မြန်မာစစ်တပ် စစ်ကြောင်းများ ၇ မိုင်ထိ နောက်ပြန်ဆုတ်သွားရ၏။ KIA ပူးပေါင်းတပ်၏ တန်ပြန်ထိုးစစ်ကြောင့် နိုဝင်ဘာ ၂ ရက်နေ့၌ မိုးမိတ်မြို့နှင့် လေးမိုင်အကွာထိ၊ နိုဝင်ဘာ ၈ ရက်တွင် မြို့နှင့် ၃ မိုင်အကွာထိ ထပ်မံဆုတ်ခွာနေရပြီး မိုးမိတ်မြို့အနီးတွင် နိုဝင်ဘာ ၁၇ ရက်ထိ တိုက်ပွဲပြင်းထန်နေသည်ကို တွေ့ရ၏။\n\nKIA ပူးပေါင်းတပ်များသည် မိုးမိတ်နှင့် တွင်းငယ်ရွာကြားရှိ ကင်းချောင်း၊ ပေကုန်း၊ သစ်ဆိမ့်ကုန်းတို့၌ တပ်စွဲထားသည့် စစ်တပ်စခန်းများကို နိုဝင်ဘာ ၁၉ ရက်က တပြိုင်တည်းထိုးစစ်ဆင် သိမ်းပိုက်ခဲ့၏။ နိုဝင်ဘာလ ၂၂ ရက်တွင် တွင်းငယ်၊ တတက-၁၃ သို့ မြန်မာစစ်တပ်က စစ်ကူပို့ပြီး နိုဝင်ဘာ ၂၃ ကင်းချောင်းရွာကို စစ်တပ်က ပြန်လည်ထိုးစစ်ဆင်ခဲ့၏။ ထို့ပြင် မိုးကုတ်မြို့ဘက်ကနေ အင်အား ၁၀၀ ကျော်နှင့် စစ်ကူလာသည့် စစ်ကြောင်း ရောက်လာခြင်းကြောင့် တိုက်ပွဲဆက်ဖြစ်ခဲ့၏။\n\nဒီဇင်ဘာလ ၁၄ ရက်တွင် ကင်းချောင်းစခန်းမှ KIA ပူးပေါင်းတပ်များ ဆုတ်ခွာပေးခဲ့ပြီး စစ်တပ်က ပြန်လည်ထိန်းချုပ်သွားနိုင်ခဲ့၏။ နိုဝင်ဘာလအတွင်း မိုးမိတ်–တွင်းငယ်လမ်းပိုင်းနှင့် မိုးမိတ်–မြစ်ဆုံလမ်းပိုင်းတိုက်ပွဲများ၌ စစ်သား ၈၀ ကျော် သေဆုံးခဲ့ပြီး အလင်းဝင်လာသူ ၃၀ ဝန်းကျင်အပါအဝင် သေဆုံး၊ ဒဏ်ရာရသူနှင့် ဖမ်းဆီးခံရသူ စုစုပေါင်း အယောက် ၂၀၀ နီးပါးရှိသည်ဟု ဆိုပါသည်။ လက်နက်အများအပြား သိမ်းဆည်းရမိခဲ့၏။ ထို့နောက် မိုးမိတ်ဒေသတွင် တိုက်ပွဲများ ပြန်လည်ငြိမ်သက်သွား၏။ မြစ်ဆုံ၊ မဘိမ်းသို့ ဦးတည်သည့် မြန်မာစစ်တပ်ထိုးစစ် ရပ်သွား၏။\n\nမိုးမိတ်တိုက်ပွဲတွင် မြန်မာစစ်တပ်ဘက်မှ စကခ ၁ တစ်ဗျူဟာ၊ လပခ တိုင်းတပ်များ ပါဝင်ပြီး KIA ပူးပေါင်းတပ်များဘက်မှ KIA တပ်မဟာ ၄၊ ABSDF၊ PDF တပ်များ ပါဝင်သည်။\n\nနိဂုံး ကချင်စစ်မျက်နှာကို ကြည့်ပါက ဆွမ်ပရာဘွမ် မြောက်ဘက်နှင့် တောင်ဘက်နှစ်ခုလုံးနှင့် ဝိုင်းမော်စစ်မျက်နှာတွင် စစ်ရေးလှုပ်ရှားမှု မရှိသလောက် ငြိမ်သက်နေ၏။ မိုးညှင်း၊ မိုးကောင်းသံလမ်းရိုးတွင် စစ်ရေးလှုပ်ရှားမှုနည်းပြီး အင်းတော်ကြီးဒေသတွင်သာ လှုပ်ရှားမှုများ၏။ တနိုင်း၊ ဖားကန့်ဒေသတွင် စစ်ရေးလှုပ်ရှားမှု ပုံမှန်ရှိ၏။ ပူတာအို–ခေါင်လန်ဖူးဒေသ၊ ဗန်းမော်ဒေသ၊ ရွှေကူဒေသနှင့် မိုးမိတ်ဒေသများတွင် တိုက်ပွဲပြင်းထန်သည်ကို တွေ့ရ၏။\n\n၂၀၂၆ တွင် KIA ဘက်မှ စစ်ဆင်ရေးများ ပုံမှန်ပြုလုပ်နိုင်ဆဲဖြစ်သည်ကို တွေ့ရ၏။ ဆွမ်ပရာဘွမ်တောင်ဘက်နှင့် ဝိုင်းမော်စစ်မျက်နှာများ စစ်ရေးလှုပ်ရှားမှု မရှိ၍ မပခ တိုင်းဌာနချုပ် လုံခြုံမှုရှိသွား၏။ KIA သည်လည်း ကန်ပိုက်တီဂိတ်မှ အခွန်ရသည့်အပြင် ဆဒုံး၊ ကန်ပိုက်တီအားလည်းကောင်း၊ လိုင်ဇာဌာနချုပ်အားလည်းကောင်း မြစ်ကြီးနားဘက်မှ ထိုးစစ်ဆင်မည်ကို ပူစရာမလိုဘဲ ဗန်းမော်နှင့် ခေါင်လန်ဖူးအား အာရုံစိုက်၍ ရသွား၏။\n\nမြန်မာစစ်တပ်သည် ဝါရာဇွပ် ပသစ၊ ပန်ဝါ ပသစ၊ တန်ကူတန် ရဝမ် ပသစ၊ လီဆူး ပသစ များအပြင် SNA ရှမ်းနီကိုပါ ပသစ အဖြစ် သဘောထား အသုံးချနိုင်၍ ယခင် မိုးညှင်း၊ မိုးကောင်းသံလမ်းရိုးမှ စကခ ၃ အား ဖားကန့်ဒေသတွင်ပါ ဖြန့်ခွဲနေရာချထားနိုင်၏။ မပခ တိုင်းသို့ ပို့ထားသည့် တပ်မ ၃၃ အား ပြန်ထုတ်၍ အခြားဒေသသို့ စေလွှတ်နိုင်ခဲ့၏။\n\nKIA အဖို့ကတော့ ၂၀၂၆ တွင် သိမ်းပိုက်ထားသော မြို့များ၊ နယ်မြေများ ဆုံးရှုံးမှုမရှိသည့်အပြင် တနိုင်း၊ ဖားကန့်တို့တွင်လည်း ဆက်လက်စိုးမိုးထားနိုင်သည်။ ခေါင်လန်ဖူးနှင့် ရွှေကူဘက်တွင် နယ်မြေတိုးချဲ့နိုင်၏။ ဗန်းမော်တိုက်ပွဲကို အတိုးအဆုတ်ပြုလုပ်ပြီး ဆက်လက်ထိန်းထားနိုင်သကဲ့သို့ မဘိမ်းမြို့အား ထိုးစစ်ဆင်လာသည်ကို ကာကွယ်နိုင်ခဲ့၏။ စခန်းသိမ်းနှင့် ချေမှုန်းရေးတိုက်ပွဲများ ဆင်နွှဲနိုင်သည်။ ထို့ပြင် စစ်ကိုင်းတိုင်း အင်းတော်၊ မော်လူးကြား တိုက်ပွဲများတွင် PDF များနှင့်အတူ အင်အားဖြည့်တိုက်ပွဲဝင်နေသည်ကို တွေ့ရ၏။\n\nတပြည်လုံးရှိ အခြားဒေသများနည်းတူ ၂၀၂၆ တွင် မြန်မာစစ်တပ်က ကချင်စစ်မြေပြင်တွင် လေကြောင်းတိုက်ခိုက်မှုအများအပြား ပြုလု",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/Kachinwarfontline229Dec26feat-900x476.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-30T02:00:00+00:00",
+   "summary": "How Elon Musk Became a One-Man Superpower in the Ukraine War WSJ",
+   "body": "How Elon Musk Became a One-Man Superpower in the Ukraine War WSJ",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+   "source": "NYT World",
+   "published": "2026-12-30T01:58:29+00:00",
+   "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+   "body": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmR0Vks5M0wwMk0teXBwUFhERXVMbzVOZHp0cndJNG8tS2stblpEMGFuU0RYNDFIQU5STk5mamdXX3BWWGZJOTZyWk5UNk1Md0NqTjhwX0U4YVIzQzFFeW5zTG9FbE5WLUJFclVDaFZ4ZENqOHdySHFNeHcyNjVhVk8wVzg3UG1kcUZVeWF2M2UtdkVJekFIWXJ5XzRiNDlpbDBWMi02RnR1ZmYtY2k0c0RRNVV3RnpVQS16RllLNA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-30T01:47:53+00:00",
+   "summary": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK The Independent",
+   "body": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "source": "NYT World",
+   "published": "2026-12-30T01:42:01+00:00",
+   "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+   "body": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Cuba backlash puts distance between US and European allies",
+   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T01:33:11+00:00",
+   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "body": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2026-12-30T01:32:48+00:00",
+   "summary": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire The Washington Post",
+   "body": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire The Washington Post",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-30T01:32:00+00:00",
+   "summary": "Google System Breached by Hacker Who Stole Gemini AI Model Code Bloomberg Google says cutting-edge AI code stolen in Christmas hack Yahoo Google says attacker stole code of Gemini AI models in cyber breach CNBC Google is the latest victim of a cyberattack The Washington Post FBI ",
+   "body": "Google System Breached by Hacker Who Stole Gemini AI Model Code Bloomberg Google says cutting-edge AI code stolen in Christmas hack Yahoo Google says attacker stole code of Gemini AI models in cyber breach CNBC Google is the latest victim of a cyberattack The Washington Post FBI investigates theft of Google’s state of the art AI model Financial Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -222,19 +481,6 @@
    "lang": "en"
   },
   {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-30T01:21:01+00:00",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "body": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
-   "lang": "en"
-  },
-  {
    "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
    "source": "Google News · Ukraine",
@@ -251,12 +497,12 @@
    "lang": "en"
   },
   {
-   "title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears",
+   "title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0emFWX0tESHA3XzVKQVl4OGRsZFZrb0JnVmI2OWQ4dXFUb01xZ3RwNjVjeTVjSXNNNGszY1BqT2pxQUhoRXE0bVNmVlp3YUQtaFJKWVNXS0xROVg0ZGxSdURRd21iQ3plNFgtMXFYTklHRVItXzY3X004aE9ELUx1eHIzVTZjejJwY1Z6bUl0NG1uZ2xUVTRtaFFsZXlKM0ctbUhEck5RTHM?oc=5",
    "source": "Google News · China Taiwan",
    "published": "2026-12-30T01:16:00+00:00",
-   "summary": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears Bloomberg",
-   "body": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears Bloomberg",
+   "summary": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears Bloomberg.com",
+   "body": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears Bloomberg.com",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -314,22 +560,6 @@
     "China"
    ],
    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmR0Vks5M0wwMk0teXBwUFhERXVMbzVOZHp0cndJNG8tS2stblpEMGFuU0RYNDFIQU5STk5mamdXX3BWWGZJOTZyWk5UNk1Md0NqTjhwX0U4YVIzQzFFeW5zTG9FbE5WLUJFclVDaFZ4ZENqOHdySHFNeHcyNjVhVk8wVzg3UG1kcUZVeWF2M2UtdkVJekFIWXJ5XzRiNDlpbDBWMi02RnR1ZmYtY2k0c0RRNVV3RnpVQS16RllLNA?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-30T01:12:31+00:00",
-   "summary": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK The Independent",
-   "body": "Ukraine latest: Putin threatened Europe with missile crossing into Finland, says UK The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -431,18 +661,19 @@
    "lang": "en"
   },
   {
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-   "source": "NYT World",
-   "published": "2026-12-30T00:30:13+00:00",
-   "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
-   "body": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+   "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDllZXRkUEVmTjBqTGQ1cmdQQU9YZnAtVWFkQTdzRHM1N3FVd1R6REZ4U0JPUno2LTJmbWhueC15UWIxQ04xTVJGQU5qZUg3c2dCZF85SFY1YU12ZExPSU9zWHh4b0ZXZjVZczVzRWd5aEJvbkFOak53MG5FRkpWcW5xSnB3RHFPc1FF?oc=5",
+   "source": "Google News",
+   "published": "2026-12-30T00:20:30+00:00",
+   "summary": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\" CBS News Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power Fox News 'Realize you have lost': Fidel Castro's exiled daughter sends message t",
+   "body": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\" CBS News Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power Fox News 'Realize you have lost': Fidel Castro's exiled daughter sends message to family in Cuba Israel Hayom Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’ New York Post Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba Yahoo",
    "category": "Global",
    "is_war": false,
    "countries": [
-    "United States"
+    "United States",
+    "Israel"
    ],
-   "image": "",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -549,21 +780,6 @@
    "lang": "en"
   },
   {
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T23:46:29+00:00",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "body": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-   "lang": "en"
-  },
-  {
    "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
    "source": "Al Jazeera",
@@ -576,6 +792,19 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34219be00a2-1798578587.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEl4MHNIanctdzU0Z212TW1GUS02QWNyYm9XUE9aY1BaZzdSYkFaS3lNbkt5X0xYYms3dUVULS1oTTR3aUNvZG1fVkxFZi0yN01GOHJtY0xuQmxzVTEySmNibHBxeDFnSGhocWpPSzNwNllqbm5NRzdWY3VvZ1FJc1dVdUc1ZFotc2VjUnZ2V0M5bEl1V216eA?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T23:43:04+00:00",
+   "summary": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial CBS News Elizabeth Holmes lawyers ask judge to throw out fraud conviction The Guardian Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+   "body": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial CBS News Elizabeth Holmes lawyers ask judge to throw out fraud conviction The Guardian Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says CNN Elizabeth Holmes fraud conviction challenged by new lawyers as Texas inmate loses longtime defense FOX 4 News Dallas-Fort Worth Elizabeth Holmes’ Bid to Overturn Conviction Moves Forward — and Her Partner Billy Evans Speaks Out People.com",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -607,6 +836,49 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=5f378b0781f97b2bb8364d6ce57ec181",
+   "lang": "en"
+  },
+  {
+   "title": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T23:35:00+00:00",
+   "summary": "Monster storms take aim at California with huge amounts of rain and snow possible AP News ‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve Yahoo Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks ",
+   "body": "Monster storms take aim at California with huge amounts of rain and snow possible AP News ‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve Yahoo Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive CNN Storms to pound California with heavy rain, blizzard and 12 feet of snow The Weather Channel Caltrans urges SoCal drivers to stay off roads, warns of particularly hazardous routes Los Angeles Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Woman fatally shot by Oregon police was unarmed, investigators say - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjdMcnh6dzFTVU5hR3daeXMwZ0lDY0xDN0JnRExHTTE3elRraFE3MGYwcnNfYXRIUFlYVUQ5Wmc3cHFDOEJRWDl4cHJhMVY0WTd1ekRSWkNBVFhEZkdTMG9xcGNKNFZYNGZNaGJKZXdtVFg1ZDdhZXJBNUNndWZIZk0xb3dIdFZkX1V4ZnFqbXZpeTFvdEI4bUZBWVFZQ0tUSHpMa1RSelpTM1ZVMmd5ZFVXVm41QQ?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T23:27:53+00:00",
+   "summary": "Woman fatally shot by Oregon police was unarmed, investigators say The Washington Post Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear KATU Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer KUTV Woman Who Was",
+   "body": "Woman fatally shot by Oregon police was unarmed, investigators say The Washington Post Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear KATU Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer KUTV Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say The New York Times Oregon State Police Release New Information on Deadly Dec. 15th Officer-Involved Shooting in Burns KTVZ",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0h3NzdfNXpjQlpWN0JJX0t2WGh3ell3Q1A5dzRYZmRsT3BkQ2ZBTElJVGt2dURpckVqdTZUY2xIYm5zMkJKa3liRGdZOXd3QmowdnZkaW5YOUxZOC1icTB0NFZHRkxxeEplTGZqSVk4RUVPNjR1RHVWdGc3UjZnTTlaa2h5eldJVGxTNE1UMktmaE5IbUhEZElQMjg5THRTZGNnOWpGenI5S29mVWc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T23:25:00+00:00",
+   "summary": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks E! News Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’ Page Six Law Roach reveals why he hasn’t sent Zendaya an invoice in nearly a d",
+   "body": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks E! News Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’ Page Six Law Roach reveals why he hasn’t sent Zendaya an invoice in nearly a decade TheGrio Law Roach Reveals Why He Stopped Charging Zendaya for Red Carpet Looks TMZ Law Roach Keeps Zendaya's Styling Fee at $350 cwibc.co.id",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -673,7 +945,7 @@
    "lang": "en"
   },
   {
-   "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+   "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
    "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
    "source": "The Guardian",
    "published": "2026-12-29T23:05:41+00:00",
@@ -685,6 +957,34 @@
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/871893031e203e26997258c88041a4b46ad806ed/693_0_5983_4787/master/5983.jpg?width=140&quality=85&auto=format&fit=max&s=9fb82ec28870e464d6185fa041b46250",
+   "lang": "en"
+  },
+  {
+   "title": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJUZ1pRN25UNXhWS0ZZSk9sX1ZzWGtJMkxzT2M0Z2ZWT0lnQkFvbUd4Tnh4UUowNWN0MmdQWVVVTWlvQWxKTi12dHdkTFNlY1ZUUW1tdHlvVk1QUWszRU9wTGZjWkJjSTlPajJ1M3lEaG1TazBGRVBaeTEzWnBTUlh2Q3lKenhNSmFHakZZZUFTQlpXSHdkay1zR1hFa0tIQmgtbGNBZEZkVmVnOVpxWHlVaGliYmdD?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T23:00:16+00:00",
+   "summary": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources The New York Times Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards ESPN Wizards visit Raptors after reported Anthony Davis trade CBS Sports Anthony Davis Is a Risk Worth",
+   "body": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources The New York Times Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards ESPN Wizards visit Raptors after reported Anthony Davis trade CBS Sports Anthony Davis Is a Risk Worth Taking for Steph Curry The Ringer After trading Anthony Davis, Wizards now must find out who and what they really are The New York Times",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T22:50:13+00:00",
+   "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety The New York Times Democrats Turn Up Heat on AI’s Top Executives WSJ House Democrats call Musk, Amodei, Altman, Zuckerbe",
+   "body": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety The New York Times Democrats Turn Up Heat on AI’s Top Executives WSJ House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February CNBC AI CEOs to testify before Congress in February CBS News",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -703,6 +1003,19 @@
    "lang": "en"
   },
   {
+   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T22:46:00+00:00",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern MarketWatch Investors who panicked in November may be kicking themselves in 2027 Yahoo Finance S&P 500, Dow Hit First ‘Death Cross",
+   "body": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern MarketWatch Investors who panicked in November may be kicking themselves in 2027 Yahoo Finance S&P 500, Dow Hit First ‘Death Cross’ Since Liberation Day WSJ S&P 500 nears death cross as 50-day moving average slips below 200-day Seeking Alpha Dow and S&P 500 Are on Track for Their First 'Death Crosses' Since April 2025 Moomoo",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
    "source": "NYT World",
@@ -718,18 +1031,31 @@
    "lang": "en"
   },
   {
-   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "source": "NYT World",
-   "published": "2026-12-29T22:32:24+00:00",
-   "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-   "body": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-   "category": "USA / Americas",
+   "title": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdHhvYWgwUFFjTjVEZjhlQU9YOEg0MlpyMWZ4cXM3UjNhVUJmcGtZZ1pXbFREWVFlUHB1RHR1Rjd0NWJ4Yi1zQUl3dVQ4WE1sSWJNNU95aVNXSDliek5VdHhWZTlKdFFjdk5URTVrWHEzcWhFTUtpWVZWWDFQTlFEUE1La3dkWEhWcEZpemVVNXQ1Mi1lNG80c09aSDBPMWZVMXNfMGxWQ1NveXpOZG1BRHZUSkhvd1llQ3c?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T22:38:20+00:00",
+   "summary": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids. NBC News St. Petersburg man accused of killing ex-wife, 3 children dies in hospital Tampa Bay Times St. Petersburg quadruple stabbing: Police name slain mother, 3 kids a",
+   "body": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids. NBC News St. Petersburg man accused of killing ex-wife, 3 children dies in hospital Tampa Bay Times St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life FOX 13 Tampa Bay Vigil planned for St. Pe­tersburg mother, 3 children killed in domestic violence attack Bay News 9 Florida man accused of killing wife, 3 children dies WINK News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Detroit Lions Week 16 snap counts: Injuries at OT and S force more in-game adaptation - Pride Of Detroit",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR0tackhMXy05LW5vOHBVbklwWFNXRFhTck1vX3RVeVVXazlpZWdQX1pNMmVaRTBKR3dwSEUxOUh5Y21rNndDSV9NOXRrQTREbGg1TVFuRzYtMElWMTh5d2dnV0tfaE5ocF9BSXVheDJ4Z2ZHbFNoNl80Z3BpUTBvclBBYVJlZ3FrNC1FRW1KdUdZVEh2X0VKclh5NmJaMFNPZ1RDdEQxNUZNcTAxVmpvNkFCa1NCd0RiUDdxeGZmTm1oZGs0YzRUT3VDZUhDZHpxR2RnVVVCQllUVG5TbVE?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T22:30:00+00:00",
+   "summary": "Detroit Lions Week 16 snap counts: Injuries at OT and S force more in-game adaptation Pride Of Detroit Giants-Lions on 'Monday Night Football': What We Learned from Detroit's 17-10 win NFL.com Detroit’s incredible renaissance, plus USC star wants out - The Athletic The New York T",
+   "body": "Detroit Lions Week 16 snap counts: Injuries at OT and S force more in-game adaptation Pride Of Detroit Giants-Lions on 'Monday Night Football': What We Learned from Detroit's 17-10 win NFL.com Detroit’s incredible renaissance, plus USC star wants out - The Athletic The New York Times Lions hold off Giants as defense fuels fourth straight win ESPN Lions set up de facto NFC North title game vs. Bears: Winners and losers from MNF USA Today",
+   "category": "Global",
    "is_war": false,
    "countries": [
-    "Iran"
+    "United States"
    ],
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -744,6 +1070,21 @@
    "countries": [
     "Ukraine",
     "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Measles surges toward 10,000 US cases - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T22:16:00+00:00",
+   "summary": "Measles surges toward 10,000 US cases AP News Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill US measles total nears 10,000 cases CIDRAP US CDC reports 23rd measles-related death in 2026 Reuters ‘Highly contagious’ virus sweeps California. CDC has",
+   "body": "Measles surges toward 10,000 US cases AP News Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill US measles total nears 10,000 cases CIDRAP US CDC reports 23rd measles-related death in 2026 Reuters ‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it Sacramento Bee",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -790,6 +1131,22 @@
     "Australia"
    ],
    "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+   "lang": "en"
+  },
+  {
+   "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5",
+   "source": "Google News · China Taiwan",
+   "published": "2026-12-29T22:07:16+00:00",
+   "summary": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba Bloomberg.com",
+   "body": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba Bloomberg.com",
+   "category": "Asia-Pacific",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Taiwan"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -853,6 +1210,21 @@
    "lang": "en"
   },
   {
+   "title": "Life goes on in Havana the day after : The Picture Show",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDV0bFJWWHRzVTF2UGRtWmpwbU1NZnk2dVYyTkQ0WUFla2ZEYlhVTVQyalgxUnhKUHphbk9UWDVRWTl5VjlKRW1VcS1lQi1xNWFDMVhNOXlRb2Y1Qzk2WHFyNnc1cGotMDNoM2tUZkFKZWFYcmp2NDVEZzk4SGN5dnRyRENNYkc2aXVVTXFkME9xYkVjbmY0eGptQThfVnhWeGFteVVVQ0FZZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T21:41:24+00:00",
+   "summary": "Life goes on in Havana the day after : The Picture Show NPR Opinion | We Already Know How to Open Cuba The New York Times Life in Cuba Beyond the Drones Havana Times On the Ground in Cuba, Before and After the American Attack The New Yorker Historian from UT-Arlington returned fr",
+   "body": "Life goes on in Havana the day after : The Picture Show NPR Opinion | We Already Know How to Open Cuba The New York Times Life in Cuba Beyond the Drones Havana Times On the Ground in Cuba, Before and After the American Attack The New Yorker Historian from UT-Arlington returned from Cuba days before strike WFAA",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Hezbollah supporters block Beirut roads over push to disarm group",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
    "source": "Al Jazeera",
@@ -880,23 +1252,6 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHdQbnlmeWZyU2F5UnprTW9ENkZGcjRkbzUzMzFRd3BFZ1ZZaUtxZ212X195N3RsRGVvQ0dzMV96eEpFRFBia2s3VW1zUEJJajdBVTlkSUVVQlc3NkNENXplam12WHlRaUY0SVNRYy1jZDVfRXV6akNScjNrT0o0Z1ZvX1NxU2hlbkJVTGlEa1VfdjFrVWd5eWsxOXJTWHd5dkHSAacBQVVfeXFMUHBMcHNlcjB1NzZ4NUNMQTQ0RWtsajF1Y1NZc1RtM0xXOXE5LXFnQVpIZlNjWHdVYmdVMU9oeWhqRnRKN2NweVo3NTMyYTFCMHYzeHo5em5sbHdaMzNQbndmcElfckgxdU9IdjYzOWxPdHNMRld5X2RYNXZTMnVjaTkxSTB6QmRYV3E0MmM3a2VQQlRqUWRhbHJncThzUUtkSnNsQm1LY28?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T21:25:48+00:00",
-   "summary": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire ABC News - Breaking News, Latest News and Videos",
-   "body": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire ABC News - Breaking News, Latest News and Videos",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -947,7 +1302,7 @@
    "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
    "source": "NYT World",
-   "published": "2026-12-29T21:17:53+00:00",
+   "published": "2026-12-29T21:17:54+00:00",
    "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
    "body": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
    "category": "USA / Americas",
@@ -1015,6 +1370,19 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&quality=85&auto=format&fit=max&s=28518a5e1146f37a2c5cb96c8ac1d8f5",
+   "lang": "en"
+  },
+  {
+   "title": "City Council passes budget on last day before government shutdown - Chicago Sun-Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T21:02:00+00:00",
+   "summary": "City Council passes budget on last day before government shutdown Chicago Sun-Times Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown ABC7 Chicago No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean F",
+   "body": "City Council passes budget on last day before government shutdown Chicago Sun-Times Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown ABC7 Chicago No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago Block Club Chicago Chicago passes budget compromise hours before deadline, averting shutdown FOX 32 Chicago City shutdown could bring loss of city services, millions in costs, according to civics experts Chicago Sun-Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "",
    "lang": "en"
   },
   {
@@ -1105,6 +1473,21 @@
    "lang": "my"
   },
   {
+   "title": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdl9MamM1MnVUXzViTDFUWHNsOTV2RUtaWnEyc1BzdGMwQ0h6cUFWOHBJYmc2VjZENUk2amtaWXdobl93dWlVbDFKMEdzWkxDb0dCV2hZRHc3SXk0X25aNUYyZGZtT1BseEpYS1Y0N0FFRGVwel9IalZCbHM2bEZyYnI5MDh4Zkx4SkdSRTNQY0FqTnRHNXE4b0V3?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T20:36:00+00:00",
+   "summary": "Watch live: Trump convenes Shield of the Americas leaders in Florida The Hill Trump defends Cuba attack before Latin American group AP News Trump holds Shield of the Americas meeting: What to know The Hill White House Hails Cuba Strike as Trump Hosts Regional Leaders Bloomberg.co",
+   "body": "Watch live: Trump convenes Shield of the Americas leaders in Florida The Hill Trump defends Cuba attack before Latin American group AP News Trump holds Shield of the Americas meeting: What to know The Hill White House Hails Cuba Strike as Trump Hosts Regional Leaders Bloomberg.com Trump hosts Shield of the Americas day after Cuban strike USA Today",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Russia and Ukraine to swap more POWs as Kyiv warns of a major missile strike before ceasefire - Japan Today",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX21nR19nZUgxOEdONk93QWZJRUN6eFhFRHdqVkJDU2sxQ093R1NfWTZVdHpyRlJzbnFNY1FPUkQ4azZlRlVFdkY2NkRTMTRQczNEQjJvRXNnZEl4aVZmNkxTS3dnQm16X0taMWMxUlp6TmJCUVJGd1NuZmh6bzg4VzlmeWFhaTdtOUt4WFYtQ2s0TGcyMC1TYUJuQ3BTRkZSYlZRdFNDaWE3bVdUM2R2R3FsTGx2bmhVTjRz?oc=5",
    "source": "Google News · Ukraine",
@@ -1122,6 +1505,19 @@
    "lang": "en"
   },
   {
+   "title": "Michigan hospital ERs feel strain as flu, COVID-19, RSV cases climb - Detroit Free Press",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzlqQkVKRXZkVlB0MThteTN2VVJlU1JrUWJlTjVuc25vTkt0QUhya19oRUN5OEstM3RXd2YzZnhHUFdZdldVWVl6aHRwcEtFd2RHSlpGNjFWU0I4Q3Z3RFdmR3h2Q2dpRkcwdFpqa2F0RVdmUDhQbEdvQ0gzaV9Tc3YtMmwyNi1hN2J3OGdZNC1xTDBjUUg2X21OT1l5c1E1bHc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T20:19:00+00:00",
+   "summary": "Michigan hospital ERs feel strain as flu, COVID-19, RSV cases climb Detroit Free Press Ohio seeing spike in flu cases, with more expected NBC4 WCMH-TV Got sick over the holidays? Here’s what you should do CNN ‘Tripledemic’ expected in Tennessee after holiday gatherings, health ex",
+   "body": "Michigan hospital ERs feel strain as flu, COVID-19, RSV cases climb Detroit Free Press Ohio seeing spike in flu cases, with more expected NBC4 WCMH-TV Got sick over the holidays? Here’s what you should do CNN ‘Tripledemic’ expected in Tennessee after holiday gatherings, health experts say WKRN News 2 Feeling sick after Christmas? What's going around and how long it could last NBC 5 Chicago",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
    "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
    "source": "The Guardian",
@@ -1134,22 +1530,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=30639f4b4e92d82680ded082221577ef",
-   "lang": "en"
-  },
-  {
-   "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGdKSTZWRVplcDV3Y2RPUWt2ejhUdmRYYXdtZFJKTnZTcndzUjA4UTJJTXk2MFgtRGwxaUVTU1RFSjE4UWRzNHByMDl5U2dHSElrQmM5bnZrZEMzZmZQTXk2NEZsQVdOYm1sOTd0aFBJbnpkZ2xNcnlLZ1ZlTHY4ODBkNlNRM0ktQ1dod2VpOTNtdXFPSjJVWERORjVmaFdCeWtJa01QUGRFZTNva3l5dzR3WmxzMGxvUzVEZ0dMSlNtSHZKbjczeWtpa2p1bXlpUFJmM0VxVEZkbnM?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T20:11:00+00:00",
-   "summary": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire Los Angeles Times",
-   "body": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire Los Angeles Times",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1265,6 +1645,19 @@
    "lang": "en"
   },
   {
+   "title": "New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T19:58:17+00:00",
+   "summary": "New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests Fox News FDA-cleared blood test helped improve accuracy of Alzheimer’s diagnosis WashU Medicine New blood test can detect changes associated with Alzheimer’s disease NPR Alzheimer's Blood Test Ac",
+   "body": "New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests Fox News FDA-cleared blood test helped improve accuracy of Alzheimer’s diagnosis WashU Medicine New blood test can detect changes associated with Alzheimer’s disease NPR Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement MedPage Today International Study Published in JAMA Neurology Demonstrates Consistent Performance of C2N Diagnostics’ PrecivityAD2® Blood Test Across Primary and Specialty Care Business Wire",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Several Cuban Activists Arrested After U.S. Strike",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
    "source": "NYT World",
@@ -1295,6 +1688,21 @@
    "lang": "en"
   },
   {
+   "title": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him - The Hollywood Reporter",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWR6R3RWLUlMLVg4WDB2OHpGR1E5VUVvc0dvbDBoU0xkT0ZzQ2plckRDS0xfeERHdUsxV3l6S3JYakJDbjFvc1JseDhpU3l1ek00N0VZdmdwS2dDOXdIT1FHMXU5bHJHRmpUTUpTbHh1aVFsRUx6ejBldXF6dk10NDVXZGZtdDNtNHRpQk9nUjZEc3dPdlIxYU9lVE1JVTNMZ1RJUjBiaWFYb1hJVFZGalBxUXhEQlhY?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T19:53:15+00:00",
+   "summary": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him The Hollywood Reporter Francesca Eastwood shares final photo of dad Clint Eastwood as the Hollywood legend's kids honor his legacy Yahoo Wednesday's big stock stories: What’s likely to move the market in the n",
+   "body": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him The Hollywood Reporter Francesca Eastwood shares final photo of dad Clint Eastwood as the Hollywood legend's kids honor his legacy Yahoo Wednesday's big stock stories: What’s likely to move the market in the next trading session CNBC Clint Eastwood’s Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: ‘Couldn’t Have Asked for a Better Childhood’ Variety Clint Eastwood Obituary Dec 22, 2026 The J.F. Floyd Mortuary",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "France"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
    "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
    "source": "NYT World",
@@ -1307,6 +1715,21 @@
     "Russia"
    ],
    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "The thorny politics of America’s strike on Cuba - The Economist",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajdTbzNMV0t6S1hLMExNR00wQ0FPRTJqUFZkQWtaLVU2WGF4Z011TGdNYnBSaWVXUm9fSW9Za2llTkxybFMzVlpvd1NZc1Jzc09CeVFmd1h5ZlFyY2RkVm5mYWVadWZWTGRWYXpzNkl6Q1h4N0JVVzVsdkd5WXlHbmpuUzNmcUVtbDQxbXAzUE1VSmFvR0Y1ZDlnTERsZw?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T19:34:42+00:00",
+   "summary": "The thorny politics of America’s strike on Cuba The Economist U.S. Public Grapples With Trump’s Latest Military Action in Cuba The New York Times We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. The Washington Post President Trump’s decision to strike ",
+   "body": "The thorny politics of America’s strike on Cuba The Economist U.S. Public Grapples With Trump’s Latest Military Action in Cuba The New York Times We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. The Washington Post President Trump’s decision to strike Cuba was the latest example of his ignoring or defying a political climate that has shifted sharply against him, and of his signaling that he has no intention of going into 2027 governing as a lame duck. Read more: https://nytimes.visitlink.me/ehixYQ Facebook Cuba shows war is lame duck Trump’s hallmark – despite what US voters want The Guardian",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1348,6 +1771,19 @@
     "United States"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027 - Collider",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1JhQlp4c0Z1aWdtc1VXam9hd1hHenF0eVNxaWVVSzJaS25pSWhQSDJkb2dKTUxGdVdiQ2VhTkw5MkVaUlhVYlA0RG1JM3RjZy1IUkhWVEJrejE3UDNmLTZvTTNiQlBCME52S1F6cFlKY094REl5dy1yVU42WFJpUVp0QWJHd2IwSFBCc0UzRjc?oc=5",
+   "source": "Google News",
+   "published": "2026-12-29T19:25:54+00:00",
+   "summary": "'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027 Collider ‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter Marvel Has Forgotten What Makes Watching Movies In Theaters Special Yahoo 'Avengers: ",
+   "body": "'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027 Collider ‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter Marvel Has Forgotten What Makes Watching Movies In Theaters Special Yahoo 'Avengers: Doomsday' Officially Confirms New Theatrical Release 11 Days After Debut MovieWeb Avengers: Doomsday Gives Fans New Way to Watch MCU Movie, Release Date for New Version Set SuperHeroHype",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1447,19 +1883,6 @@
    "lang": "en"
   },
   {
-   "title": "Action for AIDS Singapore receives ransom demand over alleged data breach",
-   "link": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
-   "source": "CNA World",
-   "published": "2026-12-29T19:07:00+08:00",
-   "summary": "The organisation said it took the threat very seriously and was investigating the validity of the claim.",
-   "body": "The organisation said it took the threat very seriously and was investigating the validity of the claim.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--ddqC4d9I--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/29/image-2026-12-29t183450.148.png?itok=WS86hhD6",
-   "lang": "en"
-  },
-  {
    "title": "တရုတ်စီမံကိန်းတွေ လုံခြုံရေးပိုပေးဖို့ မြန်မာကို တရုတ်ဝန်ကြီးချုပ် တိုက်တွန်း",
    "link": "https://rfa.org/burmese/news/2026/12/29/myanmar-military-china-cooperation-belts-and-road-li-qiang/",
    "source": "RFA Burmese",
@@ -1476,343 +1899,6 @@
    "lang": "my"
   },
   {
-   "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:59:06+00:00",
-   "summary": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says Reuters",
-   "body": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says Reuters",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "source": "The Guardian",
-   "published": "2026-12-29T18:57:39+00:00",
-   "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The ",
-   "body": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
-   "lang": "en"
-  },
-  {
-   "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-   "source": "The Guardian",
-   "published": "2026-12-29T18:55:49+00:00",
-   "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , re",
-   "body": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted skeptically throughout Monday to the Trump administration’s limited strikes on military and naval targets in Cuba, with hosts such as Ben Shapiro questioning the rationale for the attacks. The range of opinions and skepticism reflected the wider schism among Republicans over US foreign policy, in which the isolationalist ‘America First’ philosophy clashes with hawkish interventions abroad. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ca621967c7f979bffc0b6ad0846e363e",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:54:59+00:00",
-   "summary": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says The Kyiv Independent",
-   "body": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRExXc3p1Z2tQNTg4QllLRmNzcjc5TlRmMUl5NFNTUUc5WUF1X0pTd3pOUE9nWVExUU96QzJKTWlwd1FEa0x3di1uLUc0NXJxYVdKNmlETUJiRi03Tm40c0tzNk1nYWF1ZTlybFl5VWtjM1pLaF94NEVUSUtGZ3NKWTh5WnplNUlWVHJBNg?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:54:59+00:00",
-   "summary": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says Yahoo",
-   "body": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says Yahoo",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T18:52:52+00:00",
-   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
-   "body": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Yemen"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-   "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T18:51:11+00:00",
-   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
-   "body": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-   "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T18:48:27+00:00",
-   "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
-   "body": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d49b-1798558875.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Russia and Ukraine set to swap 700 more POWs this week - PBS",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFNaMkJzT0loYnVPaVFvQ1NzcW9hS1dYd21hQXVHYjQ4MXV1enFnc2dtWm9CSEZtbmNGYlJJOTREMTBiM1VfdF9KbE56RGZBYkhmZzJJcGRjX1NTTFFKVF84Tm9aWkpQU1hBcENnYmM4VFU0ck9XVGdBdmxPTkdUWjcxazBsdUdPaVdrZmVEaXR0RG8?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:25:21+00:00",
-   "summary": "Russia and Ukraine set to swap 700 more POWs this week PBS",
-   "body": "Russia and Ukraine set to swap 700 more POWs this week PBS",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance - Kyiv Post",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wQ3VpMXNLcngzLVp2YkFnVlF4eXdGaUVHY3pvWVZDaHdhRmtQei1JbHBlLWdWQVB5bGptVVQtc3JIeTFZSlJnbFJpUQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:23:12+00:00",
-   "summary": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance Kyiv Post",
-   "body": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance Kyiv Post",
-   "category": "Global",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHpfek5TcG5SZ1RkeEFzd3JkTHptNi1uNUJNUE1rYmNDbXo1ODRiaHFYUld1UUcxT3F6cFRsaktRODg5S2pRZnVqSThHOFRmSHY5eUNJOFA0TF9yWGllaDk4WFJ0U3l3V09jUTNBaVJDaS03UlNIdVJjVzRjLXl3SHBicG5WWVBzWHBIYWFpelBxem5lVXliUGhjQnUzZExa?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T18:22:00+00:00",
-   "summary": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says The Kyiv Independent",
-   "body": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
-   "link": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
-   "source": "CNA World",
-   "published": "2026-12-29T18:18:27+08:00",
-   "summary": "\"We oppose the threat or use of force against any State in contravention of international law and the principles of the UN Charter,\" the Ministry of Foreign Affairs said.",
-   "body": "\"We oppose the threat or use of force against any State in contravention of international law and the principles of the UN Charter,\" the Ministry of Foreign Affairs said.",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://dam.mediacorp.sg/image/upload/s--y1apatbD--/c_crop,h_449,w_799,x_1,y_33/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T060329Z_1_LYNXMPEMBS08X_RTROPTP_3_CUBA-CRISIS-USA.JPG?itok=bmuALN7n",
-   "lang": "en"
-  },
-  {
-   "title": "'I believed it was abandoned': Woman fined for taking iPad from traveller's bag at Changi Airport",
-   "link": "https://www.channelnewsasia.com/singapore/woman-fined-take-ipad-bag-changi-airport-6741116",
-   "source": "CNA World",
-   "published": "2026-12-29T17:57:51+08:00",
-   "summary": "She told the court that the case has gravely damaged her whole life.",
-   "body": "She told the court that the case has gravely damaged her whole life.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--oZS5tIRc--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/29/150802.jpg?itok=yPenMef5",
-   "lang": "en"
-  },
-  {
-   "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-   "source": "NYT World",
-   "published": "2026-12-29T17:57:47+00:00",
-   "summary": "",
-   "body": "",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-attack-law-kmwc/29int-cuba-live-attack-law-kmwc-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T17:54:00+00:00",
-   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-   "body": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-29T17:48:33+00:00",
-   "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-   "body": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Russia Injures 11 Across Dnipropetrovsk Region, Partially Destroys Apartment Building - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM3hfbENWaHpEcV9yZXBocDQ3ZFJ5MFIzMFd6TTR1dThZazlOYmJodzF3Ry1vUHE3VF95T2tSdmtzel95YUhjQlB0aDUtb1d3V0pxNUt1OXpxR0N5Z2J4akdDbXNSMlkyOXhGNDVMTzFLYVNSd3Q5SjZHYzJxeUsydTNQcXRRdzZjRlJIcDJRYkwwSVdmeThHMnR5bFgybldUVHNxblk2dF9qbUxOS1lHbHNWcjBRV1VuTlR5a21COW1rR004b2FvNTVZTQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:42:41+00:00",
-   "summary": "Russia Injures 11 Across Dnipropetrovsk Region, Partially Destroys Apartment Building UNITED24 Media",
-   "body": "Russia Injures 11 Across Dnipropetrovsk Region, Partially Destroys Apartment Building UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Russia"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Burundi Appeals to Ukraine to Protect Citizens Tricked Into Fighting for Russia - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkZGMVcxd281RXQ2NEhiX2hoYjRNM3FpTHNBSlFSWExPLUJkUmNIajdXR2pPc1RUOXF1UmhxMlNadWQ3cldVLWVwaWR5U2laaVlSTTJGTFdCYVl2SlQyMmdkUGZ3X0FpY3p5aURsSDU1RnNCZEJRN1A5a3J0ZkNnWDhNbk1vWlN6MV9HT3YxWGVQanBlTEtRSEQ0ZmxUZ1NyaktodlVTbDdzZzd4YVZRbFdEamcwYWRaTjdJRjIwQUFGSFV4?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:36:21+00:00",
-   "summary": "Burundi Appeals to Ukraine to Protect Citizens Tricked Into Fighting for Russia UNITED24 Media",
-   "body": "Burundi Appeals to Ukraine to Protect Citizens Tricked Into Fighting for Russia UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-   "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-29T17:33:00+00:00",
-   "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-   "body": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran",
-    "Lebanon",
-    "Iraq"
-   ],
-   "image": "https://static.dw.com/image/80299984_6.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "source": "NYT World",
-   "published": "2026-12-29T17:31:00+00:00",
-   "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-   "body": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-   "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-   "source": "The Guardian",
-   "published": "2026-12-29T17:22:00+00:00",
-   "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about i",
-   "body": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba",
-   "lang": "en"
-  },
-  {
-   "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-   "link": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-top-1022-xml-mrss",
-   "source": "DW",
-   "published": "2026-12-29T17:19:00+00:00",
-   "summary": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
-   "body": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "Germany",
-    "Turkey"
-   ],
-   "image": "https://static.dw.com/image/73540010_6.jpg",
-   "lang": "en"
-  },
-  {
    "title": "၂၀၂၆ မှာ မြို့ကြီးတွေဆီ ရွှေ့ပြောင်းလာတဲ့ ကျားဖြန့်လုပ်ငန်းများ",
    "link": "https://rfa.org/burmese/news/2026/12/29/online-scammers-moved-to-cities-in-2026/",
    "source": "RFA Burmese",
@@ -1824,98 +1910,6 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/B64UGXKNMVD4DM6CZWUFYZJNHI.jpg?auth=41d71c204f4c36f10901c0ebb90052cd51fbae784588f014dfc58eba5f422636&smart=true&width=1500",
    "lang": "my"
-  },
-  {
-   "title": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFU4M3ZrUm1FT1JLX3E5cjFNT3NNczhYcDJBOW11N2xTcTZDbjlKazVlcU5qdnYyendCa0ZiYWlkdVI4cjY1cDlEOTZ1aFhWa0FUY09lTlVWMFVGTTFwVDlKZ3BDcUUtQU96RXZPTzMxTVl0Ykp0X2FlX0tNOFViWVY4dVdaa0ZDQmE5SGhTd2N0V2VRXzcxUlFrZFB5ZldpZWMzOGdSQlJkTUd3R3BibVZUZHJJTF94QjQ3Vw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:12:52+00:00",
-   "summary": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says The Kyiv Independent",
-   "body": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukrainian POWs Begin Receiving Food and Warm Clothing Under Humanitarian Deal With Russia - UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHJyMzdrdkhZUGhTOGNoWHltTTFuRFF4enhBVzdtQ1Q2U2M4aE5ydnJWa2h5bXBNU0szWmlZWnFGZkFuOHdscnMyU3RzbTZkRUpWWTBzemE3dGFlVzJiU2w3UnJnN0RsYUtZbXFLNFM2WExhb2dSY1JFdV9TQ0NoUzZrR3hoVmNaQU9jQjg1aDkzX2lNdHVvTUpReW1yazF2TEl3UFUzUXJQVkZGTFhUbkZxRmMzUnhvazhheW9lS29fZ3JxeVJ0dUZ2eVVJVnJHMHc?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:12:07+00:00",
-   "summary": "Ukrainian POWs Begin Receiving Food and Warm Clothing Under Humanitarian Deal With Russia UNITED24 Media",
-   "body": "Ukrainian POWs Begin Receiving Food and Warm Clothing Under Humanitarian Deal With Russia UNITED24 Media",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:02:07+00:00",
-   "summary": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 Reuters Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire AP News Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire The Washington Post",
-   "body": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 Reuters Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire AP News Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire The Washington Post",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Roxy Square shoving incident: Man to be charged over alleged assault of elderly man who patted girl’s head",
-   "link": "https://www.channelnewsasia.com/singapore/roxy-square-shoving-elderly-man-pat-girls-head-6740996",
-   "source": "CNA World",
-   "published": "2026-12-29T17:01:00+08:00",
-   "summary": "The 40-year-old man will be charged with voluntarily causing hurt to a vulnerable person.",
-   "body": "The 40-year-old man will be charged with voluntarily causing hurt to a vulnerable person.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://dam.mediacorp.sg/image/upload/s--8eEPPx89--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/16/roxy_square_shove.jpg?itok=b8MODFjO",
-   "lang": "en"
-  },
-  {
-   "title": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31 - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVlXWUMwY3hZU1FhcFdCRmdMVkVHTVFqckxOVGx5c0hRRFJDcmdYMi1tdVRZSzdWZHdRRnRaWUxRVE50UFNsRG5JMjA1dFl0RnJqTU1RX3hSOEhEbC1CWjZIQVU4aTNBdkVUTEtobUJhVnFwZHR4TEtnUjhjS2dtTHFKTDNUWHVJMjRGV2VfTEcyajZ1QjRaRldkUmNGR1hLY3pDOThNakxsS1BlX2wxS1NQVlFJZVg1ekN4YkF0b3V2QQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2026-12-29T17:01:00+00:00",
-   "summary": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31 U.S. News & World Report",
-   "body": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31 U.S. News & World Report",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-   "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-   "source": "The Guardian",
-   "published": "2026-12-29T17:00:03+00:00",
-   "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation dama",
-   "body": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide. Continue reading...",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
-   "lang": "en"
   },
   {
    "title": "တိန့်ရှီကျွင်းရဲ့ လောက်ကိုင်ခရီးစဉ်က ဘာကို အချက်ပြသလဲ",
@@ -2171,32 +2165,6 @@
     "Myanmar"
    ],
    "image": "https://myanmar-now.org/mm/wp-content/uploads/sites/7/2026/12/mekong.avif",
-   "lang": "my"
-  },
-  {
-   "title": "စစ်တပ်ခန့်အစိုးရဲ့ ငြိမ်းချမ်းရေးညီလာခံမှာ စစ်ဖြစ်နေတဲ့အဖွဲ့တွေ မပါဝင်",
-   "link": "https://rfa.org/burmese/news/2026/12/28/peace-conference-military-appointed-government-eaos-kia-knpp-knu-cnf-aa-2027-union-peace-conference/",
-   "source": "RFA Burmese",
-   "published": "2026-12-28T10:32:34+00:00",
-   "summary": "စစ်ဖြစ်နေတဲ့ အဖွဲ့တွေမပါတဲ့ ငြိမ်းချမ်းရေးညီလာခံတွေဟာ အဓိပ္ပာယ်မဲ့တယ်လို့ တိုင်းရင်းသားလက်နက်ကိုင်တွေက ဝေဖန်ပါတယ်။",
-   "body": "စစ်တပ်ခန့်အစိုးရက တိုင်းနဲ့ ပြည်နယ် ကိုးခုမှာ ငြိမ်းချမ်းရေးညီလာခံတွေကျင်းပနေပေမဲ့ အဲဒီဒေသတွေကို ခြေကုပ်ယူလှုပ်ရှားပြီး စစ်တပ်နဲ့ တိုက်ပွဲဖြစ်ပွားနေတဲ့ တိုင်းရင်းသားလက်နက်ကိုင်အဖွဲ့တွေကတော့ ဒီညီလာခံတွေမှာ မပါဝင်ဘူးလို့ RFA ကို ပြောပါတယ်။\n\nငြိမ်းချမ်းရေးညီလာခံတွေကို ကချင်ပြည်နယ်၊ ကယားပြည်နယ်၊ ကရင်ပြည်နယ်၊ ချင်းပြည်နယ်၊ မွန်ပြည်နယ်၊ ရခိုင်ပြည်နယ်၊ ရှမ်းပြည်နယ်၊ တနင်္သာရီတိုင်း နဲ့ ပဲခူးတိုင်းတွေမှာ ဒီဇင်ဘာလ ၂၈ ရက်ကနေ ၃၀ ရက်အထိ တစ်ပြိုင်တည်း ကျင်းပနေတာပါ။\n\nဒီဒေသတွေအတွင်း ကချင်လွတ်လပ်ရေးတပ်မတော် (KIA) ၊ ကရင်နီအမျိုးသားတိုးတက်ရေးပါတီ (KNPP)၊ ကရင်အမျိုးသားအစည်းအရုံး (KNU)၊ ချင်းအမျိုးသားတပ်ဦး (CNF) နဲ့ အာရက္ခတပ်တော် (AA) တို့က ပြည်သူ့ကာကွယ်ရေးတပ်တွေနဲ့ ပူးပေါင်းပြီး စစ်တပ်နဲ့ တိုက်ပွဲဖြစ်ပွားနေတာပါ။\n\nချင်းပြည်နယ်မှာ အခြေစိုက်တဲ့ ချင်းအမျိုးသားတပ်ဦး (CNF) ပြောခွင့်ရသူ ဆလိုင်းထက်နီကတော့ စစ်တပ်ခန့်အစိုးရဲ့ ငြိမ်းချမ်းရေးညီလာခံကို အတုအယောင်ဆွေးနွေးပွဲလို့ ဝေဖန်ပါတယ်။\n\n“လုပ်နေသမျှဟာ သူတို့စစ်တပ် အာဏာတည်မြဲရေးအတွက် သူတို့လူတွေကို ယောင်ပြ အသုံးချတဲ့ အတုအပတွေချည်းပါ”\n\nချင်းပြည်နယ် ဖလမ်းမြို့မှာတော့ စစ်တပ်က လုံခြုံရေးတင်းကျပ်ထားပြီး မှတ်ပုံတင်ထားတဲ့နိုင်ငံရေးပါတီတွေ၊ လွှတ်တော်ကိုယ်စားလှယ်တွေ၊ အရပ်ဘက်အဖွဲ့အစည်းတချို့နဲ့ ငြိမ်းချမ်းရေးညီလာခံ ပြုလုပ်နေပါတယ်။\n\nစစ်ဖြစ်နေတဲ့ အဖွဲ့တွေမပါတဲ့ ငြိမ်းချမ်းရေးညီလာခံတွေဟာ အဓိပ္ပာယ်မဲ့တယ်လို့ ကရင်နီအမျိုး သားတိုးတက်ရေးပါတီ (KNPP) ဗဟိုအလုပ်အမှုဆောင်ကော်မတီဝင် နဲ့ ကရင်နီပြည်အစိုးရ ကာကွယ်ရေး ဒုဝန်ကြီးလည်းဖြစ်သူ ခူးဒယ်နီယာက RFA ကိုပြောပါတယ်။\n\n“တကယ်တိုက်ခိုက်နေတဲ့အဖွဲ့အစည်းတွေ မပါဘဲနဲ့တော့ ငြိမ်းချမ်းရေးဆွေးနွေးပွဲက အဓိပ္ပာယ်မရှိဘူးပေါ့။ သူတို့က ငြိမ်းချမ်းရေးခေါင်းစဉ်ကတော့ ပြောနေတာပဲ။ တစ်ဖက်မှာလည်း သတ်ဖြတ်မှုတွေကို နေ့စဉ်နဲ့အမျှ သူလုပ်နေတာပဲ။ ဒါက ဆန့်ကျင်ဘက်ဖြစ်နေတယ်”\n\nကယားပြည်နယ် လွိုင်ကော်မြို့မှာ ငြိမ်းချမ်းရေးညီလာခံကျင်းပနေတဲ့ တစ်ချိန်တည်းမှာပဲ စစ်တပ်က KNPP ထိန်းချုပ်ထားတဲ့ဒေသတွေကို နေ့စဉ် ဗုံးကြဲတိုက်ခိုက်မှုတွေ ဆက်လုပ်နေတယ်လို့ သူက ပြောပါတယ်။\n\nစစ်တပ်ခန့် သမ္မတ ဦးမင်းအောင်လှိုင်ကတော့ လက်ရှိ တိုင်းနဲ့ပြည်နယ် ကိုးခုမှာကျင်းပနေတဲ့ ငြိမ်းချမ်းရေးညီလာခံတွေကရရှိတဲ့ သဘောတူညီချက်တွေကို ၂၀၂၇ ခုနှစ် ဖေဖော်ဝါရီလ ၅ ရက်ကနေ ၉ ရက်အထိ ကျင်းပမဲ့ ပြည်ထောင်စုငြိမ်းချမ်းရေးညီလာခံမှာ ထပ်ပြီးဆွေးနွေးသွားမယ်လို့ ဒီဇင်ဘာလ ၂၃ ရက်က ပြောဆိုထားပါတယ်။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/AUNV55JCYNGVVJQJDL4NBVZFOI.jpg?auth=1ce812bb7e278f3c178fcf99793542510d211d72a0843316f1f52635682740b6&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "စောချစ်သူ၏ KNA ၁ နှစ်ပြည့် စစ်ရေးပြအခမ်းအနား စစ်တပ် အပြင်းအထန် ကန့်ကွက်",
-   "link": "https://burma.irrawaddy.com/news/short-news/2026/12/28/418709.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-28T05:47:13+00:00",
-   "summary": "KNA DAY ခေါ် ကရင်အမျိုးသားတပ် ၁နှစ်ပြည့်နေ့၌ ခေတ်မီလက်နက်များဖြင့် အထူးစစ်သည်တော်တပ်ဖွဲ့ စစ်ကြောင်းများပါ အင်အား ၂၀၀၀ ကျော်နှင့် စစ်ရေးပြရန် စီစဉ်ထားပြီး စစ်တပ်က ကန့်ကွက်နေသော်လည်း အခမ်းအနားပြင်ဆင်မှုများနှင့် အားကစားပွဲများကဲ့သို့သော အခြားပျော်ပွဲရွှင်များကိုလည်း ပုံမှန်တိုင်း ဆ",
-   "body": "စစ်တပ်လက်အောက်ခံ နယ်ခြားစောင့်တပ် (BGF) အဖြစ်မှ ဗိုလ်ချုပ်စောချစ်သူ ဦးဆောင်ကာ ကရင်အမျိုးသားတပ် (KNA) ဟု ခွဲထွက်လိုက်သည့်အပေါ် စစ်တပ်က အသိအမှတ်မပြုသလို လာမည့် ဇန်နဝါရီ ၁ ရက်တွင် မြဝတီ ရွှေကုက္ကိုမြို့သစ်၌ ပြုလုပ်မည့် ၁ နှစ်ပြည့် အခမ်းအနားကိုလည်း အပြင်းအထန် ကန့်ကွက်နေကြောင်း KNA နှင့် နီးစပ်သူများက ဧရာဝတီကို ပြောသည်။\n\nမွန်ပြည်နယ် မော်လမြိုင်မြို့အခြေစိုက် အရှေ့တောင်တိုင်းစစ်ဌာနချုပ် (ရတခ) က သတိပေးကန့်ကွက်စာ ပေးပို့ထားပြီး အကျဉ်းချုပ်သာ လုပ်ရန် ဖိအားပေးထားသည်ဟု KNA အရာရှိများနှင့် နီးစပ်သည့် မြဝတီမြို့ခံတဦးက ပြောသည်။\n\n၎င်းက “ပွဲက နီးလာလေ စစ်တပ်ဘက်က တော်တော့်ကို အကြီးအကျယ် ဖိအားပေး ကန့်ကွက်လေပဲ။ ဒီကိစ္စကို KNA လူကြီးတွေလည်း ဆွေးနွေးနေကြတယ်။ စစ်တပ်ဘက်ကလည်း အခြေအနေတွေကို တောက်လျှောက် စောင့်ကြည့်နေတယ်” ဟု ပြောသည်။\n\n၂၀၂၇ ဇန်နဝါရီ ၁ ရက် လုပ်မည့် KNA Day ခေါ် ကရင်အမျိုးသားတပ် ၁ နှစ်ပြည့်နေ့၌ ခေတ်မီလက်နက်များဖြင့် အထူးစစ်သည်တော်တပ်ဖွဲ့ စစ်ကြောင်းများပါ အင်အား ၂,၀၀၀ ကျော်နှင့် စစ်ရေးပြရန် စီစဉ်ထားပြီး စစ်တပ်က ကန့်ကွက်နေသော်လည်း အခမ်းအနားပြင်ဆင်မှုများနှင့် အားကစားပွဲများကဲ့သို့သော အခြားပျော်ပွဲရွှင်ပွဲများကိုလည်း ပုံမှန်အတိုင်း ဆက်လက်ပြုလုပ်နေဆဲ ဖြစ်သည်ဟု ရွှေကုက္ကိုဒေသခံများက ပြောသည်။\n\n၂၀၁၀ ပြည့်နှစ်မှစ၍ ၁၆ နှစ်နီးပါးကြာ စစ်တပ်လက်အောက်ခံ ကရင်နယ်ခြားစောင့်တပ် (BGF) မှ ပြီးခဲ့သည့် ဇန်နဝါရီ ၁ ရက်တွင် တပ်ရင်းတပ်ဖွဲ့ အများစုက ကရင်အမျိုးသားတပ် (KNA) အဖြစ် တရားဝင် ပြောင်းလဲဖွဲ့စည်းခဲ့ရာ ထိုစဉ်က အခမ်းအနားဖြင့် အကြီးအကျယ် ပြုလုပ်ရန် စီစဉ်ခဲ့သော်လည်း စစ်တပ်ကန့်ကွက်မှုကြောင့် အကျဉ်းချုပ်သာ ပြုလုပ်ခဲ့ရသည်။\n\nစစ်တပ်၏ အမျိုးမျိုးသော ဖိအားကြောင့် KNA သည် မြဝတီမြို့တွင်းမှ ထွက်ခွာပေးခဲ့ရသည့်အပြင် BGF အဖြစ် ပြန်လည်ပြောင်းလဲရန် တိုက်တွန်းမှုများကြားမှ တရားဝင် အသိအမှတ်ပြုရေး၊ ငြိမ်းချမ်းရေး ဆွေးနွေးနိုင်ရေးတို့အတွက်သာ KNA ဘက်က ကြိုးပမ်းနေသည်။\n\nလက်ရှိတွင် KNA သည် ကရင်အမျိုးသား ငြိမ်းချမ်းရေးဖော်ဆောင်မှုကော်မတီ (Karen National Peace Committee – KNPC) တွင် ပါဝင်နေပြီး KNA မှ ဗိုလ်ချုပ်စောချစ်သူက ဦးဆောင်ကော်မတီဝင်၊ KNA ဗိုလ်မှူးချုပ် စောမောင်ဝင်းက အလုပ်အမှုဆောင်ကော်မတီ တွဲဖက်အတွင်းရေးမှူး (၂)၊ KNA ဗိုလ်မှူးချုပ် စောတင်ဝင်းက အလုပ်အမှုဆောင်ကော်မတီဝင်အဖြစ် KNPC ၌ အသီးသီး ပါဝင်နေကြသည်။\n\n၂၀၂၆ ဧပြီက ဖွဲ့စည်းခဲ့သည့် ကရင်အမျိုးသား ငြိမ်းချမ်းရေးဖော်ဆောင်မှုကော်မတီ (KNPC) တွင် ကရင်အမျိုးသားတပ် (KNA)၊ ဒီမိုကရေစီအကျိုးပြု ကရင်တပ်မတော် (DKBA) နှင့် ကရင်ငြိမ်းချမ်းရေးကောင်စီ (KNU/KNLA-PC) စသည့် လက်နက်ကိုင်အဖွဲ့များ၊ ကရင်နိုင်ငံရေးပါတီများ၊ ကရင်ဘာသာရေး ခေါင်းဆောင်များနှင့် KNU ခေါင်းဆောင်ဟောင်းအချို့ပါဝင်ပြီး ယခု ဒီဇင်ဘာ ၁၈ ရက်၌လည်း စစ်အုပ်စု၏ အမျိုးသားစည်းလုံးညီညွတ်ရေးနှင့် ငြိမ်းချမ်းရေးဖော်ဆောင်မှု ညှိနှိုင်းရေးကော်မတီ (NSPNC) နှင့် KNPC တို့ ဘားအံမြို့၌ တွေ့ဆုံဆွေးနွေးခဲ့သည်။\n\nကရင်ပြည်နယ်၊ မြဝတီမြို့နယ်အတွင်းရှိ ကျားဖြန့်များနှင့် ပတ်သက်၍ နိုင်ငံတကာ၏ ဖိအားပေးမှုများ ရှိလာချိန်တွင် စစ်တပ်သည် ၂၀၂၅ အောက်တိုဘာနှင့် နိုဝင်ဘာတို့တွင် စောချစ်သူ၏ BGF ထိန်းချုပ်နယ်မြေအတွင်းရှိ KK Park နှင့် မြဝတီမြို့ မြောက်ဘက် ရွှေကုက္ကိုမြို့သစ် ကျားဖြန့်များကို စီးနင်းခဲ့ကာ အဆောက်အအုံတချို့ကို စတင်ဖျက်ဆီးခဲ့ပြီး လက်ရှိအချိန်ထိလည်း ရွှေကုက္ကို ကျားဖြန့်လုပ်ငန်းများကို ရှင်းလင်းဖျက်ဆီးလျက်ရှိကြောင်း ထုတ်ပြန်ထားသည်။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/KNA1yearann28Dec26feat-900x476.jpg",
    "lang": "my"
   }
  ]
