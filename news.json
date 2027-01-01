@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T13:08:07.283617+00:00",
- "updated_yangon": "2027-01-01 19:38",
+ "updated": "2027-01-01T13:38:57.958980+00:00",
+ "updated_yangon": "2027-01-01 20:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,9 +8,9 @@
   "BBC News",
   "CNA World",
   "DW",
-  "Google News",
   "Google News · China Taiwan",
   "Google News · Middle East",
+  "Google News · Ukraine",
   "Google News · War",
   "Irrawaddy Burmese",
   "Myanmar Now",
@@ -22,11 +22,19 @@
  "countries": [
   [
    "United States",
-   39
+   32
+  ],
+  [
+   "Russia",
+   24
+  ],
+  [
+   "Ukraine",
+   23
   ],
   [
    "China",
-   12
+   10
   ],
   [
    "Myanmar",
@@ -41,23 +49,15 @@
    9
   ],
   [
-   "India",
+   "Palestine",
    7
   ],
   [
-   "Palestine",
-   6
-  ],
-  [
-   "Ukraine",
+   "India",
    5
   ],
   [
    "United Kingdom",
-   4
-  ],
-  [
-   "Russia",
    3
   ],
   [
@@ -97,14 +97,6 @@
    1
   ],
   [
-   "Iraq",
-   1
-  ],
-  [
-   "Lebanon",
-   1
-  ],
-  [
    "Turkey",
    1
   ],
@@ -116,7 +108,6 @@
  "categories": [
   "Africa",
   "Asia-Pacific",
-  "Europe / NATO",
   "Global",
   "Middle East",
   "Myanmar",
@@ -124,7 +115,7 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 28,
+ "war_count": 45,
  "languages": {
   "my": 23,
   "en": 117
@@ -135,8 +126,8 @@
    "link": "https://www.channelnewsasia.com/singapore/singaporeans-detained-pyramid-scheme-china-guangxi-mfa-6744621",
    "source": "CNA World",
    "published": "2027-01-01T20:54:00+08:00",
-   "summary": "",
-   "body": "",
+   "summary": "They will be allowed to depart China after fulfilling the relevant legal and regulatory requirements, the ministry said.",
+   "body": "They will be allowed to depart China after fulfilling the relevant legal and regulatory requirements, the ministry said.",
    "category": "Asia-Pacific",
    "is_war": false,
    "countries": [
@@ -175,7 +166,7 @@
    "title": "တရုတ်က ပြည်ပစစ်အခြေစိုက်စခန်းထားဖို့စဉ်းစားတဲ့ နိုင်ငံတွေထဲမြန်မာပါဝင်တယ်လို့ ပင်တဂွန်ထုတ်ပြန်",
    "link": "https://www.bbc.co.uk/burmese/live/c6wyyqvdrj2jt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2027-01-01T13:08:28+00:00",
+   "published": "2027-01-01T13:39:09+00:00",
    "summary": "မင်္ဂလာနှစ်သစ်ပါ။ တရုတ်စစ်အခြေစိုက်စခန်းထားဖို့ စဉ်းစားတဲ့ နိုင်ငံ ၂၀ ကျော်ထဲ မြန်မာပါဝင်နေတဲ့သတင်းအပါအဝင် ၂၀၂၇ ဇန်နဝါရီ ၁ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
    "body": "မင်္ဂလာနှစ်သစ်ပါ။ တရုတ်စစ်အခြေစိုက်စခန်းထားဖို့ စဉ်းစားတဲ့ နိုင်ငံ ၂၀ ကျော်ထဲ မြန်မာပါဝင်နေတဲ့သတင်းအပါအဝင် ၂၀၂၇ ဇန်နဝါရီ ၁ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
    "category": "Asia-Pacific",
@@ -186,6 +177,169 @@
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cf0/live/ebb35290-057f-11f2-9081-8f9d74ebecf1.png",
    "lang": "my"
+  },
+  {
+   "title": "Russia Suffers Worst Year of War With Record 500,000 Casualties - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXdzLWdRaExsXzRKeER0Vng1UDJvSFE0X2QzREpwX21LUjBCNU5pckowVndSdUprQXJMOHp2WUw5cVRPSHpEbDFRZmxIWENucnpGdzhPLWN1ODlELVNYdE9oa19NbGFlaU03WERrZk10TWNTTFJvalJBNWxlZmpwX1lSVzJJZkJLYVA0b0g0SlFOMzhLdFExODBFRlY?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T13:26:00+00:00",
+   "summary": "Russia Suffers Worst Year of War With Record 500,000 Casualties Newsweek",
+   "body": "Russia Suffers Worst Year of War With Record 500,000 Casualties Newsweek",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T13:25:57+00:00",
+   "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+   "body": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798809944.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "New year, new wages, healthcare cuts and tariffs in the US",
+   "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T13:22:14+00:00",
+   "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+   "body": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-01T170257Z_299585730_RC22DJA16M48_RTRMADP_3_USA-TRUMP-IRS-LAWSUIT-1798643963.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "2026: Al Jazeera’s year in numbers",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T13:20:49+00:00",
+   "summary": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+   "body": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-AJ-YEAR-IN-REVIEW-1798809580.png?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T13:20:02+00:00",
+   "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "body": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b371a17d5af-1798773271.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026 - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnFtMExOQ3hLaklBOXl0Y0t6aTBPSGpZZ2hWX2tEaFN6akZZSk0xQU5lOFloSFNOVmtzM2MtQ3l1TmRibTAxcHZHSlJpZC1UTzByODlTSURJclIyQjdCejA4d0g5SHFXNVUyVzN0SDBSbUF4Y3prUGFRUFpaLWx1WkNjOGRjWlVobjU1SXJsZF9qT21JOVotS092bU1JSEdPX0hDMVAtbFJGSnlnMmN3YmY3NUV6eUg4VXBVaVl0X3lvdDd3QU1lMHR2d2c?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T13:19:31+00:00",
+   "summary": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026 UNITED24 Media",
+   "body": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026 UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "source": "NYT World",
+   "published": "2027-01-01T13:16:33+00:00",
+   "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "body": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-01T13:10:09+00:00",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "body": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "source": "The Guardian",
+   "published": "2027-01-01T13:00:20+00:00",
+   "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about nati",
+   "body": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=140&quality=85&auto=format&fit=max&s=e40ffe4da4e400025ea82ebc7623175f",
+   "lang": "en"
+  },
+  {
+   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "source": "The Guardian",
+   "published": "2027-01-01T12:56:21+00:00",
+   "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no pe",
+   "body": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same again next year, no way), where there’s no cooking – just the microwaving of leftovers and conscientious ploughing through the festive nuts and chocolate – and, if you booked your annual leave early enough, no work. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine Uncovers Alleged Russian Plot to Poison Soldiers Through Their Café Drinks - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclNBVDVyMGVTTWQ1MWNCaFJtTnJTYW85cHNwai1sNlZOaEVtek5tRGNNa2ZCWVpzTWl1dXpZVmc0c1lSa3U3d0tPTVRoZ1VzQlZVenVjN09RUEF6MGw1UmpTVEppbHJTLTBpa05uZU5lY05COW9ZbG9zLWlRX3R0cW1tUzZjT0JRRXBVSnFwZXNwOUJDcEVSZWRURVVWRWpKY2x0aXVXbzhxYkc0bGYxWUxvd29FS2hzeWZpS3FIOEo3RFQ0VHEteQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T12:55:40+00:00",
+   "summary": "Ukraine Uncovers Alleged Russian Plot to Poison Soldiers Through Their Café Drinks UNITED24 Media",
+   "body": "Ukraine Uncovers Alleged Russian Plot to Poison Soldiers Through Their Café Drinks UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
@@ -236,18 +390,19 @@
    "lang": "en"
   },
   {
-   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high",
-   "link": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
-   "source": "The Guardian",
-   "published": "2027-01-01T12:43:08+00:00",
-   "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no pe",
-   "body": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same again next year, no way), where there’s no cooking – just the microwaving of leftovers and conscientious ploughing through the festive nuts and chocolate – and, if you booked your annual leave early enough, no work. Continue reading...",
-   "category": "Global",
+   "title": "Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaC16Q2pDTDhhSmpHcWdPbXBFM05KVzRRZVZHZm9sTzZKV0s1eTMxdFZySjEwR1pPblNTdGQ3bGp3NmpxLXBQTHdkdk1qbGdyZ2g5WXFVbEgxWWdDLW95MjBsaEdjVVB2X3VrSlJRRUR4bjZRaUM5VkNDVjZjOVF6RkRYeTVMOVFFNlRWdktR?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T12:18:54+00:00",
+   "summary": "Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations CBS News",
+   "body": "Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations CBS News",
+   "category": "Ukraine / Russia",
    "is_war": false,
    "countries": [
-    "United States"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -274,6 +429,21 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
+   "source": "Google News · Middle East",
+   "published": "2027-01-01T12:15:13+00:00",
+   "summary": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks Al Jazeera",
+   "body": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks Al Jazeera",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -352,6 +522,23 @@
    "lang": "en"
   },
   {
+   "title": "Putin Uses Holiday Ceasefires to Retain Trump’s Support While Continuing War, Zelenskyy Says - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdVJHV3FrR3BDdGxHaGo1YVlJbDVvNi1CLTU5a2M0U0p3R0xJSTQ2Z3BYMXJjVlBHcExiX1ExVi0xVjBkWlg0S3MwTHNDQlZzOUhZUW1wWlBCeEhVb3VPRUFraktOMkZNUmo2VzAyVG1BZkxfSXJxemVFQUtCWWdJdmt0R1NneFY1dFNoWXRXLUpQb0V0M0dEM25sSjFyWEo4MG1NWmVWb1RyUjB0OFdlUFJZcE5zbF91TDhldlZTUnZrU3FkZUlZMWNsWWdHMGRncHZz?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T11:59:20+00:00",
+   "summary": "Putin Uses Holiday Ceasefires to Retain Trump’s Support While Continuing War, Zelenskyy Says UNITED24 Media",
+   "body": "Putin Uses Holiday Ceasefires to Retain Trump’s Support While Continuing War, Zelenskyy Says UNITED24 Media",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
    "link": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
    "source": "The Guardian",
@@ -362,21 +549,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=140&quality=85&auto=format&fit=max&s=a30c77fd57d74351d5b3e8e8d85bedb9",
-   "lang": "en"
-  },
-  {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2027-01-01T11:53:42+00:00",
-   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "body": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
    "lang": "en"
   },
   {
@@ -405,6 +577,22 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU9XNEtrLUdSSEtEN3loZjh2NWxTRVE1OG41cFN3bDlpTUMzbDhIQnVxcGZXZ2syWjdjdlh3MXM1U2lNeDk0NWlRa0lFZTRvSjNra1UzV2dpbU45TkVnTm1qVlhtdjBWMmhLcTg0V0w1cW1ISEdwaEJuaFQtNjNLckx1R2ZwYkVCenFXN0NxOFo0NWtqbTVjcXhzdV9UVEZydjVyRVZwXzQyZDdlMTZ2VVZXWlZ5aDBaaDlmNzZRR3pNTkI2?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T11:50:19+00:00",
+   "summary": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain The Independent",
+   "body": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -450,6 +638,22 @@
    "is_war": false,
    "countries": [],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWWRENDlYai1ySkRNd1NfWE1nM0dpMnhvRzBKRXRRQkpKZnFrSkUtN0ZablFUdWJObzdDYmM0Sy1QVzZWZ1dHRUVGOW4zOVBIUmZuYTc5RHN0cy1VdHI0dmxCX29rWHhMV0xqcmhTT0I5XzdIZ3RWUWpQd3paODBtMFpMYWpzTXdrZVA3RVAwaDM3ZmgzQkFrc3VuYk9UNEotTWRrczV3LUxDeDZzcFZ5Y1BtUGNzUkZjMkEybEdkbE9BUEF6ZVdyOXMxdW51ZUpiWFhiVzZaSmVhdw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T11:45:23+00:00",
+   "summary": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine The Kyiv Independent",
+   "body": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine The Kyiv Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -585,21 +789,6 @@
    "lang": "en"
   },
   {
-   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T10:53:12+00:00",
-   "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters UK law bans sale of cigarettes and tobacco to under-18s from today BBC Turning 18 today? Britain bans cigarette sales for anyone born after 2008 NBC News ‘HISTORIC’: UK bans entire generation from c",
-   "body": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters UK law bans sale of cigarettes and tobacco to under-18s from today BBC Turning 18 today? Britain bans cigarette sales for anyone born after 2008 NBC News ‘HISTORIC’: UK bans entire generation from cigarettes for life News.com.au What to Know About Britain’s New Smoking Ban The New York Times",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
    "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "source": "The Guardian",
@@ -674,6 +863,22 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVZKaTUtczVvZ1dUcnVmSjFWclR1Z0NZUmNGaE9mSE5va2RmRkNWMEdXaU9wbTd6NzEyYU53N0ktbUhzQVRzTHFiemt1WnUtakpFYjdEQ2ExQmExVDFydXZidlo2YWFjWU4tekVLWjBxUktBenpYdGtkM1NwNEhOZW9GdWc1WjY0OTBNOXB3dWdNaWFJQW15NjZlVDU?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T10:37:00+00:00",
+   "summary": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations The Independent",
+   "body": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
    "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
    "source": "Al Jazeera",
@@ -689,44 +894,17 @@
    "lang": "en"
   },
   {
-   "title": "US-Cuba strikes latest: Trump says he is working to get stranded Americans out as Cuban minister signals dialogue",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXR4bVc4cVUzYnp6ckhQcjZnQ1I2QWU5ZnE2TC1iN0Q4QWZ5MHNXQUVtMXRwTGN6eHphTkJKOTFDbnZzeHVxc19FQkdmWEhZT2MtRElHbG0tUC0yc0tQeXU0NzFfMFNrTFdQZll1OXJaRDhFUG56UGRqU3MtdHdOY253VmlCbFVZYWhXM3QwY3Z0dVVKa0NGem4talZlRHlGZEN5OA?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T10:30:00+00:00",
-   "summary": "US-Cuba strikes latest: Trump says he is working to get stranded Americans out as Cuban minister signals dialogue The Independent See more headlines & perspectives on Google News",
-   "body": "US-Cuba strikes latest: Trump says he is working to get stranded Americans out as Cuban minister signals dialogue The Independent See more headlines & perspectives on Google News",
-   "category": "USA / Americas",
+   "title": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T10:15:34+00:00",
+   "summary": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary NBC News",
+   "body": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary NBC News",
+   "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-   "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-   "source": "The Guardian",
-   "published": "2027-01-01T10:18:09+00:00",
-   "summary": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra car",
-   "body": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in the Cairngorms. Weather warnings remain in place across large parts of the UK on Friday. A yellow weather warning for ice stretches from Shetland down to north Wales, while the Met Office has issued another yellow warning for snow in southern Wales and central England. All of Northern Ireland is covered by a warning for ice, with icy surfaces posing a risk of injuries from slips and falls. Continue reading...",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f147fbaf7b9d4b66c052745004061400",
-   "lang": "en"
-  },
-  {
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T10:10:54+00:00",
-   "summary": "US raises tariff on Canadian autos, intensifying trade war Reuters Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN Trump raises tariffs on Canadian cars and auto parts to 35% 6abc Philadelphia Trump Orders Revenge on World Leader Who Called Him ‘Un",
-   "body": "US raises tariff on Canadian autos, intensifying trade war Reuters Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN Trump raises tariffs on Canadian cars and auto parts to 35% 6abc Philadelphia Trump Orders Revenge on World Leader Who Called Him ‘Unhinged’ Yahoo Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move WTOP News",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -763,22 +941,6 @@
    "lang": "en"
   },
   {
-   "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WkJvQkNMS1VhRkxGcy00Mm5ydHdiTXJ0SGFxRUFCXy0wM1ZLd1BfZnNXcFpZajVCd18yLWczazdWeW5YYzd2NTlpRkhMRkZPUVlCZW9fanRNT09WS04zVF9ZdVNFSUp5NGdIc0tERDVfRXVVQk44aXFWLVg5QQ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T10:01:33+00:00",
-   "summary": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate The New York Times How the Democratic takeover of Congress will begin Politico How the new GOP minority leaders plan to navigate the Democratic majority The Washington Post Democrats have control of Congress. Here",
-   "body": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate The New York Times How the Democratic takeover of Congress will begin Politico How the new GOP minority leaders plan to navigate the Democratic majority The Washington Post Democrats have control of Congress. Here’s what they want to do USA Today What Will A Democratic Congress Mean For Ukraine And US Allies? Radio Free Europe/Radio Liberty",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "Ukraine",
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
    "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
    "source": "NYT World",
@@ -791,19 +953,6 @@
     "Ukraine"
    ],
    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "If 2026 was a hinge year, 2027 will be a test of endurance",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84em5CcXgtTS1jTDMwXzNpeVhCRXlUUFBLeHBFNlNYTzJ6d25FdzEtcnBGVFBGZkdpX01RSGpIaVc2d2llbHQ3dFdqU3AyR0o2TGdwdVNkU28zdk1VTlppRGxLRFpBOVJ4aUt2QWkta0JScHp4dWpQc3A4MDhlNVU?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T10:00:21+00:00",
-   "summary": "If 2026 was a hinge year, 2027 will be a test of endurance CNN The year ahead: What the world can expect in 2027 NPR A World Spinning Out of Control Foreign Policy The warning signs are not good for 2027 The Spectator NORTH WEST BYLINES: For 2027 no resolutions, just dreams of a ",
-   "body": "If 2026 was a hinge year, 2027 will be a test of endurance CNN The year ahead: What the world can expect in 2027 NPR A World Spinning Out of Control Foreign Policy The warning signs are not good for 2027 The Spectator NORTH WEST BYLINES: For 2027 no resolutions, just dreams of a better world Bylines Network",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -851,19 +1000,6 @@
    "lang": "en"
   },
   {
-   "title": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two - NBC Sports",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdFpWSHA2NjJIS1FPT194NUsxUXYxWjRiekFfdTNHZ3NHUTI2RmRzT184cGg0YzFYNjR0STd1SHYyUWw3eW81QnM4dlBNWWFURVlZaVJFN0Z4eUJ4cTNQa295ZVZqVG91clBpcTVNUDE4U1FmZ1VOWlFPU0JZdFdtSXhDYjFqdXo0eUtMcDFJNWJUQTJKSkN2NGl2c2RiY1B6Vl93MWNZc2ZRZ1lKMW9QTnB1RW8wYmo0Mmw0M0d0bzlJZTZkOFlRQmJnRk9mbTFYdEFrVGt1aFdFQlFk?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T09:47:49+00:00",
-   "summary": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two NBC Sports Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse ESPN Bengals win AFC North title with 37-30 victory over Ravens 10TV Ravens-Bengals on 'Thursday Night Footbal",
-   "body": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two NBC Sports Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse ESPN Bengals win AFC North title with 37-30 victory over Ravens 10TV Ravens-Bengals on 'Thursday Night Football': What We Learned from Cincinnati's 37-30 overtime win NFL.com Updated 2026-27 NFL Playoffs Bracket Picture and Standings After Joe Burrow, Bengals Clinch Berth Bleacher Report",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
    "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
    "source": "Al Jazeera",
@@ -890,19 +1026,6 @@
     "Israel",
     "Palestine"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "L.A. Gyms See Influx in Memberships Due to GLP-1 Medications - TMZ",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dFaUZGS3RYcFM3TU9xVFBzV2F6MF94RnVBQ0VGSGFBaWhLSVVCUDA3Q0RWZzZMZmVrajA4dWUxdlFsMjh6OC1neUJsX2J3UGowOENIZWhDRy05b2JLVUstY25ZUGR0ejVLcWRhTHFrYzcwMEJTQWRZMWNMQ0RPZzk4VDBqMWdPWXRkVnlIbmZQUU45?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T09:00:56+00:00",
-   "summary": "L.A. Gyms See Influx in Memberships Due to GLP-1 Medications TMZ",
-   "body": "L.A. Gyms See Influx in Memberships Due to GLP-1 Medications TMZ",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -964,6 +1087,38 @@
    "lang": "en"
   },
   {
+   "title": "Ukraine Enters 2027 Under Continued Russian Attacks Despite New Year’s Ceasefire - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ2NVSDc5MzA5aWtEakZoWXQxdDZTTWh1b2NrdERYQzVpSEJKZThPQ19NcTh3MV9vMXhlcWdIMloyNmhUZTBRdy1aZ0hpWER2QS0zUUVFRWpqOHZ6eEdzWVNEc0h5LWlKMjZ2ZjNkTkZqTkE3a3NSa3dYdUVNWFlQMkdIOWI5VmM0VzM4X3B4VkdGbjFpb0MxdzFhQ2I4My16UldvelhHUHVvMUNKVVV1YmtKTEwybmxROGVxczZmakRRekdE?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T08:33:16+00:00",
+   "summary": "Ukraine Enters 2027 Under Continued Russian Attacks Despite New Year’s Ceasefire UNITED24 Media",
+   "body": "Ukraine Enters 2027 Under Continued Russian Attacks Despite New Year’s Ceasefire UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "'Escape From Reality': Ukrainians Find Strength, Hope In Books As Russia's War Continues To Rage - Radio Free Europe/Radio Liberty",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1janFrWkQtZ2MxRWlzY0hzY0U5TGl2N2VtM1pVb2tRbTVQY0tNQmdaQzNyVDhLcEZqamZwVmZ0NEtfbjFUajBPZ3dWb2NLa0kzdkxwdHZtZ01kMFdvcm0yVnloY0Ffa29RcllTRmcydXI0aEh6QXJDQWlSNXhqQdIBgAFBVV95cUxQUFhWak9pVTJ6eFZacEdGU0FmSml1QU5XQXhmTnp2VVdCZXhraDF1Vlh2b1VfVnVIR2F5TVJBbkhYX1A3Q1hOTnF4LVZnMHdmSVZBcnFHWm9hRF82ejhZREpSSzg2dldfdW9VMFM4emlvNzNPZ3o1bE9vRXJvbUI4Yg?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T08:28:21+00:00",
+   "summary": "'Escape From Reality': Ukrainians Find Strength, Hope In Books As Russia's War Continues To Rage Radio Free Europe/Radio Liberty",
+   "body": "'Escape From Reality': Ukrainians Find Strength, Hope In Books As Russia's War Continues To Rage Radio Free Europe/Radio Liberty",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "From Havana: Cuba on edge amid fears of another US attack",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
    "source": "Al Jazeera",
@@ -976,19 +1131,6 @@
     "United States"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798790741.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Global markets are closed, set to reopen next week for the new year - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T08:11:00+00:00",
-   "summary": "Global markets are closed, set to reopen next week for the new year AP News See more headlines & perspectives on Google News",
-   "body": "Global markets are closed, set to reopen next week for the new year AP News See more headlines & perspectives on Google News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1008,16 +1150,33 @@
    "lang": "en"
   },
   {
-   "title": "Apple Just Broke a Tradition It Held for 19 Years - MacRumors",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTjI4dWhwbEVoY3U4NklKSG9qSFBhZEl1cmZjQWN6UU5mR3VvcWhDcC1CSUNwbVE3YXFrOG1EVF9FcTZKQjRGZm9kMUNHb3NMWlVFanVfS25hZmVzZFlyQjJ2UzlqQUdnV3dYTkFxLUZ1U3JJYVdDVWxLbjZUS181aGo2X2c?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T08:01:00+00:00",
-   "summary": "Apple Just Broke a Tradition It Held for 19 Years MacRumors iPhone 18 vs iPhone 18e: Expected differences PhoneArena Camera Control isn't going away, but it is changing AppleInsider Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch Forbes What New R",
-   "body": "Apple Just Broke a Tradition It Held for 19 Years MacRumors iPhone 18 vs iPhone 18e: Expected differences PhoneArena Camera Control isn't going away, but it is changing AppleInsider Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch Forbes What New Reports Tell Us About Apple’s 2027 iPhone Lineup CNET",
-   "category": "Global",
-   "is_war": false,
+   "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T07:47:00+00:00",
+   "summary": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows The Guardian",
+   "body": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows The Guardian",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "United States"
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "1773 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkJhcl91cVM5Q2pUUGZEZHpZZm55YlJ1VnBIV0ZxdGY2QjZ6cGlFY2dwUEhFMm1JamlJajRlazd1REhJQ0UxbFRocUdINWRsUXFHX1N4Rk5CZGN1a3NLOWZtMFJ4eDltdzd3SWhnQnJkM3YwSEtlang1NF9adjdkdmt5MG0tdXFIdnZyRlBtSWJsVW5RMVVyYmdnZkwwdHprcGhVS093?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T07:22:45+00:00",
+   "summary": "1773 Days of russia-Ukraine War – russian Casualties in Ukraine Defense Express",
+   "body": "1773 Days of russia-Ukraine War – russian Casualties in Ukraine Defense Express",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1065,21 +1224,6 @@
    "lang": "en"
   },
   {
-   "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T07:10:04+00:00",
-   "summary": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado Los Angeles Times Southern California Braces for Peak of an Already Powerful Storm System The New York Times California braces for dangerous flooding, snowfall, more rain: Updates USA Today Potentially catastrophic ",
-   "body": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado Los Angeles Times Southern California Braces for Peak of an Already Powerful Storm System The New York Times California braces for dangerous flooding, snowfall, more rain: Updates USA Today Potentially catastrophic new year storm bears down on California The Guardian Prolonged winter storm drenches California on New Year's Day Yahoo",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1090,52 +1234,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3750c2-1798787266.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-   "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T07:06:38+00:00",
-   "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-   "body": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T023256Z_1189346308_RC20IPARZMPP_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1798603438.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-   "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T07:04:16+00:00",
-   "summary": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-   "body": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran",
-    "Iraq"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1081cfc7-1796243919.jpg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T07:03:00+00:00",
-   "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill Bloomberg.com China’s top legislature begins reviewing first comprehensive AI law South China Morning Post China submits draft AI",
-   "body": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill Bloomberg.com China’s top legislature begins reviewing first comprehensive AI law South China Morning Post China submits draft AI bill to top legislature for first review, Xinhua reports Reuters China calls on AI developers to ‘control extreme risks’ Financial Times",
-   "category": "Asia-Pacific",
-   "is_war": false,
-   "countries": [
-    "China"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1154,31 +1252,19 @@
    "lang": "en"
   },
   {
-   "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T06:48:22+00:00",
-   "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
-   "body": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
-   "category": "Middle East",
-   "is_war": false,
+   "title": "Russia’s war casualty toll in Ukraine up by 759 over past day - Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcC04aDdPNmNjdFhsR01xWXl2cXdPQjBybWw2TUlvc0RvSWRLcVVpWWFjMUl6dm5jclEtRmpoNWo1Ujdhb204bHBhbDZCQzE1NjVRN2JOS2ZKanRlU011QjRhZTlwajJ4MXJmeXJwbnVQa0ZmYWtodTlXVXljWVdYWGxmUGxWSGM3S05iQm5DSzVhYWdCdmZCRjhDNWMtRUItMXZzZ3NTREpNWVpZd2hn0gG0AUFVX3lxTE56eDhWaC1keHJ5eVBCRnk1ZVBuR28wb1Bzbzg3SGhNa0s2eDNMazdSeF9TX0JfaDVaZFFyQXQzZ0I3MFhkaTl5S0t0S3BNV3dHZWJRMWV6U1B6bzE3c3E2b1NQNkhndGVKTGpzTzFyaUR6YV9vWlNIa0hURS1TZWxheUZ4UHFORWJyS0xHeXdYZmM5cjFPMmNGcE5INXhjYTY4NGwtMW9TLW9fV1V2bHhQODhqcA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T06:27:00+00:00",
+   "summary": "Russia’s war casualty toll in Ukraine up by 759 over past day Ukrinform",
+   "body": "Russia’s war casualty toll in Ukraine up by 759 over past day Ukrinform",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "Lebanon"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-06.44.14-1798786077.png?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Horoscope for Friday, 01/01/27 by Christopher Renstrom - SFGATE",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmRQMlJOaGtzejg1OGFnZ1kxOHVMM0twTV9RZTE3bnVqcV84ZzNHQ1RxV3RCRlpSUnp1REFjUkJJcjZ0UnhaUTZlbjBVaWhFN0I4M0pCTzkxUFRTU0oyUWxCampyQWR4WFE4RTJlZjlmVmFCOExMVFRDSHpPU29MYnFGQzlQS3dfWjN2N1JHMFhsYXV4TjlHR0Q1RUJOS2ZHMWc?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T06:16:30+00:00",
-   "summary": "Horoscope for Friday, 01/01/27 by Christopher Renstrom SFGATE January 2027 horoscope for all zodiac signs by Christopher Renstrom SFGATE Astrologer Aliza Kelly Reveals Her 2027 Predictions for Each Zodiac Sign E! News A Very Detailed Astrological Preview of 2027 The Cut 2027 astr",
-   "body": "Horoscope for Friday, 01/01/27 by Christopher Renstrom SFGATE January 2027 horoscope for all zodiac signs by Christopher Renstrom SFGATE Astrologer Aliza Kelly Reveals Her 2027 Predictions for Each Zodiac Sign E! News A Very Detailed Astrological Preview of 2027 The Cut 2027 astrology predictions warn of a rocky start before things calm down Yahoo",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "lang": "en"
   },
   {
@@ -1195,21 +1281,6 @@
     "Iran"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjZNcmxTXzZRWHpSZllvSDhhZkpPNEFmaEhMSGU5OGVKM2wzUk00aWRTenBQLXRFWDBhNlRVNHF0UF92LW0xaFQzUGlYTDJ4TDJTQXFlUDdBRTc4V2IxTG01Y0R5Zm1hLWVWT3ZXcnFMOHBqRFFKRlY5bkR4RWtSQnlaWGlLSjg1aXJMV19oMC1BSVh6VXJLLQ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T06:13:00+00:00",
-   "summary": "Trump says he expects Castros to leave Cuba at New Year's Eve bash USA Today US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters Trump declines to rule out sending troops into Cuba CNN CIA assessed Cuban-made drones couldn't reach U.",
-   "body": "Trump says he expects Castros to leave Cuba at New Year's Eve bash USA Today US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters Trump declines to rule out sending troops into Cuba CNN CIA assessed Cuban-made drones couldn't reach U.S. mainland, officials say CBS News Likely Illegal, Hard to Stop The Atlantic",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1243,28 +1314,33 @@
    "lang": "en"
   },
   {
-   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-   "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T06:02:08+00:00",
-   "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-   "body": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2272526328-1798782074_9b4f29-1798782200.jpg?resize=800%2C600&quality=80",
+   "title": "Putin hails war effort as Russians wish for peace",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlZfZ0hEa0V5QVY0Y0JrZXVEUzVFUmFUcDNTR3Q5MnVqbFplNGludFlQdm1SZ1FoX2U3b19QNDJhUHJweTFEU0hMejFzMTZLWmQtVkd6X0ZLSXlneTBVUnc4SnE5UXA4LXVUV0pTOThzOEdJMTF3eXhRNVV1R183M0FNVl9DdENLaWJqbE5mOC1GRnFqRnF6Y2VmRTJVaG9p0gGmAUFVX3lxTE5hanNGNHBjSFktdFNwdEFOUmhablp2Rm10dFR5cEdHaTlHaF9pbENJZ2FrcXVhTTZaSDBHam9XNF9Wb3BCemI3UlRJeXBKSWZiYWhnWGtkSGxQNWFpOG5HaEpYTldGNWlTMG5fSVpaUGFiRHhFSElOUk5MYU50UUpfVy15dzV1MlpTVzJvTkp1cWVmX21tVEFEWXZZdUc5bHA0UVpNcmc?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T06:05:39+00:00",
+   "summary": "Putin hails war effort as Russians wish for peace Al Jazeera",
+   "body": "Putin hails war effort as Russians wish for peace Al Jazeera",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
-   "title": "Horoscope for Friday, January 01, 2027 - Chicago Sun-Times",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVhUdjNnSlg4b2FuRjRNYmFNSW9Wb0JNblRyb1ZfQnBENW1kQXl5OUkwVHNGVlpZT1pybmFiaUo1RDVBRk5fN3lSN1R3UG9mVTUxWFl6Q0I4ejN1ZnVtMFRtYUtqR3FQOTRTRGZwTnpJeEVlTkZSdEVaemx2R1F3QllKcnhfdkZtMVhwMU9BbzlvNTBa?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T06:01:00+00:00",
-   "summary": "Horoscope for Friday, January 01, 2027 Chicago Sun-Times Your Daily Horoscope by Madame Clairevoyant: January 1, 2027 The Cut Today’s horoscope: Virgo - Sensitive issues require compromise, incentives (Jan. 1, 2027) OregonLive.com Georgia Nicols horoscope for Friday, 1/1/27: Set ",
-   "body": "Horoscope for Friday, January 01, 2027 Chicago Sun-Times Your Daily Horoscope by Madame Clairevoyant: January 1, 2027 The Cut Today’s horoscope: Virgo - Sensitive issues require compromise, incentives (Jan. 1, 2027) OregonLive.com Georgia Nicols horoscope for Friday, 1/1/27: Set a New Year intention; begin anywhere CT Insider Royal Stars Horoscope for Fri., Jan. 1, 2027 Dallas News",
-   "category": "Global",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHotekR6cC1ydUxwUndHdjdOMlJsaXRKdWI4MXB3bHV5NUJBQnY3cVczMVpMZGxqbWUxOFc3c2w5cUxsdVZ6TmtVVWtkTjI4Z1dKUnp4WEZlQ1RHdG04Z0JkMnQ2ZDF4dl9CZ3kxcDh0OGdtd25HSUpaSTBKSDZXSENjbksxcV9jLXc4akZNR3IxbzVIRThyT3E1bEZvOGpEaWhYQ3JxalBQX21GUk9HOUdwQdIBuAFBVV95cUxPMi1wYV9ZdEFiZVUyLV94VTBoSlJ2UHJZUXY5QlVta2ViNGxPSnlHazVaWmJsVUUwME5nTGliVGlfVXR5T0FqYTA1TTVLZ0pDODZtZ19CckFGUHU2UFpJeXFoU2Y4d2hLNWEwZGUwd1VTS08wWUx3MWRkSG5sSjE2SXAyaC1FZVh4ZWpsZjc3bGF3cFpZZldxb005RkF5eHk0RlN2Z25DZ21JTEF3R3lld0xUUFgxdk1P?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T06:04:34+00:00",
+   "summary": "Ukraine’s Zelenskyy urges country to stand strong against Russia Al Jazeera",
+   "body": "Ukraine’s Zelenskyy urges country to stand strong against Russia Al Jazeera",
+   "category": "Ukraine / Russia",
    "is_war": false,
-   "countries": [],
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -1341,32 +1417,6 @@
    "lang": "en"
   },
   {
-   "title": "3 Best Dividend ETFs with Double-Digit Yields and 24%+ Upside to Buy in January, According to Analysts - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaWlad2pIaGJiNlc2M0w0THEzT3FCVXNyaUs2YzZDd21LejRXU2cxY0dJa1ZwQ3ppTm5wMHpyZy1xWmZUTDY5cnBaWnpRWlhaZ2VUeVBjSVZCWlZwY3IwWU9Jc1dKSUtmVnJZZ3EtbDhMUUdGWTVISFhkUDRNZ1k0eVZydEJkc3RuT0R6aDVac0ZHV0p6b0lyNGtXVl83MnBpTW1KQVJYUFlONVBUTGZ5QTNDYkFqZkMtX1RVXzM0QW9lZlFLVndqdERyVm0tZzdYbzhj?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T05:53:23+00:00",
-   "summary": "3 Best Dividend ETFs with Double-Digit Yields and 24%+ Upside to Buy in January, According to Analysts TipRanks Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027. Yahoo Finance SCHD Is Turning Into A Bond (Rati",
-   "body": "3 Best Dividend ETFs with Double-Digit Yields and 24%+ Upside to Buy in January, According to Analysts TipRanks Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027. Yahoo Finance SCHD Is Turning Into A Bond (Rating Downgrade) (NYSEARCA:SCHD) Seeking Alpha 4 Darling Dividend ETFs to Buy in 2027 Barchart.com Life-Changing Dividends for 2027: 7 CEFs Paying Up to 16.1% Contrarian Outlook",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "California Supreme Court denies Gov. Newsom's request for death row commutations - KCRA",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T05:48:00+00:00",
-   "summary": "California Supreme Court denies Gov. Newsom's request for death row commutations KCRA California Supreme Court rejects Newsom commutation push Politico California Supreme Court rejects Gov. Newsom's request to commute state's death row sentences WIVB News 4 California Supreme Cou",
-   "body": "California Supreme Court denies Gov. Newsom's request for death row commutations KCRA California Supreme Court rejects Newsom commutation push Politico California Supreme Court rejects Gov. Newsom's request to commute state's death row sentences WIVB News 4 California Supreme Court rejects Newsom’s request to commute all death sentences NBC News Timeline: Gov. Newsom’s push for death row commutations KCRA",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "More than 40 Myanmar junta troops reportedly killed in fighting near Rakhine-Magway border",
    "link": "https://myanmar-now.org/en/news/more-than-40-myanmar-junta-troops-reportedly-killed-in-fighting-near-rakhine-magway-border/",
    "source": "Myanmar Now",
@@ -1426,21 +1476,6 @@
    "lang": "en"
   },
   {
-   "title": "India news: Dozens dead after avalanche buries village in Kashmir - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEJUTF9adnNXYXpzOWFLSzZPeEY5MExCVTdVTmNVNTdNZHlnaFlRZ2NTTXZCX2RLdjlXSlJXR0N6OVZrUGtpeW5ZcmZDRFlZYzlUcWZwZUdDTy1mX0V4U2NWVkV5ZEFxdHBKY2lnNldJTDVtNUhDeGtFbGpFT2JJcjc3Y3JoNmt1VWVYRzdDMVZUWXFSWmNMX1VPR0lmQQ?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T05:03:15+00:00",
-   "summary": "India news: Dozens dead after avalanche buries village in Kashmir DW.com Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 CNN Deep snow hampers rescue efforts at avalanche-hit Kashmir village The Guardian Kashmir avalanche: More than 40",
-   "body": "India news: Dozens dead after avalanche buries village in Kashmir DW.com Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 CNN Deep snow hampers rescue efforts at avalanche-hit Kashmir village The Guardian Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village BBC Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site Reuters",
-   "category": "South Asia",
-   "is_war": false,
-   "countries": [
-    "India"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
    "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
    "source": "NYT World",
@@ -1497,15 +1532,18 @@
    "lang": "en"
   },
   {
-   "title": "Seven ejected as benches clear late in Missouri's Texas Bowl win over Baylor - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHZGUzN1VlBkbldEdlplRG9EU2tGZTFoWWUzZW80TG5WODJDeFFMYjVGdExxdjZkUktTTmFTNUhtaUt1bWpCa3B2XzRVbHA3emlpWEdJUXJoLVZHWWhHSHZJNjdWQ3pUWmlPTndmMElFQmQwcmJFRXU1b05KUmZid1RTemUtcEFTQmxVN3BGMTVFTmlxRW10ejgzWHk2RjBRb3A2S0xHMA?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T04:41:00+00:00",
-   "summary": "Seven ejected as benches clear late in Missouri's Texas Bowl win over Baylor ESPN “Should Never Ever Be Able to Play Again”: Fans Call For Action Against Baylor Safety Micah Gifford After Head Stomp On Missouri WR Yahoo Sports Baylor-Missouri on-field fight leads to 8 ejections n",
-   "body": "Seven ejected as benches clear late in Missouri's Texas Bowl win over Baylor ESPN “Should Never Ever Be Able to Play Again”: Fans Call For Action Against Baylor Safety Micah Gifford After Head Stomp On Missouri WR Yahoo Sports Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl The New York Times Ice is nice: Zollers caps Mizzou's season with Texas Bowl win marred by ugly late brawl with Baylor Columbia Missourian Matt Zollers stars, sets up quarterback question for Mizzou in Texas Bowl win STLtoday.com",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
+   "title": "Ukraine-Russia war latest: Moscow accused of breaking truce after strike kills child",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVRMVXY5TkllazNkNzJnazB3bEJBZTVKZ2xPWUZlT3hXcXhUT3JRWUstZXVZd05NVGU5b0lUejlBR3lDd1FpbTRaZ0xsUVpRdWQ2ZGF5MUxVMFdRNDNGZ2R4WE5vX3RHYVl2bW5iU3VXVnpYWkFCdHZtRFJiZzVRWnA5Yjl2X0xCVGJMQVlzanVPTXFCNDkxOWtxaU1IdGt5V2t0dUpuNHJ6c2dRSW9fX2lrcUJZRGtlMnJMSy1tZw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T04:14:28+00:00",
+   "summary": "Ukraine-Russia war latest: Moscow accused of breaking truce after strike kills child The Independent",
+   "body": "Ukraine-Russia war latest: Moscow accused of breaking truce after strike kills child The Independent",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
    "image": "",
    "lang": "en"
   },
@@ -1555,19 +1593,18 @@
    "lang": "en"
   },
   {
-   "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T04:01:51+00:00",
-   "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO) WHO says household contact of MERS patient in China tests positive Reuters China Finds Signs of Possible MERS Coronavirus Spread Between People Bloomberg.com China's Three MERS Cases Point To The Exis",
-   "body": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO) WHO says household contact of MERS patient in China tests positive Reuters China Finds Signs of Possible MERS Coronavirus Spread Between People Bloomberg.com China's Three MERS Cases Point To The Existence Of Unobserved Infections Forbes Why People Are Talking About The “Camel Coronavirus” And What You Should Know About It IFLScience",
-   "category": "Asia-Pacific",
-   "is_war": false,
+   "title": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point - Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjJRZzdyeE9xTWtTQ2ZJLTFYVHdZdFRwcE13c2lpcnRHTGNYM0hKd3htbXpwWFFnMHpESDVRVWxweVlDNWppS0Zxd2xmOG5oZlB2TXp0bWVrZHNxNUhSMUpCaFVXME5HN3RHRHJmT2k4ZXdVUXI2cllyYmx0VlA1MFBTX2dDa1JVR1BkX0NSOWFzQnBoQXlRT01CejRDX3hicE1GZ0pybzgtY0VObkFMbWFNQXZvdkJlSkJmRlBOVmRUVjJodmFNN2xhdmc0dw?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T03:25:00+00:00",
+   "summary": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point Ukrinform",
+   "body": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point Ukrinform",
+   "category": "Ukraine / Russia",
+   "is_war": true,
    "countries": [
-    "United States",
-    "China"
+    "Ukraine"
    ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "image": "",
    "lang": "en"
   },
   {
@@ -1601,6 +1638,22 @@
    "lang": "en"
   },
   {
+   "title": "​Ukraine's Cold War-Era Hawk SAM System Takes Down 318 russian Aerial Targets - Defense Express",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXduZy1XVi1aQnh2bk4tc1hER0c1bFhsTVp3WE1VbXFfM1hJU215Rl9fVDd4NnJXT2ZvOTI4RlQ4TWlrajhQTW5IR3RRNnBNbjBmZFRxX0tEUFRJLTM1QTBSSmduaFNUeElNbEhVRVVCUGJ5REVMUENkanZobFZOS0dMSnF1X0J3U0FCM3VocWJyNVR2R2M5OTRJTlpCTE1Da3JPSkdSUVRxZFRQQXRxMnhzUVFLWDM5?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T03:02:44+00:00",
+   "summary": "​Ukraine's Cold War-Era Hawk SAM System Takes Down 318 russian Aerial Targets Defense Express",
+   "body": "​Ukraine's Cold War-Era Hawk SAM System Takes Down 318 russian Aerial Targets Defense Express",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Xi calls on Taiwanese to join the ‘reunification’ cause in New Year’s message - SMH.com.au",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNjNUZkRDX0NUaXBXbDNOa1BXc251eEZpaDNadm42RWhJTm4zaE02ZWNRSjR6VEhvU0RjTlE0TmxXOFYxR1JRVGRjS2hoN2llYm1QOW9wSlNVSWhGbXNpdENYVVN0b1FfSy1hS3YyaWdsS0lmMHFXdHBtTV9UcVRaLXA0a3RyU0hXdFJxMFhpSjB5UnN0cmh3T2xnVERMSjBxbDM2SzJxRkVBY0s3aVR3VUhHeGV6aWg4cmpYUDVPREVnNEptaEY0?oc=5",
    "source": "Google News · China Taiwan",
@@ -1629,6 +1682,22 @@
    "lang": "en"
   },
   {
+   "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T02:45:08+00:00",
+   "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters",
+   "body": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1642,14 +1711,29 @@
    "lang": "en"
   },
   {
-   "title": "What Kirby Smart said about BYU ahead of the Peach Bowl - Deseret News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDRmZzRfVUZEZkRuTnluOXE3eFBRcVNlWmttTHJZR2dKZEFteGp6V0pwYWlKTUFJZE1DOW1YdnhrWnFhallCMVAyeUNkU1JsY19nUkl5MmcyTnpRV1NBbkNrRWJHLVdJTUF6elpqMldsbkdxY2U1OVlCWkNsdkU5QnlDak5wMzIzUVgycWREamF1TEFSbFlXaEM2U3llRF9TZlc0UTFtamNRVUF2?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T02:30:00+00:00",
-   "summary": "What Kirby Smart said about BYU ahead of the Peach Bowl Deseret News BYU's Sitake hoping to match Georgia's physicality in Peach Bowl ESPN BYU vs. Georgia prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model CBS Sports Rise and Grind: Two of a ",
-   "body": "What Kirby Smart said about BYU ahead of the Peach Bowl Deseret News BYU's Sitake hoping to match Georgia's physicality in Peach Bowl ESPN BYU vs. Georgia prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model CBS Sports Rise and Grind: Two of a Kind 247Sports Everything Kirby Smart said about final Peach Bowl preparations DawgNation",
+   "title": "Russian Offensive Campaign Assessment, December 31, 2026 - Institute for the Study of War",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenpPMlJta3JONVBvYmJyTm02aGxaMm1Oei1rNmE2Zm1lWi04dGlUd2dmZkVfQjRXbzFSMllvcV90ZzRyXy1pM1JZa1A1YXhBd0FNTGFyelRkUnRRUEZmUFE2azFNbkxFTURyXzFRUFpFZkdlS2QtNmJYQkE2eW9VZEhkWFpOc3VaZkthWG1QeXB4dU5helVHQXdablE3ZkhRWUFuNFRSalJpT2lI?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T01:38:16+00:00",
+   "summary": "Russian Offensive Campaign Assessment, December 31, 2026 Institute for the Study of War",
+   "body": "Russian Offensive Campaign Assessment, December 31, 2026 Institute for the Study of War",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRkVWVnRFgyRnNia0FoWDYzVU9udmFCMFBjSGhwWkl4Nl9KN2JnMDhiMmNWZU1tdEJZcTVsZExMOUFnZnJGai1yNUsyeDFYdzE4TlBzcVhtWng5ZUJ6azRvTHl6YUxNWjhtSncxNmVBSWFpS0ZvR1pqUk5yMUVsY3VXb3pzN1VQd243WUtSQWctTWpXMW9DaUJ0Z3dpRUQ0NlNfd3NoSHUxWkxmT2fSAbMBQVVfeXFMTnJUajlzbHVOWENwVEFsQ2k5LUxSNHYxRnNiU3FBN3VQdk84YVVTVzdTMHZuMFVRWnBXWE5vZnN2d0xLYmt2MUM5enB1WjlEc0ZFNzljSTEtYy0wNV9saThwYXRnb3NQVnZRb1ZJdXFtVzFCaFRKcHlpSWdVQVp1TzNmcGI0QWt2Ny1ralFDendWemVJUVNCVmtrVlp6LS1XcjJfbzVZeExIME9iWFhieVpab0E?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T01:37:02+00:00",
+   "summary": "European leaders address war, economic challenges in New Year messages Al Jazeera",
+   "body": "European leaders address war, economic challenges in New Year messages Al Jazeera",
    "category": "Global",
-   "is_war": false,
+   "is_war": true,
    "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1665,23 +1749,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://i.guim.co.uk/img/media/0e3f1f5477175bab9b94088a55c963483c1f53ac/37_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=67b42ffda99350b045761c0a9f4fe91e",
-   "lang": "en"
-  },
-  {
-   "title": "Cuban drones could reach Mar-a-Lago, Trump says",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T01:09:00+00:00",
-   "summary": "Cuban drones could reach Mar-a-Lago, Trump says The Hill Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\" CBS News EXCLUSIVE: Trump was briefed on Israeli intelligence sug",
-   "body": "Cuban drones could reach Mar-a-Lago, Trump says The Hill Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\" CBS News EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say Reuters Trump Family Member Hawks Crackpot Excuse for Latest War Yahoo",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1710,21 +1777,6 @@
     "United States"
    ],
    "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
-   "lang": "en"
-  },
-  {
-   "title": "Newsom opts California into federal school tax credit",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXdkbF9yYzlCdWh4c3pibkRyaUUwRS1sRm5MN0lQVFg1dm5YdWZwYjdEU1VsdG1qWlBKR0oxTzZYN3ZuQjFHTnRvTzdnbUl6ZlpwMkZhVGNCRHlhaFNMZm5odVNQX015UVkyWkthM1JiOXNFTXBJMVlKeWpSSG9lU0hvY0tPeEdIX0E?oc=5",
-   "source": "Google News",
-   "published": "2027-01-01T00:46:00+00:00",
-   "summary": "Newsom opts California into federal school tax credit Politico Newsom Opts California Into Trump’s Federal School Choice Program The New York Times Millions of kids left out of Trump's school choice tax credit as Dem governors opt out ABC News - Breaking News, Latest News and Vid",
-   "body": "Newsom opts California into federal school tax credit Politico Newsom Opts California Into Trump’s Federal School Choice Program The New York Times Millions of kids left out of Trump's school choice tax credit as Dem governors opt out ABC News - Breaking News, Latest News and Videos Opinion | Democrats are falling for Trump’s voucher scheme MS NOW Newsom opts California into federal school choice program dividing Democrats AP News",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1766,6 +1818,22 @@
     "United States",
     "Israel",
     "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners - PBS",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW8tQ2RUbzFwaXRWVUs1cTd0Wk5NOWpzSDNkYi1SMGgySXd4OHlRNUtaWFZKUktGLWNtTk1KcjlYUG5USUVrcnFzNW0wclgzX3hveERlLVFjcERPNGtvTnB5aUtXZ3preFhOaWQ4aTd4YkJzaFdyUFh6c0VVY3RMdE1MRmZvbWhweXQtT1NNQk5rZDdwVzFqbUhUZFlmWExYUE9KTkptbHFlWU5JYjNpdWR6eW9EeTA?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-01T00:22:07+00:00",
+   "summary": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners PBS",
+   "body": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners PBS",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1827,47 +1895,6 @@
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/OFQSZTEP6VCSDC55FENNZERU64.jpg?auth=83d424141a0f7fa9f06407c0207c92e6283055203c0f4e2b2b10109ac69abd16&smart=true&width=1500",
    "lang": "my"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "source": "The Guardian",
-   "published": "2026-12-31T23:20:27+00:00",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade ",
-   "body": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
-   "category": "USA / Americas",
-   "is_war": true,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
-   "lang": "en"
-  },
-  {
-   "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share - PhoneArena",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVpJWXB4TlBNWjV4WXBuaHNkcXUtUlMzYzhpUUNpQUVnYnlkSUVSN2xVTHFFZ0l2SkFQM2dvWEdMMGRKTjBQTEI0MFh3NXJCVUdkdGdQck9hRE9XellIOTNEUldTS3QzbU5ockJvdnF6Y3JrM01DLXh2LW5EMXRxNnZB?oc=5",
-   "source": "Google News",
-   "published": "2026-12-31T23:15:42+00:00",
-   "summary": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share PhoneArena Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news GSMArena.com Galaxy S27 Ultra Release Date: Leaker Says 3x Zoom Looks 'Even Worse' For",
-   "body": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share PhoneArena Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news GSMArena.com Galaxy S27 Ultra Release Date: Leaker Says 3x Zoom Looks 'Even Worse' Forbes Galaxy S27 Ultra vs S25 Ultra: Here’s Everything That’s Changing SammyGuru Skip the Galaxy S27 Ultra: three reasons I think you should wait for the Galaxy S28 Ultra instead PhoneArena",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
-   "source": "Google News",
-   "published": "2026-12-31T22:53:01+00:00",
-   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 Yahoo Finance Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End The Motley Fool NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock",
-   "body": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 Yahoo Finance Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End The Motley Fool NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15 Yahoo Finance Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA) Seeking Alpha Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. MarketWatch",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
   },
   {
    "title": "၂ဝ၂၇ နှစ်သစ်မျှော်လင့်ချက်",
