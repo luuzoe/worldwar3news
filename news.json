@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T08:38:55.273125+00:00",
- "updated_yangon": "2027-01-02 15:08",
+ "updated": "2027-01-02T09:38:55.144239+00:00",
+ "updated_yangon": "2027-01-02 16:08",
  "count": 140,
  "sources": [
   "Al Jazeera",
@@ -8,6 +8,7 @@
   "BBC News",
   "CNA World",
   "DW",
+  "Google News",
   "Google News · China Taiwan",
   "Google News · Middle East",
   "Google News · Ukraine",
@@ -20,43 +21,47 @@
  "countries": [
   [
    "Iran",
-   64
+   58
   ],
   [
    "United States",
-   40
+   47
   ],
   [
    "Israel",
-   34
+   35
   ],
   [
    "Myanmar",
-   10
+   9
   ],
   [
-   "Ukraine",
+   "China",
    8
   ],
   [
    "Russia",
-   8
+   7
   ],
   [
-   "China",
-   7
+   "Ukraine",
+   6
   ],
   [
    "Iraq",
    5
   ],
   [
+   "India",
+   4
+  ],
+  [
    "Taiwan",
    4
   ],
   [
-   "India",
-   3
+   "NATO",
+   2
   ],
   [
    "Lebanon",
@@ -75,6 +80,10 @@
    2
   ],
   [
+   "Germany",
+   1
+  ],
+  [
    "Belarus",
    1
   ],
@@ -84,14 +93,6 @@
   ],
   [
    "Australia",
-   1
-  ],
-  [
-   "NATO",
-   1
-  ],
-  [
-   "France",
    1
   ],
   [
@@ -109,12 +110,25 @@
   "USA / Americas",
   "Ukraine / Russia"
  ],
- "war_count": 59,
+ "war_count": 58,
  "languages": {
   "my": 25,
   "en": 115
  },
  "items": [
+  {
+   "title": "Behind the scenes in Singapore’s deepest and longest MRT tunnel on the Cross Island Line",
+   "link": "https://www.channelnewsasia.com/singapore/cross-island-line-deepest-longest-tunnel-environment-nature-reserve-6744711",
+   "source": "CNA World",
+   "published": "2027-01-02T17:02:10+08:00",
+   "summary": "Tunnelling beneath the Central Catchment Nature Reserve involves complex engineering works alongside safeguards to protect surrounding wildlife and forest corridors.",
+   "body": "Tunnelling beneath the Central Catchment Nature Reserve involves complex engineering works alongside safeguards to protect surrounding wildlife and forest corridors.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://dam.mediacorp.sg/image/upload/s--wXVuQLrc--/c_crop,h_1123,w_1997,x_1,y_256/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/31/crl_tunnel_preview_021.JPG?itok=E83cQMs3",
+   "lang": "en"
+  },
   {
    "title": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving",
    "link": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
@@ -132,7 +146,7 @@
    "title": "တရုတ်က ပြည်ပစစ်အခြေစိုက်စခန်းထားဖို့စဉ်းစားတဲ့ နိုင်ငံတွေထဲမြန်မာပါဝင်တယ်လို့ ပင်တဂွန်ထုတ်ပြန်",
    "link": "https://www.bbc.co.uk/burmese/live/c6wyyqvdrj2jt?at_medium=RSS&at_campaign=rss",
    "source": "BBC Burmese",
-   "published": "2027-01-02T08:39:03+00:00",
+   "published": "2027-01-02T09:39:01+00:00",
    "summary": "မင်္ဂလာနှစ်သစ်ပါ။ တရုတ်စစ်အခြေစိုက်စခန်းထားဖို့ စဉ်းစားတဲ့ နိုင်ငံ ၂၀ ကျော်ထဲ မြန်မာပါဝင်နေတဲ့သတင်းအပါအဝင် ၂၀၂၇ ဇန်နဝါရီ ၁ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
    "body": "မင်္ဂလာနှစ်သစ်ပါ။ တရုတ်စစ်အခြေစိုက်စခန်းထားဖို့ စဉ်းစားတဲ့ နိုင်ငံ ၂၀ ကျော်ထဲ မြန်မာပါဝင်နေတဲ့သတင်းအပါအဝင် ၂၀၂၇ ဇန်နဝါရီ ၁ ရက် ကမ္ဘာနဲ့ မြန်မာထူးခြားသတင်းတွေကိုတင်ဆက်ပေးနေပါတယ်။",
    "category": "Asia-Pacific",
@@ -145,10 +159,42 @@
    "lang": "my"
   },
   {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-02T09:33:32+00:00",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "body": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "အရှေ့အလယ်ပိုင်းက အမေရိကန်သံရုံးတွေ ဒရုန်းနဲ့ တိုက်ခိုက်ခံရ",
+   "link": "https://www.bbc.com/burmese/articles/ck0eeqz0818yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Burmese",
+   "published": "2027-01-02T09:26:59+00:00",
+   "summary": "ဘဂ္ဂဒက်မြို့မှာရှိတဲ့ အမေရိကန်သံရုံး ဒီနေ့ မနက်ပိုင်းမှာ ဒရုန်းနဲ့ ၅ ကြိမ် တိုက်ခိုက်ခံခဲ့ရတယ်လို့ အီရတ်လုံခြုံရေးမီဒီယာက ပြောပါတယ်။",
+   "body": "ဘဂ္ဂဒက်မြို့မှာရှိတဲ့ အမေရိကန်သံရုံး ဒီနေ့ မနက်ပိုင်းမှာ ဒရုန်းနဲ့ ၅ ကြိမ် တိုက်ခိုက်ခံခဲ့ရတယ်လို့ အီရတ်လုံခြုံရေးမီဒီယာက ပြောပါတယ်။",
+   "category": "USA / Americas",
+   "is_war": true,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f8b/live/cbc9a820-068e-11f2-83aa-1be806eb3ef7.jpg",
+   "lang": "my"
+  },
+  {
    "title": "Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes",
    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
    "source": "NYT World",
-   "published": "2027-01-02T08:34:35+00:00",
+   "published": "2027-01-02T09:23:02+00:00",
    "summary": "At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.",
    "body": "At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.",
    "category": "Middle East",
@@ -162,10 +208,53 @@
    "lang": "en"
   },
   {
+   "title": "စစ်မှုထမ်းကြောင့် ကလေးလုပ်သားတို့ ပိုမိုတွေ့လာရ",
+   "link": "https://burma.irrawaddy.com/news/2027/01/02/418806.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2027-01-02T09:21:56+00:00",
+   "summary": "ကလေးလုပ်သား များပြားလာခြင်းမှာ စီးပွားရေးကျဆင်းလာမှုနှင့် ကုန်ဈေးနှုန်းကြီးမြင့်လာမှုများ၏ နောက်ဆက်တွဲဆိုးကျိုး များဖြစ်ပြီး လက်ရှိအချိန်ထိ ဖြေရှင်းပေးနိုင်မည့်အခြေအနေမရှိသေးဘဲ ဆက်လက်မြင့်တက်လာ နိုင်မည့်အခြေအနေရှိနေ ကြောင်း၊ ပညာသင်ကြားရမည့် အရွယ်တွင် စာသင်ခန်းကို စွန့်ခွာကာ အန္တရ",
+   "body": "လူငယ်များကို စစ်မှုထမ်းဥပဒေဖြင့် ဖမ်းကာ စစ်ထဲသွင်းနေရာ ရန်ကုန်၊ မန္တလေးမြို့ကြီးများအပါအဝင် မြို့ရွာများ၌ လုပ်သား ရှားပါးလာသဖြင့် အသက် ၁၀နှစ်မှ ၁၇နှစ်အတွင်း ဆယ်ကျော်သက် ကလေးလုပ်သားများကို ယခုအခါ ပိုမိုတွေ့မြင်လာရ သည်။\n\nထိုအခြေအနေအပေါ် လက်ရှိဖြစ်ပေါ်နေသည့် စစ်ရေးနိုင်ငံရေး အခြေအနေများကြောင့် လုံခြုံရေး အခြေအနေ များကြောင့် စစ်တမ်းအသစ် ကောက်ယူထုတ်ပြန်နိုင်ခြင်း မရှိသေးသော်လည်း ကလေးအများစုက စစ်ဖြစ်ရာဒေသမှ ရှောင်တိမ်း လာကြသည့် ကျောင်းနေအရွယ်များဖြစ်သော်လည်း စားဝတ်နေရေး အခက်အခဲကြောင့် ရန်ကုန် မန္တလေးမြို့ ကြီးများရှိ စက်ရုံ၊ အလုပ်ရုံများ၊ အလတ်စား အသေးစားစက်မှုလက်မှု လုပ်ငန်းများ၊ ဝန်ဆောင်မှုလုပ်ငန်းများ၌ ဝင်ရောက် လုပ်ကိုင်နေကြကြောင်း၊ လုပ်ခလစာနည်းသော်လည်း နေစရာနှင့် စရိတ်ငြိမ်း ပေးသည့်အလုပ်၊ အိမ်နှင့်နီးသော အလုပ် များကို ပို၍ စိတ်ဝင်စားကြောင်း သိရသည်။\n\n“မိသားစု ဝမ်းရေး သူ့ဝမ်းရေး ဘယ်လိုမှ မဖြေရှင်းနိုင်တဲ့ကိစ္စကြောင့် အလုပ်ဝင်လုပ်ကြရတယ်၊ ဒါဟာ ပညာရေး မျိုးဆက် ပြတ်တာပဲ၊ ဆိုင်ရှင်တွေ လုပ်ငန်းရှင်တွေ အများစုကလည်း ထုံးစံတွေ နားလည်တယ်၊ ပြဿနာ အကြီးအကျယ် တက်နိုင် တယ်ဆိုတာ သိတယ်၊ ဒါပေမယ့် မရဘူး”ဟု မန္တလေးမြို့မှ အလုပ်သမားအရေး ဆောင်ရွက်နေသူတဦးက ပြောသည်။\n\n၂၀၁၉ ခုနှစ် ဇူလိုင်လ ၂၃ ရက်နေ့က ပြဋ္ဌာန်းခဲ့သည့် ကလေးသူငယ်အခွင့်အရေးများဆိုင်ရာ ဥပဒေတွင် ကလေးသူငယ် အသက်ကို ၁၈ နှစ် အောက်ဟု သတ်မှတ်ထားပြီး အလုပ်လုပ်နိုင်သည့် အနိမ့်ဆုံးအသက်ကို ၁၄ နှစ် အဖြစ် ပြဋ္ဌာန်းခဲ့ သည့်အပြင် အသက် ၁၈ နှစ်အောက် ကလေးများကို အန္တရာယ်ရှိသော လုပ်ငန်းခွင်များတွင် ခိုင်းစေခြင်း မပြုရန် တားမြစ်ထားသည်။\n\n၂၀၂၄ ဖေဖော်ဝါရီမှစ၍ စစ်မှုထမ်းဥပဒေ အသက်ဝင်ပြီးနောက် လူငယ်လူရွယ်အများစုမှာ အခြားမြို့ရွာများသို့ ထွက်ပြေး တိမ်းရှောင်ကာ ရရာနည်းဖြင့် ပြည်ပနိုင်ငံများသို့ ထွက်ခွာကြပြီး ကျန်သည့် လူငယ်လူရွယ်များမှာလည်း ကျီးလန့်စာစား နေထိုင်လုပ်ကိုင်နေရသဖြင့် လုပ်ငန်းရှင်များသည် ၂၀၂၅ နှစ်လယ်ပိုင်းမှ စကာ အလုပ်သမားရှားပါးမှု ပြဿနာနှင့် ကြုံတွေ့နေရခြင်းဖြစ်သည်။\n\nအပြည်ပြည်ဆိုင်ရာ အလုပ်သမားအဖွဲ့ချုပ် (ILO)၏ ၂၀၂၃ ခုနှစ်ထုတ် အစီရင်ခံစာတွင် မြန်မာနိုင်ငံသည် ကိုဗစ်ကပ် ရောဂါ၊ နိုင်ငံရေးအကျပ်အတည်း၊ အလုပ်အကိုင်ဆုံးရှုံးမှုနှင့် မိသားစုဝင်ငွေကျဆင်းမှုများကြောင့် ကလေးလုပ်သား ပြဿနာ ပိုမိုဆိုးရွားလာနိုင်ကြောင်း သတိပေးထားသည်။\n\n“ကလေးလုပ်သားနဲ့ ပတ်သက်ပြီး ဥပဒေပိုင်းအရ ပြဿနာအထိ ဖြစ်နိုင်တယ် ဆိုတာကို သိတယ်၊ ဒါပေမယ့် လက်ရှိ အခြေအနေက မျက်လုံးစုံမှိတ်ပြီး လက်ခံနေရတာပဲ၊ အခုက ကျွမ်းကျင်လုပ်သား ရှားပါးသွားတယ်၊ မကျွမ်းကျင်တဲ့ အလုပ်သမားတွေနဲ့ လည်ပတ်နေရတယ်၊ ကျနော်တို့အလုပ်ဆို ယောကျ်ားလေး အများဆုံးလုပ်ကြရတာ၊ ကလေးတွေဆို တော့ အန္တရာယ်ကင်းရှင်းရေးကို အဓိကထားဖို့ အမြဲသတိပေးနေရတယ်”ဟု မန္တလေးမြို့မှ ရေသန့်လုပ်ငန်းရှင်တဦးက ပြောသည်။\n\nILO ၏ ပြဋ္ဌာန်းချက်အမှတ် ၁၈၂ အရ အသက် ၁၈ နှစ်အောက် ကလေးများ မလုပ်သင့်ဘဲ ထိခိုက်နစ်နာစေနိုင်သည့် အန္တရာယ်ရှိ လုပ်ငန်းခွင်များအဖြစ် ကျောက်မိုင်း၊ သတ္ထုတူးဖော်ခြင်းနှင့် ဆောက်လုပ်ရေး၊ ပင်လယ်ပြင်ငါးဖမ်းခြင်းနှင့် ရေလုပ်ငန်း၊ လူမှုရေး၊ စာရိတ္တနှင့် စိတ်ပိုင်းဆိုင်ရာ ထိခိုက်စေသော လုပ်ငန်းများ၊ ဆိပ်ကမ်းနှင့် ကားဂိတ် ကုန်တင်ကုန်ချ နှင့် အန္တရာယ်ရှိစက်ယန္တရားများနှင့် လေးလံသော အလုပ်များ၊ ဓာတုပစ္စည်းများနှင့် အဆိပ်အတောက် ထိတွေ့ရသည့် လုပ်ငန်းများ၊ ဆေးဆိုးပန်းရိုက်၊ အပူချိန်ပြင်းထန်မှု၊ ဆူညံသံနှင့် တုန်ခါမှု ပြင်းထန်သော လုပ်ငန်းများကို သတ်မှတ်ထား သည်။\n\nအပြည်ပြည်ဆိုင်ရာ အလုပ်သမားအဖွဲ့ချုပ် (ILO) အနေဖြင့် လက်ရှိနိုင်ငံရေး စစ်ရေး လုံခြုံရေး အခြေအနေများကြောင့် စစ်တမ်းအသစ် ကောက်ယူနိုင်ခြင်း မရှိသေးသော်လည်း ၂၀၁၅ အလုပ်သမားစစ်တမ်းအရ မြန်မာနိုင်ငံ၌ ကလေးလုပ်သား ဦးရေ ၁ ဒသမ ၂ သန်းကျော်ရှိသည်။\n\n“ကလေးလုပ်သား ပြဿနာက လက်ရှိမိသားစုတစု စားဝတ်နေရေး ဖြေရှင်းနိုင်ဖို့လို့ လွယ်လွယ်မြင်လို့ရပေမဲ့ ရေရှည်မှာ တိုင်းပြည်ရဲ့ အနာဂတ်မျိုးဆက်တခုလုံး အညွန့်ချိုးခံရတာပဲ၊ အနာဂတ် ဖွံ့ဖြိုးတိုးတက်မှုအတွက် အကြီးမားဆုံး အတား အဆီးတခုပဲ”ဟု ရန်ကုန်မြို့မှ အလုပ်သမားအရေး လှုပ်ရှားသူတဦး က ပြောသည်။\n\nမြန်မာနိုင်ငံသည် အဆိုးရွားဆုံး ပုံစံဖြင့် ကလေးအလုပ်သမား ခိုင်းစေခြင်း ဆိုင်ရာ ILO ၏ ပြဋ္ဌာန်းချက်အမှတ် ၁၈၂ (Worst Forms of Child Labour Convention, 1999) ကို ၂၀၁၃ ခုနှစ် ဒီဇင်ဘာလ ၁၈ ရက်တွင် အတည်ပြုလက်မှတ် ရေးထိုးခဲ့ပြီးနောက် ILO နှင့် မြန်မာအစိုးရတို့ ပူးပေါင်းကာ ကလေးအလုပ်သမား ပပျောက် ရေးဆိုင်ရာ နည်းပညာ ပူးပေါင်းဆောင်ရွက်ရေးစီမံကိန်း (My-PEC – Myanmar Programme on the Elimination of Child Labour) ကို ၂၀၁၄ ခုနှစ်တွင် စတင်အကောင်အထည်ဖော်ခဲ့သော်လည်း အာဏာသိမ်းမှုကြောင့် စီမံကိန်း နှောင့်နှေးကြန့်ကြာနေပြီး ကလေးအလုပ်သမား ပြဿနာသည်လည်း မြေပြင်တွင် ပိုမိုစိန်ခေါ်မှုကြီးမားသည့် အခြေအနေသို့ ရောက်ရှိလာသည်။\n\n“အဓိကတော့ စစ်မှုထမ်း ဥပဒေနဲ့ ပေါ်တာဆွဲဖမ်းဆီးနေတာတွေကြောင့် အလုပ်ထွက်ကြသူတွေက Skill Worker တွေဆို တော့ အလုပ်ရှင်တွေအတွက် ပိုနစ် နာတဲ့အပြင် ထုတ်လုပ်မှု အပိုင်းတွေမှာလည်း နစ်နာတာတွေ ထပ်ဖြစ်ပြန်ရော၊ စက်ရုံတွေ ကုမ္ပဏီတွေတင် မဟုတ်ဘူး၊ ဝန်ဆောင်မှု ပေးရတဲ့ ဆိုင်မျိုးတွေမှာလည်း ယောကျ်ားလေး အလုပ်သမားတွေ ထွက်ကြတယ်လို့ သိရတယ်”ဟု ရန်ကုန်မြို့မှ ပုံနှိပ်စက်နှင့် ဗီနိုင်းလုပ်ငန်းရှင်တဦးက ပြောသည်။\n\nကလေးလုပ်သား များပြားလာခြင်းမှာ စီးပွားရေးကျဆင်းလာမှုနှင့် ကုန်ဈေးနှုန်းကြီးမြင့်လာမှုများ၏ နောက်ဆက်တွဲဆိုးကျိုး များဖြစ်ပြီး လက်ရှိအချိန်ထိ ဖြေရှင်းပေးနိုင်မည့်အခြေအနေမရှိသေးဘဲ ဆက်လက်မြင့်တက်လာနိုင်မည့်အခြေအနေရှိနေ ကြောင်း၊ ပညာသင်ကြားရမည့် အရွယ်တွင် စာသင်ခန်းကို စွန့်ခွာကာ အန္တရာယ်ရှိ လုပ်ငန်းခွင်များထဲသို့ ရောက်ရှိသွား ခြင်းသည် ကလေးတဦးချင်းစီ၏ ဘဝကိုသာမက တိုင်းပြည်တခုလုံး၏ အနာဂတ်ဖွံ့ဖြိုးတိုးတက်မှုနှင့်ပါ သက်ဆိုင်နေသည် ဟု အလုပ်သမားရေးလှုပ်ရှားသူများနှင့် စီးပွားရေးလုပ်ငန်းရှင်များက သုံးသပ်သည်။\n\n“အခုက ကနဦးဆိုးကျိုးအဆင့်ပဲ ရှိသေးတယ်၊ နောက်ထပ် နောက်ထပ်တွေ ထပ်လာဦးမှာ၊ ကိုဗစ်၊ အာဏာသိမ်းမှု နောက် ဆက်တွဲ မျိုးဆက်တခု ပညာရေးဆုံးရှုံးပြီး ကလေးလုပ်သားဖြစ်သွားရတာ မနည်းဘူး၊ ဒီကလေးတွေ အတန်းပညာ အတတ်ပညာ အရည်အချင်း မပါဘဲနဲ့ ကြီးလာရင် ဘာနဲ့ ဘယ်ကို ထိုးဖောက်မတုန်း၊ အဲဒါတွေက လူမှုဝန်းကျင် အကုန်လုံး ပြန်ထိခိုက်မှာ အတွဲလိုက်တွေ ဆက်တိုက်လာမှာ”ဟု မန္တလေးမြို့ခံ စီးပွားရေးလုပ်ငန်းရှင်တဦးက ပြောသည်။\n\nအင်္ဂလန်နိုင်ငံအခြေစိုက် ကမ္ဘာလုံးဆိုင်ရာ နိုင်ငံရေး၊ စီးပွားရေး၊ လူမှုရေးနှင့် သဘာဝပတ်ဝန်းကျင်အရေး သုတေသန အဖွဲ့အစည်းတခုဖြစ်သော Maplecroft က ထုတ်ပြန်သည့် ၂၀၁၉ ခုနှစ်အစီရင်ခံစာတွင် မြန်မာနိုင်ငံသည် ကလေးလုပ်သား(Child Labour Risk) မြင့်မားသော နိုင်ငံပေါင်း ၁၉၇ နိုင်ငံအနက် ထိပ်ဆုံး ၁၀ နိုင်ငံတွင် အဆင့် ၇ ဖြစ်သည်။\n\nနှစ်စဉ် ဇွန်လ ၁၂ ရက်နေ့ကို ကမ္ဘာ့ကလေးအလုပ်သမား ဆန့်ကျင်တိုက်ဖျက်ရေးနေ့အဖြစ် သတ်မှတ်ထားပြီး လက်ရှိအချိန်၌ ကမ္ဘာတဝန်းတွင် ကလေးလုပ်သား သန်း ၁၆၀ ခန့် ရှိနေသည့်အနက် ၇၉ သန်းခန့်သည် ဘေးအန္တရာယ်ရှိသော လုပ်ငန်းခွင် များ၌ လုပ်ကိုင်နေရသည်ဟု ကုလသမဂ္ဂက ခန့်မှန်းထားသည်။",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2027/01/child-in-teashop.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "Germany news: Industry expects surge in electric vehicle sales",
+   "link": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2027-01-02T09:20:00+00:00",
+   "summary": "Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.",
+   "body": "Germany's auto industry forecast a 31% rise in electric car registrations in 2027. Meanwhile, women hold a record share of executive board seats at Germany's biggest listed firms. DW has the latest.",
+   "category": "Europe / NATO",
+   "is_war": false,
+   "countries": [
+    "Germany"
+   ],
+   "image": "https://static.dw.com/image/79971632_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "One Violation Every 18 Seconds: Russia’s New Year’s Ceasefire Leaves 16 Civilians Dead - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnMwZkgxNXJwR1N4T0ZTdXN2TVZvT2lScy1Zd3NRNDNwd1hYaG13M21kT3UwT2FaS3hnQzhfaDJuLXBicTNnOWVtRUUzUTQ3cHp2eVota0hsM2lsWkEyaDhxekh0T2xCYzhzZlEzZEdPSG1yeWtaYnppVXRDLXdIbEJpSzQ1TUllOG9pcDI0S21KWW5tLVIyRWJWdkdKMkJ0VUh6N2NTTDJma2tvX2d3T2Z3ckM5bFlRbGxZREkzX2pBOHJpbmJtXzhn?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-02T09:16:01+00:00",
+   "summary": "One Violation Every 18 Seconds: Russia’s New Year’s Ceasefire Leaves 16 Civilians Dead UNITED24 Media",
+   "body": "One Violation Every 18 Seconds: Russia’s New Year’s Ceasefire Leaves 16 Civilians Dead UNITED24 Media",
+   "category": "Ukraine / Russia",
+   "is_war": true,
+   "countries": [
+    "Russia"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
    "source": "The Guardian",
-   "published": "2027-01-02T08:24:49+00:00",
+   "published": "2027-01-02T09:14:06+00:00",
    "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leade",
    "body": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
    "category": "Middle East",
@@ -175,16 +264,29 @@
     "Israel",
     "Iran"
    ],
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
    "lang": "en"
   },
   {
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2027-01-02T08:23:17+00:00",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "body": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "title": "ထိုင်း အစိုးရ နှစ်သစ်လက်ဆောင် အခမဲ့ ကျန်းမာရေး စစ်ဆေးခွင့် လူ ၂ သန်း နီးပါး စာရင်းပေး",
+   "link": "https://burma.irrawaddy.com/news/2027/01/02/418803.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2027-01-02T09:14:05+00:00",
+   "summary": "အသက်အရွယ်နဲ့ ဆေးပညာဆိုင်ရာ လက္ခဏာတွေပေါ် မူတည်ပြီး ဖွံ့ဖြိုးမှု၊ သွားနဲ့ခံတွင်း၊ ကင်ဆာ၊ စိတ်ပိုင်း ဆိုင်ရာနဲ့ တခြားသော ကြိုတင် ကာကွယ်မှုဆိုင်ရာ စစ်ဆေးမှုတွေ ပါဝင်မယ်…",
+   "body": "ထိုင်းအစိုးရရဲ့ ၂၀၂၇ နှစ်သစ် အခမဲ့ ကျန်းမာရေး စစ်ဆေးပေးမယ့် အစီအစဉ်အတွက် ထိုင်းပြည်နယ် ၇၆ ခုမှ လူ ၂ သန်း နီးပါး (၁ ဒသမ ၅၃ သန်းကျော်) စာရင်းပေးထားပြီး သက်ကြီးပိုင်းတွေ အများဆုံး စိတ်ဝင်စားကြတယ်လို့ သိရပါတယ်။\n\nကြိုတင်ကာကွယ်တဲ့ ကျန်းမာရေး စောင့်ရှောက်မှုကို မြှင့်တင်ရေးနဲ့ အသက်အရွယ်မရွေး လူတိုင်း ကျန်းမာရေး အန္တရာယ် တွေကို စောစီးစွာ သိရှိနိုင်ဖို့ တွန်းအားပေးရေး ရည်ရွယ်တဲ့ အစီအစဉ်အပေါ် လူထုရဲ့ စိတ်ဝင်တစား တုံ့ပြန်မှုကို အစိုးရ အနေနဲ့ ကြိုဆိုကြောင်း အစိုးရ ဒုတိယ ပြောရေးဆိုခွင့်ရှိသူ Lalida Persvivatana က ပြီးခဲ့တဲ့ သောကြာနေ့မှာ ပြောပါတယ်။\n\nအဆိုပါ အစီအစဉ်ကို ဝန်ကြီး Pattana Promphat ဦးဆောင်နေတဲ့ ပြည်သူ့ကျန်းမာရေး ဝန်ကြီးဌာနက အစိုးရရဲ့ ပြည်သူ့ အတွက် နှစ်သစ် လက်ဆောင် တစိတ်တပိုင်း အဖြစ် မိတ်ဆက်ခဲ့တာ ဖြစ်ကြောင်း သိရပါတယ်။\n\n“စောစောစစ်…နည်းနည်းစိုးရိမ်…အသက်အရွယ်မရွေး ကျန်းမာ” ဆိုတဲ့ ဆောင်ပုဒ်နဲ့ လုပ်ဆောင်နေတဲ့ အစီအစဉ်ကို အသက် အရွယ် အလိုက် အုပ်စု အမျိုးမျိုးအတွက် သီးသန့် ပြုလုပ်ထားတဲ့ ကျန်းမာရေး စစ်ဆေးမှုတွေ လုပ်ဆောင်ပေးမှာ ဖြစ်တယ်လို့ ဆိုပါတယ်။\n\nအစီအစဉ်ကို မိတ်ဆက်ပြီး ၂၀၂၆ ဒီဇင်ဘာ ၃၁ ရက် မနက် ၉ နာရီ ၃၆ မိနစ် အချိန်အထိ လူပေါင်း ၁,၅၃၆,၆၆၇ ဦး စာရင်း ပေးပြီးပြီလို့ သိရပါတယ်။\n\nအဆိုပါ စာရင်းထဲက ၈၇ ဒသမ ၂ ရာခိုင်နှုန်းဟာ ဒစ်ဂျစ်တယ် ချန်နယ်တွေကတဆင့် လွတ်လပ်စွာ စာရင်းပေးခဲ့တာဖြစ်ပြီး ၁၂ ဒသမ ၈ ရာခိုင်နှုန်းကတော့ ကျန်းမာရေး စောင့်ရှောက်သူတွေရဲ့ အကူအညီ ရယူခဲ့ကြတယ်လို့ ဆိုပါတယ်။\n\nစာရင်းပေးထားမှုရဲ့ ၆၇ ဒသမ ၃ ရာခိုင်နှုန်းဖြစ်တဲ့ လူပေါင်း ၁,၀၃၄,၅၉၇ ဦးကို အတည်ပြုပြီး ဖြစ်တယ် လို့လည်း ကျန်းမာရေး ဝန်ကြီးဌာနက ထုတ်ပြန်ပါတယ်။\n\nစာရင်းပေးသွင်းဖို့ အတွက် နိုင်ငံတဝန်းမှာ ကျန်းမာရေး စောင့်ရှောက်မှုနေရာ ၆,၅၀၁ ခု ဖွင့်လှစ်ထားပြီး ၅,၇၆၄ ခုမှာ စာရင်းတွေ လက်ခံထားပြီး ဖြစ်တယ်လို့ သိရပါတယ်။\n\nကျန်းမာရေး စစ်ဆေးမှုအတွက် အသက်အရွယ် အုပ်စု ၇ စု ခွဲထားပြီး လိုအပ်ချက်နဲ့ အသက်အရွယ်နဲ့ ဆက်နွယ်တဲ့ ကျန်းမာရေး အန္တရာယ်တွေကို စစ်ဆေးပေးသွားမယ်လို့ ဆိုပါတယ်။\n\nအသက်အရွယ်နဲ့ ဆေးပညာဆိုင်ရာ လက္ခဏာတွေပေါ် မူတည်ပြီး ဖွံ့ဖြိုးမှု၊ သွားနဲ့ခံတွင်း၊ ကင်ဆာ၊ စိတ်ပိုင်း ဆိုင်ရာနဲ့ တခြားသော ကြိုတင် ကာကွယ်မှုဆိုင်ရာ စစ်ဆေးမှုတွေ ပါဝင်မယ် လို့လည်း သိရပါတယ်။\n\nRef : The Nation",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2027/01/thdr2janf-900x476.jpg",
+   "lang": "my"
+  },
+  {
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T09:13:22+00:00",
+   "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War The New York Times IDF confirms it targeted Khamenei in overnight strike; fate remains unclear The Times of Israel What to know about ",
+   "body": "US, Israel strike Iran in major escalation of 10-month-old war Reuters Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War The New York Times IDF confirms it targeted Khamenei in overnight strike; fate remains unclear The Times of Israel What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran Axios US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters",
    "category": "Middle East",
    "is_war": true,
    "countries": [
@@ -192,7 +294,181 @@
     "Israel",
     "Iran"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T09:03:12+00:00",
+   "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "body": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38a7ce-1798875086.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "source": "The Guardian",
+   "published": "2027-01-02T09:01:35+00:00",
+   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangero",
+   "body": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic Republican defeats in congressional elections with an outburst of military adventurism, ordering a bombing raid on the Port of Havana, the first US military action against Cuba in 65 years, and a new round of airstrikes on Iran , just hours before victorious Democrats take control of both legislative chambers on Sunday. Continue reading...",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+   "lang": "en"
+  },
+  {
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "link": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "source": "The Guardian",
+   "published": "2027-01-02T09:00:43+00:00",
+   "summary": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking product",
+   "body": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers. It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help level the playing field against UK bank rivals. Continue reading...",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "India"
+   ],
+   "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=140&quality=85&auto=format&fit=max&s=e337f47ffe1367fd2b53c0da6270d152",
+   "lang": "en"
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:57:50+00:00",
+   "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+   "body": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v3__HighRes__TopshotIranUsIsraelWar-1798877390.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+   "link": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-top-1022-xml-mrss",
+   "source": "DW",
+   "published": "2027-01-02T08:52:00+00:00",
+   "summary": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+   "body": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://static.dw.com/image/80230208_6.jpg",
+   "lang": "en"
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:48:47+00:00",
+   "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+   "body": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798879641.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-02T08:45:58+00:00",
+   "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "body": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+   "lang": "en"
+  },
+  {
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:42:48+00:00",
+   "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "body": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=800%2C600",
+   "lang": "en"
+  },
+  {
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:37:02+00:00",
+   "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+   "body": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/clean-wide-1798878997.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:32:40+00:00",
+   "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+   "body": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "NATO"
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798878718.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T08:31:56+00:00",
+   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+   "body": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -301,22 +577,6 @@
    "lang": "en"
   },
   {
-   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T07:58:41+00:00",
-   "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
-   "body": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
    "source": "Al Jazeera",
@@ -333,47 +593,17 @@
    "lang": "en"
   },
   {
-   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2027-01-02T07:53:31+00:00",
-   "summary": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
-   "body": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
-   "category": "Ukraine / Russia",
-   "is_war": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T07:51:58+00:00",
-   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
-   "body": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+   "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T07:47:03+00:00",
+   "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency The Guardian Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran PBS Republicans Will Pay a Price for Trump’s Lega",
+   "body": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency The Guardian Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran PBS Republicans Will Pay a Price for Trump’s Legacy Obsession Foreign Policy Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. The Intercept",
    "category": "Middle East",
    "is_war": true,
    "countries": [
+    "United States",
     "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU9XNEtrLUdSSEtEN3loZjh2NWxTRVE1OG41cFN3bDlpTUMzbDhIQnVxcGZXZ2syWjdjdlh3MXM1U2lNeDk0NWlRa0lFZTRvSjNra1UzV2dpbU45TkVnTm1qVlhtdjBWMmhLcTg0V0w1cW1ISEdwaEJuaFQtNjNLckx1R2ZwYkVCenFXN0NxOFo0NWtqbTVjcXhzdV9UVEZydjVyRVZwXzQyZDdlMTZ2VVZXWlZ5aDBaaDlmNzZRR3pNTkI2?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2027-01-02T07:49:20+00:00",
-   "summary": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year The Independent",
-   "body": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year The Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -571,8 +801,8 @@
    "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
    "source": "The Guardian",
    "published": "2027-01-02T06:48:47+00:00",
-   "summary": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to ",
-   "body": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a call on Friday night, as the US president and his allies in Israel renewed airstrikes on Iran . Giving a readout of the prime minister’s call with Trump, a Downing Street spokesperson said: “The Prime Minister pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy.” Continue reading...",
+   "summary": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said US and Israel attack Iran – latest updates Full report Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a cal",
+   "body": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said US and Israel attack Iran – latest updates Full report Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a call on Friday night, as the US president and his allies in Israel renewed airstrikes on Iran . Giving a readout of the prime minister’s call with Trump, a Downing Street spokesperson said: “The Prime Minister pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy.” Continue reading...",
    "category": "Middle East",
    "is_war": false,
    "countries": [
@@ -581,6 +811,22 @@
     "Iran"
    ],
    "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "lang": "en"
+  },
+  {
+   "title": "The road back to war: Inside Trump's decision to strike Iran again - Axios",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T06:44:52+00:00",
+   "summary": "The road back to war: Inside Trump's decision to strike Iran again Axios Massive Strikes and an Unclear End Game The New York Times Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days CNN Democrats preparing war powers resolutions to hal",
+   "body": "The road back to war: Inside Trump's decision to strike Iran again Axios Massive Strikes and an Unclear End Game The New York Times Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days CNN Democrats preparing war powers resolutions to halt Trump in Iran, Cuba AP News Fetterman backs Trump’s Iran strikes: ‘We are the force of good’ The Hill",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -621,7 +867,7 @@
    "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. - WSJ",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
    "source": "Google News · Ukraine",
-   "published": "2027-01-02T06:30:44+00:00",
+   "published": "2027-01-02T06:32:27+00:00",
    "summary": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. WSJ",
    "body": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. WSJ",
    "category": "Ukraine / Russia",
@@ -631,6 +877,22 @@
     "Russia"
    ],
    "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "‘I’ve given them every chance’: US, Israel target key leaders in major new attack on Iran - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVphNHF3V2FfNnloWnZCSjVTcTJ2cmZtMjdTZ3ZoZl9Jc0VKa2wzY3BkRWdvQlJYUUpJcmd5bFk0QTNBTTdfWG4tTVp2NDRtemItUm9kdmttZFdaX1A1S0VXVHdudC1nZHNsZmZzc3VQV1lnLUQ3Uy13RUFUR2hKTVBWSTc0Xzk5RUtLQ2tTaHlnZlE?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T06:23:33+00:00",
+   "summary": "‘I’ve given them every chance’: US, Israel target key leaders in major new attack on Iran SMH.com.au",
+   "body": "‘I’ve given them every chance’: US, Israel target key leaders in major new attack on Iran SMH.com.au",
+   "category": "Middle East",
+   "is_war": false,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -654,26 +916,27 @@
    "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
    "source": "The Guardian",
    "published": "2027-01-02T06:02:31+00:00",
-   "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. T",
-   "body": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading...",
+   "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadersh",
+   "body": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading...",
    "category": "Middle East",
    "is_war": false,
    "countries": [
     "United States",
+    "Israel",
     "Iran"
    ],
    "image": "https://i.guim.co.uk/img/media/80df94aefffb5950103aaebd71bda858421235f6/331_0_3494_2795/master/3494.jpg?width=140&quality=85&auto=format&fit=max&s=f68e7b0d3b36f5e9c38d162175f60503",
    "lang": "en"
   },
   {
-   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2027-01-02T06:01:22+00:00",
-   "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-   "body": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "body": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
    "category": "Global",
-   "is_war": false,
+   "is_war": true,
    "countries": [
     "Ukraine",
     "Russia",
@@ -741,6 +1004,21 @@
    "lang": "en"
   },
   {
+   "title": "Iran Atomic Energy Organization Says Fordow Nuclear Facility Struck in Airstrike - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdEJWUXVOMndnU2JldEtzQUdLN1JnaDNIRW9mRkI2bnVNOTNfamFEcHhmVm80SjJBRWFXc3V4UDdfaTNlQk9SWHBRVG05dE05UUQ2QVNUQUpoRExDcjdHdmluRzV0RW9kR3JWSEdmVktDQnVuMUhwcXZNUTVjN0RRMGpLamE?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T05:46:30+00:00",
+   "summary": "Iran Atomic Energy Organization Says Fordow Nuclear Facility Struck in Airstrike 조선일보",
+   "body": "Iran Atomic Energy Organization Says Fordow Nuclear Facility Struck in Airstrike 조선일보",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Middle East Airspace Closes Again as US and Israel Resume Airstrikes on Iran - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkYyYlVyODV6SEVvc1dpVVF4YTlYYWpUbmdKZEhDWEh1b1p5TjlLOHZfZS1VSEhtTjQzMENYZzQxYXAxbWdoR2ZucVItN2plMDVOOF9hY1FSTW54TGloS2tpTjU5T2JnWkszNi02V1FjempZQVBZaG1WRVpMdUZ3b3BGSFhmNGFi?oc=5",
    "source": "Google News · War",
@@ -771,22 +1049,6 @@
    "lang": "en"
   },
   {
-   "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Geo News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYk4xU0hqRUloNnhvcW5VSjhfYzFmcGlsZ2pKUVFuYXJUbXNqTjBwTS1jbExwbXVWa0VXTzdFS09VdWNGNkc5bU54eVY4U0JKT2VfMG1XeWhWNlBMNXVMUE8taWt2bHFtdG81b0dIclM0bE5hbDNITjRocWZWQlVrWGZlNXIzVlA4eDJnbjR0WElLTm9ueGtMaG9TSEdFalF0VDVSYVNuRXg?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T05:32:18+00:00",
-   "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Geo News",
-   "body": "US, Israel launch airstrikes against Iran in major escalation of conflict Geo News",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "From his grandfather’s building materials shop to Italian luxury furniture: Meet the man behind Flexform Singapore",
    "link": "https://www.channelnewsasia.com/luxury/people/flexform-singapore-lim-swee-hoe-6742081",
    "source": "CNA World",
@@ -797,22 +1059,6 @@
    "is_war": false,
    "countries": [],
    "image": "https://dam.mediacorp.sg/image/upload/s--kgeerAt2--/c_crop,h_1125,w_2000,x_0,y_145/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/flexform-singapore-lim-swee-hoe-2.jpg?itok=uIyhDQ9r",
-   "lang": "en"
-  },
-  {
-   "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says - The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2tuQk85SFJ6cDFCRVFWVTluYzNsYVNpQ3FaT0t4OEN0STNwaHBVY19GazR2ZG9ZX0Z2VDRPRDBabXpWYUNabkNYMGlNdlI3M3RGYVJ5bHJkQXRrcUpqYXNjdDhFb21uOHZ1R2hLdmRvMDhJeDk3ZU0zeW1aMmdrcUc0ODBMRWQ2cFJ4R1YwbUNFdHc1OC1SOC1LVnM3V0t3ZDU0QXlkaUdyRVBZTmxVVnR5Vy02ZjhsWmlFNWh6eUh5QXBsY2RVRQ?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2027-01-02T05:08:41+00:00",
-   "summary": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says The Kyiv Independent",
-   "body": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says The Kyiv Independent",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -844,6 +1090,19 @@
     "Palestine",
     "Iran"
    ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "APOD: 2027 January 2 - Galaxies in Space - NASA Science (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdl9helo5S3Q2dWtmUkNObUtvSWFYMk96N2FaS2huQnhPLXVVZjVOMUdrTXVBN2VSZy0yQ1M5UWNFd0xsMFA4WUVCMTlsY0puUHRYR1dmbHZPNmY5VldNWFlHUXAyTnpTNHp6a0JXcEdZdDhHNm9SYi04cEdhOUJzNDdaMA?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T05:05:00+00:00",
+   "summary": "APOD: 2027 January 2 - Galaxies in Space NASA Science (.gov)",
+   "body": "APOD: 2027 January 2 - Galaxies in Space NASA Science (.gov)",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -925,21 +1184,6 @@
    "lang": "en"
   },
   {
-   "title": "What we know so far about the renewed Iran war - The National",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBHTHhLYXp0Zk1pTFhpNGdzeEdCSFFyTHpEWHIycDEtMmtUR2czM0l5RVVQaFFuMjlCVkZYU19takpwckU0ZnY5WDR3X3VjM2cwRmZUU3ZsZU9VNGl6UTd4cC1CS2RCRW95LTVXT1dzR1VhZ09MYTRzbUZhS05vUUdIZDN1WGxFSnhJRkEtU1N5c2NhdlU2a1hJV3FuNjBHbnc?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T04:27:18+00:00",
-   "summary": "What we know so far about the renewed Iran war The National",
-   "body": "What we know so far about the renewed Iran war The National",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
    "title": "Trump Confirms Airstrike on Suspected Meeting Site of Iran’s Supreme Leader, Guard Chief [U.S. Resumes Iran War] - 파이낸셜뉴스",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Q1VlMGtlc0VDZ0tVREpGTGNObkQ4WmJMYldKZHFKNUw0WktLTzVoQ0pwQkpVeXJvSUVyTVJIdFp4TVAxWS0tM0wxc1RDQ0Z3aFROSUJKWW0?oc=5",
    "source": "Google News · War",
@@ -952,6 +1196,19 @@
     "United States",
     "Iran"
    ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Rose Bowl postponed due to weather; Texas vs Wake Forest game moved to Saturday",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWM2anlTS0J3OV9jUFNQbVdhU0ZveldmdERYbzVTNlQ1WkIxaTQwdC03Q1lCcHh5bi1qc3JUUlY1QXdaQ3gyUjJJbG5QNmZuVkFhUFo1ZDhpeEtSZGk4YmY1NV81Q3VxQjAtcnhiZUNlRHBNSEJoNTZ5Yk5Ma21BRng5U0NwaENETE1jWmR1M21DOTl1cGFaNXZHZ1l3QzZ6UzhJSUEzaUJHVVNlRWxDOUo1SXpxUWtaMkpWMmJldDg?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T04:19:00+00:00",
+   "summary": "Rose Bowl postponed due to weather; Texas vs Wake Forest game moved to Saturday USA Today Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday ESPN Weather Updates Tournament of Roses Live updates: Homes washed away by flood waters, tornadoes touch down ",
+   "body": "Rose Bowl postponed due to weather; Texas vs Wake Forest game moved to Saturday USA Today Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday ESPN Weather Updates Tournament of Roses Live updates: Homes washed away by flood waters, tornadoes touch down in SoCal amid powerful storm ABC7 Los Angeles Rose Bowl postponed to Saturday amid massive rain in Pasadena Los Angeles Times",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
@@ -971,6 +1228,53 @@
    "lang": "en"
   },
   {
+   "title": "A box truck explosion in New York City injures eight people - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDE5bExFdWZfczFpeWVHaEJuaDZjQ1RUY3FGOE9ja3hvaDhBM0ZMMmVDQ3ZkM3ZYWDQzVWc3UURwV0RTWS1OQzZPYm92OTlxLXZMVGJmcXR5SEtwdnFnMFNHdnhyd0Q2bmZXTEFNV2pSNmVDVnN3N2cyWDdOYkRzUWNrM05XNVlIcnNDRWFSZEIxUGJER0l5bmdMb0lsQUJLdi1EczB6WXZqQQ?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T04:16:19+00:00",
+   "summary": "A box truck explosion in New York City injures eight people The Washington Post Truck explosion in New York City injures eight people BBC Manhattan explosion linked to makeshift stove on truck injures eight The Guardian Box Truck Explosion in NYC Leaves 8 Injured The New York Tim",
+   "body": "A box truck explosion in New York City injures eight people The Washington Post Truck explosion in New York City injures eight people BBC Manhattan explosion linked to makeshift stove on truck injures eight The Guardian Box Truck Explosion in NYC Leaves 8 Injured The New York Times Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY Fox News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [
+    "United States"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkY0UlhTWjVnVGNCdDJ4RjJxUnR4RU40ZWFLNkRzMWFMY0F4ZTBFWWltS0p2SS1IdjB6XzRTSVFleGVUZ0dQYVBYU1pYZlBROFRKek9NVDNFWWpiMVdJMEV6eXByYWdDaTR6WDRONmNJOVZmcmhtNnJMekZ4MVZ1RXpoODM1S2h5QWM2ZnRrS2FYWlBFZm1udjNCM3JpdWNjWDlTX2ZSYjNBaVNyQXptWUhRSdIBuAFBVV95cUxNVkJ6b1hWVXY1TmFkLWtJVTdNejhCbkJZWVlSQ1IwWF8xNktBcTYxUElTZ3ZtVHVBNmpyVmJJNFloVzhUSWhKMmFzSUVCclVxNkp3QUdpWUx3WUkyWFlWQkt1ODd2LWpzWGFwUjRpTWNPZThyUmZ3Wi05Z3A0c2k2UFZnc0ZDZmNjZTBKYlBRRFVQc1pFRHdvZ0toVkhWZEZsd0RFajhRM0xVb1E2QmFPbW5GWlMtQkRX?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T04:16:13+00:00",
+   "summary": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes Fox News",
+   "body": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes Fox News",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "Israel"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T04:11:25+00:00",
+   "summary": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes AP News Trump lashes out with madness and fire in Iran as his power grows weaker at home The Guardian Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sour",
+   "body": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes AP News Trump lashes out with madness and fire in Iran as his power grows weaker at home The Guardian Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters Trump Declassifies Sensitive Intelligence on Iran The New York Times Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say CNN",
+   "category": "Middle East",
+   "is_war": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
    "title": "Eyewitness captures moment US-Israel strike hits Iran",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
    "source": "Al Jazeera",
@@ -984,6 +1288,22 @@
     "Iran"
    ],
    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798864545.jpg?resize=800%2C600&quality=80",
+   "lang": "en"
+  },
+  {
+   "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXBJWWVoOGNwX21USW1lYVBKWHU0anQtNlZYSkVIdEk0Vm9nUjNLMElKWUFtUmNsS3Y0VVB2RHY1bUduLTRZb2s5SHpsWlhzOFJvQWpDSWc1eU1iTmJ1a3E0ajVXSkx5Z0RvZnpBSFhsZnRWejB0ekw3MWVPM2daUngzNWtKaVI0Nm5RTFJsYVBySFB5Yng4aFRTandXTnFf?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T04:00:00+00:00",
+   "summary": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 NBC News Trump formally notifies Congress of U.S. military strikes in Cuba NBC4 Washington Bay Area Congressman to call for impeachment of Trump over Iran strikes KRON4 Hakeem Jeffries announces Cuba war po",
+   "body": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 NBC News Trump formally notifies Congress of U.S. military strikes in Cuba NBC4 Washington Bay Area Congressman to call for impeachment of Trump over Iran strikes KRON4 Hakeem Jeffries announces Cuba war powers action next week in the House Politico House Democrats to introduce Trump impeachment articles Sunday over Iran strikes The Hill",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1008,7 +1328,7 @@
    "source": "The Guardian",
    "published": "2027-01-02T03:52:06+00:00",
    "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describin",
-   "body": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading...",
+   "body": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. Donald Trump announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading...",
    "category": "Middle East",
    "is_war": false,
    "countries": [
@@ -1017,6 +1337,19 @@
     "Iran"
    ],
    "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf",
+   "lang": "en"
+  },
+  {
+   "title": "Man throws red paint onto Vincent van Gogh's 'The Starry Night' painting at Museum of Modern Art in New York City - ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkc3bk4wQmNqZTJuXzl3VEI3UUR3TUF6V1BKNGdpVzNDSEIzOHJUTnJZU0FiMWsySkxMdUoxRllPT0xDZGJXWTc4cjhNZFpyVW1YdHNTR2dRSlVEblhicjFVd1pCdXJJTld1MV9SWnNzUEYtWHhjVC1PUXVEWmIxcFRKbW5GalhobC1uVFl6T3F1S21BM2tlMFlMYVpXcDY3Vk0wSTlsZDFpS1BrcE1ocmpMRDVfOUowMW50VGtTcmJzRndtY2w5RXlQb9IB0AFBVV95cUxOZ2t0WVQ1OEhzeGZyUGlFVWt3bjR5OGMyYWJhelcySDB0MVFGeGpYS2dLMGk1Uy1RampUTGhNNGd6NzRDWVRaY1NtVUVoaGVhd2VDNlFBUU51NEo5UlBxVGx3YVJieE1GSUpDMkUwa3dSc19EUjRUOW9PVGZhZUxjMnJmZmw5Z2tUODZLbnFVOE1WYk9DakFYcWZyRTZlZlFESDBuelNyTW84SHJoa3ZZLXpwSGpSZDFiUGs2UENZbTlWSmJqSi1BUWlENFEyVmtx?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T03:42:41+00:00",
+   "summary": "Man throws red paint onto Vincent van Gogh's 'The Starry Night' painting at Museum of Modern Art in New York City ABC7 Chicago Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA The New York Times Vincent Van Gogh masterpiece vandalized at MoMA: police PIX11 D",
+   "body": "Man throws red paint onto Vincent van Gogh's 'The Starry Night' painting at Museum of Modern Art in New York City ABC7 Chicago Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA The New York Times Vincent Van Gogh masterpiece vandalized at MoMA: police PIX11 Delaware man accused of vandalizing iconic painting WDEL Delaware man arrested after paint thrown at Van Gogh masterpiece 6abc Philadelphia",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1080,6 +1413,19 @@
     "Iran"
    ],
    "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T03:22:08+00:00",
+   "summary": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up The New York Times Accident: Jetblue A320 at Fort Lauderdale on Jan 1st 2027, nose gear up landing The Aviation Herald Several passengers injured after JetBlue flight lands without front landing gear at Fort L",
+   "body": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up The New York Times Accident: Jetblue A320 at Fort Lauderdale on Jan 1st 2027, nose gear up landing The Aviation Herald Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport CNN 1 runway reopens at FLL after JetBlue flight’s nose gear collapsed during landing WSVN JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet AP News",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1188,18 +1534,62 @@
    "lang": "en"
   },
   {
-   "title": "US and Israel launch fresh joint attacks on Iran as Tehran responds with missiles - United News of Bangladesh",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV2tBT2RBYWl1RXdINWlFcG5XOHF1U3I4Q2pfWVRIbjNRUGthWFhGeXF0cElYRGxwZVlCZW1OUUVmdEl4RW5qNFpWRF9kelhfNTZOSzlUemZLMHR2ajZMSWZwV0dxVUxvOHJfTWtlOTVnSEVrLWRadFVqQmFiY1dpQUE3cjh4Zk4zRXhWd3BiR21pcllEaGZYS3o3VXdxUHI2aHprZW0yOHpXWWZMQ3RBMHJ6bHhYNng3NllWMXhHNA?oc=5",
-   "source": "Google News · Middle East",
-   "published": "2027-01-02T02:46:33+00:00",
-   "summary": "US and Israel launch fresh joint attacks on Iran as Tehran responds with missiles United News of Bangladesh",
-   "body": "US and Israel launch fresh joint attacks on Iran as Tehran responds with missiles United News of Bangladesh",
+   "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWFFRV9CSFRwc0ZpN0htZ2J2TERuNHFmejRlb1R5dE5Uem9oRlJDX3ZKRzYxWG9XempOdEVFY0U2X1N0NVhweWtnQ0VPWTdaTmhaRHk1TkdjZVRic05LQXh2WUtzeUpwcVdvUzh5T1hTaXhNV0dXTHRGa0pXZmJEek8yYXdKSkcyY0wtVDVJYTRGZzdZR0xzdUJsaw?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T02:47:00+00:00",
+   "summary": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began Yahoo",
+   "body": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began Yahoo",
    "category": "Middle East",
    "is_war": true,
+   "countries": [
+    "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T02:45:00+00:00",
+   "summary": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran CoinDesk Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran MarketWatch Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stag",
+   "body": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran CoinDesk Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran MarketWatch Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? Yahoo Finance Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran Bitcoin Magazine Bitcoin Falls Below $48,000 as Ether and Solana Slide The Defiant",
+   "category": "Middle East",
+   "is_war": false,
    "countries": [
     "United States",
     "Israel",
     "Iran"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "31 killed in Colombia airstrike on drug trafficking group, two civilians die in ELN attack - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWoyd2o0Wm5RaUZaV01KNVRYeXRZOHBzYVFRaFA5aTBxanp0X0NOdVpSVlVqVGhWQ1pJTzhsSGhpOVhCVmh1ZFY3eXFxSzdIZ29LX1BzYVRLM210YTFUNW1XSHhoaldrc2FPTFUtcHRGVWM3ODZzYUNNZUhxcl9pNm44cmpIbEYxQWViV3g2aVpiZ0dfQTFVUGVtQkxTbTgzT0hLa3dhM2I3ZXpFWV9HQkJOZWJPLXpfaERsMjlURS1YWG5EMjE1aDdRS2lMNnpw0gHWAUFVX3lxTE0xLWFfb3p6eWw0T01LMXZqUndqOWdtQnBfWG5FZHBMMVZiNzZZR3pJbnYwTy1qTnR0YlFRNGNWMzRLY08wMU85Qi1pWkZUMnJSWTlRajVKZlBMblp2TVpQLW5YQTk2aF9JeGdGOXdXajdfejdob21hYUpEaHpVVzNNQk5RTjl3NU83bVlPNktURmZ2MnRPanpRYWQyYWtPR05ZQ1BlcjZlOUJYcFhNZkFhWGxiQmt3UDQzZHJ5NE1vQ0NndW45dmNBbDRGQl9Ic1NwV0R0TVE?oc=5",
+   "source": "Google News · War",
+   "published": "2027-01-02T02:43:58+00:00",
+   "summary": "31 killed in Colombia airstrike on drug trafficking group, two civilians die in ELN attack Firstpost",
+   "body": "31 killed in Colombia airstrike on drug trafficking group, two civilians die in ELN attack Firstpost",
+   "category": "Global",
+   "is_war": true,
+   "countries": [],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
+  },
+  {
+   "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+   "source": "Google News",
+   "published": "2027-01-02T02:36:14+00:00",
+   "summary": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post Inside the Cuban military drone facility hit by US airstrikes CNN Read what intelligence agencies told Congress about Cuba after U.S. strikes PBS Cuba says drones made at military site ",
+   "body": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post Inside the Cuban military drone facility hit by US airstrikes CNN Read what intelligence agencies told Congress about Cuba after U.S. strikes PBS Cuba says drones made at military site bombed by U.S. were \"purely defensive\" CBS News Cuba, Nicaragua depending on China for drone systems, US intelligence says CNBC",
+   "category": "USA / Americas",
+   "is_war": false,
+   "countries": [
+    "United States",
+    "China"
    ],
    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
@@ -1236,45 +1626,58 @@
    "lang": "en"
   },
   {
-   "title": "အမေရိကန်နဲ့ အစ္စရေးအခြေစိုက်စခန်းတွေကို အီရန်ပြန်တိုက်ခိုက်",
-   "link": "https://www.bbc.com/burmese/articles/ck0eeqz0818yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Burmese",
-   "published": "2027-01-02T02:29:24+00:00",
-   "summary": "ဝန်ကြီးချုပ် ဂါဒီ အိုင်ဆန်ကော့က စစ်မျက်နှာပေါင်းစုံက အစ္စရေးရဲ့ ရန်သူတွေအနေနဲ့ အတွက်မမှားကြဖို့ သတိပေးလိုက်ပါတယ်။",
-   "body": "ဝန်ကြီးချုပ် ဂါဒီ အိုင်ဆန်ကော့က စစ်မျက်နှာပေါင်းစုံက အစ္စရေးရဲ့ ရန်သူတွေအနေနဲ့ အတွက်မမှားကြဖို့ သတိပေးလိုက်ပါတယ်။",
-   "category": "Middle East",
+   "title": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU9XNEtrLUdSSEtEN3loZjh2NWxTRVE1OG41cFN3bDlpTUMzbDhIQnVxcGZXZ2syWjdjdlh3MXM1U2lNeDk0NWlRa0lFZTRvSjNra1UzV2dpbU45TkVnTm1qVlhtdjBWMmhLcTg0V0w1cW1ISEdwaEJuaFQtNjNLckx1R2ZwYkVCenFXN0NxOFo0NWtqbTVjcXhzdV9UVEZydjVyRVZwXzQyZDdlMTZ2VVZXWlZ5aDBaaDlmNzZRR3pNTkI2?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-02T02:25:05+00:00",
+   "summary": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year The Independent",
+   "body": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year The Independent",
+   "category": "Ukraine / Russia",
    "is_war": true,
    "countries": [
-    "United States",
-    "Israel",
-    "Iran"
+    "Ukraine",
+    "Russia"
    ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e3/live/07b01990-066d-11f2-b462-6bbda1ac84cb.jpg",
-   "lang": "my"
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+   "lang": "en"
   },
   {
    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
    "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
    "source": "The Guardian",
    "published": "2027-01-02T02:24:40+00:00",
-   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrat",
-   "body": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Continue reading...",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projectin",
+   "body": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Continue reading...",
    "category": "Middle East",
    "is_war": false,
    "countries": [
     "United States",
+    "Israel",
     "Iran"
    ],
    "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
    "lang": "en"
   },
   {
+   "title": "၂၀၂၇ ကလည်း ဆုတ်ယုတ်တဲ့အခြေအနေပဲဆက်သွားလိမ့်မယ်",
+   "link": "https://burma.irrawaddy.com/video/2027/01/02/418764.html",
+   "source": "Irrawaddy Burmese",
+   "published": "2027-01-02T02:23:31+00:00",
+   "summary": "Editorial Talk",
+   "body": "ဧရာဝတီ၊ ဇန်နဝါရီ ၂၊ ၂၀၂၇\n\n#မြန်မာ #ဧရာဝတီ #၂၀၂၇ #ငြိမ်းချမ်းရေး #EditorialTalk #WhatsHappensInMyanmar",
+   "category": "Global",
+   "is_war": false,
+   "countries": [],
+   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/EDT-Dec30-900x506.jpg",
+   "lang": "my"
+  },
+  {
    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
    "source": "The Guardian",
    "published": "2027-01-02T02:14:50+00:00",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old co",
-   "body": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gulf allies. Donald Trump confirmed the new offensive on social media. Continue reading...",
+   "summary": "US president announces ‘missile, aerial, and drone attack’, with Iran responding. by targeting Israel and America’s gulf allies US and Israel attack Iran – latest updates The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major mil",
+   "body": "US president announces ‘missile, aerial, and drone attack’, with Iran responding. by targeting Israel and America’s gulf allies US and Israel attack Iran – latest updates The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gulf allies. Donald Trump confirmed the new offensive on social media. Continue reading...",
    "category": "Middle East",
    "is_war": true,
    "countries": [
@@ -1282,7 +1685,7 @@
     "Israel",
     "Iran"
    ],
-   "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
+   "image": "https://i.guim.co.uk/img/media/0483e14cd4f2530a6516add2c002fee262311124/908_0_6248_4998/master/6248.jpg?width=140&quality=85&auto=format&fit=max&s=01965517b0e1908dcdd66256767b1362",
    "lang": "en"
   },
   {
@@ -1299,21 +1702,6 @@
     "Iran"
    ],
    "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T02:06:00+00:00",
-   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-   "body": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-   "category": "Europe / NATO",
-   "is_war": false,
-   "countries": [
-    "France"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3848c5a625-1798850757.jpg?resize=800%2C600",
    "lang": "en"
   },
   {
@@ -1423,6 +1811,21 @@
     "Lebanon"
    ],
    "image": "",
+   "lang": "en"
+  },
+  {
+   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5",
+   "source": "Google News · Ukraine",
+   "published": "2027-01-02T01:53:00+00:00",
+   "summary": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
+   "body": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
+   "category": "Ukraine / Russia",
+   "is_war": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
    "lang": "en"
   },
   {
@@ -1552,83 +1955,6 @@
    "lang": "en"
   },
   {
-   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2027-01-02T01:47:25+00:00",
-   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-   "body": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-   "category": "USA / Americas",
-   "is_war": false,
-   "countries": [
-    "United States"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
-   "source": "NYT World",
-   "published": "2027-01-02T01:42:06+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel"
-   ],
-   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-israel-reports-jzqg/01iran-blog-israel-reports-jzqg-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Iran is under a nearly total internet blackout.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-   "source": "NYT World",
-   "published": "2027-01-02T01:40:31+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-internet-blackout-clpk/01iran-blog-internet-blackout-clpk-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
-   "source": "NYT World",
-   "published": "2027-01-02T01:35:29+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-coons-jfcg/01iran-blog-coons-jfcg-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T01:30:16+00:00",
-   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-   "body": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853302.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
    "title": "လူငယ်တစ်ယောက်ရဲ့ စစ်ပွဲအလွန် စိတ်ကူး",
    "link": "https://rfa.org/burmese/news/2027/01/02/podcast-ep-48-kalay-pdf-phoe-aye/",
    "source": "RFA Burmese",
@@ -1644,140 +1970,6 @@
    "lang": "my"
   },
   {
-   "title": "US, Israel reignite war with fresh strikes on Iran - The Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUkxOUhpUXhFU0F1NEs5WDBMT1dCQWZZcWxjMjMwRmw0eEV2ZVBUeUtXZV9SckJaYjMwQi1uLW04VkxOQjZqNG51MjY0YjRjWHA1Nk05YWIwRHpWWHJfZXpLcXI2dlJsTktxeHhWR0ZzekpfRjA0SkhDeEowX0o0N25meEhfOVFUUHhMREM2X0RZUWRab2NWWGtfeHF0aE1rcnVRbXF6REVLYnc0Z1JuWHl5cGszamNMcHl6aUpB?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T01:29:57+00:00",
-   "summary": "US, Israel reignite war with fresh strikes on Iran The Business Standard",
-   "body": "US, Israel reignite war with fresh strikes on Iran The Business Standard",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T01:29:08+00:00",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "body": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853283.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-   "source": "NYT World",
-   "published": "2027-01-02T01:25:57+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Iran’s security council tries to reassure its citizens.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
-   "source": "NYT World",
-   "published": "2027-01-02T01:12:38+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Colombia airstrike kills 31 as De la Espriella takes war to the narcos - Il Politico Web",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmZiNlpxaWlva2Fzb1owaWhybHIydWxiRTh3THNDNWVtYm4weEQ5V2FiQUVZMDFyVDdBeDdFVFVab2Y3dm5xRHBhS0RLTlVtczJzeFluRmtsNXlFNFE5Y281bnBaaE9ueTd1WHMtNzZlYVI3OWU0aFhXTWdUeFNRVmllTQ?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T01:12:17+00:00",
-   "summary": "Colombia airstrike kills 31 as De la Espriella takes war to the narcos Il Politico Web",
-   "body": "Colombia airstrike kills 31 as De la Espriella takes war to the narcos Il Politico Web",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
-   "source": "NYT World",
-   "published": "2027-01-02T01:10:45+00:00",
-   "summary": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
-   "body": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "California hit by flash floods on New Year’s Day",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T01:07:09+00:00",
-   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-   "body": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798851984.jpg?resize=800%2C600&quality=80",
-   "lang": "en"
-  },
-  {
-   "title": "Trump expected to authorize renewed airstrikes on Iran: Report - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2wtTklZQTFraDlMNFV2NTl6YzdkYmp3SVVxRDFOSm5wVWo4R1MzcFBzV1FfZWdmZTR4UHo2cGZiQklqcFJRMjdsd3ZLZDQ4dGV3SHdHdnRuT19jSlhQLWFRWW00bnlOU245RlVsUzhjVlBGNy1YY2hsMkN5ZVhFa3RuU0JDSnJRaWxlTkZ2bEtDQVRsUjdhWTVuUmtkbjhwYkJvNGI2a3U?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T01:03:29+00:00",
-   "summary": "Trump expected to authorize renewed airstrikes on Iran: Report Anadolu Ajansı",
-   "body": "Trump expected to authorize renewed airstrikes on Iran: Report Anadolu Ajansı",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran has closed its airspace.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
-   "source": "NYT World",
-   "published": "2027-01-02T01:01:31+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
    "title": "အတုအပများ ပျက်စီးပါစေ",
    "link": "https://burma.irrawaddy.com/article/2027/01/02/418798.html",
    "source": "Irrawaddy Burmese",
@@ -1791,159 +1983,6 @@
    ],
    "image": "https://burma.irrawaddy.com/wp-content/uploads/2027/01/Fake2Jan27feat-900x476.jpg",
    "lang": "my"
-  },
-  {
-   "title": "Uganda’s Mount Elgon families fight to keep their land",
-   "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T00:55:24+00:00",
-   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-   "body": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=800%2C600",
-   "lang": "en"
-  },
-  {
-   "title": "Trump Says U.S. Launches Unprecedented Airstrikes on Iran - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanp5bWpXeWpXWGxnVGk4M2JkTVN2Q3BkNWRQTzY0ZkpjTmxsbGRUWWluV3ZWMnBxTzFCN0FDT01oZm5ic2NQdUE5QUwwVjlvX3UxV2ZyWGdJM0Uta2xGVC1FQ3BQR01WNFNJM3dQbWtpQnBZelI5X3oyVUVFMlhwUzIxQlk?oc=5",
-   "source": "Google News · War",
-   "published": "2027-01-02T00:46:52+00:00",
-   "summary": "Trump Says U.S. Launches Unprecedented Airstrikes on Iran 조선일보",
-   "body": "Trump Says U.S. Launches Unprecedented Airstrikes on Iran 조선일보",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Explosions are heard in Tehran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
-   "source": "NYT World",
-   "published": "2027-01-02T00:41:56+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Global",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-Iran-explosions-wqpj/01iran-blog-Iran-explosions-wqpj-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Blasts are heard in cities around Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-   "source": "NYT World",
-   "published": "2027-01-02T00:41:32+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "The Israeli military announce a joint U.S. operation against Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-   "source": "NYT World",
-   "published": "2027-01-02T00:41:15+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-   "source": "Google News · Ukraine",
-   "published": "2027-01-02T00:39:00+00:00",
-   "summary": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends The Guardian",
-   "body": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends The Guardian",
-   "category": "Ukraine / Russia",
-   "is_war": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-   "lang": "en"
-  },
-  {
-   "title": "Iran’s military says it has launched a ‘crushing’ response.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
-   "source": "NYT World",
-   "published": "2027-01-02T00:36:35+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "Iran"
-   ],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Blasts reported in Dubai.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
-   "source": "NYT World",
-   "published": "2027-01-02T00:36:08+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "",
-   "lang": "en"
-  },
-  {
-   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-   "source": "NYT World",
-   "published": "2027-01-02T00:34:37+00:00",
-   "summary": "",
-   "body": "",
-   "category": "Middle East",
-   "is_war": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://static01.nyt.com/images/2027/01/02/world/middleeast/thumb02/thumb02-mediumSquareAt3X.jpg",
-   "lang": "en"
-  },
-  {
-   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-   "source": "The Guardian",
-   "published": "2027-01-02T00:30:16+00:00",
-   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed ",
-   "body": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Senate. Continue reading...",
-   "category": "Middle East",
-   "is_war": false,
-   "countries": [
-    "United States",
-    "Israel",
-    "Iran"
-   ],
-   "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&quality=85&auto=format&fit=max&s=477d2d603d573281c5d2d9cf4011d13d",
-   "lang": "en"
   },
   {
    "title": "၂၀၂၆ နှစ်ချုပ်ဆောင်းပါးများနဲ့ ဇန်နဝါရီ ၂ ရက် RFA အထူးအစီအစဥ်",
@@ -2195,47 +2234,6 @@
    "is_war": true,
    "countries": [],
    "image": "https://www.rfa.org/resizer/v2/KFG2TLZKORDUJNBADUM36Y6FQ4.png?auth=38c65cf5aa96dc187c181a8af89c76b6195e174a8dd87e0a7cce47f17d7a0a3d&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "မြန်မာအပါအဝင် ရွှေ့ပြောင်းလုပ်သား နှစ်သန်းကျော် ထိုင်းက နှစ်နှစ်သက်တမ်းတိုးပေး",
-   "link": "https://rfa.org/burmese/news/2026/12/30/thailand-workers-ministry-work-permit/",
-   "source": "RFA Burmese",
-   "published": "2026-12-30T14:39:12+00:00",
-   "summary": "သက်တမ်းတိုးခွင့်ရမဲ့ ရွှေ့ပြောင်းလုပ်သား ၂ ဒသမ ၃၇ သန်းကျော်ထဲမှာ မြန်မာနှစ်သန်းကျော်ပါဝင်တယ်လို့ ဆိုပါတယ်။",
-   "body": "မြန်မာအပါအဝင် လာအိုနဲ့ ဗီယက်နမ်နိုင်ငံက ရွှေ့ပြောင်းလုပ်သား ၂ ဒသမ ၃၇ သန်းကျော်ကို နှစ်နှစ်သက်တမ်းတိုးခွင့်ပြုလိုက်ကြောင်း ထိုင်းအလုပ်သမားဝန်ကြီး မစ္စတာ ဂျူလာပန် အမွန်ဝီဝပ် (Mr. Julapun Amornvivat)က ဒီဇင်ဘာလ ၂၉ ရက်မှာ ပြောပါတယ်။\n\nထိုင်းနိုင်ငံက စီးပွားရေးလုပ်ငန်းများ အဆက်မပြတ် လည်ပတ်နိုင်ဖို့၊ လုပ်သားရှားပါးမှုကို ကာကွယ်ဖို့နဲ့ စီးပွားရေး တည်ငြိမ်မှုကို ပံ့ပိုးနိုင်ဖို့ ရည်ရွယ်ပြီး အခုလို ခွင့်ပြုတာလို့ ဆိုပါတယ်။\n\nသက်တမ်းတိုးခွင့်ရမဲ့ ရွှေ့ပြောင်းလုပ်သား ၂ ဒသမ ၃၇ သန်းကျော်ထဲမှာ မြန်မာရွှေ့ပြောင်းအလုပ်သမား နှစ်သန်းကျော်ပါတယ်လို့ အလုပ်သမားအရေးကူညီဆောင်ရွက်နေသူတွေက RFA ကိုပြောပါတယ်။\n\nရွှေ့ပြောင်းအလုပ်သမားတွေဟာ လက်ရှိရရှိထားတဲ့ နေထိုင်ခွင့်နဲ့ အလုပ်လုပ်ခွင့် သက်တမ်းကုန်ဆုံးချိန်မှာ သက်တမ်းတိုးလျှောက်ထားနိုင်မှာဖြစ်ပါတယ်။\n\nသက်တမ်းကုန်ဆုံးရက်အလိုက် အလုပ်သမားတွေကို အုပ်စုနှစ်ခုခွဲထားပြီး ပထမအုပ်စုအတွက် ၂၀၂၇ ခုနှစ် ဖေဖော်ဝါရီလ ၁၃ ရက်၊ ဒုတိယအုပ်စုအတွက် ၂၀၂၇ ခုနှစ် မတ်လ ၃၁ ရက်မှာ နေထိုင်ခွင့်နဲ့အလုပ်လုပ်ခွင့် သက်တမ်းကုန်ဆုံးပြီးနောက် ၂၀၂၉ ခုနှစ် ဖေဖော်ဝါရီ ၁၃ရက်နေ့အထိ နှစ်နှစ်သက်တမ်းတိုးခွင့်ရမယ်လို့ ထိုင်းသတင်းဌာနတွေက ဖော်ပြထားပါတယ်။\n\nထိုင်းအစိုးရက သတ်မှတ်ထားတဲ့ သက်တမ်းတိုးကုန်ကျငွေက လျှောက်လွှာကြေး ဘတ် ၁၀၀ နဲ့ အလုပ်လုပ်ခွင့်လက်မှတ်ကြေး ဘတ် ၁၈၀၀ စုစုပေါင်း ဘတ် ၁၉၀၀ ကုန်ကျမှာဖြစ်ပါတယ်။\n\nလာမဲ့မတ်လအတွင်းမှာ နေထိုင်ခွင့်နဲ့အလုပ်လုပ်ခွင့်သက်တမ်းကုန်ဆုံးမဲ့ ကန်ချနဘူရီက မြန်မာရွှေ့ပြောင်း အလုပ်သမားတစ်ဦးကတော့ နှစ်နှစ်စလုံးကို တစ်ခါတည်းသက်တမ်းတိုးခွင့်ရဖို့မျှော်လင့်တယ်လို့ ပြောပါတယ်။\n\nထိုင်းနိုင်ငံဘန်ကောက်မြို့က မြန်မာရွှေ့ပြောင်းအလုပ်သမားအရေး ကူညီပေးနေသူတစ်ဦးကတော့ သက်တမ်း နှစ်နှစ်ကို တစ်ခါတည်းရရှိမယ်လို့ RFA ကိုပြောပါတယ်။\n\n“ဖေဖော်ဝါရီ ၁၃ နဲ့ မတ်လ ၃၁ မှာ သက်တမ်းကုန်ဆုံးမဲ့သူတွေအကုန်ပါတယ်။ နေထိုင်ခွင့် ဗီဇာ နှစ်နှစ်ရယ်၊ အလုပ်လုပ်ခွင့်နှစ်နှစ် တစ်ခါတည်း ရမှာပါ။ သူဌေးရှိတဲ့သူ၊ သူဌေးအငှား နဲ့ အုပ်စုလိုက် ကုန်ကျငွေကတော့ ဘတ်ခြောက်ထောင်ကနေ ဘတ်တစ်သောင်း ဝန်းကျင်ရှိတယ်။ ဆေးရုံကတ် (ကျန်းမာရေးအာမခံ) နှစ်နှစ်စာလည်း ပါမှာပါ”\n\n၂၀၂၅ ခုနှစ် ဒီဇင်ဘာလက အလုပ်လုပ်ခွင့်လက်မှတ်ရရှိခဲ့တဲ့ မြန်မာအပါအဝင် လာအိုနဲ့ ဗီယက်နမ်နိုင်ငံတို့က ရွှေ့ပြောင်းလုပ်သားတွေလည်း ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလမှာ သက်တမ်းကုန်ဆုံးခဲ့ပြီး နောက်ထပ်သက်တမ်းတိုးခွင့် တစ်နှစ်ရရှိထားပါတယ်။\n\nထိုင်းအလုပ်သမားဝန်ကြီးဌာနရဲ့စာရင်းတွေအရ ထိုင်းနိုင်ငံမှာ နိုင်ငံခြားသား ရွှေ့ပြောင်းအလုပ်သမားဦးရေ ၄ ဒသမ ၂ သန်းရှိပြီး အဲဒီထဲက ၇၈ ရာခိုင်နှုန်းဖြစ်တဲ့ ၃ ဒသမ ၂ သန်းကျော်က မြန်မာရွှေ့ပြောင်း အလုပ်သမားတွေ ဖြစ်ပါတယ်။",
-   "category": "Myanmar",
-   "is_war": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "image": "https://www.rfa.org/resizer/v2/AGEQLWK7I5A2ZMH2LFFKRPUTUA.jpg?auth=bcf4caf2832081e9b2cfe08b993405248427f817d2a624e0f938810103f9a22a&smart=true&width=1500",
-   "lang": "my"
-  },
-  {
-   "title": "ကိုရီးယားအစိုးရနဲ့ လွှတ်တော်မှာ မူဝါဒအရ မေးခွန်းထုတ်စရာ ဖြစ်လာဖွယ် ရှိတယ်",
-   "link": "https://burma.irrawaddy.com/opinion/interview/2026/12/30/418755.html",
-   "source": "Irrawaddy Burmese",
-   "published": "2026-12-30T13:55:00+00:00",
-   "summary": "သူက ကျလူပါ။ ကိုရီးယားမှာ ပရိသတ် သိပ်မရှိတော့ပါဘူး။ အပြင်ထွက် ငွေရှာတဲ့သဘောပေါ့။ အခုတော့ ရတဲ့ငွေနဲ့ ဂုဏ်သိက္ခာထိခိုက်မှုက မတန်ပါဘူး။ အာရှသတင်းတွေ အကုန်ဝိုင်းရေးတာမို့ နောက်ပွဲတွေ ထိခိုက်နိုင်ခြေ ရှိပါတယ်။",
-   "body": "၂၀၂၇ New Year Countdown ရန်ကုန်ပွဲအတွက် သမ္မတ မင်းအောင်လှိုင်သမီး ခင်သီရိသက်မွန်၏ Shwe Nadi Shwe Yi ကုမ္ပဏီက ငှားထားသည့် တောင်ကိုရီးယား အဆိုတော် သရုပ်ဆောင် Rain သည် အများက ကန့်ကွက် နေသည့်ကြားမှ ယမန်နေ့က ရန်ကုန်သို့ ရောက်လာပြီဖြစ်သည်။\n\nသူ၏ ရန်ကုန်ဖျော်ဖြေပွဲနှင့် ပတ်သက်၍ ကိုရီးယားရောက် အရပ်ဘက်အဖွဲ့အစည်း ၁၀၆ ဖွဲ့သာမက ဒေါ်အောင်ဆန်း စုကြည်၏ သားဖြစ်သူ ကင်မ်အဲရစ်အပြင် မြန်မာနိုင်ငံ ဆိုင်ရာ လူ့အခွင့်အရေး အထူးကိုယ်စားလှယ်အဖြစ် တာဝန် ထမ်းဆောင်ခဲ့သူ ပါမောက္ခဟောင်း လီယန်းဟီး (Lee Yang-hee)ကလည်း လူမျိုးတုံးသတ်ဖြတ်မှု ကျူးလွန်နေသည့် စစ်တပ်လက်အောက်၌ ဖျော်ဖြေမည့်အပေါ်မေးခွန်းလည်း ထုတ်ခဲ့သည်။\n\nအဆိုတော် သရုပ်ဆောင် Rain ၏ ရန်ကုန်ဖျော်ဖြေပွဲနှင့် ပတ်သက်၍ ကိုရီးယားသတင်းဌာနများကလည်း ရေးသား ဖော်ပြရာ သမ္မတ မင်းအောင်လှိုင်သမီး ခင်သီရိသက်မွန်၏ Shwe Nadi Shwe Yi ကုမ္ပဏီက OhmyNews သတင်းဌာန အယ်ဒီတာ Kim Do-Gyun နှင့် အယ်ဒီတာအဖွဲ့ထံ ကန့်ကွက်သည့် အိတ်ဖွင့်ပေးစာပင် ပေးပို့ခဲ့သည်။\n\nထိုသို့ ပြည်တွင်းပြည်ပမှ ကန့်ကွက်နေသည် Rain ပါဝင်မည့် ဖျော်ဖြေပွဲနှင့် ပတ်သက်၍ အမျိုးသား ညီညွတ်ရေး အစိုးရ (NUG) ကိုရီးယားနိုင်ငံဆိုင်ရာ စီမံရေးရာ တာဝန်ခံ ဦးဝင်းပေါ်မောင်ကို ဧရာဝတီက ဆက်သွယ်မေးမြန်းထား သည်။\n\nဒီဇင်ဘာလ ၂၈ ရက်က Rain Company ရုံးရှေ့ ရန်ကုန် ဖျော်ဖြေပွဲတွင် ပါဝင်မည့်အစီအစဉ်ကို ဖျက်သိမ်းပေးရန် တောင်းဆိုစဉ်/စစ်အာဏာသိမ်းမှုဆန့်ကျင်ရေးကော်မတီ-ကိုရီးယား မေး ။ ။ ကိုရီးယားက လွှတ်တော်အမတ်ကိုယ်တိုင်က ကန့်ကွက်စာပို့ထားတဲ့ကြား အဆိုတော် သရုပ်ဆောင် Rain က မြန်မာနိုင်ငံမှာ လာဖျော်ဖြေမယ်ဆိုတော့ သူ့ရဲ့ အေဂျင်စီအနေနဲ့ရော သူ့အနေနဲ့ပါ မြန်မာနိုင်ငံအခြေအနေကို မသိလို့လား စိစစ်မှုအားနည်းလို့လား\n\nဖြေ ။ ။ သူက ကျလူပါ။ ကိုရီးယားမှာ ပရိသတ် သိပ်မရှိတော့ပါဘူး။ အပြင်ထွက် ငွေရှာတဲ့သဘောပေါ့။ အခုတော့ ရတဲ့ငွေနဲ့ ဂုဏ်သိက္ခာထိခိုက်မှုက မတန်ပါဘူး။ အာရှသတင်းတွေ အကုန်ဝိုင်းရေးတာမို့ နောက်ပွဲတွေ ထိခိုက်နိုင်ခြေ ရှိပါတယ်။\n\nမေး ။ ။ ဒီလိုတားဆီးမှုတွေကြားကနေ မြန်မာနိုင်ငံကို လာရောက်တဲ့အတွက် ဘယ်လို အကျိုးဆက်တွေ ခံရနိုင လဲ။\n\nဖြေ ။ ။ ရလဒ် ပြောင်းပြန် ဖြစ်သွားတာက လူထုအတွက် အမြတ်ပါ။အခြား နိုင်ငံတကာပွဲတွေ ထိခိုက်မှာပေါ့။ အခြား ကိုရီးယား အနုပညာသမားတွေလည်း သတိကြီးကြီး ထားဖို့ ဖြစ်သွားပါတယ်။\n\nအမျိုးသား ညီညွတ်ရေး အစိုးရ (NUG) ကိုရီးယားနိုင်ငံဆိုင်ရာ စီမံရေးရာ တာဝန်ခံ ဦးဝင်းပေါ်မောင်/Winn Paw Maung’s Facebook မေး ။ ။ Rain အေဂျင်စီဘက်ကနေ တစုံတရာအကြောင်းပြန် ထုတ်ပြန်ခြင်းရှိလား။ ကိုရီးယားမီဒီယာတွေမှာ ဘယ်လို ဖော်ပြကြလဲ။\n\nဖြေ ။ ။ အေဂျင်စီဘက်ကတော့ ထုတ်ပြန်တာ မတွေ့ရသေးဘူး၊ မီဒီယာတွေ ရေးတယ်ဆိုတာက ကန့်ကွက် နေတယ် ဆိုတဲ့သဘောပါပဲ ရေးတာပါ။\n\nမေး ။ ။ ကိုရီးယားလူထုကရော ဒီအကြောင်းအရာကိုသိကြလား။ ဘယ်လိုမြင်ကြလဲ။\n\nဖြေ ။ ။ သိကြပါတယ်။ အဲဒါ ပြောရခက်ပါတယ်။ လူထုအမြင်ကို ရေးတာ မတွေ့ရသေးဘူး။ ထင်ရှားတဲ့ ယန်ဟီးလီ၊ အမတ် အီဂန်အီးလ်တို့က သဘောထား ဖော်ပြပါတယ်။ ရိန်းဘက်ကို ထောက်ခံတာ မတွေ့ရသေးတော့ လူထုက ကန့်ကွက်တာကို လက်ခံတဲ့သဘောလို့ ယူဆရမလိုပဲ။\n\nမေး ။ ။ အခုလို မင်းအောင်လှိုင် သမီးစီစဉ်တဲ့ပွဲကို ဖျော်ဖြေပြီးနောက် အကျိုးဆက်အနေနဲ့ ဘာတွေဖြစ်လာနိုင် လဲ။\n\nဖြေ ။ ။ ဒီကိစ္စက ကိုရီးယားအစိုးရနဲ့ လွှတ်တော်မှာ မူဝါဒအရ မေးခွန်းထုတ်စရာ ဖြစ်လာဖွယ် ရှိပါတယ်။ အရင်လ က မြန်မာစစ်အုပ်စုဟာ K-Culture ကို အသုံးချနေတာ မဖြစ်သင့်ဘူးလို့ နိုင်ငံရေးပါတီတခုက ထောက်ပြထားဖူး ပါတယ်။",
-   "category": "Global",
-   "is_war": false,
-   "countries": [],
-   "image": "https://burma.irrawaddy.com/wp-content/uploads/2026/12/rain30def-900x476.png",
-   "lang": "my"
-  },
-  {
-   "title": "ကျင်ဒွေးမြို့ကို စစ်တပ် ပြန်လည်ထိန်းချုပ်",
-   "link": "https://rfa.org/burmese/news/2026/12/30/kyindwe-town-myanmar-military-offensive-southern-chin-state-matupi-town-yaw-region-magway/",
-   "source": "RFA Burmese",
-   "published": "2026-12-30T13:03:27+00:00",
-   "summary": "ကျင်ဒွေးမြို့ကိုထိန်းချုပ်ပြီးနောက် စစ်တပ်က မင်းတပ်အနောက်ဘက်ကနေ မတူပီဘက်ကို ဦးတည်စစ်ကြောင်းဖြန့်လာတယ်လို့ ဆိုပါတယ်။",
-   "body": "ချင်းပြည်နယ်တောင်ပိုင်းက ကျင်ဒွေးမြို့ကို စစ်တပ်က ပြန်လည်ထိန်းချုပ်လိုက်ပြီးနောက် မတူပီမြို့ဘက်ကိုလည်း ဆက်လက်ထိုးစစ်ဆင်ဖို့ ပြင်ဆင်လာတယ်လို့ ချင်းပြည်နယ်အခြေစိုက် တော်လှန်ရေးအင်အားစုတွေနဲ့ ဒေသခံတချို့က RFA ကို ဒီဇင်ဘာ ၃၀ ရက်နေ့မှာ အတည်ပြုပြောပါတယ်။\n\n၂၀၂၄ ခုနှစ် ဧပြီလ ကတည်းက ပူးပေါင်းတပ်တွေ သိမ်းထားတဲ့ ကျင်ဒွေးမြို့ကို ဒီဇင်ဘာ ၂၉ ရက်မှာ စစ်တပ်က ပြန်ပြီးထိန်းချုပ်လိုက်တာပါ။ အဲဒီနောက် မင်းတပ်မြို့အနောက်ဘက်ကနေ မတူပီဘက်ကို ဦးတည်ပြီး စစ်ကြောင်းဖြန့်လာတယ်လို့ တော်လှန်ရေးအင်အားစုတွေနဲ့ နီးစပ်သူတစ်ဦးက RFA ကို ပြောပါတယ်။\n\n“ကျင်ဒွေးမြို့ကို လက်လွှတ်လိုက်ရပါတယ်။ စစ်တပ်က မင်းတပ်မြို့ရဲ့ အနောက်ဘက်ကနေ မတူပီမြို့ဘက်ကို ဦးတည်ပြီး တပ်ဖြန့်လာတာ တွေ့ရပါတယ်”\n\nဒါ့အပြင် စစ်တပ်က ချင်းပြည်နယ်တောင်ပိုင်းနဲ့ မကွေးတိုင်းအစပ်မှာရှိတဲ့ ကျောက်ထုအမြောက်တပ်ကို ဒီဇင်ဘာ ၂၄ ရက်နေ့ကစပြီး လေကြောင်းကတစ်ဆင့် လက်နက်ခဲယမ်းနဲ့ ရိက္ခာပစ္စည်းတွေ ပို့ဆောင်နေတယ်လို့လည်း ဆိုပါတယ်။\n\nကျင်ဒွေးတိုက်ပွဲအခြေအနေကို သိရှိသူ နောက်တစ်ဦးကတော့ စစ်တပ်ရဲ့ အင်အားအလုံးအရင်းနဲ့ ထိုးစစ်ဆင်မှုတွေအပြင် လေကြောင်းတိုက်ခိုက်မှုတွေကြောင့် မြို့ကို ခေတ္တစွန့်ခွာပြီး ခွာစစ်ဆင်ထားတာလို့ ပြောပါတယ်။\n\n“လက်ရှိမှာ စစ်တပ်စစ်ကြောင်းတွေနဲ့ မြို့ထဲကို စစ်ထိုးနေတယ်။ မကြာခင် တိုက်ပွဲတွေက ဆက်ဖြစ်နေမှာပါ။ စစ်တပ်က မြို့ပတ်လည်ကို ဝိုင်းထားပြီး လေကြောင်းကပါ တိုက်ခိုက်နေတော့ မြို့ကို ခွာစစ် ပြုလုပ်ထားတာပါဗျ”\n\nမင်းတပ်နဲ့ ကန်ပက်လက်မြို့ကြားမှာလည်း စစ်ကြောင်းတွေ ရှိနေပြီး အဲဒီလမ်းပိုင်းကို စစ်တပ်နဲ့ တော်လှန်ရေးအင်အားစုတွေ နှစ်ဖက်စလုံးက နယ်မြေအပြည့်အဝ မစိုးမိုးနိုင်သေးဘူးလို့ ဆိုပါတယ်။\n\nချင်းပြည်နယ်တောင်ပိုင်းက မြို့တွေကို ပြန်မသိမ်းယူခင် စစ်တပ်ဟာ ချင်းနဲ့ မကွေးတိုင်း ယောဒေသကြား ဆက်သွယ်ရေးလမ်းကြောင်းတွေ ဖြတ်တောက်ပြီး ကျောက်ထု-ဆောလမ်းပိုင်းက တော်လှန်ရေးအင်အားစုတွေ ထိန်းချုပ်ထားတဲ့ နေရာတွေကို အရင်သိမ်းယူခဲ့တာလို့ မကွေးတိုင်း ဂန့်ဂေါခရိုင်အခြေစိုက် ကာကွယ်ရေးတပ်ဖွဲ့ဝင်တစ်ဦးက ပြောပါတယ်။\n\n“ချင်းတောင်ပိုင်းကို စစ်တပ်က ရေရှည်မစိုးမိုးနိုင်အောင် ချင်းနဲ့ မကွေးတိုင်းအစပ်က ဂန့်ဂေါခရိုင်နဲ့ ပခုက္ကူခရိုင်က ဖြတ်တောက်တိုက်ခိုက်နိုင်ဖို့ လိုတယ်ဗျ။ သူတို့မှာ အားသာတာက ပြည်သူ့စစ်တွေကို အများစု မွေးထုတ်လိုက်တာက ဒီနေရာမှာ အကျိုးရှိသွားတာပေါ့လေ။ အဆမတန် အင်အားသုံးပြီး ထိုးစစ်ဆင်တာမျိုးတွေ၊ လေကြောင်းကနေ အဆမတန် တိုက်ခိုက်တာမျိုးတွေ လုပ်ခဲ့ကြတယ်”\n\nချင်းပြည်နယ်တောင်ပိုင်းကို စစ်တပ်က နယ်မြေအပြည့်အဝ စိုးမိုးနိုင်ခဲ့ရင် အဲဒီလမ်းကြောင်းကနေ ရခိုင်ပြည်နယ်ဘက်ကိုပါ ထိုးစစ်ဆင်လာနိုင်တယ်လို့လည်း သူကပြောပါတယ်။\n\nစစ်တပ်ခန့်အစိုးရကတော့ ပြီးခဲ့တဲ့ မေလလယ်ကစပြီး ချင်းပြည်နယ်တောင်ပိုင်းက ကန်ပက်လက်၊ မင်းတပ်နဲ့ ကျင်ဒွေးမြို့တွေကို စစ်မျက်နှာသုံးခုဖွင့် ထိုးစစ်ဆင်ခဲ့ပြီး ဒီဇင်ဘာ ၁၅ ရက်မှာ ကန်ပက်လက်၊ ၂၄ ရက်မှာ မင်းတပ်နဲ့ ၂၉ ရက်မှာ ကျင်ဒွေးမြို့တို့ကို ပြန်လည်ထိန်းချုပ်နိုင်ခဲ့တယ်လို့ ထုတ်ပြန်ထားပါတယ်။\n\nလက်ရှိမှာ ချင်းပြည်နယ်က ဟားခါး၊ ကန်ပက်လက်၊ ဖလမ်း၊ မင်းတပ်၊ တီးတိန်၊ ထန်တလန်နဲ့ တွန်းဇံ စတဲ့ မြို့ခုနစ်မြို့ကို စစ်တပ်က ထိန်းချုပ်ထားပြီး မတူပီကို ချင်းလက်နက်ကိုင်တပ်တွေနဲ့ ပလက်ဝကိုတော့ အာရက္ခတပ်တော် (AA) က ထိန်းချုပ်ထားပါတယ်။",
-   "category": "Global",
-   "is_war": true,
-   "countries": [],
-   "image": "https://www.rfa.org/resizer/v2/KRNN2PPZQRCFVLPJUYZMKE52RQ.jpg?auth=0a8a8f7bfb6c47c916f4659ce20b24144f7de324af910df810647f27b8a0ad37&smart=true&width=1500",
    "lang": "my"
   }
  ]
